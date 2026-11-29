@@ -12728,7 +12728,7 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
 
                   </div>
                   <div class="hist-detail drop-cap"><strong>Gerir um site criado por IA</strong> é assumir o papel de dono do código: entender como ele está montado, saber onde cada coisa fica, mudar só o que você quer, conferir o resultado e conseguir desfazer qualquer erro. A boa notícia é que o código gerado por IA costuma ser muito repetitivo — as mesmas peças (um card, uma aba, um guia) se repetem com conteúdos diferentes. No seu SENNIIIN, por exemplo, cada notícia, cada dica e cada guia é um bloco com os mesmos campos, só com conteúdos diferentes, e as cinco abas (Início, Guias, Dicas, Minha fila e Sobre) são montadas a partir desses dados. Escrever "naturalmente, como se fosse você" significa aprender o molde dessas peças e usá-lo, em vez de inventar estrutura nova. O estudo abaixo segue a ordem do trabalho real: preparar o ambiente, ler o mapa do site, editar com segurança, conferir, guardar versões e cuidar do que não pode vazar.</div>
-                  <div class="hist-detail" style="margin-top:14px;"><strong>1. Preparar o ambiente</strong> — no VS Code, abra a <strong>pasta</strong> do site (File › Open Folder), e não só o arquivo: assim a busca em todos os arquivos passa a funcionar. Para ver a página, abra o <code>index.html</code> no navegador e recarregue (F5) a cada salvamento (Ctrl+S), com o Console (F12) aberto ao lado: assim o erro aparece no instante em que você salva, e não minutos depois, quando já não lembra o que mexeu.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>1. Preparar o ambiente</strong> — no VS Code, abra a <strong>pasta</strong> do site (File › Open Folder), e não só o arquivo: assim a busca em todos os arquivos passa a funcionar. Para ver a página, abra o <code>index.html</code> no navegador e recarregue (F5) a cada salvamento (Ctrl+S), com o <span class="gloss-term" onclick="toggleGloss('g-dw-console')">Console</span><span class="gloss-popup" id="g-dw-console"><b>Console</b> — uma janela escondida do navegador, que abre com F12, onde o site escreve avisos e erros (em vermelho), com o nome do arquivo e a linha do problema. É o primeiro lugar para olhar quando algo não aparece. Nos meios profissionais: o console do DevTools.</span> (F12) aberto ao lado: assim o erro aparece no instante em que você salva, e não minutos depois, quando já não lembra o que mexeu.</div>
                   <div class="topic-figure">
                     <img src="Images\Estudos\Desenvolvimento Web\vscode-pasta-aberta.webp" alt="VS Code com a pasta do site aberta no Explorer, à esquerda" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
                     <div class="topic-figure-placeholder">
@@ -12742,7 +12742,7 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                   <div style="background:rgba(46,110,70,0.09); border-left:3px solid #2e6e46; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>💡 Dica:</b> a aba de um arquivo com um <strong>ponto</strong> no lugar do X está com mudanças não salvas: salve com Ctrl+S antes de recarregar o navegador, senão você vai olhar a versão antiga e achar que a mudança não funcionou.
                   </div>
-                  <div class="hist-detail" style="margin-top:14px;"><strong>2. Ler o mapa do arquivo</strong> — o SENNIIIN divide o trabalho em camadas, cada uma na sua pasta: a aparência (CSS) em <code>css/</code>, o código (JavaScript) em <code>js/</code> e os <strong>dados</strong>, que são os textos e números que aparecem na tela, em <code>dados/</code>. O <code>index.html</code> é só a casca que carrega tudo. Para se localizar: Ctrl+F procura no arquivo aberto; Ctrl+Shift+F procura em toda a pasta; Ctrl+G vai direto a uma linha; Ctrl+Shift+O lista as funções e símbolos do arquivo; Ctrl+P abre um arquivo pelo nome; Ctrl+Shift+[ dobra um bloco, o que ajuda a enxergar a estrutura em arquivos grandes. Um bom hábito é procurar pelo <em>texto visível</em> da parte que você quer mudar (o título de uma aba, por exemplo) e, a partir dele, achar o bloco de HTML ou a linha de dados correspondente.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>2. Ler o mapa do arquivo</strong> — o SENNIIIN divide o trabalho em camadas, cada uma na sua pasta: a aparência (<span class="gloss-term" onclick="toggleGloss('g-dw-css')">CSS</span><span class="gloss-popup" id="g-dw-css"><b>CSS</b> — a linguagem que define a aparência: cores, tamanhos, espaços e fontes. É a roupa do esqueleto.</span>) em <code>css/</code>, o código (<span class="gloss-term" onclick="toggleGloss('g-dw-js')">JavaScript</span><span class="gloss-popup" id="g-dw-js"><b>JavaScript</b> — a linguagem que dá comportamento à página: reagir a cliques, trocar de aba, fazer contas, guardar memória. Roda no navegador de quem visita.</span>) em <code>js/</code> e os <strong>dados</strong>, que são os textos e números que aparecem na tela, em <code>dados/</code>. O <code>index.html</code> é só a casca que carrega tudo. Para se localizar: Ctrl+F procura no arquivo aberto; Ctrl+Shift+F procura em toda a pasta; Ctrl+G vai direto a uma linha; Ctrl+Shift+O lista as funções e símbolos do arquivo; Ctrl+P abre um arquivo pelo nome; Ctrl+Shift+[ dobra um bloco, o que ajuda a enxergar a estrutura em arquivos grandes. Um bom hábito é procurar pelo <em>texto visível</em> da parte que você quer mudar (o título de uma aba, por exemplo) e, a partir dele, achar o bloco de <span class="gloss-term" onclick="toggleGloss('g-dw-html')">HTML</span><span class="gloss-popup" id="g-dw-html"><b>HTML</b> — a linguagem que define a estrutura da página: títulos, parágrafos, botões, imagens. É o esqueleto.</span> ou a linha de dados correspondente.</div>
                   <figure class="hist-figure">
                     <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">SENNIIIN/
 ├─ index.html ........ casca de 1,5 KB: só carrega js/carregar.js
@@ -12764,9 +12764,12 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção:</b> o <code>js/carregar.js</code> é a lista dos arquivos do site, e a ordem dela importa: o próprio arquivo avisa para não trocar nada de lugar. Um arquivo que usa o que outro define só funciona se vier depois dele.
                   </div>
-                  <div class="hist-detail" style="margin-top:14px;"><strong>3. Editar copiando um molde</strong> — a forma mais segura de acrescentar conteúdo é copiar um bloco que já funciona (uma notícia, uma dica), colar e trocar só os textos. No SENNIIIN os textos moram em listas dentro de arquivos de <code>dados/</code>, então é isso que você mais vai editar, e a regra é <strong>mexer só em <code>dados/</code> e em <code>Images/</code></strong>. Não renomeie as chaves (<code>titulo</code>, <code>texto</code>, <code>cat</code>…) nem classes e ids: o código do site depende desses nomes, e cada id precisa ser único. O risco desse formato é pequeno e conhecido: uma vírgula a mais ou a menos, ou um apóstrofo dentro de um texto entre aspas simples, pode derrubar o arquivo inteiro. Nos arquivos .html, os erros típicos são elementos sem fechamento, elementos aninhados na ordem errada e atributos com aspas sem fechar. Nos campos <code>titulo</code> e <code>texto</code>, escreva <code>&amp;</code> e <code>&lt;</code> normalmente, porque o site faz o escape sozinho; só nos blocos de <code>corpo</code> o texto entra como HTML, e ali vale a regra do HTML (<code>&amp;amp;</code> no lugar de <code>&amp;</code>). Faça uma mudança de cada vez e salve antes de seguir. Cuidado com o Replace All e com a substituição em toda a pasta (Ctrl+Shift+H): um termo comum pode ser trocado em lugares que você não viu.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>3. Editar copiando um molde</strong> — a forma mais segura de acrescentar conteúdo é copiar um bloco que já funciona (uma notícia, uma dica), colar e trocar só os textos. No SENNIIIN os textos moram em listas dentro de arquivos de <code>dados/</code>, então é isso que você mais vai editar, e a regra é <strong>mexer só em <code>dados/</code> e em <code>Images/</code></strong>. Não renomeie as chaves (<code>titulo</code>, <code>texto</code>, <code>cat</code>…) nem classes e ids: o código do site depende desses nomes, e cada <span class="gloss-term" onclick="toggleGloss('g-dw-id')">id</span><span class="gloss-popup" id="g-dw-id"><b>id (identificador)</b> — um nome único que distingue uma peça das outras, como o CPF de uma pessoa. Se dois blocos tiverem o mesmo id, o site não sabe qual é qual.</span> precisa ser único. O risco desse formato é pequeno e conhecido: uma vírgula a mais ou a menos, ou um apóstrofo dentro de um texto entre aspas simples, pode derrubar o arquivo inteiro. Nos arquivos .html, os erros típicos são elementos sem fechamento, elementos aninhados na ordem errada e atributos com aspas sem fechar. Nos campos <code>titulo</code> e <code>texto</code>, escreva <code>&amp;</code> e <code>&lt;</code> normalmente, porque o site faz o <span class="gloss-term" onclick="toggleGloss('g-dw-escape')">escape</span><span class="gloss-popup" id="g-dw-escape"><b>Escape</b> — trocar caracteres especiais (como &lt; e &amp;) por códigos seguros, para o texto aparecer como texto e nunca ser lido como código. Em segurança, é a defesa básica contra XSS, a injeção de código por meio de texto.</span> sozinho; só nos blocos de <code>corpo</code> o texto entra como HTML, e ali vale a regra do HTML (<code>&amp;amp;</code> no lugar de <code>&amp;</code>). Faça uma mudança de cada vez e salve antes de seguir. Cuidado com o Replace All e com a substituição em toda a pasta (Ctrl+Shift+H): um termo comum pode ser trocado em lugares que você não viu.</div>
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção:</b> quase todo texto do site tem duas versões, <code>{ pt: '...', en: '...' }</code>. Mude as duas para o inglês não ficar desatualizado (se faltar o <code>en</code>, o site mostra o <code>pt</code> sem quebrar; não apague o <code>pt</code>). E o apóstrofo dentro de um texto entre aspas simples precisa de barra invertida:<br><span style="font-family:'Courier Prime',monospace; font-size:12px;">errado: en: 'this game's platinum' &nbsp;← fecha o texto antes da hora<br>certo: &nbsp;en: 'this game\'s platinum' &nbsp;← a barra avisa que o apóstrofo é parte do texto</span>
+                  </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> o conteúdo é escrito como <strong>literais JavaScript</strong>, e não como JSON: por isso são aceitos aspas simples, comentários e vírgula sobrando. Nas notícias e nos cards de dica, <code>titulo</code> e <code>texto</code> passam por escape antes de ir para a tela, mas os blocos de <code>corpo</code> entram como HTML sem sanitização (o equivalente a <code>innerHTML</code>). Isso é seguro enquanto só o autor escreve neles; se um dia o texto vier de terceiros, é preciso sanitizar (risco de XSS).
                   </div>
                   <div class="hist-detail" style="margin-top:10px;"><strong>Notícia</strong>, em <code>dados/novidades.js</code> — cada notícia é um bloco entre chaves. Os campos: <code>tipo</code> (<code>'guia'</code>, <code>'dica'</code> ou <code>'site'</code>, que decide o filtro); <code>badge</code> (<code>'novo'</code>, <code>'atualizado'</code> ou <code>'breve'</code>); <code>data</code> no formato <code>'AAAA-MM-DD'</code>; <code>titulo</code> e <code>texto</code>, cada um com <code>pt</code> e <code>en</code>; e <strong>um</strong> destino: <code>href: '#jogo/until-dawn'</code> (abre o guia de um jogo) ou <code>aba: 'dicas'</code> (abre uma aba: <code>home</code>, <code>guias</code>, <code>dicas</code>, <code>fila</code> ou <code>sobre</code>). A imagem é opcional (<code>img</code> e <code>imgAlt</code>).</div>
                   <figure class="hist-figure">
@@ -12794,7 +12797,7 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção:</b> escreva o <code>cat</code> <strong>igual</strong> a uma destas chaves, com acentos: Colecionáveis, Exploração, Builds, Estratégias, Perdíveis, Farm, Dicas gerais, Troféus. Com <code>Perdiveis</code> sem acento, o código não acha a categoria e dá erro ao desenhar o card. No campo <code>texto</code> o conteúdo é puro: uma marca como <code>&lt;strong&gt;</code> aparece escrita na tela; já nos blocos de <code>corpo</code>, usados nas dicas longas como a d12, o <code>&lt;strong&gt;</code> funciona.
                   </div>
-                  <div class="hist-detail" style="margin-top:10px;"><strong>Imagem</strong>, em <code>Images/</code> — converta para <code>.webp</code> e dê um nome só com letras minúsculas, números e hífens, sem espaço e sem acento (por exemplo, <code>meu-print-capa.webp</code>). Uma sugestão de organização é separar em subpastas, como <code>Images/Novidades/</code> e <code>Images/Dicas/</code>. No dado, o caminho começa na raiz do site: <code>img: 'Images/Novidades/meu-print-capa.webp'</code>.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Imagem</strong>, em <code>Images/</code> — converta para <span class="gloss-term" onclick="toggleGloss('g-dw-webp')"><code>.webp</code></span><span class="gloss-popup" id="g-dw-webp"><b>.webp</b> — formato de imagem moderno e leve, em geral bem menor que JPG ou PNG com qualidade parecida. É o formato das imagens do seu site (logo, fundo e ícone).</span> e dê um nome só com letras minúsculas, números e hífens, sem espaço e sem acento (por exemplo, <code>meu-print-capa.webp</code>). Uma sugestão de organização é separar em subpastas, como <code>Images/Novidades/</code> e <code>Images/Dicas/</code>. No dado, o caminho começa na raiz do site: <code>img: 'Images/Novidades/meu-print-capa.webp'</code>.</div>
                   <div class="topic-figure">
                     <img src="Images\Estudos\Desenvolvimento Web\noticia-no-inicio.webp" alt="Card de notícia com imagem na faixa Novidades do Início" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
                     <div class="topic-figure-placeholder">
@@ -12803,7 +12806,7 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                     </div>
                   </div>
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
-                    <b>⚠ Atenção:</b> o Windows <strong>não diferencia</strong> maiúsculas de minúsculas, mas o GitHub Pages diferencia: <code>Foto.webp</code> funciona no seu computador e some no site publicado se o dado disser <code>foto.webp</code>. O próprio <code>dados/site.js</code> avisa disso. Além disso, o site <strong>esconde em silêncio</strong> a imagem que não carrega (o código a remove, sem erro no Console): se ela não aparece, abra a aba <strong>Rede</strong> (Network) do F12, recarregue e procure o arquivo em vermelho (404), que indica caminho ou nome errado.
+                    <b>⚠ Atenção:</b> o Windows <strong>não diferencia</strong> maiúsculas de minúsculas, mas o <span class="gloss-term" onclick="toggleGloss('g-dw-ghpages')">GitHub Pages</span><span class="gloss-popup" id="g-dw-ghpages"><b>GitHub Pages</b> — serviço gratuito do GitHub que publica na internet os arquivos de uma pasta de projeto como um site estático.</span> diferencia: <code>Foto.webp</code> funciona no seu computador e some no site publicado se o dado disser <code>foto.webp</code>. O próprio <code>dados/site.js</code> avisa disso. Além disso, o site <strong>esconde em silêncio</strong> a imagem que não carrega (o código a remove, sem erro no Console): se ela não aparece, abra a aba <strong><span class="gloss-term" onclick="toggleGloss('g-dw-rede')">Rede</span><span class="gloss-popup" id="g-dw-rede"><b>Rede (Network)</b> — aba do F12 que lista cada arquivo que a página baixou, com tamanho e tempo. Um arquivo que falhou aparece em vermelho, com o código 404 (não encontrado).</span></strong> (Network) do F12, recarregue e procure o arquivo em vermelho (404), que indica caminho ou nome errado.
                   </div>
                   <div style="background:rgba(176,136,48,0.10); border-left:3px solid var(--gold2); border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>🎯 No seu site (SENNIIIN):</b> os comentários de <code>novidades.js</code> e <code>dicas.js</code> dão exemplos com <code>imagens/</code>, em minúsculas, mas a pasta que existe no seu site é <code>Images/</code>. Use sempre a que existe.
@@ -12827,13 +12830,16 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                     </div>
                   </div>
                   <div style="background:rgba(176,136,48,0.10); border-left:3px solid var(--gold2); border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
-                    <b>🎯 No seu site (SENNIIIN):</b> como cada arquivo é separado, o erro vem com o <strong>nome do arquivo e o número da linha</strong>. Um erro de sintaxe impede só aquele arquivo de rodar, mas os arquivos seguintes que dependem dele passam a falhar, e o site pode abrir "vazio" ou sem o jogo que você editou. Comece sempre pelo <strong>primeiro</strong> erro vermelho do Console.
+                    <b>🎯 No seu site (SENNIIIN):</b> como cada arquivo é separado, o erro vem com o <strong>nome do arquivo e o número da linha</strong>. Um erro de <span class="gloss-term" onclick="toggleGloss('g-dw-sintaxe')">sintaxe</span><span class="gloss-popup" id="g-dw-sintaxe"><b>Sintaxe</b> — as regras de escrita da linguagem: vírgula, aspas e chaves no lugar certo. Um erro de sintaxe é como uma frase sem pontuação que o navegador se recusa a ler.</span> impede só aquele arquivo de rodar, mas os arquivos seguintes que dependem dele passam a falhar, e o site pode abrir "vazio" ou sem o jogo que você editou. Comece sempre pelo <strong>primeiro</strong> erro vermelho do Console.
                   </div>
                   <div style="background:rgba(176,136,48,0.10); border-left:3px solid var(--gold2); border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>🔎 Lendo os sintomas:</b> <strong>site vazio ou sem os guias, com erro vermelho no Console</strong> → erro de sintaxe no arquivo citado; vá à linha indicada e olhe também a <em>de cima</em>, onde costuma estar a vírgula esquecida ou a aspa sem fechar. <strong>Site normal, mas seu item não aparece, sem erro</strong> → confira a data, o <code>tipo</code>, o limite de 4 do filtro <em>Tudo</em> e se salvou o arquivo certo. <strong>Item aparece, imagem não</strong> → caminho, maiúsculas ou extensão.
                   </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> o equivalente profissional dessa conferência é um <em>linter</em> (como o ESLint) e testes automáticos, rodando antes de cada publicação. O <code>node --check</code> é o mínimo possível: vê só a sintaxe, não se o id bate nem se a categoria existe.
+                  </div>
                   <div style="background:rgba(46,110,70,0.09); border-left:3px solid #2e6e46; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
-                    <b>💡 Dica:</b> se você tiver o Node.js instalado, o comando <code>node --check dados/guias/until-dawn.js</code>, rodado no terminal do VS Code (Ctrl+`), confere a sintaxe de um arquivo sem abrir o navegador. Se não imprimir nada, a sintaxe está certa. Nos 26 arquivos .js atuais do seu site, a checagem passou sem erro.
+                    <b>💡 Dica:</b> se você tiver o <span class="gloss-term" onclick="toggleGloss('g-dw-node')">Node.js</span><span class="gloss-popup" id="g-dw-node"><b>Node.js</b> — programa que executa JavaScript fora do navegador. Aqui ele só serve para o comando node --check conferir a sintaxe de um arquivo.</span> instalado, o comando <code>node --check dados/guias/until-dawn.js</code>, rodado no terminal do VS Code (Ctrl+`), confere a sintaxe de um arquivo sem abrir o navegador. Se não imprimir nada, a sintaxe está certa. Nos 26 arquivos .js atuais do seu site, a checagem passou sem erro.
                   </div>
                   <div class="hist-detail" style="margin-top:14px;"><strong>5. Desfazer e guardar versões</strong> — antes de uma mudança grande, copie a pasta inteira do site para fora dela (por exemplo, SENNIIIN-backup); se for mexer em um arquivo só, copie só esse (por exemplo, <code>dicas-backup.js</code>), também para fora da pasta. O Ctrl+Z desfaz a edição atual; para voltar mais longe, a visão Timeline, no Explorer, lista os salvamentos locais do arquivo aberto e permite comparar versões.</div>
                   <div class="topic-figure">
@@ -12846,7 +12852,7 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                   <div style="background:rgba(176,136,48,0.10); border-left:3px solid var(--gold2); border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>🎯 No seu site (SENNIIIN):</b> copie para <strong>fora</strong> da pasta do site: se você sobe a pasta inteira, tudo o que estiver dentro dela é publicado, inclusive as cópias de segurança.
                   </div>
-                  <div class="hist-detail" style="margin-top:14px;"><strong>6. Cuidados com o que a IA deixou no código</strong> — tudo o que está no HTML e no JavaScript do navegador é visível para qualquer visitante, pelo código-fonte da página ou pela aba Rede das ferramentas do desenvolvedor. Por isso senhas e <strong>chaves de API secretas</strong> não devem ficar nesses arquivos: a prática recomendada de segurança é manter segredos fora do código do navegador e do armazenamento local, com as credenciais de API no servidor. Chaves somente de leitura, feitas para uso no navegador, são uma exceção, e a documentação do serviço costuma dizer quando é o caso. Faça uma busca em toda a pasta (Ctrl+Shift+F) por palavras como key, token, secret e password e confira o que encontrar.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>6. Cuidados com o que a IA deixou no código</strong> — tudo o que está no HTML e no JavaScript do navegador é visível para qualquer visitante, pelo código-fonte da página ou pela aba Rede das ferramentas do desenvolvedor. Por isso senhas e <strong>chaves de API secretas</strong> não devem ficar nesses arquivos: a prática recomendada de segurança é manter segredos fora do código do navegador e do armazenamento local, com as credenciais de API no <span class="gloss-term" onclick="toggleGloss('g-dw-servidor')">servidor</span><span class="gloss-popup" id="g-dw-servidor"><b>Servidor</b> — um computador remoto, sempre ligado, que roda programas para vários visitantes. Senhas e chaves de API devem ficar nele, e nunca no código que vai para o navegador.</span>. Chaves somente de leitura, feitas para uso no navegador, são uma exceção, e a documentação do serviço costuma dizer quando é o caso. Faça uma busca em toda a pasta (Ctrl+Shift+F) por palavras como key, token, secret e password e confira o que encontrar.</div>
                   <div style="background:rgba(176,136,48,0.10); border-left:3px solid var(--gold2); border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>🎯 No seu site (SENNIIIN):</b> uma busca por <em>api key, token, secret, password</em> e <em>senha</em> em todos os .js e .html do site não achou nenhuma chave ou senha: os resultados vieram de palavras comuns (<em>desenhar</em> contém "senha", e <em>secret</em> aparece em textos de exemplo do GTA VI). O <code>storageKey</code> de <code>dados/site.js</code> não é segredo: é só o nome da gaveta, no navegador de cada visitante, onde o site guarda o progresso dele.
                   </div>
@@ -12875,8 +12881,8 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
               <div class="met-guide-body" id="devweb-guide-2-body">
                 <div class="hist-entry" style="border:none; padding-top:0;">
                   <div class="hist-event">Guia - Pontos bases para um site parecer vivo</div>
-                  <div class="hist-detail drop-cap">Um site <strong>parece vivo</strong> quando muda sozinho enquanto você não está mexendo nele e quando lembra de quem volta. No SENNIIIN isso não vem de truque nem de biblioteca: vem de três decisões simples. Primeira, o conteúdo mora em <strong>dados</strong> e o código só lê (o próprio <code>dados/site.js</code> diz: edite aqui, o resto do código só lê). Segunda, o código usa o <strong>tempo</strong>: a data de hoje e a data da última visita decidem o que aparece. Terceira, o navegador do visitante guarda a <strong>memória</strong> dele. Este guia mostra o código real de cada decisão, o que é indispensável e o que é apoio, como as partes se ligam, como manter o site leve e como criar entradas para ele receber mais informação sem reescrever nada.</div>
-                  <div class="hist-detail" style="margin-top:14px;"><strong>1. O que forma o site</strong> — são cinco camadas, cada uma na sua pasta: a <strong>casca</strong> (<code>index.html</code> e <code>js/casca.js</code>, a moldura fixa com menu, painéis, rodapé e busca); os <strong>dados</strong> (<code>dados/</code>, textos e números); o <strong>motor</strong> (<code>js/</code>, funções <code>render…</code> que transformam dado em HTML); a <strong>aparência</strong> (<code>css/site.css</code>); e a <strong>memória</strong> do visitante (<code>localStorage</code>, no navegador dele). As páginas dos jogos, como <code>gta-vi.html</code>, são a mesma casca com uma linha a mais, <code>PAGINA_INICIAL</code>, que faz o site abrir direto naquele guia.</div>
+                  <div class="hist-detail drop-cap">Um site <strong>parece vivo</strong> quando muda sozinho enquanto você não está mexendo nele e quando lembra de quem volta. No SENNIIIN isso não vem de truque nem de biblioteca: vem de três decisões simples. Primeira, o conteúdo mora em <strong><span class="gloss-term" onclick="toggleGloss('g-dw-dados')">dados</span></strong><span class="gloss-popup" id="g-dw-dados"><b>Dados</b> — os textos e números que aparecem na tela, guardados à parte do código que os desenha. Esse jeito de organizar se chama interface guiada por dados (data-driven UI): para mudar o que aparece, você troca o dado e não o código.</span> e o código só lê (o próprio <code>dados/site.js</code> diz: edite aqui, o resto do código só lê). Segunda, o código usa o <strong>tempo</strong>: a data de hoje e a data da última visita decidem o que aparece. Terceira, o navegador do visitante guarda a <strong>memória</strong> dele. Este guia mostra o código real de cada decisão, o que é indispensável e o que é apoio, como as partes se ligam, como manter o site leve e como criar entradas para ele receber mais informação sem reescrever nada.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>1. O que forma o site</strong> — são cinco camadas, cada uma na sua pasta: a <strong>casca</strong> (<code>index.html</code> e <code>js/casca.js</code>, a moldura fixa com menu, painéis, rodapé e busca); os <strong>dados</strong> (<code>dados/</code>, textos e números); o <strong>motor</strong> (<code>js/</code>, funções <span class="gloss-term" onclick="toggleGloss('g-dw-render')"><code>render…</code></span><span class="gloss-popup" id="g-dw-render"><b>render…</b> — o nome que o código usa para funções que pegam dados e montam o HTML na tela (renderizar = desenhar a partir dos dados).</span> que transformam dado em <span class="gloss-term" onclick="toggleGloss('g-dw-html2')">HTML</span><span class="gloss-popup" id="g-dw-html2"><b>HTML</b> — a linguagem que define a estrutura da página: títulos, parágrafos, botões, imagens. É o esqueleto.</span>); a <strong>aparência</strong> (<code>css/site.css</code>); e a <strong>memória</strong> do visitante (<span class="gloss-term" onclick="toggleGloss('g-dw-localstorage')"><code>localStorage</code></span><span class="gloss-popup" id="g-dw-localstorage"><b>localStorage</b> — uma gaveta de memória que o navegador de cada visitante oferece ao site: guarda pequenos textos no próprio aparelho, sem servidor. Por isso o site lembra do idioma e da fila só naquele navegador, e não em outro.</span>, no navegador dele). As páginas dos jogos, como <code>gta-vi.html</code>, são a mesma casca com uma linha a mais, <code>PAGINA_INICIAL</code>, que faz o site abrir direto naquele guia.</div>
                   <figure class="hist-figure">
                     <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">index.html .......... 1,5 KB: só chama js/carregar.js
   └─ js/carregar.js .... carrega os arquivos da lista, NESTA ordem:
@@ -12891,6 +12897,9 @@ Esta trilha segue essa lógica: primeiro como a web funciona, depois cada lingua
                   </figure>
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção:</b> cada arquivo da lista só pode usar o que veio <strong>antes</strong> dele. Por isso os dados vêm antes do código que os lê, e o <code>js/inicio.js</code>, que dá a partida, vem por último. Trocar a ordem derruba o site.
+                  </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> é uma <strong>SPA estática</strong> (single page application) com renderização no cliente e interface guiada por dados, sem framework e sem bundler. Os scripts são carregados em sequência por <code>document.write</code> e compartilham o escopo global, sem módulos (<code>import</code>/<code>export</code>): é simples de ler e de publicar, mas os nomes não são isolados e a ordem de carregamento vira uma dependência implícita. Cada <code>.html</code> existe como casca, para ter endereço próprio e ser lido por buscadores.
                   </div>
                   <div class="hist-detail" style="margin-top:14px;"><strong>2. O que é necessário e o que não é</strong> — a pergunta útil é: <em>se esse arquivo sumir, o que acontece?</em> No SENNIIIN a resposta separa bem as duas listas abaixo.</div>
                   <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0;"><div style="border:1px solid var(--border2); border-left:3px solid #2e6e46; border-radius:6px; padding:10px 14px; background:var(--surface2);"><b>✅ Necessário: sem isso o site não funciona</b><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>index.html</code> e <code>js/carregar.js</code>: a casca e a lista de arquivos</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;">todos os <code>js/*.js</code> da lista: o motor que monta as telas</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>dados/site.js</code>, <code>jogos-lista.js</code>, <code>novidades.js</code>, <code>dicas.js</code>, <code>sobre.js</code> e <code>textos.js</code>: o código lê todos eles</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><strong>ao menos 1 dica</strong> em <code>DICAS</code>: testei com a lista vazia, e a partida do site para no meio</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>css/site.css</code>: sem ele a página abre, mas sem aparência</div></div><div style="border:1px solid var(--border2); border-left:3px solid var(--gold2); border-radius:6px; padding:10px 14px; background:var(--surface2);"><b>➕ Opcional: ajuda, enfeite ou apoio</b><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>Images/Wallpaper.webp</code>, <code>LOGO.webp</code> e <code>Icon.webp</code>: só entram se o arquivo existir</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;">imagens de notícias, dicas e capas: se faltar, o site as remove e segue</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>&lt;jogo&gt;.html</code>: dá endereço próprio e texto para o Google; o guia abre também por <code>#jogo/&lt;id&gt;</code></div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>sitemap.xml</code> e <code>robots.txt</code>: só para buscadores</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>modelos/</code> e <code>SENNIIIN TEXTOS/</code>: moldes e rascunhos que nenhum arquivo lê</div><div style="padding:6px 0; border-top:1px solid var(--border2); font-size:0.88em;"><code>.nojekyll</code>: ajuste da hospedagem; nada no código depende dele</div></div></div>
@@ -12907,13 +12916,13 @@ dados/jogos-lista.js  ◀── mesmo id ──▶  dados/guias/&lt;id&gt;.js   
 dados/novidades.js ── href '#jogo/&lt;id&gt;' ──▶ rota (#…) ──▶ a tela do guia</div>
                     <figcaption class="hist-figure-caption">O mapa das ligações: cada seta é uma cola descrita abaixo.</figcaption>
                   </figure>
-                  <div class="hist-detail" style="margin-top:10px;"><strong>Cola 1 — um app só, com vários endereços.</strong> Todas as páginas (<code>index.html</code>, <code>gta-vi.html</code>…) chamam o mesmo <code>js/carregar.js</code> e o mesmo <code>css/site.css</code>. Por isso cada página é o <strong>site inteiro</strong> começando num ponto diferente: o que muda é só o título, a descrição (que o Google lê), o texto de <code>noscript</code> e a linha <code>PAGINA_INICIAL</code>. Uma página pertence ao conjunto quando carrega o <code>carregar.js</code>; sem a linha <code>PAGINA_INICIAL</code>, como no <code>index.html</code>, o site abre no Início. Testei: abrir <code>gta-vi.html</code> leva direto ao guia do GTA VI e o endereço vira <code>#jogo/gta-vi</code>.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Cola 1 — um app só, com vários endereços.</strong> Todas as páginas (<code>index.html</code>, <code>gta-vi.html</code>…) chamam o mesmo <code>js/carregar.js</code> e o mesmo <code>css/site.css</code>. Por isso cada página é o <strong>site inteiro</strong> começando num ponto diferente: o que muda é só o título, a descrição (que o Google lê), o texto de <span class="gloss-term" onclick="toggleGloss('g-dw-noscript')"><code>noscript</code></span><span class="gloss-popup" id="g-dw-noscript"><b>noscript</b> — texto que só aparece quando o JavaScript está desligado, e que buscadores como o Google também conseguem ler. Como o conteúdo do site é desenhado por JavaScript, esse texto é o que sobra para quem não o executa.</span> e a linha <code>PAGINA_INICIAL</code>. Uma página pertence ao conjunto quando carrega o <code>carregar.js</code>; sem a linha <code>PAGINA_INICIAL</code>, como no <code>index.html</code>, o site abre no Início. Testei: abrir <code>gta-vi.html</code> leva direto ao guia do GTA VI e o endereço vira <code>#jogo/gta-vi</code>.</div>
                   <figure class="hist-figure">
                     <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">&lt;script&gt;window.PAGINA_INICIAL = 'jogo/gta-vi'&lt;/script&gt;
 &lt;script src="js/carregar.js"&gt;&lt;/script&gt;</div>
                     <figcaption class="hist-figure-caption">O fim de <code>gta-vi.html</code>: as duas linhas que fazem a página entrar no conjunto.</figcaption>
                   </figure>
-                  <div class="hist-detail" style="margin-top:10px;"><strong>Cola 2 — o endereço dentro do site (a rota).</strong> O que vem depois do <code>#</code> diz o que mostrar, e o <code>js/inicio.js</code> escuta a mudança do endereço e chama <code>showTab</code>, que entrega os endereços <code>jogo/…</code> a <code>showJogo</code>. Um id que não existe cai na aba Guias (testei com <code>#jogo/inexistente</code>). Na notícia, quem decide é o campo: com <code>href</code> ela vira um link comum; sem <code>href</code>, vira um botão que abre a aba do campo <code>aba</code>. Os botões do site trocam o endereço com <code>replaceState</code>, que não cria entrada no histórico (testei: o histórico continuou com 1 entrada), então o botão Voltar do navegador não percorre as abas visitadas.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Cola 2 — o endereço dentro do site (a <span class="gloss-term" onclick="toggleGloss('g-dw-rota')">rota</span><span class="gloss-popup" id="g-dw-rota"><b>Rota</b> — o caminho depois do # no endereço, que diz qual tela mostrar sem carregar outra página. Em programação, é o roteamento por hash, típico de uma SPA (single page application: um app de uma página só).</span>).</strong> O que vem depois do <code>#</code> diz o que mostrar, e o <code>js/inicio.js</code> escuta a mudança do endereço e chama <code>showTab</code>, que entrega os endereços <code>jogo/…</code> a <code>showJogo</code>. Um <span class="gloss-term" onclick="toggleGloss('g-dw-id2')">id</span><span class="gloss-popup" id="g-dw-id2"><b>id (identificador)</b> — um nome único que distingue uma peça das outras, como o CPF de uma pessoa. Se dois blocos tiverem o mesmo id, o site não sabe qual é qual.</span> que não existe cai na aba Guias (testei com <code>#jogo/inexistente</code>). Na notícia, quem decide é o campo: com <code>href</code> ela vira um link comum; sem <code>href</code>, vira um botão que abre a aba do campo <code>aba</code>. Os botões do site trocam o endereço com <span class="gloss-term" onclick="toggleGloss('g-dw-replacestate')"><code>replaceState</code></span><span class="gloss-popup" id="g-dw-replacestate"><b>replaceState</b> — comando do navegador (history.replaceState) que troca o endereço da barra sem recarregar a página e sem criar uma nova entrada no histórico.</span>, que não cria entrada no histórico (testei: o histórico continuou com 1 entrada), então o botão Voltar do navegador não percorre as abas visitadas.</div>
                   <figure class="hist-figure">
                     <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">#home · #guias · #dicas · #fila · #sobre ............ as abas do topo
 #jogo/until-dawn ..................................... o guia (visão geral)
@@ -12940,7 +12949,10 @@ sitemap.xml ................ …/until-dawn.html</div>
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção: o nome também é cola:</b> as dicas se ligam ao jogo pelo <strong>nome</strong> (<code>jogo: 'Until Dawn'</code>), comparado letra por letra com o <code>jogo</code> de <code>dados/jogos-lista.js</code>. Escrevi <code>Until Dawm</code> numa cópia: a dica deixou de contar entre as dicas do Until Dawn (de 2 para 1) e continuou aparecendo na aba Dicas, só que solta, sem erro nenhum.
                   </div>
-                  <div class="hist-detail" style="margin-top:10px;"><strong>Cola 4 — nomes combinados entre os arquivos.</strong> Todos os arquivos de <code>js/</code> e <code>dados/</code> vivem no mesmo espaço: um define <code>NOVIDADES</code>, outro lê <code>NOVIDADES</code>, e o nome precisa ser idêntico, com a ordem do <code>carregar.js</code> garantindo que o definidor vem antes. O mesmo vale para três outros pares: o <code>id="home-stats"</code> que a casca cria é o que <code>$('home-stats')</code> procura em <code>js/paginas.js</code>; o <code>data-action="tab"</code> de um botão é o nome da função em <code>ACOES</code> (<code>js/eventos.js</code>); e o <code>data-i18n="chave"</code> de um texto é a chave de <code>dados/textos.js</code>. Um botão com <code>data-action</code> que não existe em <code>ACOES</code> simplesmente não faz nada, e sem erro no Console (testei): quando um botão não responde, comece conferindo a grafia desse nome.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Cola 4 — nomes combinados entre os arquivos.</strong> Todos os arquivos de <code>js/</code> e <code>dados/</code> vivem no mesmo espaço: um define <code>NOVIDADES</code>, outro lê <code>NOVIDADES</code>, e o nome precisa ser idêntico, com a ordem do <code>carregar.js</code> garantindo que o definidor vem antes. O mesmo vale para três outros pares: o <code>id="home-stats"</code> que a casca cria é o que <code>$('home-stats')</code> procura em <code>js/paginas.js</code>; o <span class="gloss-term" onclick="toggleGloss('g-dw-dataaction')"><code>data-action="tab"</code></span><span class="gloss-popup" id="g-dw-dataaction"><b>data-action</b> — uma marca no HTML dizendo qual função rodar quando o elemento for clicado. Um único ouvinte de clique no site inteiro lê essa marca (delegação de eventos), em vez de um ouvinte por botão.</span> de um botão é o nome da função em <code>ACOES</code> (<code>js/eventos.js</code>); e o <code>data-i18n="chave"</code> de um texto é a chave de <code>dados/textos.js</code>. Um botão com <code>data-action</code> que não existe em <code>ACOES</code> simplesmente não faz nada, e sem erro no <span class="gloss-term" onclick="toggleGloss('g-dw-console2')">Console</span><span class="gloss-popup" id="g-dw-console2"><b>Console</b> — janela escondida do navegador (F12) onde o site escreve avisos e erros em vermelho, com arquivo e linha.</span> (testei): quando um botão não responde, comece conferindo a grafia desse nome.</div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> o ponto fraco dessa cola é a <strong>falha silenciosa</strong>: id, nome e <code>data-action</code> errados não geram erro. Num projeto maior, o equivalente é validar os dados na carga (um script que confira se cada id existe em todos os lugares e se cada <code>cat</code> está na lista) ou descrever o formato com esquema e tipos (JSON Schema, TypeScript). É um bom assunto para um próximo estudo.
+                  </div>
                   <div class="hist-detail" style="margin-top:10px;"><strong>Como fazer o conjunto se entender</strong> — ao acrescentar algo, confira só a cola daquilo que você acrescentou: <strong>jogo novo</strong> → o mesmo id nos cinco lugares, o <code>jogo</code> escrito igual em <code>jogos-lista.js</code> e nas dicas, e o arquivo na lista do <code>carregar.js</code>; <strong>dica de um jogo</strong> → <code>jogo</code> idêntico ao da lista; <strong>notícia</strong> → <code>href: '#jogo/&lt;id&gt;'</code> para levar a um guia, ou <code>aba: '&lt;id da aba&gt;'</code> (<code>home</code>, <code>guias</code>, <code>dicas</code>, <code>fila</code>, <code>sobre</code>) para levar a uma aba; <strong>botão novo</strong> → um <code>data-action</code> que exista em <code>ACOES</code>; <strong>faixa nova</strong> → o mesmo id de elemento na casca e na função.</div>
                   <div style="background:rgba(46,110,70,0.09); border-left:3px solid #2e6e46; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>💡 Dica: o teste de conexão:</b> depois de publicar um jogo, abra <code>index.html#jogo/&lt;id&gt;</code> e <code>&lt;id&gt;.html</code>. Os dois devem abrir o mesmo guia, com o menu de seções completo. Se abrir o guia vazio, o problema é o id; se cair na aba Guias, o id não está em <code>jogos-lista.js</code>.
@@ -12980,8 +12992,8 @@ salvar()</div>
                   </div>
                   <div class="hist-detail" style="margin-top:10px;"><strong>c) O tempo em linguagem humana.</strong> A função <code>quando()</code> transforma uma data em <em>hoje</em>, <em>ontem</em>, <em>N dias</em>, <em>N semanas</em> ou a data completa, e mostra <em>em preparo</em> quando não há data. É por isso que o "jogo a jogo" do Início parece em movimento: ele é ordenado pelo campo <code>atualizado: 'AAAA-MM-DD'</code> de cada guia, do mais recente ao mais antigo, e o texto "há 4 dias" vem da data, sem ninguém escrever.</div>
                   <div class="hist-detail" style="margin-top:10px;"><strong>d) Números que se calculam sozinhos.</strong> A faixa de números do Início soma os dados na hora (<code>GUIAS.length</code>, a soma de troféus, a soma de perdíveis). Hoje o site mostra 5 guias, 497 troféus e 34 perdíveis, e esses números mudam sozinhos quando você publica um jogo; as "platinas" vêm da fila do próprio visitante.</div>
-                  <div class="hist-detail" style="margin-top:10px;"><strong>e) Movimento com cuidado.</strong> As dicas rápidas trocam sozinhas a cada 7 segundos (<code>LIMITES.rapidasSeg</code>) e pausam com o mouse em cima, o foco do teclado, o dedo na tela ou quando saem da tela. Em aparelhos com "reduzir movimento" ligado, o CSS desliga as animações e o JavaScript passa a trocar por relógio. Vivo, sem cansar e sem excluir quem não tolera animação.</div>
-                  <div class="hist-detail" style="margin-top:10px;"><strong>f) Memória do visitante.</strong> A fila, as dicas salvas, o idioma e a data da última visita ficam no <code>localStorage</code> do navegador, na chave <code>diario-platina-v1</code>; os troféus marcados como conquistados ficam em outra, <code>diario-platina-trofeus-v1</code>. Tudo é lido e gravado dentro de <code>try/catch</code>: se o navegador bloquear o armazenamento, o site continua, só não lembra. O idioma também é automático: sem escolha salva, o site usa o idioma do navegador (português se começar com <em>pt</em>, inglês nos outros casos). Ainda há dois gestos pequenos que dão sensação de vida: a tecla <kbd>/</kbd> abre a busca em qualquer tela, e a busca ignora acentos.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>e) Movimento com cuidado.</strong> As dicas rápidas trocam sozinhas a cada 7 segundos (<code>LIMITES.rapidasSeg</code>) e pausam com o mouse em cima, o foco do teclado, o dedo na tela ou quando saem da tela. Em aparelhos com "reduzir movimento" ligado, o <span class="gloss-term" onclick="toggleGloss('g-dw-css2')">CSS</span><span class="gloss-popup" id="g-dw-css2"><b>CSS</b> — a linguagem que define a aparência: cores, tamanhos, espaços e fontes. É a roupa do esqueleto.</span> desliga as animações e o <span class="gloss-term" onclick="toggleGloss('g-dw-js2')">JavaScript</span><span class="gloss-popup" id="g-dw-js2"><b>JavaScript</b> — a linguagem que dá comportamento à página: reagir a cliques, trocar de aba, fazer contas, guardar memória. Roda no navegador de quem visita.</span> passa a trocar por relógio. Vivo, sem cansar e sem excluir quem não tolera animação.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>f) Memória do visitante.</strong> A fila, as dicas salvas, o idioma e a data da última visita ficam no <code>localStorage</code> do navegador, na chave <code>diario-platina-v1</code>; os troféus marcados como conquistados ficam em outra, <code>diario-platina-trofeus-v1</code>. Tudo é lido e gravado dentro de <span class="gloss-term" onclick="toggleGloss('g-dw-trycatch')"><code>try/catch</code></span><span class="gloss-popup" id="g-dw-trycatch"><b>try/catch</b> — estrutura do JavaScript que diz: tente fazer isto e, se der erro, não pare tudo; siga por este caminho alternativo.</span>: se o navegador bloquear o armazenamento, o site continua, só não lembra. O idioma também é automático: sem escolha salva, o site usa o idioma do navegador (português se começar com <em>pt</em>, inglês nos outros casos). Ainda há dois gestos pequenos que dão sensação de vida: a tecla <kbd>/</kbd> abre a busca em qualquer tela, e a busca ignora acentos.</div>
                   <figure class="hist-figure">
                     <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">// js/base.js
 function carregar() {
@@ -12998,6 +13010,9 @@ function carregar() {
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção:</b> o <code>storageKey</code> de <code>dados/site.js</code> é o nome da "gaveta". Mudá-lo apaga, para todos os visitantes, o que eles já salvaram. O próprio arquivo avisa: não mude.
                   </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> o <code>localStorage</code> é síncrono, tem limite de poucos MB por origem e pode ser lido por qualquer script da mesma origem: nunca guarde nada sensível nele. E a dica do dia usa o relógio local do visitante: ela troca à meia-noite <em>dele</em>, e dois visitantes em fusos diferentes podem ver dicas diferentes por algumas horas. Em troca, não precisa de servidor.
+                  </div>
                   <div class="topic-figure">
                     <img src="Images\Estudos\Desenvolvimento Web\local-storage-devtools.webp" alt="Aba Application do navegador mostrando as chaves do localStorage do site" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
                     <div class="topic-figure-placeholder">
@@ -13005,12 +13020,15 @@ function carregar() {
                       <span class="topic-figure-caption">Espaço reservado — captura do F12, aba Application, com as duas chaves do SENNIIIN em Local Storage.</span>
                     </div>
                   </div>
-                  <div class="hist-detail" style="margin-top:14px;"><strong>5. Como deixar o site leve</strong> — o SENNIIIN já faz cinco coisas certas: carrega as fontes do Google sem travar a página (<code>media="print" onload="this.media='all'"</code>, mais <code>preconnect</code>); usa <code>loading="lazy"</code> e <code>decoding="async"</code> nas imagens, que saem de cena se falharem; limita quantos itens desenha em cada lugar (<code>LIMITES</code>, e o botão "Mostrar mais" libera o resto); troca de aba mudando só o painel e o <code>#endereço</code>, sem recarregar; e pausa a barra animada quando ela sai da tela.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>5. Como deixar o site leve</strong> — o SENNIIIN já faz cinco coisas certas: carrega as fontes do Google sem travar a página (<code>media="print" onload="this.media='all'"</code>, mais <span class="gloss-term" onclick="toggleGloss('g-dw-preconnect')"><code>preconnect</code></span><span class="gloss-popup" id="g-dw-preconnect"><b>preconnect</b> — aviso ao navegador para abrir a conexão com o servidor das fontes antes de precisar, ganhando alguns milissegundos.</span>); usa <span class="gloss-term" onclick="toggleGloss('g-dw-lazy')"><code>loading="lazy"</code></span><span class="gloss-popup" id="g-dw-lazy"><b>loading=lazy</b> — a imagem só é baixada quando está perto de aparecer na tela, o que poupa dados e acelera a abertura.</span> e <code>decoding="async"</code> nas imagens, que saem de cena se falharem; limita quantos itens desenha em cada lugar (<code>LIMITES</code>, e o botão "Mostrar mais" libera o resto); troca de aba mudando só o painel e o <code>#endereço</code>, sem recarregar; e pausa a barra animada quando ela sai da tela.</div>
                   <div style="background:rgba(176,136,48,0.10); border-left:3px solid var(--gold2); border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>🎯 No seu site (SENNIIIN): o ponto de atenção:</b> ao abrir qualquer página, o navegador baixa os <strong>24 arquivos</strong> de código e dados, cerca de <strong>709 KB</strong> (tamanho dos arquivos, sem compressão), e mais <strong>137 KB</strong> de CSS. Os 5 guias sozinhos somam cerca de 419 KB, uma média de cerca de <strong>84 KB por jogo</strong>. Isso quer dizer que cada jogo novo pesa algo dessa ordem para todo visitante, até para quem só lê a página inicial. Hoje é pequeno; é um assunto para estudar quando o site passar de uns dez jogos (carregar o guia só quando o jogo é aberto), e não para mudar agora.
                   </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> três caminhos de evolução: compressão (gzip ou brotli) no servidor, que costuma reduzir bastante os KB transferidos; nomes de arquivo com versão, para controlar o cache; e carregar o guia só quando o jogo é aberto (injetando o <code>&lt;script&gt;</code> na hora ou com <code>import()</code> dinâmico). Meça na aba Rede antes e depois de cada um.
+                  </div>
                   <div style="background:rgba(46,110,70,0.09); border-left:3px solid #2e6e46; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
-                    <b>💡 Dica:</b> para medir sem achismo: F12 › <strong>Rede</strong> (Network), marque <em>Desativar cache</em> e recarregue. O rodapé da aba mostra o total transferido e o tempo de carregamento. Meça antes e depois de qualquer mudança.
+                    <b>💡 Dica:</b> para medir sem achismo: F12 › <strong><span class="gloss-term" onclick="toggleGloss('g-dw-rede2')">Rede</span><span class="gloss-popup" id="g-dw-rede2"><b>Rede (Network)</b> — aba do F12 que lista cada arquivo que a página baixou, com tamanho e tempo. Um arquivo que falhou aparece em vermelho, com o código 404 (não encontrado).</span></strong> (Network), marque <em>Desativar <span class="gloss-term" onclick="toggleGloss('g-dw-cache')">cache</span><span class="gloss-popup" id="g-dw-cache"><b>Cache</b> — cópia que o navegador guarda dos arquivos já baixados, para abrir mais rápido da próxima vez. Pode mostrar a versão velha depois que você edita; Ctrl+F5 força baixar de novo, e desativar o cache na aba Rede mede a carga real.</span></em> e recarregue. O rodapé da aba mostra o total transferido e o tempo de carregamento. Meça antes e depois de qualquer mudança.
                   </div>
                   <div class="topic-figure">
                     <img src="Images\Estudos\Desenvolvimento Web\rede-tamanho-total.webp" alt="Aba Rede do navegador com o total transferido ao abrir o site" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
@@ -13056,7 +13074,7 @@ const CURIOSIDADES = [
                     <figcaption class="hist-figure-caption">As cinco peças de uma faixa nova. Os trechos destacados são o que se acrescenta.</figcaption>
                   </figure>
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
-                    <b>⚠ Atenção:</b> o HTML dentro de <code>js/casca.js</code> não aceita crases (<code>`</code>) nem a sequência <code>${</code>: o arquivo avisa que isso quebra o site. E os arquivos de dados começam com <code>'use strict'</code>, como os outros.
+                    <b>⚠ Atenção:</b> o HTML dentro de <code>js/casca.js</code> não aceita crases (<code>`</code>) nem a sequência <code>${</code>: o arquivo avisa que isso quebra o site. E os arquivos de dados começam com <span class="gloss-term" onclick="toggleGloss('g-dw-usestrict')"><code>'use strict'</code></span><span class="gloss-popup" id="g-dw-usestrict"><b>use strict</b> — modo mais rígido do JavaScript: erros bobos, como usar uma variável sem declará-la, viram erros claros em vez de passarem despercebidos.</span>, como os outros.
                   </div>
                   <div style="background:rgba(139,0,0,0.08); border-left:3px solid #8b0000; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
                     <b>⚠ Atenção: uma pegadinha da lista de jogos:</b> as faixas "últimos guias" mostram os <strong>primeiros</strong> da lista <code>GUIAS</code> (3 no Início, 8 em Guias, 5 na busca sem digitar), mas o comentário do arquivo manda acrescentar guias novos no <strong>fim</strong>. Com os 5 jogos de hoje nada disso aparece; com mais de 8, os mais novos ficariam fora das faixas "últimos". Quando chegar lá, decida se coloca os novos no topo da lista. Não mexi nisso.
@@ -13064,6 +13082,411 @@ const CURIOSIDADES = [
                   <div class="hist-detail" style="margin-top:14px;"><strong>7. Teste de vida</strong> — quatro verificações que você mesmo faz, sem tocar no código: <strong>(1)</strong> abra o site amanhã: a dica do dia deve ser a seguinte da lista. <strong>(2)</strong> No F12 › <strong>Application</strong> › Local Storage, abra a chave <code>diario-platina-v1</code>, troque o valor de <code>visto</code> por uma data antiga (como <code>"2026-11-01"</code>) e recarregue: as notícias mais novas que essa data ganham a bolinha (testei: o site mostrou as 4 do filtro <em>Tudo</em>, e a chave voltou para a data de hoje). <strong>(3)</strong> Clique em EN, recarregue e confira que o idioma ficou. <strong>(4)</strong> Marque um troféu em um guia e veja a chave <code>diario-platina-trofeus-v1</code> aparecer.</div>
                   <div class="hist-detail" style="margin-top:14px;"><strong>Em construção</strong> — este guia cobre o que sustenta o SENNIIIN hoje. Ficam para depois o carregamento sob demanda dos guias, o histórico de versões com Git e a publicação. Os trechos de código são cópias do seu site, exceto os marcados como ilustrativos; os números de tamanho e os testes foram obtidos rodando o site.</div>
                   <div class="hist-names"><span class="hist-name-tag">dados × código</span><span class="hist-name-tag">js/carregar.js</span><span class="hist-name-tag">ids que ligam</span><span class="hist-name-tag">rotas #</span><span class="hist-name-tag">dica do dia</span><span class="hist-name-tag">última visita</span><span class="hist-name-tag">localStorage</span><span class="hist-name-tag">LIMITES</span><span class="hist-name-tag">perna nova</span><span class="hist-name-tag">teste de vida</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="met-guide-item">
+              <div class="met-guide-header" id="devweb-guide-3-header" onclick="toggleMetGuide('devweb-guide-3')">
+                <span class="met-guide-icon">
+                  <span class="met-guide-icon-emoji">🏗️</span>
+                </span>
+                <span class="met-guide-title">Guia - Da criação ao desenvolvimento do site</span>
+                <span class="met-guide-time-badge">⏱ ~3 h · aula prática</span>
+                <span class="met-guide-chevron" id="devweb-guide-3-chevron">▾</span>
+              </div>
+              <div class="met-guide-body" id="devweb-guide-3-body">
+                <div class="hist-entry" style="border:none; padding-top:0;">
+                  <div class="hist-event">Guia - Da criação ao desenvolvimento do site</div>
+                  <div class="hist-detail drop-cap">Este guia é uma aula. Você vai construir do zero um <strong>Mural de Dicas</strong>, uma versão pequena do que o SENNIIIN faz, e no fim vai conseguir ler o SENNIIIN com o mesmo olhar. A ideia que organiza tudo: todo site responde a três perguntas, <strong>o que aparece</strong> (<span class="gloss-term" onclick="toggleGloss('g-dw-html3')">HTML</span><span class="gloss-popup" id="g-dw-html3"><b>HTML</b> — a linguagem que define a estrutura da página: títulos, parágrafos, botões, imagens. É o esqueleto.</span>), <strong>como aparece</strong> (<span class="gloss-term" onclick="toggleGloss('g-dw-css3')">CSS</span><span class="gloss-popup" id="g-dw-css3"><b>CSS</b> — a linguagem que define a aparência: cores, tamanhos, espaços e fontes. É a roupa do esqueleto.</span>) e <strong>o que acontece</strong> (<span class="gloss-term" onclick="toggleGloss('g-dw-js3')">JavaScript</span><span class="gloss-popup" id="g-dw-js3"><b>JavaScript</b> — a linguagem que dá comportamento à página: reagir a cliques, trocar de aba, fazer contas, guardar memória. Roda no navegador de quem visita.</span>). O ofício é manter cada resposta no seu lugar e fazer as três conversarem. Você só precisa do VS Code e de um navegador. Regra de estudo: <strong>digite o código em vez de copiar</strong>, porque errar a digitação e descobrir o erro ensina mais do que qualquer explicação. Todo o código do Mural foi executado antes de entrar aqui, e os trechos do SENNIIIN são cópias do seu site.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 0 — Do desejo à especificação</strong> — antes de abrir o editor, escreva o que você quer em frases de comportamento: <em>“Quando eu abrir a página, vejo todas as dicas e quantas são. Quando eu clicar numa categoria, só as dicas dela aparecem. Quando eu salvar uma dica, ela continua salva depois de recarregar.”</em> Cada frase vira uma peça do site, e saber qual peça resolve cada uma é metade do trabalho.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">Frase de comportamento ...................... Quem resolve
+“vejo todas as dicas e quantas são” ......... dado (DICAS) + HTML dos cards
+“fica bom em qualquer tela” ................. CSS (grid fluido e variáveis)
+“clico na categoria e só ela aparece” ....... JavaScript (estado + filtro)
+“o que eu salvei continua salvo” ............ JavaScript + localStorage</div>
+                    <figcaption class="hist-figure-caption">Cada frase tem um dono. Quando algo falha, essa tabela diz onde procurar.</figcaption>
+                  </figure>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> em equipe, essas frases se chamam <strong><span class="gloss-term" onclick="toggleGloss('g-dw-criterios')">critérios de aceitação</span><span class="gloss-popup" id="g-dw-criterios"><b>Critérios de aceitação</b> — frases que dizem quando algo está pronto, no formato dado / quando / então. Em equipes, viram testes automáticos.</span></strong> (no formato <em>dado / quando / então</em>) e são a base dos testes automáticos: se a frase está clara, o teste quase se escreve sozinho.
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 1 — Preparar a pasta</strong> — no VS Code, use <em>File › Open Folder</em> e crie uma pasta chamada <code>mural</code> com quatro arquivos: <code>index.html</code>, <code>estilo.css</code>, <code>dados.js</code> e <code>app.js</code>. Para ver o resultado, abra o <code>index.html</code> no navegador e recarregue (F5) a cada Ctrl+S, com o Console (F12) aberto ao lado. A divisão em quatro arquivos é a mesma do SENNIIIN em miniatura: estrutura, aparência, dados e código, cada um no seu lugar.</div>
+                  <div class="topic-figure">
+                    <img src="Images\Estudos\Desenvolvimento Web\pasta-mural-no-vscode.webp" alt="VS Code com a pasta mural aberta e os quatro arquivos no Explorer" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                    <div class="topic-figure-placeholder">
+                      <span class="topic-figure-icon">🖼️</span>
+                      <span class="topic-figure-caption">Espaço reservado — captura do VS Code com a pasta <code>mural</code> e seus quatro arquivos no Explorer.</span>
+                    </div>
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 2 — HTML: o esqueleto</strong> — o HTML descreve o <strong>significado</strong> do conteúdo, e não a aparência. Ele é feito de <strong>elementos</strong> (<code>&lt;h1&gt;…&lt;/h1&gt;</code>) com <strong><span class="gloss-term" onclick="toggleGloss('g-dw-atributo3')">atributos</span><span class="gloss-popup" id="g-dw-atributo3"><b>Atributo</b> — informação extra dentro da tag, no formato nome="valor", como lang, class, id e href.</span></strong> dentro da tag (<code>lang="pt-BR"</code>, <code>id="lista"</code>). Os elementos se aninham como caixas dentro de caixas, e o navegador transforma isso numa árvore, o <span class="gloss-term" onclick="toggleGloss('g-dw-dom')">DOM</span><span class="gloss-popup" id="g-dw-dom"><b>DOM (Document Object Model)</b> — a árvore de objetos que o navegador monta a partir do HTML. O JavaScript lê e altera essa árvore para mudar a página.</span>, que o JavaScript vai ler e alterar mais adiante. Digite o <code>index.html</code>:</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Mural de Dicas&lt;/title&gt;
+  &lt;link rel="stylesheet" href="estilo.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class="topo"&gt;
+    &lt;h1&gt;Mural de Dicas&lt;/h1&gt;
+    &lt;p id="contador" aria-live="polite"&gt;&lt;/p&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;nav id="filtros" aria-label="Filtrar por categoria"&gt;&lt;/nav&gt;
+    &lt;section id="lista" class="lista"&gt;&lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;noscript&gt;&lt;p&gt;Ative o JavaScript para ver as dicas.&lt;/p&gt;&lt;/noscript&gt;
+  &lt;script src="dados.js"&gt;&lt;/script&gt;
+  &lt;script src="app.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</div>
+                    <figcaption class="hist-figure-caption"><code>mural/index.html</code>: a casca. Os dois elementos vazios (<code>#filtros</code> e <code>#lista</code>) serão preenchidos pelo JavaScript.</figcaption>
+                  </figure>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">document
+└─ html (lang="pt-BR")
+   ├─ head ── meta, title, link(estilo.css)
+   └─ body
+      ├─ header.topo ── h1, p#contador
+      ├─ main
+      │   ├─ nav#filtros      ← o JavaScript preenche
+      │   └─ section#lista    ← o JavaScript preenche
+      ├─ noscript
+      └─ script(dados.js), script(app.js)</div>
+                    <figcaption class="hist-figure-caption">A árvore (DOM) que o navegador monta a partir do arquivo acima. Na aba Elements do F12 você vê exatamente isto.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;">Leia o arquivo em três grupos. <strong>Cabeçalho do documento</strong>: <code>lang</code> diz o idioma da página, <code>charset</code> faz os acentos aparecerem certos, <code>viewport</code> faz o celular usar a largura real da tela e <code>title</code> é o nome da aba. <strong>Estrutura</strong>: <code>header</code>, <code>main</code>, <code>nav</code> e <code>section</code> são elementos <strong><span class="gloss-term" onclick="toggleGloss('g-dw-semantico')">semânticos</span><span class="gloss-popup" id="g-dw-semantico"><b>Elemento semântico</b> — uma tag que diz o que o conteúdo é (header, nav, main, button), e não só como ele aparece. Ajuda leitores de tela, buscadores e você mesmo.</span></strong>, que dizem o que cada região é; <code>id</code> nomeia um elemento único (o JavaScript o procura por esse nome) e <code>class</code> marca um grupo de elementos que compartilham aparência. <strong>Scripts no fim</strong>: eles ficam depois do conteúdo e, entre si, <code>dados.js</code> vem antes de <code>app.js</code>, porque o segundo usa o que o primeiro define. Se você inverter a ordem, o Console mostra <code>Uncaught ReferenceError: DICAS is not defined</code> (testei).</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">&lt;html lang="pt-BR"&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;title&gt;SENNIIIN — guias de troféus em PT-BR&lt;/title&gt;
+&lt;link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a42a44'/%3E%3Cpath d='M9 8h14v4a7 7 0 0 1-5 6.7V22h3v2H11v-2h3v-3.3A7 7 0 0 1 9 12z' fill='%23121110'/%3E%3C/svg%3E"&gt;
+…
+&lt;noscript&gt;&lt;p&gt;Ative o JavaScript para ver os guias. / Enable JavaScript to see the guides.&lt;/p&gt;&lt;/noscript&gt;
+&lt;script src="js/carregar.js"&gt;&lt;/script&gt;</div>
+                    <figcaption class="hist-figure-caption">O mesmo desenho no SENNIIIN (<code>index.html</code>): <code>lang</code>, <code>viewport</code>, <code>title</code>, <code>description</code>, o texto de <code>noscript</code> e a única linha de script, que chama o carregador.</figcaption>
+                  </figure>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> <strong>HTML semântico é acessibilidade e SEO de graça.</strong> Os elementos <code>header</code>, <code>main</code> e <code>nav</code> (os <em>landmarks</em>) permitem que um leitor de tela pule direto para o conteúdo; <code>lang</code> define a pronúncia; <span class="gloss-term" onclick="toggleGloss('g-dw-aria')"><code>aria-pressed</code></span><span class="gloss-popup" id="g-dw-aria"><b>aria-*</b> — atributos que passam informação para leitores de tela: aria-pressed diz se um botão está ligado ou desligado, e aria-live avisa quando um texto muda.</span> e <code>aria-live</code> comunicam estados que a cor sozinha não comunica. E um <code>&lt;button&gt;</code> já vem com foco de teclado e as teclas Enter e Espaço, enquanto um <code>&lt;div onclick&gt;</code> não. No SENNIIIN isso aparece em uma decisão simples: a notícia com <code>href</code> vira <code>&lt;a&gt;</code> (navega) e a sem <code>href</code> vira <code>&lt;button&gt;</code> (age).
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 3 — CSS: a aparência</strong> — uma regra CSS tem a forma <code>seletor { propriedade: valor; }</code>: o <strong><span class="gloss-term" onclick="toggleGloss('g-dw-seletor')">seletor</span><span class="gloss-popup" id="g-dw-seletor"><b>Seletor</b> — a parte da regra CSS que diz a quais elementos ela vale: .card (classe), #lista (id) ou h1 (tag).</span></strong> diz a quem a regra vale (<code>.card</code> é a classe, <code>#lista</code> é o id, <code>h1</code> é a tag) e o resto diz o que mudar. Três ideias bastam para entender quase tudo.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>1) <span class="gloss-term" onclick="toggleGloss('g-dw-cascata')">Cascata e especificidade</span><span class="gloss-popup" id="g-dw-cascata"><b>Cascata e especificidade</b> — a regra do CSS para decidir quem ganha quando duas regras disputam o mesmo elemento: vence o seletor mais específico (id &gt; classe &gt; tag) e, se empatar, o que vem por último.</span>.</strong> Quando duas regras disputam o mesmo elemento, vence a de seletor mais <strong>específico</strong> (id vale mais que classe, que vale mais que tag) e, se empatarem, vence a que vem <strong>por último</strong>. No Mural, <code>.chip:hover</code> e <code>.chip[aria-pressed="true"]</code> empatam; como a segunda vem depois, o botão ativo continua branco mesmo com o mouse em cima.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>2) O <span class="gloss-term" onclick="toggleGloss('g-dw-caixa')">modelo de caixa</span><span class="gloss-popup" id="g-dw-caixa"><b>Modelo de caixa (box model)</b> — todo elemento é uma caixa de quatro camadas: conteúdo, padding (espaço de dentro), border (borda) e margin (espaço de fora).</span>.</strong> Todo elemento é uma caixa de quatro camadas. A linha <span class="gloss-term" onclick="toggleGloss('g-dw-borderbox')"><code>box-sizing: border-box</code></span><span class="gloss-popup" id="g-dw-borderbox"><b>box-sizing: border-box</b> — faz width e height incluírem o padding e a borda. Sem isso, uma caixa de 100% com padding estoura a largura. Quase todo site começa com essa linha.</span> (a primeira do SENNIIIN e do Mural) faz <code>width</code> incluir padding e borda; sem ela, uma caixa de 100% com padding estoura a tela.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">┌───────────── margin (espaço de fora) ─────────────┐
+│  ┌────────────── border (borda) ───────────────┐  │
+│  │  ┌──────── padding (espaço de dentro) ─────┐  │  │
+│  │  │                                         │  │  │
+│  │  │            conteúdo (texto)             │  │  │
+│  │  │                                         │  │  │
+│  │  └─────────────────────────────────────────┘  │  │
+│  └───────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────┘</div>
+                    <figcaption class="hist-figure-caption">As quatro camadas. Na aba Elements › Styles do F12, o desenho colorido no fim é este mesmo diagrama, com os números reais.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>3) Variáveis e layout.</strong> As <strong><span class="gloss-term" onclick="toggleGloss('g-dw-cssvar')">variáveis CSS</span><span class="gloss-popup" id="g-dw-cssvar"><b>Variável CSS</b> — um valor com nome, guardado com -- no :root (como --accent) e usado com var(--accent). Mudou a linha, mudou o site inteiro.</span></strong> (<code>--accent</code>) guardam um valor com nome em <code>:root</code> e o usam com <code>var(--accent)</code>: mudou a linha, mudou o site inteiro. Para o layout, o <strong><span class="gloss-term" onclick="toggleGloss('g-dw-flex')">flex</span><span class="gloss-popup" id="g-dw-flex"><b>Flex (flexbox)</b> — modo de layout que organiza os itens em uma direção (uma fila ou uma coluna), com espaçamento e alinhamento automáticos.</span></strong> organiza em uma direção (a fila de filtros) e o <strong><span class="gloss-term" onclick="toggleGloss('g-dw-grid')">grid</span><span class="gloss-popup" id="g-dw-grid"><b>Grid</b> — modo de layout que organiza os itens em linhas e colunas ao mesmo tempo, como uma grade.</span></strong> organiza em linhas e colunas (a lista de cards). A linha <code>repeat(auto-fill, minmax(min(100%, 230px), 1fr))</code> significa “tantas colunas de pelo menos 230px quantas couberem”: o layout se adapta sozinho, sem nenhuma consulta de tela. E <span class="gloss-term" onclick="toggleGloss('g-dw-clamp')"><code>clamp(1.8rem, 5vw, 2.6rem)</code></span><span class="gloss-popup" id="g-dw-clamp"><b>clamp(mínimo, ideal, máximo)</b> — um valor que cresce com a tela, mas nunca passa de um mínimo e de um máximo. Ex.: clamp(1.8rem, 5vw, 2.6rem) para títulos.</span> faz o título crescer com a tela, mas dentro de um mínimo e de um máximo.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:      #121110;
+    --card:    #1c1916;
+    --card2:   #241f1a;
+    --line:    #2f2a24;
+    --line2:   #433b32;
+    --text:    #f1ebe0;
+    --dim:     #b3a99b;
+    --mute:    #8a8073;
+    --ember:   #a42a44;
+    --ember-d: #2e0f17;
+    --butter:  #f2c55c;
+    --butter-d:#362b10;</div>
+                    <figcaption class="hist-figure-caption"><code>css/site.css</code> do SENNIIIN: as mesmas variáveis em <code>:root</code>. O Mural usa uma versão reduzida.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;">Agora digite o <code>estilo.css</code>. Repare em três detalhes: os <strong>estados</strong> (<code>:hover</code>, <code>:focus-visible</code> para quem navega pelo teclado, <code>[aria-pressed="true"]</code> para o botão ligado); a animação <code>rise</code>, a mesma do SENNIIIN; e o bloco <code>prefers-reduced-motion</code>, que só ativa a animação para quem não pediu menos movimento ao sistema.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:     #121110;
+  --card:   #1c1916;
+  --line:   #2f2a24;
+  --text:   #f1ebe0;
+  --dim:    #b3a99b;
+  --accent: #a42a44;
+  --gold:   #f2c55c;
+  --r:      14px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.6 system-ui, 'Segoe UI', sans-serif;
+  padding: clamp(16px, 4vw, 32px);
+}
+
+.topo, #filtros, .lista { max-width: 960px; margin-inline: auto; }
+.topo { margin-bottom: 1.5rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+#contador { color: var(--dim); }
+
+#filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.2rem; }
+.chip {
+  padding: .4rem .9rem;
+  background: none; color: var(--dim);
+  border: 1px solid var(--line); border-radius: 999px;
+  font: inherit; cursor: pointer;
+}
+.chip:hover { color: var(--text); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.lista {
+  display: grid; gap: .75rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+}
+.card {
+  display: flex; flex-direction: column; gap: .5rem;
+  padding: 1rem 1.1rem;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--r);
+}
+.card h2 { font-size: 1.1rem; }
+.card p { color: var(--dim); }
+.fav {
+  align-self: flex-start; margin-top: auto;
+  background: none; border: 0; color: var(--dim);
+  font: inherit; cursor: pointer;
+}
+.fav[aria-pressed="true"] { color: var(--gold); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  .card { animation: rise .35s both; animation-delay: calc(var(--i, 0) * 50ms); }
+}</div>
+                    <figcaption class="hist-figure-caption"><code>mural/estilo.css</code>: variáveis, caixa, layout, estados e movimento.</figcaption>
+                  </figure>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">.nv-lista { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }</div>
+                    <figcaption class="hist-figure-caption">A mesma linha de grid no SENNIIIN (<code>.nv-lista</code>, a faixa de novidades): o Mural e o seu site usam a mesma técnica.</figcaption>
+                  </figure>
+                  <div class="topic-figure">
+                    <img src="Images\Estudos\Desenvolvimento Web\devtools-estilos-e-caixa.webp" alt="Aba Elements do F12 com o painel Styles e o diagrama do modelo de caixa" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                    <div class="topic-figure-placeholder">
+                      <span class="topic-figure-icon">🖼️</span>
+                      <span class="topic-figure-caption">Espaço reservado — captura do F12 › Elements, com um <code>.card</code> selecionado, o painel Styles à direita e o diagrama de caixa no fim.</span>
+                    </div>
+                  </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> (1) As variáveis em <code>:root</code> são o que a indústria chama de <strong><span class="gloss-term" onclick="toggleGloss('g-dw-tokens')">design tokens</span><span class="gloss-popup" id="g-dw-tokens"><b>Design tokens</b> — os valores de design (cores, espaços, raios) guardados com nome em um só lugar, como as variáveis do :root. Mudou o token, mudou o site inteiro.</span></strong>: cores, raios e espaços guardados com nome em um lugar só. (2) Um bom sinal de CSS saudável é pouca guerra de especificidade; o seu <code>site.css</code> tem 8 ocorrências de <code>!important</code> em 1789 linhas. (3) O layout usa técnicas <strong>fluidas</strong> (<code>clamp</code>, <code>min</code>, <code>auto-fill</code>) como base e deixa o <code>@media</code> para as exceções: o seu CSS tem 78 consultas, sendo 40 de largura de tela, 29 de mouse e toque (<code>hover</code> e <code>pointer</code>, para não mostrar efeito de mouse no celular) e 9 de movimento reduzido.
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 4 — JavaScript, a fundo</strong> — o JavaScript é o que dá comportamento. Esta aula tem dez ideias, e o código do <code>app.js</code> as usa todas. Digite os dados primeiro:</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">'use strict'
+
+// Dicas de exemplo. Para publicar uma nova, copie um bloco e troque os valores.
+const DICAS = [
+  { id: 'd1', cat: 'Perdíveis',  titulo: 'Salve &amp; carregue antes de escolhas sem volta', texto: 'Se uma escolha não pode ser refeita, faça um save separado antes dela.' },
+  { id: 'd2', cat: 'Perdíveis',  titulo: 'Leia o troféu antes do capítulo',              texto: 'Um minuto lendo a descrição evita refazer horas de jogo.' },
+  { id: 'd3', cat: 'Farm',       titulo: 'Faça o grind em sessões curtas',               texto: 'Sessões de 30 minutos cansam menos e mantêm a atenção no jogo.' },
+  { id: 'd4', cat: 'Farm',       titulo: 'Aproveite eventos de bônus',                   texto: 'Quando o jogo dobra a experiência, o grind encurta.' },
+  { id: 'd5', cat: 'Estratégia', titulo: 'Anote o que já fez',                           texto: 'Uma lista simples evita repetir etapas e perder colecionáveis.' },
+  { id: 'd6', cat: 'Estratégia', titulo: 'Comece pelo troféu mais demorado',             texto: 'Os longos primeiro deixam os rápidos para o fim, quando o ânimo cai.' }
+]</div>
+                    <figcaption class="hist-figure-caption"><code>mural/dados.js</code>: os dados são uma lista (<strong>array</strong>) de <strong>objetos</strong>. É a mesma forma de <code>NOVIDADES</code> e <code>DICAS</code> no SENNIIIN.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.1 Valores, const e let.</strong> Os valores básicos são texto (<code>'Farm'</code>), número, verdadeiro/falso, <code>null</code> e <code>undefined</code>, mais os <span class="gloss-term" onclick="toggleGloss('g-dw-objeto')">objetos</span><span class="gloss-popup" id="g-dw-objeto"><b>Objeto</b> — um conjunto de pares nome: valor entre chaves, como { id: 'd1', cat: 'Farm' }. É o jeito de descrever uma coisa com várias características.</span> e as listas. Use <code>const</code> por padrão (o nome não pode ser reatribuído) e <code>let</code> só quando o valor precisa mudar. A linha <code>'use strict'</code> no topo liga o modo rígido.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.2 Objetos e arrays.</strong> Um objeto descreve uma coisa (<code>{ id: 'd1', cat: 'Farm' }</code>) e se lê com <code>d.cat</code>; um <span class="gloss-term" onclick="toggleGloss('g-dw-array3')">array</span><span class="gloss-popup" id="g-dw-array3"><b>Array</b> — lista ordenada de valores, entre colchetes: ['a', 'b']. Cada posição tem um número, começando em 0.</span> é uma lista, lida por posição que começa em zero (<code>DICAS[0]</code>). Dados do mundo real quase sempre são arrays de objetos.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.3 <span class="gloss-term" onclick="toggleGloss('g-dw-funcao')">Funções</span><span class="gloss-popup" id="g-dw-funcao"><b>Função</b> — um bloco de código com nome que recebe valores, faz algo e pode devolver um resultado. Escreve-se uma vez e usa-se quantas vezes for preciso.</span>.</strong> Uma função é um bloco com nome que recebe valores e devolve um resultado. <code>const esc = s =&gt; …</code> é uma <strong><span class="gloss-term" onclick="toggleGloss('g-dw-arrow')">arrow function</span><span class="gloss-popup" id="g-dw-arrow"><b>Arrow function</b> — jeito curto de escrever uma função: s => s + 1 equivale a function (s) { return s + 1 }.</span></strong>, um jeito curto de escrever. Há dois tipos que convém separar: as funções <em>puras</em> (mesma entrada, mesma saída, sem mexer em nada fora, como <code>esc</code>) e as que mexem na página (como <code>renderLista</code>). Quanto mais lógica estiver nas puras, mais fácil é testar e entender.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.4 Métodos de array.</strong> Seis métodos resolvem a maior parte do trabalho: <code>filter</code> (fica só com o que passa no teste), <code>map</code> (transforma cada item), <code>join</code> (junta em um texto), <code>find</code> e <code>some</code> (procuram), <code>sort</code> (ordena) e, com <code>new Set</code>, os valores únicos. O SENNIIIN é feito disso: 149 usos de <code>.map(</code>, 62 de <code>.filter(</code>, 13 de <code>.sort(</code>, 10 de <code>.find(</code> e 11 de <code>.some(</code> nos arquivos de <code>js/</code>.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.5 <span class="gloss-term" onclick="toggleGloss('g-dw-template')">Template strings</span><span class="gloss-popup" id="g-dw-template"><b>Template string</b> — texto entre crases (`…`) que aceita ${expressão} no meio e várias linhas. É como o código monta HTML a partir de dados.</span> e o desenho da tela.</strong> O texto entre crases aceita <code>${expressão}</code> no meio, e é assim que o código monta HTML a partir de dados. O padrão central do JavaScript moderno é este: <strong>a tela é uma função do <span class="gloss-term" onclick="toggleGloss('g-dw-estado3')">estado</span><span class="gloss-popup" id="g-dw-estado3"><b>Estado</b> — os dados que descrevem a situação atual do programa (qual categoria está escolhida, quais dicas foram salvas). A tela é um reflexo do estado.</span></strong>. Você guarda o estado (qual categoria, quais favoritas), tem uma função que desenha tudo a partir dele e, a cada mudança, redesenha. Nada de remendar pedaços da tela à mão.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">dados (DICAS) ──────┐
+estado (cat, favs) ──┴──▶ renderLista() ──▶ HTML ──▶ tela
+        ▲                                          │
+        └──── ACOES (cat, fav) ◀── clique ◀────────┘</div>
+                    <figcaption class="hist-figure-caption">O ciclo do Mural, e também do SENNIIIN: dado e estado entram, a tela sai; o clique muda o estado e o ciclo recomeça.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.6 Segurança: o <code>esc()</code>.</strong> A propriedade <span class="gloss-term" onclick="toggleGloss('g-dw-innerhtml')"><code>innerHTML</code></span><span class="gloss-popup" id="g-dw-innerhtml"><b>innerHTML</b> — propriedade que troca o HTML de dentro de um elemento por um texto de HTML. Poderosa, mas interpreta tudo como código: por isso o texto que não é seu passa antes por esc().</span> interpreta o texto como HTML. Se um título contiver <code>&lt;img onerror=…&gt;</code>, ele viraria código. A função <code>esc</code> troca <code>&lt;</code>, <code>&gt;</code>, <code>&amp;</code> e aspas por códigos seguros, e o texto aparece como texto. Testei com um título malicioso: nenhum elemento foi criado e o texto saiu como escrito. Para texto puro, <code>textContent</code> (usado no contador) já é seguro por natureza.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">const $ = id =&gt; document.getElementById(id)
+const ESC = { '&amp;': '&amp;amp;', '&lt;': '&amp;lt;', '&gt;': '&amp;gt;', '"': '&amp;quot;', "'": '&amp;#39;' }
+const esc = s =&gt; String(s).replace(/[&amp;&lt;&gt;"']/g, c =&gt; ESC[c])</div>
+                    <figcaption class="hist-figure-caption"><code>js/base.js</code> do SENNIIIN: a mesma ideia, com a tabela de trocas em <code>ESC</code>.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.7 Eventos e <span class="gloss-term" onclick="toggleGloss('g-dw-delegacao3')">delegação</span><span class="gloss-popup" id="g-dw-delegacao3"><b>Delegação de eventos</b> — em vez de um ouvinte de clique por botão, um único ouvinte no documento descobre qual elemento foi clicado e roda a função certa.</span>.</strong> Um <strong><span class="gloss-term" onclick="toggleGloss('g-dw-evento')">evento</span><span class="gloss-popup" id="g-dw-evento"><b>Evento</b> — algo que acontece na página (um clique, uma tecla, o fim do carregamento). O código escuta o evento com addEventListener e reage.</span></strong> é algo que acontece na página (um clique). Em vez de ligar um ouvinte a cada botão, o Mural liga <strong>um só</strong> no documento: ao clicar, <code>closest('[data-action]')</code> sobe do ponto clicado até achar um elemento com essa marca, e o objeto <code>ACOES</code> diz qual função rodar. É por isso que os botões podem ser apagados e recriados a cada redesenho sem perder a reação.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">document.addEventListener('click', e =&gt; {
+  const el = e.target.closest('[data-action]')
+  if (!el || el.tagName === 'SELECT') return
+  const fn = ACOES[el.dataset.action]
+  if (fn) fn(el)</div>
+                    <figcaption class="hist-figure-caption"><code>js/eventos.js</code> do SENNIIIN: o mesmo ouvinte, com a mesma lógica.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.8 Estado e memória.</strong> O <code>localStorage</code> guarda texto no navegador do visitante, então o objeto vira texto com <span class="gloss-term" onclick="toggleGloss('g-dw-json')"><code>JSON.stringify</code></span><span class="gloss-popup" id="g-dw-json"><b>JSON</b> — formato de texto para guardar e trocar dados (objetos e listas). JSON.stringify transforma o dado em texto; JSON.parse faz o caminho de volta.</span> e volta com <code>JSON.parse</code>. Tudo fica dentro de <code>try/catch</code>, porque o navegador pode bloquear o armazenamento e o mural precisa continuar funcionando. Testei: favoritar a segunda dica gravou <code>{"favs":{"d2":true}}</code> e, ao reabrir a página, a estrela voltou.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">try { localStorage.setItem(SITE.storageKey, JSON.stringify(ESTADO)) } catch (e) {}</div>
+                    <figcaption class="hist-figure-caption"><code>js/base.js</code> do SENNIIIN: a mesma gravação, com a chave vinda de <code>dados/site.js</code>.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.9 Montando o <code>app.js</code> em três etapas.</strong> Digite uma etapa por vez e teste antes de seguir. O arquivo inteiro é a soma das três, na ordem.</div>
+                  <div class="hist-detail" style="margin-top:8px;"><strong>Etapa ① — desenhar.</strong> Resultado esperado: seis cards, o contador “6 dicas” e botões ☆ que ainda não reagem.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">'use strict'
+
+// ── ① DESENHAR: dados → HTML ───────────────────────────────────────────
+const estado = { cat: 'Todas', favs: {} }
+
+const esc = s =&gt; String(s).replace(/[&amp;&lt;&gt;"']/g, c =&gt;
+  ({ '&amp;': '&amp;amp;', '&lt;': '&amp;lt;', '&gt;': '&amp;gt;', '"': '&amp;quot;', "'": '&amp;#39;' }[c]))
+
+function renderLista() {
+  const lista = DICAS.filter(d =&gt; estado.cat === 'Todas' || d.cat === estado.cat)
+  document.getElementById('contador').textContent =
+    lista.length + (lista.length === 1 ? ' dica' : ' dicas')
+  document.getElementById('lista').innerHTML = lista.map((d, i) =&gt; {
+    const fav = !!estado.favs[d.id]
+    return `&lt;article class="card" style="--i:${i}"&gt;
+      &lt;h2&gt;${esc(d.titulo)}&lt;/h2&gt;
+      &lt;p&gt;${esc(d.texto)}&lt;/p&gt;
+      &lt;button class="fav" data-action="fav" data-id="${esc(d.id)}" aria-pressed="${fav}"&gt;${fav ? '★ Salva' : '☆ Salvar'}&lt;/button&gt;
+    &lt;/article&gt;`
+  }).join('') || '&lt;p&gt;Nenhuma dica nesta categoria.&lt;/p&gt;'
+}
+renderLista()</div>
+                    <figcaption class="hist-figure-caption">Etapa ①: a função que transforma dados em HTML. A última linha dá a partida.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:8px;"><strong>Etapa ② — reagir.</strong> Resultado esperado: quatro botões de filtro; clicar em <em>Farm</em> mostra 2 cards e o contador muda para “2 dicas”.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">// ── ② REAGIR: filtros e cliques ────────────────────────────────────────
+const categorias = () =&gt; ['Todas', ...new Set(DICAS.map(d =&gt; d.cat))]
+
+function renderFiltros() {
+  document.getElementById('filtros').innerHTML = categorias().map(c =&gt;
+    `&lt;button class="chip" data-action="cat" data-v="${esc(c)}" aria-pressed="${c === estado.cat}"&gt;${esc(c)}&lt;/button&gt;`
+  ).join('')
+}
+
+const ACOES = {
+  cat: el =&gt; { estado.cat = el.dataset.v; renderFiltros(); renderLista() }
+}
+
+document.addEventListener('click', e =&gt; {
+  const el = e.target.closest('[data-action]')
+  if (!el) return
+  const fn = ACOES[el.dataset.action]
+  if (fn) fn(el)
+})
+renderFiltros()</div>
+                    <figcaption class="hist-figure-caption">Etapa ②: o filtro, o objeto <code>ACOES</code> e o ouvinte único. <code>new Set</code> tira as categorias repetidas, e por isso uma categoria nova nos dados vira um botão sozinha.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:8px;"><strong>Etapa ③ — lembrar.</strong> Resultado esperado: clicar em ☆ Salvar vira ★ Salva e, depois de F5, continua ★.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">// ── ③ LEMBRAR: favoritos que sobrevivem ao recarregar ──────────────────
+const CHAVE = 'mural-v1'
+
+function carregar() {
+  try {
+    const d = JSON.parse(localStorage.getItem(CHAVE))
+    if (d &amp;&amp; d.favs) estado.favs = d.favs
+  } catch (e) { /* sem memória: o mural segue funcionando */ }
+}
+
+function salvar() {
+  try { localStorage.setItem(CHAVE, JSON.stringify({ favs: estado.favs })) } catch (e) {}
+}
+
+ACOES.fav = el =&gt; {
+  const id = el.dataset.id
+  if (estado.favs[id]) delete estado.favs[id]
+  else estado.favs[id] = true
+  salvar()
+  renderLista()
+}
+
+carregar()
+renderLista()</div>
+                    <figcaption class="hist-figure-caption">Etapa ③: memória. <code>carregar()</code> e o novo <code>renderLista()</code> no fim redesenham já com os favoritos restaurados.</figcaption>
+                  </figure>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>4.10 Depurar.</strong> O Console do F12 é o seu aliado. Leia a mensagem de erro inteira: ela traz o <strong>tipo</strong> do erro, o <strong>arquivo</strong> e a <strong>linha</strong>. Estas são as três que você mais vai ver, todas produzidas de verdade no Mural: <strong>(a)</strong> <code>Uncaught ReferenceError: DICAS is not defined</code> → o nome não existe naquele ponto: script na ordem errada ou nome escrito diferente. <strong>(b)</strong> <code>Uncaught TypeError: Cannot set properties of null (setting 'innerHTML')</code> → o <code>getElementById</code> não achou o elemento: o id do HTML e o do JavaScript estão diferentes. <strong>(c)</strong> <code>Uncaught SyntaxError: Unexpected identifier 'texto'</code> → falta uma vírgula (ou aspas) logo antes da palavra citada; esse erro derruba o arquivo inteiro, e o <code>ReferenceError</code> que aparece depois dele é só consequência, então <strong>trate sempre o primeiro erro</strong>. Para espiar o programa: <code>console.log(estado)</code> escreve o valor no Console, e na aba Sources um <strong><span class="gloss-term" onclick="toggleGloss('g-dw-breakpoint')">ponto de parada</span><span class="gloss-popup" id="g-dw-breakpoint"><b>Ponto de parada (breakpoint)</b> — marca no código, feita na aba Sources do F12, onde a execução pausa para você inspecionar os valores passo a passo.</span></strong> pausa a execução numa linha para você inspecionar tudo.</div>
+                  <div class="topic-figure">
+                    <img src="Images\Estudos\Desenvolvimento Web\depurador-ponto-de-parada.webp" alt="Aba Sources do F12 com a execução pausada em uma linha do app.js" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                    <div class="topic-figure-placeholder">
+                      <span class="topic-figure-icon">🖼️</span>
+                      <span class="topic-figure-caption">Espaço reservado — captura do F12 › Sources, com um ponto de parada em <code>renderLista</code> e os valores de <code>estado</code> no painel lateral.</span>
+                    </div>
+                  </div>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> (1) <strong>A tela como função do estado</strong> é o princípio de React, Vue e Svelte; aqui ele é feito à mão, e entender isso à mão é o que torna o framework compreensível depois. (2) A <strong>delegação</strong> evita um ouvinte por elemento e funciona com HTML recriado. (3) <code>innerHTML</code> com <code>esc()</code> é seguro enquanto você escapa tudo que não é seu; a alternativa estrutural é <code>createElement</code> e <code>textContent</code>, e, para HTML vindo de terceiros, uma sanitização ou uma Content Security Policy. (4) O <code>localStorage</code> é síncrono, limitado e legível por qualquer script da mesma origem.
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 5 — Juntando e conferindo</strong> — com as três etapas prontas, confira em ordem: <strong>(1)</strong> a página abre com seis cards e “6 dicas”; <strong>(2)</strong> cada filtro mostra só a sua categoria e o botão ativo fica vermelho; <strong>(3)</strong> ★ e ☆ alternam; <strong>(4)</strong> F5 mantém as estrelas; <strong>(5)</strong> F12 › Application › Local Storage mostra a chave <code>mural-v1</code>; <strong>(6)</strong> diminua a janela: os cards reorganizam em menos colunas sozinhos. Se algo falhar, a tabela da próxima aula diz onde olhar.</div>
+                  <div class="topic-figure">
+                    <img src="Images\Estudos\Desenvolvimento Web\mural-resultado.webp" alt="Mural de Dicas pronto, com filtros no topo e seis cards" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                    <div class="topic-figure-placeholder">
+                      <span class="topic-figure-icon">🖼️</span>
+                      <span class="topic-figure-caption">Espaço reservado — captura do Mural pronto, com os filtros no topo, os seis cards e uma dica salva.</span>
+                    </div>
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 6 — Fazer o site produzir exatamente o que você quer</strong> — o método é repetir quatro passos curtos: <strong>(1)</strong> escreva a frase de comportamento (Aula 0); <strong>(2)</strong> decida quem resolve (dado, HTML, CSS ou JavaScript); <strong>(3)</strong> faça a <strong>menor mudança</strong> que a satisfaz; <strong>(4)</strong> teste e só então siga. Mudanças pequenas e testadas mostram o erro no lugar certo; uma mudança enorme esconde o erro em qualquer parte.</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">Sintoma ................................. Onde olhar primeiro
+Não aparece nada ...................... Console (erro vermelho) → ordem dos scripts, ids
+Aparece, mas feio ..................... Elements › Styles (qual regra ganhou?)
+Não reage ao clique ................... Console + data-action igual ao nome em ACOES
+Reage, mas não lembra ................. Application › Local Storage (a chave existe?)
+Aparece HTML cru ou texto estranho .... esc() e innerHTML</div>
+                    <figcaption class="hist-figure-caption">Onde olhar primeiro. Cada sintoma aponta para uma das quatro peças.</figcaption>
+                  </figure>
+                  <div style="background:rgba(46,110,70,0.09); border-left:3px solid #2e6e46; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>💡 Dica: como pedir à IA sem perder o controle:</b> diga <em>onde</em> (arquivo e função), <em>o que</em> (a frase de comportamento) e <em>o que não pode mudar</em>. Exemplo: <em>“No app.js do mural, na função renderLista, mostre também a categoria da dica dentro do card. Não mude o HTML, o CSS nem os ids. Mostre o trecho antes e depois.”</em> Quem sabe o que cada peça faz consegue conferir a resposta, e é isso que torna você mais autônomo.
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 7 — Do Mural ao SENNIIIN</strong> — o SENNIIIN é o Mural crescido, com as mesmas peças em arquivos separados. Quando abrir um arquivo dele, procure a peça conhecida:</div>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">Mural ............................... SENNIIIN
+index.html (casca) ................... index.html + js/casca.js
+dados.js (DICAS) ..................... dados/dicas.js, novidades.js, guias/*.js
+estilo.css (:root, grid) ............. css/site.css (as mesmas variáveis e o mesmo grid)
+app.js ① renderLista ................. js/paginas.js (renderNovidades, cardNovidade…)
+app.js ② ACOES + um ouvinte .......... js/eventos.js
+app.js ③ localStorage ................ js/base.js (carregar e salvar)
+esc() ................................ js/base.js (a mesma ideia)</div>
+                    <figcaption class="hist-figure-caption">O mapa entre o exemplo e o seu site.</figcaption>
+                  </figure>
+                  <figure class="hist-figure">
+                    <div style="font-family:'Courier Prime',monospace; font-size:12px; line-height:1.55; background:var(--surface2); border:1px solid var(--border2); border-radius:6px; padding:10px 14px; white-space:pre; overflow-x:auto; color:var(--ink2);">function cardNovidade(n, i) {
+  const badge = BADGES_NV[n.badge] !== undefined ? n.badge : 'novo'
+  const novoPraVoce = UI.vistoAnterior &amp;&amp; n.data &amp;&amp; n.data &gt; UI.vistoAnterior
+  const miolo = `
+    ${imagemNv(n)}
+    &lt;span class="nv-top"&gt;
+      &lt;span class="pill ${BADGES_NV[badge]}"&gt;${tx('b_' + badge)}&lt;/span&gt;
+      &lt;span class="mono"&gt;${tx('tp_' + (n.tipo || 'site'))} · ${quando(n.data)}&lt;/span&gt;
+      ${novoPraVoce ? `&lt;span class="nv-dot" title="${esc(tx('nv_dot'))}"&gt;&lt;/span&gt;` : ''}
+    &lt;/span&gt;
+    &lt;b class="nv-titulo"&gt;${esc(L(n.titulo))}&lt;/b&gt;
+    &lt;span class="nv-texto"&gt;${esc(L(n.texto))}&lt;/span&gt;
+    &lt;span class="nv-go" aria-hidden="true"&gt;→&lt;/span&gt;`
+  return n.href
+    ? `&lt;a class="nv-card" style="--i:${i}" href="${esc(n.href)}"&gt;${miolo}&lt;/a&gt;`
+    : `&lt;button class="nv-card" style="--i:${i}" data-action="tab" data-tab="${esc(n.aba || 'home')}"&gt;${miolo}&lt;/button&gt;`
+}</div>
+                    <figcaption class="hist-figure-caption"><code>cardNovidade</code>, em <code>js/paginas.js</code>: o mesmo molde do <code>renderLista</code>, com template string, <code>esc()</code> em todo texto, <code>&lt;a&gt;</code> ou <code>&lt;button&gt;</code> conforme o dado, e <code>data-action</code> para o ouvinte único.</figcaption>
+                  </figure>
+                  <div style="background:rgba(60,90,160,0.09); border-left:3px solid #3a5a9a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                    <b>🧠 Para quem já programa:</b> <strong>Quando adotar framework ou ferramenta de build?</strong> O SENNIIIN funciona sem nenhum. Os sinais de que vale a pena (Vite, React, Vue, TypeScript) são: muitos estados que se influenciam, equipe grande, necessidade de testes automáticos e de módulos isolados. Os princípios da aula valem em qualquer um deles: HTML semântico, CSS com tokens, e a tela como função do estado.
+                  </div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Aula 8 — Exercícios</strong> — faça na ordem. Cada um tem um resultado esperado, para você saber que acertou.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Exercício 1 — uma dica nova só com dados.</strong> Acrescente em <code>dados.js</code> um sétimo bloco com <code>cat: 'Colecionáveis'</code>. Resultado: um quinto botão de filtro aparece sozinho e o contador mostra “7 dicas” (testei). Sem tocar em HTML nem em JavaScript: é a interface guiada por dados.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Exercício 2 — trocar a identidade.</strong> Mude só <code>--accent</code> e <code>--bg</code> em <code>:root</code>. Resultado: a cor do botão ativo e o fundo mudam em todo o mural, e nenhum outro arquivo é alterado.</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Exercício 3 — uma busca.</strong> Acrescente um <code>&lt;input id="busca" type="search"&gt;</code> no HTML, guarde o texto digitado em <code>estado.q</code>, ouça o evento <code>input</code> e filtre com a função <code>casa</code> do SENNIIIN (em <code>js/base.js</code>), que ignora acentos e maiúsculas. Resultado: digitar “trofeu” mostra as duas dicas que contêm “troféu” (testei).</div>
+                  <div class="hist-detail" style="margin-top:10px;"><strong>Exercício 4 — contador de salvas.</strong> No texto do contador, acrescente quantas dicas estão salvas, com <code>Object.keys(estado.favs).length</code>. Resultado: “6 dicas · 1 salvas” depois de favoritar uma. Bônus: acerte o singular (“1 salva”).</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Em construção</strong> — este guia cobre o essencial de HTML, CSS e JavaScript para um site como o SENNIIIN. Ficam para os próximos: requisições (<code>fetch</code>) e código assíncrono, módulos (<code>import</code>/<code>export</code>), testes automáticos, acessibilidade a fundo e ferramentas de build. Os trechos do Mural foram executados antes de entrar aqui, e os do SENNIIIN são cópias do seu site; o visual do Mural eu não vi num navegador, então confira a aparência nas suas capturas.</div>
+                  <div class="hist-names"><span class="hist-name-tag">estrutura · aparência · comportamento</span><span class="hist-name-tag">DOM</span><span class="hist-name-tag">cascata</span><span class="hist-name-tag">modelo de caixa</span><span class="hist-name-tag">grid</span><span class="hist-name-tag">estado → tela</span><span class="hist-name-tag">delegação</span><span class="hist-name-tag">esc()</span><span class="hist-name-tag">localStorage</span><span class="hist-name-tag">depuração</span></div>
                 </div>
               </div>
             </div>
@@ -40661,6 +41084,54 @@ const CURIOSIDADES = [
         ["4140", "Aço-liga ao cromo e molibdênio, com cerca de 0,40% de carbono, usado em peças temperáveis."],
         ["6061", "Liga de alumínio com magnésio e silício, tratável termicamente, de uso estrutural geral."],
         ["7075", "Liga de alumínio com zinco (principal), magnésio e cobre, de resistência muito alta, usada em aeronáutica."]
+        ],
+        'dev-web': [
+        ["404 (não encontrado)", "Código de resposta do servidor quando o arquivo pedido não existe. Na aba Rede aparece em vermelho; é o sintoma típico de um caminho ou de um nome de imagem escrito errado."],
+        ["ACOES", "Objeto de js/eventos.js que liga cada nome de data-action à função que roda no clique. Um nome que não está nele simplesmente não faz nada, e sem erro."],
+        ["Cache", "Cópia que o navegador guarda dos arquivos já baixados. Acelera a abertura, mas pode mostrar a versão velha depois de uma edição; Ctrl+F5 força baixar de novo."],
+        ["Console", "Janela do navegador (F12) onde o site escreve avisos e erros, com o arquivo e a linha do problema."],
+        ["CSS", "Linguagem que define a aparência da página: cores, tamanhos, espaços e fontes."],
+        ["Delegação de eventos", "Em vez de um ouvinte de clique por botão, um único ouvinte no documento lê a marca data-action do elemento clicado e roda a função correspondente. No SENNIIIN, é o js/eventos.js."],
+        ["document.write (carregador)", "Forma antiga de inserir scripts na página enquanto o HTML ainda é lido. O js/carregar.js a usa para carregar os arquivos em sequência. É simples de ler; a alternativa moderna são módulos (import/export) ou carregamento sob demanda."],
+        ["Escape", "Trocar caracteres especiais (como < e &) por códigos seguros, para o texto aparecer como texto e nunca ser lido como código HTML. Sanitização é um passo além: remover de um HTML o que for perigoso."],
+        ["Escopo global", "Espaço de nomes compartilhado por todos os scripts da página: o que um arquivo define (como const NOVIDADES), os outros enxergam. É simples, mas sem isolamento: dois arquivos não podem definir o mesmo nome, e a ordem de carregamento vira dependência."],
+        ["Falha silenciosa", "Quando algo está errado e o site não avisa: um id que não bate abre o guia vazio, sem erro. Profissionalmente, combate-se com validação dos dados na carga ou com testes automáticos."],
+        ["HTML", "Linguagem que define a estrutura da página: títulos, parágrafos, botões e imagens."],
+        ["Id (identificador)", "Nome único que distingue uma peça das outras. No SENNIIIN, o id de um jogo (como until-dawn) precisa ser idêntico na lista de jogos, no arquivo do guia, no carregar.js, na página .html e no sitemap."],
+        ["Interface guiada por dados", "Organização em que o que aparece na tela fica em dados (dados/) e o código (js/) só lê e desenha. Para mudar o conteúdo, troca-se o dado, não o código. Em inglês: data-driven UI."],
+        ["JavaScript", "Linguagem que dá comportamento à página: reagir a cliques, trocar de aba, calcular e guardar memória. Roda no navegador de quem visita."],
+        ["Lazy loading (carregamento sob demanda)", "Baixar só quando é preciso. No SENNIIIN, as imagens usam loading=lazy; num site maior, os próprios guias poderiam ser carregados só ao abrir o jogo."],
+        ["localStorage", "Gaveta de memória do navegador do visitante: guarda pequenos textos no aparelho, sem servidor. É síncrono, tem limite de poucos MB e qualquer script da mesma origem lê; nada sensível deve ficar ali."],
+        ["Perna (do site)", "Termo usado neste estudo: um ponto de entrada em que uma informação nova vira conteúdo na tela sem mexer em código (uma notícia, uma dica, um jogo)."],
+        ["PAGINA_INICIAL", "Variável definida nas páginas dos jogos (como window.PAGINA_INICIAL = 'jogo/gta-vi') que faz o site abrir direto naquele guia. Sem ela, como no index.html, abre o Início."],
+        ["preconnect", "Aviso ao navegador para abrir a conexão com um servidor (como o das fontes) antes de precisar dela."],
+        ["replaceState", "Comando do navegador (history.replaceState) que troca o endereço sem recarregar a página e sem criar uma entrada no histórico. Por isso o botão Voltar não percorre as abas visitadas."],
+        ["Rota (roteamento por hash)", "Parte do endereço depois do #, que diz qual tela mostrar sem carregar outra página. Ex.: #jogo/until-dawn/dicas. É o jeito típico de uma SPA."],
+        ["SEO e noscript", "SEO é o conjunto de práticas para o site ser encontrado em buscadores. Como o conteúdo é desenhado por JavaScript, cada página .html traz título, descrição e um texto em noscript que os buscadores conseguem ler."],
+        ["Sintaxe", "Regras de escrita da linguagem: vírgula, aspas e chaves no lugar certo. Um erro de sintaxe impede o arquivo inteiro de rodar."],
+        ["SPA (single page application)", "Aplicativo de uma página só: o navegador baixa o código uma vez e troca as telas sem recarregar. O SENNIIIN é uma SPA estática, com renderização no cliente."],
+        ["storageKey", "Nome da gaveta do site no localStorage (diario-platina-v1, em dados/site.js). Mudá-lo apaga, para todos os visitantes, o que eles já salvaram."],
+        ["try/catch", "Estrutura do JavaScript que tenta fazer algo e, se der erro, segue por um caminho alternativo em vez de parar tudo. No SENNIIIN, protege a leitura e a gravação da memória do visitante."],
+        ["use strict", "Modo mais rígido do JavaScript: erros bobos, como usar uma variável sem declará-la, viram erros claros."],
+        ["WebP (.webp)", "Formato de imagem moderno e leve, em geral bem menor que JPG ou PNG com qualidade parecida."],
+        ["Arrow function", "Jeito curto de escrever uma função em JavaScript: s => s + 1 equivale a function (s) { return s + 1 }."],
+        ["Array", "Lista ordenada de valores, entre colchetes. Cada posição tem um número, começando em 0. Métodos como map, filter e join trabalham sobre arrays."],
+        ["aria-*", "Atributos HTML que passam informação para leitores de tela, como aria-pressed (botão ligado ou desligado) e aria-live (avisar quando um texto muda)."],
+        ["Critérios de aceitação", "Frases que dizem quando algo está pronto, no formato dado / quando / então. Em equipes, viram testes automáticos."],
+        ["DOM (Document Object Model)", "Árvore de objetos que o navegador monta a partir do HTML. O JavaScript lê e altera essa árvore para mudar a página."],
+        ["Elemento semântico", "Tag HTML que diz o que o conteúdo é (header, nav, main, button), e não só como ele aparece. Ajuda leitores de tela, buscadores e a manutenção."],
+        ["Estado (state)", "Os dados que descrevem a situação atual do programa. A tela é uma função do estado: muda o estado, redesenha-se a tela."],
+        ["Evento", "Algo que acontece na página (um clique, uma tecla). O código escuta o evento com addEventListener e reage."],
+        ["Flexbox", "Modo de layout CSS que organiza itens em uma direção, com espaçamento e alinhamento automáticos."],
+        ["Grid (CSS)", "Modo de layout CSS que organiza itens em linhas e colunas. A forma repeat(auto-fill, minmax(min(100%, 230px), 1fr)) cria tantas colunas quantas couberem, sem consulta de tela."],
+        ["innerHTML", "Propriedade que troca o HTML de dentro de um elemento. Interpreta tudo como código, então o texto que não é do autor deve passar antes por escape. Para texto puro, textContent é seguro por natureza."],
+        ["JSON", "Formato de texto para guardar e trocar dados. JSON.stringify transforma objeto em texto; JSON.parse faz o caminho inverso. É o que o localStorage guarda."],
+        ["Modelo de caixa (box model)", "Todo elemento é uma caixa de quatro camadas: conteúdo, padding, border e margin. A linha box-sizing: border-box faz a largura incluir padding e borda."],
+        ["Objeto (JavaScript)", "Conjunto de pares nome: valor entre chaves, como { id: 'd1', cat: 'Farm' }. Descreve uma coisa com várias características."],
+        ["Ponto de parada (breakpoint)", "Marca no código, feita na aba Sources do F12, onde a execução pausa para inspecionar os valores passo a passo."],
+        ["Seletor e cascata", "O seletor diz a quais elementos uma regra CSS vale. Quando duas regras disputam o mesmo elemento, vence a de seletor mais específico (id, depois classe, depois tag) e, se empatar, a que vem por último."],
+        ["Template string", "Texto entre crases que aceita ${expressão} no meio e várias linhas. É como o código monta HTML a partir de dados."],
+        ["Variável CSS (design token)", "Valor com nome, guardado com -- no :root e usado com var(). Concentra cores, raios e espaços em um lugar só: mudou a linha, mudou o site inteiro."]
         ]
       };
 
