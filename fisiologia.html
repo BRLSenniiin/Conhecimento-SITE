@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fisiologia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="fisiologia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: FISIOLOGIA ════ -->
+    <div class="view" id="view-fisiologia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Biológicas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Physiologia</em><br />— a lógica do funcionamento vivo.</h1>
+            <p class="mat-hero-desc">Do grego φύσις (phýsis), "natureza" + λόγος (lógos), "estudo". A ciência que investiga como os sistemas do corpo funcionam — não apenas sua estrutura (anatomia), mas os mecanismos, processos e regulações que mantêm a vida em equilíbrio dinâmico frente a um ambiente em constante mudança.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~400</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="fsl-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabFsl('fsl-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabFsl('fsl-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabFsl('fsl-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabFsl('fsl-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabFsl('fsl-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-fsl-ramos">
+          <div class="sec-title">Ramos da Fisiologia</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-geral-e-homeostase" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-geral-e-homeostase">⚖️</span>
+                <div>
+                  <div class="branch-name">Fisiologia Geral e Homeostase</div>
+                  <div class="branch-latin">homoios + stasis · o equilíbrio que sustenta a vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">A homeostase — manutenção de um ambiente interno relativamente estável apesar das variações externas — é o princípio unificador de toda a fisiologia. Cannon cunhou o termo (1929) e formalizou seus mecanismos. Sistemas de retroalimentação negativa (a resposta contraria o desvio, mantendo equilíbrio — ex: regulação térmica) e positiva (a resposta amplifica o desvio até um ponto de finalização — ex: parto) explicam como o corpo mantém variáveis vitais dentro de faixas estreitas mesmo sob estresse constante.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Homeostase</span><span class="branch-topic-tag">Feedback negativo</span><span class="branch-topic-tag">Feedback positivo</span><span class="branch-topic-tag">Cannon</span><span class="branch-topic-tag">Meio interno</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-celular-e-da-membrana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-celular-e-da-membrana">🔬</span>
+                <div>
+                  <div class="branch-name">Fisiologia Celular e da Membrana</div>
+                  <div class="branch-latin">membrana · a fronteira que regula tudo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como as células mantêm seu meio interno através da membrana plasmática. Transporte ativo (bomba de sódio-potássio, gasta ATP) e passivo (difusão simples, difusão facilitada, osmose) regulam a composição intracelular. O potencial de membrana em repouso resulta de gradientes iônicos ativamente mantidos. Canais iônicos dependentes de voltagem ou ligante são a base de toda excitabilidade celular — fundamento tanto da fisiologia neural quanto da muscular.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bomba Na⁺/K⁺</span><span class="branch-topic-tag">Potencial de membrana</span><span class="branch-topic-tag">Osmose</span><span class="branch-topic-tag">Canais iônicos</span><span class="branch-topic-tag">Transporte ativo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-cardiovascular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-cardiovascular">🫀</span>
+                <div>
+                  <div class="branch-name">Fisiologia Cardiovascular</div>
+                  <div class="branch-latin">cor et vasa · a mecânica do bombeamento</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como o coração e os vasos sanguíneos funcionam mecânica e eletricamente. O ciclo cardíaco (sístole e diástole), o débito cardíaco (volume sistólico × frequência cardíaca), a lei de Frank-Starling (maior estiramento do músculo cardíaco produz contração mais forte) e a regulação da pressão arterial (barorreceptores, sistema renina-angiotensina-aldosterona) são seus mecanismos centrais. O eletrocardiograma (ECG) registra a atividade elétrica que coordena os batimentos — ferramenta diagnóstica fundamental derivada diretamente destes princípios fisiológicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ciclo cardíaco</span><span class="branch-topic-tag">Débito cardíaco</span><span class="branch-topic-tag">Lei de Frank-Starling</span><span class="branch-topic-tag">Pressão arterial</span><span class="branch-topic-tag">ECG</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-respiratoria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-respiratoria">🫁</span>
+                <div>
+                  <div class="branch-name">Fisiologia Respiratória</div>
+                  <div class="branch-latin">respirare · a mecânica da troca gasosa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os mecanismos de ventilação pulmonar e troca gasosa. A mecânica ventilatória envolve gradientes de pressão criados pelo diafragma e músculos intercostais; a lei de Boyle explica a relação pressão-volume. A curva de dissociação da hemoglobina (efeito Bohr) descreve como a afinidade do oxigênio muda conforme pH e CO₂. Os quimiorreceptores centrais e periféricos regulam automaticamente a frequência respiratória conforme os níveis de CO₂, O₂ e pH sanguíneos — controle involuntário essencial à sobrevivência.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mecânica ventilatória</span><span class="branch-topic-tag">Curva de dissociação da Hb</span><span class="branch-topic-tag">Efeito Bohr</span><span class="branch-topic-tag">Quimiorreceptores</span><span class="branch-topic-tag">Troca gasosa</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-digestoria-e-metabolismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-digestoria-e-metabolismo">🍽️</span>
+                <div>
+                  <div class="branch-name">Fisiologia Digestória e Metabolismo</div>
+                  <div class="branch-latin">digerere · transformar alimento em energia útil</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os processos mecânicos, químicos e hormonais da digestão e absorção de nutrientes. Motilidade gastrointestinal (peristaltismo), secreção de enzimas digestivas e hormônios (gastrina, secretina, colecistocinina) e absorção intestinal são coordenados pelo sistema nervoso entérico — o "segundo cérebro". O metabolismo energético (taxa metabólica basal, balanço energético, regulação da glicemia via insulina e glucagon) conecta digestão à homeostase energética de todo o corpo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Peristaltismo</span><span class="branch-topic-tag">Hormônios digestórios</span><span class="branch-topic-tag">Sistema nervoso entérico</span><span class="branch-topic-tag">Glicemia</span><span class="branch-topic-tag">Taxa metabólica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-renal-e-equilibrio-hidroeletrolitico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-renal-e-equilibrio-hidroeletrolitico">💧</span>
+                <div>
+                  <div class="branch-name">Fisiologia Renal e Equilíbrio Hidroeletrolítico</div>
+                  <div class="branch-latin">ren · filtrar para equilibrar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como os rins filtram sangue e regulam volume, composição iônica e pH dos fluidos corporais. A filtração glomerular, reabsorção e secreção tubular ao longo do néfron determinam a composição final da urina. O sistema renina-angiotensina-aldosterona e o hormônio antidiurético (ADH) regulam volemia e osmolaridade. O equilíbrio ácido-base (tampão bicarbonato, compensação respiratória e renal) mantém o pH sanguíneo dentro de uma faixa extremamente estreita (7,35–7,45), essencial à função enzimática.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Filtração glomerular</span><span class="branch-topic-tag">Reabsorção tubular</span><span class="branch-topic-tag">Sistema renina-angiotensina</span><span class="branch-topic-tag">ADH</span><span class="branch-topic-tag">Equilíbrio ácido-base</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-neural" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-neural">⚡</span>
+                <div>
+                  <div class="branch-name">Fisiologia Neural</div>
+                  <div class="branch-latin">nervus · a lógica elétrica do sistema nervoso</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a geração e propagação de sinais elétricos e químicos no sistema nervoso. O potencial de ação (despolarização e repolarização via canais de Na⁺ e K⁺ dependentes de voltagem) segue o princípio tudo-ou-nada e propaga-se ao longo do axônio, acelerado pela mielina (condução saltatória). A transmissão sináptica química (liberação de neurotransmissores) e elétrica (junções comunicantes) conectam neurônios. Reflexos medulares — como o reflexo patelar — demonstram circuitos neurais fisiológicos completos e mensuráveis.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Potencial de ação</span><span class="branch-topic-tag">Condução saltatória</span><span class="branch-topic-tag">Transmissão sináptica</span><span class="branch-topic-tag">Reflexos</span><span class="branch-topic-tag">Tudo-ou-nada</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-muscular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-muscular">💪</span>
+                <div>
+                  <div class="branch-name">Fisiologia Muscular</div>
+                  <div class="branch-latin">musculus · a mecânica molecular da contração</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os mecanismos moleculares e sistêmicos da contração muscular. O modelo dos filamentos deslizantes descreve como actina e miosina interagem via pontes cruzadas, consumindo ATP, para gerar força. O acoplamento excitação-contração conecta o potencial de ação da fibra muscular à liberação de cálcio do retículo sarcoplasmático. Tipos de fibra (I — lentas/oxidativas; IIa e IIx — rápidas/glicolíticas), fadiga muscular e adaptações ao treinamento são temas centrais para fisiologia do exercício e esportiva.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Filamentos deslizantes</span><span class="branch-topic-tag">Acoplamento excitação-contração</span><span class="branch-topic-tag">Tipos de fibra</span><span class="branch-topic-tag">Fadiga muscular</span><span class="branch-topic-tag">Actina · miosina</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-endocrina" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-endocrina">⚗️</span>
+                <div>
+                  <div class="branch-name">Fisiologia Endócrina</div>
+                  <div class="branch-latin">hormon · mensageiros que regulam à distância</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como hormônios coordenam funções corporais de longa duração e alcance sistêmico. Hormônios peptídicos (ligam-se a receptores de membrana, ação rápida via segundos mensageiros) e esteroides (atravessam a membrana, ligam-se a receptores intracelulares, alteram expressão gênica) têm mecanismos de ação distintos. O eixo hipotálamo-hipófise controla a maioria das glândulas periféricas através de hormônios trópicos, com retroalimentação negativa como princípio regulatório dominante — diabetes, hipotireoidismo e síndrome de Cushing ilustram disfunções deste sistema.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Hormônios peptídicos</span><span class="branch-topic-tag">Hormônios esteroides</span><span class="branch-topic-tag">Eixo hipotálamo-hipófise</span><span class="branch-topic-tag">Segundos mensageiros</span><span class="branch-topic-tag">Retroalimentação hormonal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-imunologica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-imunologica">🛡️</span>
+                <div>
+                  <div class="branch-name">Fisiologia Imunológica</div>
+                  <div class="branch-latin">immunis · a defesa em ação coordenada</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os mecanismos funcionais de defesa do organismo. A resposta imune inata (inflamação, fagocitose, sistema complemento) atua rapidamente e de forma inespecífica; a resposta adaptativa (ativação de linfócitos B e T, produção de anticorpos, memória imunológica) é mais lenta mas específica e duradoura. A febre é resposta fisiológica coordenada — não disfunção — que otimiza a atividade imune. Compreender esses mecanismos fisiológicos é a base racional de vacinas, imunoterapias e tratamento de doenças autoimunes.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Resposta inata</span><span class="branch-topic-tag">Resposta adaptativa</span><span class="branch-topic-tag">Inflamação</span><span class="branch-topic-tag">Memória imunológica</span><span class="branch-topic-tag">Febre</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisiologia--fisiologia-do-exercicio" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisiologia--fisiologia-do-exercicio">🏃</span>
+                <div>
+                  <div class="branch-name">Fisiologia do Exercício</div>
+                  <div class="branch-latin">exercitium · o corpo sob demanda</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como o corpo responde e se adapta ao esforço físico agudo e crônico. Metabolismo energético durante exercício (sistema ATP-CP, glicólise anaeróbica, metabolismo aeróbico) determina a capacidade e duração do desempenho. VO2 máximo, limiar anaeróbico e a curva de lactato são parâmetros centrais de avaliação. Adaptações crônicas ao treinamento — hipertrofia muscular, aumento da capilarização, adaptações cardiovasculares — explicam ganhos de desempenho e formam a base científica de toda prescrição de exercício em educação física e medicina esportiva.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">VO2 máximo</span><span class="branch-topic-tag">Limiar anaeróbico</span><span class="branch-topic-tag">Sistema ATP-CP</span><span class="branch-topic-tag">Adaptações ao treinamento</span><span class="branch-topic-tag">Curva de lactato</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Homeostase</span><span class="conn-arrow">→</span><span class="conn-node root">Celular</span><span class="conn-arrow">→</span><span class="conn-node">Neural</span><span class="conn-arrow">↔</span><span class="conn-node">Muscular</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Cardiovascular</span><span class="conn-arrow">↔</span><span class="conn-node">Respiratória</span><span class="conn-arrow">·</span><span class="conn-node root">Renal</span><span class="conn-arrow">↔</span><span class="conn-node">Digestória</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Endócrina</span><span class="conn-arrow">↔</span><span class="conn-node">Imunológica</span><span class="conn-arrow">·</span><span class="conn-node">Exercício</span><span class="conn-arrow">↔</span><span class="conn-node">Cardiovascular · Muscular</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-fsl-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-fsl-cronologia">
+          <div class="sec-title">Cronologia da Fisiologia</div>
+          <div class="sec-subtitle">De Harvey à fisiologia molecular e computacional</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A fisiologia é a fisiologia mecânica e química da vida — a busca de como as coisas funcionam."</div>
+            <div class="quote-author">— Claude Bernard (espírito de sua obra)</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1628–1668</div>
+              <div class="hist-event">Harvey e o Nascimento da Fisiologia Experimental</div>
+              <div class="hist-detail">William Harvey publica <em>De Motu Cordis</em> (1628) — demonstra experimentalmente que o coração bombeia sangue num circuito fechado e contínuo, com medições quantitativas do volume de sangue bombeado, refutando 1400 anos de fisiologia galênica. É considerado o marco fundador da fisiologia experimental moderna — a primeira vez que uma função corporal é explicada através de experimentação sistemática e raciocínio quantitativo, não apenas observação anatômica. Malpighi confirma a teoria de Harvey ao descobrir os capilares ao microscópio (1661), fechando o circuito sanguíneo previsto mas não observado por Harvey.</div>
+              <div class="hist-names"><span class="hist-name-tag">Harvey</span><span class="hist-name-tag">De Motu Cordis</span><span class="hist-name-tag">Malpighi</span><span class="hist-name-tag">Capilares</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1780–1850</div>
+              <div class="hist-event">Galvani, Bell-Magendie e a Eletrofisiologia</div>
+              <div class="hist-detail">Luigi Galvani descobre a "eletricidade animal" observando contrações em pernas de rã dissecadas expostas a eletricidade estática (1780s) — nascimento da eletrofisiologia. Charles Bell e François Magendie estabelecem independentemente que nervos espinhais têm raízes dorsais sensoriais e ventrais motoras distintas (lei de Bell-Magendie, ~1811–22) — primeira demonstração de especialização funcional em circuitos nervosos. Johannes Müller sistematiza a fisiologia como disciplina experimental rigorosa em seu <em>Handbuch der Physiologie</em> (1833–40), formando uma geração inteira de fisiologistas europeus.</div>
+              <div class="hist-names"><span class="hist-name-tag">Galvani</span><span class="hist-name-tag">Bell · Magendie</span><span class="hist-name-tag">Johannes Müller</span><span class="hist-name-tag">Eletrofisiologia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1850–1900</div>
+              <div class="hist-event">Claude Bernard e o Conceito de Meio Interno</div>
+              <div class="hist-detail">Claude Bernard, considerado o pai da fisiologia moderna, introduz o conceito de "milieu intérieur" (meio interno, 1865) — a ideia revolucionária de que a estabilidade do ambiente interno do corpo, não do externo, é a condição para a vida livre e independente. Este conceito seria formalizado décadas depois como "homeostase" por Cannon. Bernard também descobre a função glicogênica do fígado e estabelece rigorosamente o método experimental em fisiologia — controle de variáveis, hipóteses testáveis, quantificação — elevando a disciplina ao status de ciência exata.</div>
+              <div class="hist-names"><span class="hist-name-tag">Claude Bernard</span><span class="hist-name-tag">Meio interno</span><span class="hist-name-tag">Função glicogênica</span><span class="hist-name-tag">Método experimental</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1930</div>
+              <div class="hist-event">Pavlov, Sherrington e a Fisiologia Integrativa</div>
+              <div class="hist-detail">Ivan Pavlov estuda a fisiologia digestiva com rigor experimental extraordinário, descobrindo o reflexo condicionado (Nobel 1904) — trabalho que, além de fundar a fisiologia digestória moderna, lançaria as bases do behaviorismo em psicologia. Charles Sherrington estabelece os princípios da integração neural — reflexos, inibição recíproca, o conceito de sinapse (Nobel 1932). Walter Cannon cunha formalmente o termo "homeostase" (1929) e descreve a resposta "luta ou fuga" — sistematizando décadas de observações fisiológicas num framework conceitual unificado que ainda organiza toda a disciplina.</div>
+              <div class="hist-names"><span class="hist-name-tag">Pavlov</span><span class="hist-name-tag">Sherrington</span><span class="hist-name-tag">Cannon</span><span class="hist-name-tag">Homeostase</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1930–1963</div>
+              <div class="hist-event">Hodgkin-Huxley e a Fisiologia Molecular do Neurônio</div>
+              <div class="hist-detail">Hodgkin e Huxley usam o axônio gigante da lula (com diâmetro suficiente para inserir eletrodos diretamente) para descrever matematicamente o potencial de ação através de canais de sódio e potássio dependentes de voltagem (1952) — o modelo mais preciso e influente da eletrofisiologia celular, ainda usado hoje (Nobel 1963). Starling formula a lei que leva seu nome sobre a força de contração cardíaca em relação ao estiramento (~1918). Guyton começa a sistematizar toda a fisiologia cardiovascular e renal em modelos quantitativos integrados que se tornariam referência mundial.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hodgkin · Huxley</span><span class="hist-name-tag">Axônio gigante da lula</span><span class="hist-name-tag">Lei de Starling</span><span class="hist-name-tag">Guyton</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1963–2000</div>
+              <div class="hist-event">Fisiologia Molecular, Canais Iônicos e o Prêmio Nobel de Neher-Sakmann</div>
+              <div class="hist-detail">Neher e Sakmann desenvolvem a técnica de patch-clamp (1976) — permite registrar a corrente elétrica de um único canal iônico individual, revolucionando a compreensão molecular da fisiologia celular (Nobel 1991). A biologia molecular integra-se profundamente à fisiologia — genes específicos são identificados para canais iônicos, receptores hormonais e proteínas de transporte, conectando fisiologia clássica a mecanismos genéticos precisos. A fisiologia do exercício se estabelece como subdisciplina rigorosa com a fundação do American College of Sports Medicine (1954) e décadas de pesquisa sobre adaptações ao treinamento.</div>
+              <div class="hist-names"><span class="hist-name-tag">Neher · Sakmann</span><span class="hist-name-tag">Patch-clamp</span><span class="hist-name-tag">Fisiologia molecular</span><span class="hist-name-tag">Fisiologia do exercício</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Fisiologia de Sistemas, Wearables e Modelagem Computacional</div>
+              <div class="hist-detail">A "fisiologia de sistemas" integra dados genômicos, proteômicos e fisiológicos clássicos em modelos computacionais holísticos do organismo. Dispositivos vestíveis (wearables) e monitoramento contínuo (frequência cardíaca, glicemia, sono) democratizam a coleta de dados fisiológicos individuais em tempo real, criando a base para medicina personalizada. Simulações computacionais do coração, sistema circulatório e outros órgãos permitem testar intervenções virtualmente antes de aplicação clínica. A optogenética permite manipular fisiologia neural com precisão temporal sem precedente em modelos animais.</div>
+              <div class="hist-names"><span class="hist-name-tag">Fisiologia de sistemas</span><span class="hist-name-tag">Wearables</span><span class="hist-name-tag">Modelagem computacional</span><span class="hist-name-tag">Medicina personalizada</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A constância do meio interno é a condição para a vida livre e independente."</div>
+            <div class="quote-author">— Claude Bernard, 1865</div>
+          </div>
+        </div>
+        <!-- /panel-fsl-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-fsl-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Quase toda parte do corpo é projetada para servir uma ou mais funções específicas, e cada uma dessas funções é regulada por mecanismos de controle."</div>
+            <div class="quote-author">— Arthur Guyton, <em>Textbook of Medical Physiology</em></div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Guyton</div>
+              <div class="ref-info">
+                <div class="ref-title">Tratado de Fisiologia Médica</div>
+                <div class="ref-author">Guyton &amp; Hall · 14ª ed. 2021 · Elsevier</div>
+                <div class="ref-note">A bíblia da fisiologia médica — o texto mais completo, autoritativo e amplamente adotado do mundo, referência obrigatória em cursos de medicina há mais de seis décadas. Cobre todos os sistemas fisiológicos com integração precisa entre mecanismo molecular e função sistêmica, incluindo correlações clínicas constantes. A clareza expositiva de Guyton, mantida através das edições por Hall, torna acessível a complexidade fisiológica sem sacrificar rigor.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Silverthorn</div>
+              <div class="ref-info">
+                <div class="ref-title">Fisiologia Humana: Uma Abordagem Integrada</div>
+                <div class="ref-author">Dee Unglaub Silverthorn · 7ª ed. 2017 · Artmed</div>
+                <div class="ref-note">O texto introdutório de fisiologia mais adotado em cursos de graduação em ciências da saúde, biologia e educação física. Silverthorn integra conceitos moleculares e celulares com função sistêmica de forma progressiva e didaticamente cuidadosa, com abundância de diagramas de fluxo que tornam mecanismos complexos visualmente compreensíveis. Excelente ponto de entrada antes de avançar para Guyton em estudos mais avançados.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Boron</div>
+              <div class="ref-info">
+                <div class="ref-title">Medical Physiology</div>
+                <div class="ref-author">Walter F. Boron &amp; Emile L. Boulpaep · 3ª ed. 2016 · Elsevier</div>
+                <div class="ref-note">A alternativa mais rigorosa e molecularmente detalhada a Guyton, com ênfase especial em fisiologia celular, transporte de membrana e mecanismos bioquímicos subjacentes à função fisiológica. Adotado em programas de medicina que buscam profundidade mecanicista adicional além da integração sistêmica clássica. Referência preferida por muitos pesquisadores e professores de fisiologia por sua precisão molecular.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Powers</div>
+              <div class="ref-info">
+                <div class="ref-title">Fisiologia do Exercício: Teoria e Aplicação ao Condicionamento e ao Desempenho</div>
+                <div class="ref-author">Scott K. Powers &amp; Edward T. Howley · 10ª ed. 2018 · Manole</div>
+                <div class="ref-note">O texto de referência mundial em fisiologia do exercício — cobre metabolismo energético durante atividade física, adaptações cardiovasculares e musculares ao treinamento, fisiologia ambiental (calor, altitude) e nutrição esportiva com base científica rigorosa. Adotado em cursos de educação física, fisioterapia e medicina esportiva. Combina fundamentos fisiológicos clássicos com aplicação prática ao desempenho atlético e à saúde.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Bernard</div>
+              <div class="ref-info">
+                <div class="ref-title">Introdução ao Estudo da Medicina Experimental</div>
+                <div class="ref-author">Claude Bernard · 1865 · Baillière</div>
+                <div class="ref-note">O manifesto metodológico que estabeleceu a fisiologia como ciência experimental rigorosa. Bernard argumenta que a medicina deve abandonar a mera observação clínica em favor de experimentação controlada e sistemática — o método hipotético-dedutivo aplicado ao corpo vivo. Embora historicamente datado em conteúdo específico, sua defesa do rigor metodológico permanece atual e é leitura formativa para qualquer estudante que queira entender a epistemologia da fisiologia como disciplina científica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Widmaier</div>
+              <div class="ref-info">
+                <div class="ref-title">Vander's Human Physiology</div>
+                <div class="ref-author">Widmaier, Raff &amp; Strang · 15ª ed. 2018 · McGraw-Hill</div>
+                <div class="ref-note">Um dos textos de fisiologia humana mais elogiados por seu equilíbrio entre profundidade científica e clareza didática, com forte ênfase na integração de mecanismos moleculares com função sistêmica completa. A abordagem "de baixo para cima" — dos princípios celulares aos sistemas integrados — ajuda estudantes a construir compreensão fisiológica cumulativa e coerente, evitando memorização fragmentada de fatos isolados.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-fsl-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-fsl-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="fsl-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="mecanismo">Mecanismo</option>
+                <option value="conceito">Conceito</option>
+                <option value="clínica">Correlação clínica</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="fsl-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Homeostase">Fisiologia Geral e Homeostase</option>
+                <option value="Celular">Fisiologia Celular e da Membrana</option>
+                <option value="Cardiovascular">Fisiologia Cardiovascular</option>
+                <option value="Respiratória">Fisiologia Respiratória</option>
+                <option value="Digestória">Fisiologia Digestória e Metabolismo</option>
+                <option value="Renal">Fisiologia Renal</option>
+                <option value="Neural">Fisiologia Neural</option>
+                <option value="Muscular">Fisiologia Muscular</option>
+                <option value="Endócrina">Fisiologia Endócrina</option>
+                <option value="Imunológica">Fisiologia Imunológica</option>
+                <option value="Exercício">Fisiologia do Exercício</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="fsl-note-textarea" placeholder="Escreva seu mecanismo, conceito, correlação clínica ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteFsl()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="fsl-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesFsl('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFsl('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesFsl('mecanismo', this)">Mecanismos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFsl('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFsl('clínica', this)">Clínica</button>
+            <button class="notes-filter-btn" onclick="filterNotesFsl('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="fsl-notes-list"></div>
+        </div>
+        <!-- /panel-fsl-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-fsl-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-politica--minijogos">🫁</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Fisiologia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Feedback Positivo ou Negativo?</span>
+              <span class="game-coming-tag">Qual o Hormônio?</span>
+              <span class="game-coming-tag">Trace o Potencial de Ação</span>
+              <span class="game-coming-tag">Sistema em Ação</span>
+              <span class="game-coming-tag">Diagnóstico Fisiológico</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-fsl-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-fisiologia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('fisiologia', 'Fisiologia'); });</script>
+  </body>
+</html>

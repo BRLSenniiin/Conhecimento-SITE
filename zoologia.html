@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zoologia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="zoologia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ZOOLOGIA ════ -->
+    <div class="view" id="view-zoologia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Biológicas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Zoologia</em><br />— a ciência dos animais.</h1>
+            <p class="mat-hero-desc">Do grego ζῷον (zôon), "animal, ser vivo" + λόγος (lógos), "estudo". A ciência que investiga a diversidade, estrutura, fisiologia, comportamento, evolução e classificação dos animais — do protozoário à baleia azul, do parasita ao predador do topo.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~2500</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="zoo-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabZoo('zoo-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabZoo('zoo-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabZoo('zoo-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabZoo('zoo-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabZoo('zoo-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-zoo-ramos">
+          <div class="sec-title">Ramos da Zoologia</div>
+          <div class="sec-subtitle">Principais divisões e seus grupos animais de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--zoologia-sistematica-e-taxonomia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--zoologia-sistematica-e-taxonomia">🔬</span>
+                <div>
+                  <div class="branch-name">Zoologia Sistemática e Taxonomia</div>
+                  <div class="branch-latin">systema · nomear e classificar a vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">O ramo que descreve, nomeia e classifica os animais em categorias hierárquicas. O sistema binomial de Lineu (1758) ainda organiza toda a nomenclatura científica — gênero + espécie em latim. A taxonomia moderna usa morfologia, genética e filogenia molecular para construir classificações que refletem a história evolutiva real. Estima-se que existam 8–10 milhões de espécies animais, das quais apenas ~1,5 milhão foram descritas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Nomenclatura binomial</span><span class="branch-topic-tag">Lineu</span><span class="branch-topic-tag">Filogenia molecular</span><span class="branch-topic-tag">Cladística</span><span class="branch-topic-tag">Espécies novas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--morfologia-e-anatomia-comparada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--morfologia-e-anatomia-comparada">🦴</span>
+                <div>
+                  <div class="branch-name">Morfologia e Anatomia Comparada</div>
+                  <div class="branch-latin">morphe · a forma como evidência</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a forma e estrutura dos corpos animais — e compara essas estruturas entre grupos para inferir parentesco evolutivo e adaptação. A anatomia comparada de Cuvier e Owen no séc. XIX revelou homologias (mesma origem, funções distintas) e analogias (mesma função, origens distintas) — distinção fundamental para a teoria evolutiva. Inclui o estudo de tegumentos, esqueletos, musculatura, órgãos e planos corporais (simetria, segmentação, celoma).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Homologia</span><span class="branch-topic-tag">Analogia</span><span class="branch-topic-tag">Planos corporais</span><span class="branch-topic-tag">Cuvier</span><span class="branch-topic-tag">Simetria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--zoologia-dos-vertebrados" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--zoologia-dos-vertebrados">🐟</span>
+                <div>
+                  <div class="branch-name">Zoologia dos Vertebrados</div>
+                  <div class="branch-latin">vertebra · o filo de nossos parentes</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os animais com coluna vertebral — peixes (~34.000 espécies, o grupo mais diverso), anfíbios, répteis, aves e mamíferos. A transição peixe-tetrápode (~375 Ma, fóssil Tiktaalik) e a origem das aves nos dinossauros terópodes são marcos evolutivos. Vertebrados ocupam todos os biomas e incluem os animais de maior impacto ecológico, econômico e cultural — incluindo nós, Homo sapiens.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Peixes</span><span class="branch-topic-tag">Anfíbios</span><span class="branch-topic-tag">Répteis</span><span class="branch-topic-tag">Aves</span><span class="branch-topic-tag">Mamíferos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--entomologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--entomologia">🦋</span>
+                <div>
+                  <div class="branch-name">Entomologia</div>
+                  <div class="branch-latin">entomon · os insetos dominam a Terra</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo dos insetos — o grupo animal mais diverso do planeta, com mais de 1 milhão de espécies descritas e estimativas de 5–10 milhões no total. Insetos representam ~80% de todas as espécies animais conhecidas. Sua importância ecológica é imensurável — polinização, decomposição, controle biológico, base das cadeias alimentares. O colapso global das populações de insetos ("Armageddon dos insetos") é uma das crises ecológicas mais preocupantes do séc. XXI.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Coleoptera</span><span class="branch-topic-tag">Lepidoptera</span><span class="branch-topic-tag">Hymenoptera</span><span class="branch-topic-tag">Polinização</span><span class="branch-topic-tag">Metamorfose</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--zoologia-dos-invertebrados" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--zoologia-dos-invertebrados">🐙</span>
+                <div>
+                  <div class="branch-name">Zoologia dos Invertebrados</div>
+                  <div class="branch-latin">sine vertebra · a maioria silenciosa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Os invertebrados constituem mais de 95% das espécies animais — poríferos (esponjas), cnidários (medusas, corais), platelmintos, nematoides, moluscos (polvos, lulas, caramujos), anelídeos (minhocas), artrópodes (além dos insetos: aranhas, crustáceos, centopeias) e equinodermos (estrelas-do-mar, ouriços). Cada filo é um experimento evolutivo distinto em plano corporal e estratégia de vida.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Moluscos</span><span class="branch-topic-tag">Artrópodes</span><span class="branch-topic-tag">Cnidários</span><span class="branch-topic-tag">Equinodermos</span><span class="branch-topic-tag">Nematoides</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--zoologia-evolutiva-e-paleozoologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--zoologia-evolutiva-e-paleozoologia">🧬</span>
+                <div>
+                  <div class="branch-name">Zoologia Evolutiva e Paleozoologia</div>
+                  <div class="branch-latin">evolutio · a história da vida animal</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a evolução dos animais ao longo do tempo geológico — usando fósseis, genômica comparada e síntese evolutiva moderna. A Explosão Cambriana (~541 Ma) é o evento mais fascinante — o surgimento súbito (em termos geológicos) da maioria dos filos animais em ~20 milhões de anos. Dinossauros, trilobitas, mamutes e seres do Ediacarano são seus objetos. A filogenia molecular revolucionou nossa compreensão das relações entre os grandes grupos animais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Explosão Cambriana</span><span class="branch-topic-tag">Dinossauros</span><span class="branch-topic-tag">Fósseis</span><span class="branch-topic-tag">Filogenia molecular</span><span class="branch-topic-tag">Extinções em massa</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--etologia-e-comportamento-animal" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--etologia-e-comportamento-animal">🐺</span>
+                <div>
+                  <div class="branch-name">Etologia e Comportamento Animal</div>
+                  <div class="branch-latin">ethos · os costumes dos animais</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo científico do comportamento animal em seu ambiente natural. Lorenz, Tinbergen e von Frisch (Nobel de Fisiologia 1973) fundaram a etologia moderna — estudando imprinting, dança das abelhas e os quatro "porquês" de Tinbergen (causação, desenvolvimento, função adaptativa, história evolutiva). Sociobiologia (Wilson), cognição animal e teoria dos jogos evolutivos expandiram o campo. O comportamento é tão sujeito à seleção natural quanto a morfologia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Imprinting</span><span class="branch-topic-tag">Lorenz</span><span class="branch-topic-tag">Tinbergen</span><span class="branch-topic-tag">Sociobiologia</span><span class="branch-topic-tag">Cognição animal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--ecologia-animal" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--ecologia-animal">🌿</span>
+                <div>
+                  <div class="branch-name">Ecologia Animal</div>
+                  <div class="branch-latin">oikos + fauna · animais em seus ambientes</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as relações entre animais e seus ambientes — populações, comunidades, cadeias alimentares, nichos ecológicos, predação, parasitismo, mutualismo e competição. Dinâmica de populações (Lotka-Volterra), teoria das ilhas biogeográficas (MacArthur & Wilson) e ecologia de comunidades são seus modelos centrais. A crise de biodiversidade — sexta extinção em massa — torna este campo urgentemente aplicado à conservação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cadeias alimentares</span><span class="branch-topic-tag">Nicho ecológico</span><span class="branch-topic-tag">Predação</span><span class="branch-topic-tag">Lotka-Volterra</span><span class="branch-topic-tag">Conservação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--fisiologia-animal-comparada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--fisiologia-animal-comparada">🫀</span>
+                <div>
+                  <div class="branch-name">Fisiologia Animal Comparada</div>
+                  <div class="branch-latin">physis · como os corpos animais funcionam</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os mecanismos fisiológicos dos animais — como regulam temperatura, obtêm energia, respiram, circulam sangue, excretam e se reproduzem. A fisiologia comparada revela soluções evolutivas distintas para os mesmos problemas: pulmões vs. brânquias, sangue quente vs. frio, ovíparo vs. vivíparo. A termorregulação, a osmorregulação e a homeostase são conceitos centrais — animais como sistemas que mantêm o equilíbrio interno num mundo variável.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Termorregulação</span><span class="branch-topic-tag">Homeostase</span><span class="branch-topic-tag">Respiração</span><span class="branch-topic-tag">Excreção</span><span class="branch-topic-tag">Reprodução</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--parasitologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--parasitologia">🦠</span>
+                <div>
+                  <div class="branch-name">Parasitologia</div>
+                  <div class="branch-latin">parasitos · que come ao lado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os parasitas animais — organismos que vivem às custas de hospedeiros, causando danos. Helmintos (vermes), protozoários (Plasmodium da malária, Trypanosoma da doença de Chagas) e artrópodes parasitas são seus grupos principais. A parasitologia tem impacto médico e veterinário imenso — parasitoses afetam bilhões de pessoas. A co-evolução parasita-hospedeiro (corrida armamentista evolutiva) é um dos motores mais poderosos da diversidade biológica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Helmintos</span><span class="branch-topic-tag">Malária</span><span class="branch-topic-tag">Doença de Chagas</span><span class="branch-topic-tag">Co-evolução</span><span class="branch-topic-tag">Ciclos de vida</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="zoologia--mastozoologia-e-primatologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="zoologia--mastozoologia-e-primatologia">🐋</span>
+                <div>
+                  <div class="branch-name">Mastozoologia e Primatologia</div>
+                  <div class="branch-latin">mastos · o grupo que nos inclui</div>
+                </div>
+              </div>
+              <div class="branch-desc">A mastozoologia estuda os mamíferos (~6.500 espécies) — o grupo que inclui os maiores animais já existentes (baleias azuis) e os mais cognitivamente complexos (primatas). A primatologia foca especificamente nos primatas — nossos parentes mais próximos. Jane Goodall demonstrou uso de ferramentas por chimpanzés (1960), destruindo a fronteira cultural que nos separava dos outros animais. A evolução humana (paleoantropologia) é o ápice desta disciplina.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mamíferos</span><span class="branch-topic-tag">Primatas</span><span class="branch-topic-tag">Jane Goodall</span><span class="branch-topic-tag">Cetáceos</span><span class="branch-topic-tag">Evolução humana</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Sistemática</span><span class="conn-arrow">→</span><span class="conn-node root">Zoologia Evolutiva</span><span class="conn-arrow">→</span><span class="conn-node">Vertebrados</span><span class="conn-arrow">↔</span><span class="conn-node">Mastozoologia</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Entomologia</span><span class="conn-arrow">↔</span><span class="conn-node">Ecologia Animal</span><span class="conn-arrow">·</span><span class="conn-node root">Etologia</span><span class="conn-arrow">↔</span><span class="conn-node">Fisiologia</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Invertebrados</span><span class="conn-arrow">↔</span><span class="conn-node">Morfologia</span><span class="conn-arrow">·</span><span class="conn-node">Parasitologia</span><span class="conn-arrow">↔</span><span class="conn-node">Ecologia</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-zoo-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-zoo-cronologia">
+          <div class="sec-title">Cronologia da Zoologia</div>
+          <div class="sec-subtitle">De Aristóteles à genômica e à crise de biodiversidade</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Nada em biologia faz sentido exceto à luz da evolução."</div>
+            <div class="quote-author">— Theodosius Dobzhansky, 1973</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. IV a.C. – séc. XVI</div>
+              <div class="hist-event">Aristóteles e a Zoologia Pré-Científica</div>
+              <div class="hist-detail">Aristóteles (~384–322 a.C.) é o pai da zoologia — descreveu mais de 500 espécies animais, classificou-as em grupos (animais com sangue e sem sangue, equivalentes a vertebrados e invertebrados modernos) e propôs a escala natural da vida (<em>scala naturae</em>). Seu <em>Historia Animalium</em> é o primeiro tratado sistemático de zoologia. Plínio, o Velho, compilou a <em>Historia Naturalis</em> (~77 d.C.) — enciclopédia que mistura observação e fábula. O período medieval européia produziu bestiários moralizantes, não zoologia científica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aristóteles</span><span class="hist-name-tag">Historia Animalium</span><span class="hist-name-tag">Plínio</span><span class="hist-name-tag">Scala naturae</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVI–XVII</div>
+              <div class="hist-event">Renascimento e as Grandes Expedições Naturalistas</div>
+              <div class="hist-detail">Conrad Gessner publica a <em>Historia Animalium</em> (1551–58) — enciclopédia que tenta reunir todo o conhecimento zoológico, combinando ilustrações detalhadas com textos clássicos e relatos de viajantes. As Grandes Navegações trazem animais completamente desconhecidos à Europa — tucanos, piranhas, iguanas, tapires. Vesalius inaugura a anatomia moderna (1543). Harvey descobre a circulação sanguínea (1628). Malpighi usa o microscópio para revelar capilares e estruturas celulares de animais.</div>
+              <div class="hist-names"><span class="hist-name-tag">Gessner</span><span class="hist-name-tag">Vesalius</span><span class="hist-name-tag">Harvey</span><span class="hist-name-tag">Malpighi</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1735–1790</div>
+              <div class="hist-event">Lineu e a Taxonomia Sistemática</div>
+              <div class="hist-detail">Carl von Linné (Lineu) publica <em>Systema Naturae</em> (1735, expandido em 1758) — estabelecendo o sistema binomial de nomenclatura e a hierarquia de classificação (reino, classe, ordem, gênero, espécie) que usamos até hoje. A 10ª edição (1758) é o ponto de partida oficial da nomenclatura zoológica. Buffon, contemporâneo, publica a <em>Histoire Naturelle</em> (44 volumes, 1749–1804) e sugere que espécies podem mudar com o tempo — prenúncio do evolucionismo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Lineu</span><span class="hist-name-tag">Systema Naturae</span><span class="hist-name-tag">Buffon</span><span class="hist-name-tag">Nomenclatura binomial</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1800–1859</div>
+              <div class="hist-event">Cuvier, Lamarck e o Pré-Darwin</div>
+              <div class="hist-detail">Georges Cuvier funda a anatomia comparada e a paleontologia científica — demonstra que espécies extintas existiram e que as catástrofes geológicas (catastrofismo) explicam as mudanças faunísticas. Jean-Baptiste Lamarck propõe a primeira teoria da evolução (~1809) — a herança dos caracteres adquiridos, hoje refutada. Alexander von Humboldt mapeia a distribuição geográfica dos animais. Owen descreve os dinossauros e cunha o termo (1842). Wallace e Darwin recolhem evidências nas trópicos independentemente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Cuvier</span><span class="hist-name-tag">Lamarck</span><span class="hist-name-tag">Owen</span><span class="hist-name-tag">Wallace</span><span class="hist-name-tag">Humboldt</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1859–1900</div>
+              <div class="hist-event">Darwin e a Revolução Evolutiva</div>
+              <div class="hist-detail">Charles Darwin publica <em>A Origem das Espécies</em> (1859) — seleção natural como mecanismo da evolução. A zoologia é transformada: toda classificação, morfologia e distribuição geográfica passa a ser interpretada evolutivamente. Haeckel propõe a recapitulação (a ontogênese recapitula a filogênese) e cunha o termo "ecologia". Weismann distingue linhagem germinativa e somática, refutando Lamarck. A embriologia comparada (von Baer) e o registro fóssil tornam-se evidências centrais da evolução.</div>
+              <div class="hist-names"><span class="hist-name-tag">Darwin</span><span class="hist-name-tag">A Origem das Espécies</span><span class="hist-name-tag">Haeckel</span><span class="hist-name-tag">Weismann</span><span class="hist-name-tag">Von Baer</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1960</div>
+              <div class="hist-event">Síntese Moderna e a Nova Sistemática</div>
+              <div class="hist-detail">A Síntese Evolutiva Moderna (anos 1930–50) une genética mendeliana, biologia de populações e paleontologia numa teoria unificada: Dobzhansky, Mayr, Simpson, Huxley. Mayr define o conceito biológico de espécie (isolamento reprodutivo). Lorenz, Tinbergen e von Frisch fundam a etologia científica — estudo do comportamento em condições naturais — e recebem o Nobel em 1973. A biologia marinha expande-se com equipamentos de mergulho. Fósseis de transição como o Archaeopteryx são intensamente estudados.</div>
+              <div class="hist-names"><span class="hist-name-tag">Dobzhansky</span><span class="hist-name-tag">Mayr</span><span class="hist-name-tag">Lorenz</span><span class="hist-name-tag">Tinbergen</span><span class="hist-name-tag">Von Frisch</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1960–2000</div>
+              <div class="hist-event">Sociobiologia, DNA e a Cladística</div>
+              <div class="hist-detail">Wilson publica <em>Sociobiology</em> (1975) — a análise evolutiva do comportamento social, incluindo o humano, gerando enorme polêmica. Goodall demonstra uso de ferramentas por chimpanzés (1960). A cladística (Hennig) e depois a sistemática filogenética molecular redefinem a classificação animal com base em parentesco evolutivo exclusivo. O sequenciamento de DNA transforma a taxonomia — grupos tradicionais como "répteis" revelam-se parafiléticos. A descoberta de novas espécies acelera com expedições a regiões inexploradas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Wilson</span><span class="hist-name-tag">Goodall</span><span class="hist-name-tag">Hennig</span><span class="hist-name-tag">Cladística</span><span class="hist-name-tag">DNA barcoding</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Genômica, Crise de Biodiversidade e eDNA</div>
+              <div class="hist-detail">O sequenciamento de genomas completos de centenas de espécies animais resolve relações filogenéticas antigas e revela biologia molecular sem precedente. O DNA ambiental (eDNA) detecta espécies a partir de amostras de água ou solo — revolução no monitoramento de biodiversidade. A sexta extinção em massa torna-se consenso científico — taxas de extinção 1.000–10.000× acima do natural. O declínio de insetos, peixes e grandes vertebrados avança. CRISPR abre debate sobre de-extinção (mamute, pombo-passageiro).</div>
+              <div class="hist-names"><span class="hist-name-tag">eDNA</span><span class="hist-name-tag">Genômica comparada</span><span class="hist-name-tag">Sexta extinção</span><span class="hist-name-tag">De-extinção</span><span class="hist-name-tag">CRISPR</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Acredito que uma criatura que estuda seu próprio instinto pode ser o único ser no universo que faz isso."</div>
+            <div class="quote-author">— Konrad Lorenz</div>
+          </div>
+        </div>
+        <!-- /panel-zoo-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-zoo-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"O que pode ser mais curioso do que a mão humana, feita para segurar ferramentas, ser a mesma estrutura com que a toupeira escava a terra e a baleia nada no oceano?"</div>
+            <div class="quote-author">— Charles Darwin, <em>A Origem das Espécies</em>, 1859</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Darwin</div>
+              <div class="ref-info">
+                <div class="ref-title">A Origem das Espécies</div>
+                <div class="ref-author">Charles Darwin · 1859 · John Murray</div>
+                <div class="ref-note">O livro mais importante da história da biologia — e talvez da ciência moderna. Darwin apresenta a teoria da seleção natural com evidências de morfologia, distribuição geográfica, registro fóssil e embriologia. Escrito para o público geral, é surpreendentemente acessível. Toda a zoologia moderna é impensável sem este texto. Complementar: <em>A Origem do Homem</em> (1871) e <em>A Expressão das Emoções nos Homens e nos Animais</em> (1872).</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hickman</div>
+              <div class="ref-info">
+                <div class="ref-title">Princípios Integrados de Zoologia</div>
+                <div class="ref-author">Hickman, Roberts, Larson et al. · 18ª ed. 2020 · McGraw-Hill</div>
+                <div class="ref-note">O texto universitário de zoologia mais adotado no mundo — abrangente, atualizado e bem ilustrado. Cobre todos os filos animais com morfologia, fisiologia, ecologia e evolução integradas numa perspectiva filogenética moderna. Cada edição incorpora descobertas moleculares recentes. Referência obrigatória para zoologia introdutória em ciências biológicas, medicina veterinária e ciências do mar.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Wilson</div>
+              <div class="ref-info">
+                <div class="ref-title">A Diversidade da Vida</div>
+                <div class="ref-author">Edward O. Wilson · 1992 · Harvard University Press</div>
+                <div class="ref-note">O manifesto científico e poético da biodiversidade. Wilson descreve a riqueza da vida — especialmente dos insetos e das florestas tropicais — e alerta para a crise de extinção com rigor e eloquência raros. Wilson, o maior entomologista do séc. XX, cunhou "biodiversidade" e foi o arquiteto da sociobiologia. Leitura essencial para qualquer pessoa interessada em por que a diversidade animal importa e o que estamos perdendo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Dawkins</div>
+              <div class="ref-info">
+                <div class="ref-title">O Gene Egoísta</div>
+                <div class="ref-author">Richard Dawkins · 1976 · Oxford University Press</div>
+                <div class="ref-note">A síntese mais influente e provocadora da biologia evolutiva para o público geral. Dawkins apresenta a seleção natural do ponto de vista do gene — não do organismo — e introduz o conceito de meme. O altruísmo, o comportamento animal e a evolução social tornam-se compreensíveis como estratégias de propagação gênica. Leitura obrigatória para entender a síntese evolutiva moderna — e inevitavelmente polêmica nas conclusões sobre a natureza humana.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Lorenz</div>
+              <div class="ref-info">
+                <div class="ref-title">Ele Falava com os Mamíferos, as Aves e os Peixes</div>
+                <div class="ref-author">Konrad Lorenz · 1949 · Borotha-Schoeler</div>
+                <div class="ref-note">O livro que popularizou a etologia — a ciência do comportamento animal. Lorenz descreve com humor e precisão suas observações de gansos, polvos e outros animais, revelando padrões inatos de comportamento. O conceito de imprinting (a primeira experiência que determina o objeto de apego) é explicado de forma memorável. Mais acessível que os textos técnicos — ponto de entrada ideal para a etologia e para Lorenz, Nobel de 1973.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Gould</div>
+              <div class="ref-info">
+                <div class="ref-title">Vida Maravilhosa: Burgess Shale e a Natureza da História</div>
+                <div class="ref-author">Stephen Jay Gould · 1989 · W. W. Norton</div>
+                <div class="ref-note">Uma meditação magistral sobre a explosão Cambriana e a contingência na evolução. Gould analisa os fósseis extraordinários do Burgess Shale para argumentar que a história da vida não é um progresso previsível, mas uma série de acidentes históricos — se rebobinássemos a fita da vida, o resultado seria completamente diferente. Polêmico, literário e profundo — um dos melhores livros de ciência do séc. XX.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-zoo-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-zoo-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="zoo-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="espécie">Espécie</option>
+                <option value="conceito">Conceito</option>
+                <option value="adaptação">Adaptação</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="zoo-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Sistemática">Sistemática e Taxonomia</option>
+                <option value="Morfologia">Morfologia e Anatomia Comparada</option>
+                <option value="Vertebrados">Zoologia dos Vertebrados</option>
+                <option value="Entomologia">Entomologia</option>
+                <option value="Invertebrados">Zoologia dos Invertebrados</option>
+                <option value="Evolutiva">Zoologia Evolutiva e Paleozoologia</option>
+                <option value="Etologia">Etologia e Comportamento Animal</option>
+                <option value="Ecologia">Ecologia Animal</option>
+                <option value="Fisiologia">Fisiologia Animal Comparada</option>
+                <option value="Parasitologia">Parasitologia</option>
+                <option value="Mastozoologia">Mastozoologia e Primatologia</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="zoo-note-textarea" placeholder="Escreva sua anotação sobre espécie, conceito, adaptação ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteZoo()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="zoo-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesZoo('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesZoo('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesZoo('espécie', this)">Espécies</button>
+            <button class="notes-filter-btn" onclick="filterNotesZoo('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesZoo('adaptação', this)">Adaptações</button>
+            <button class="notes-filter-btn" onclick="filterNotesZoo('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="zoo-notes-list"></div>
+        </div>
+        <!-- /panel-zoo-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-zoo-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="logica--minijogos">🦎</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Zoologia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Vertebrado ou Invertebrado?</span>
+              <span class="game-coming-tag">Classifique o Animal</span>
+              <span class="game-coming-tag">Adaptação ou Acaso?</span>
+              <span class="game-coming-tag">Qual o Filo?</span>
+              <span class="game-coming-tag">Extintos ou Vivos?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-zoo-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-zoologia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('zoologia', 'Zoologia'); });</script>
+  </body>
+</html>

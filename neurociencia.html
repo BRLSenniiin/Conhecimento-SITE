@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neurociência — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="neurociencia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: NEUROCIÊNCIA ════ -->
+    <div class="view" id="view-neurociencia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Biológicas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Neuron</em><br />— o órgão que se conhece a si mesmo.</h1>
+            <p class="mat-hero-desc">Do grego νεῦρον (neûron), "nervo, fibra" + a ciência que o estuda. A disciplina que investiga o sistema nervoso — estrutura, função, desenvolvimento e patologia — e como bilhões de neurônios produzem percepção, pensamento, emoção, memória e consciência.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~140</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="neu-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabNeu('neu-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabNeu('neu-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabNeu('neu-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabNeu('neu-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabNeu('neu-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-neu-ramos">
+          <div class="sec-title">Ramos da Neurociência</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-celular-e-molecular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-celular-e-molecular">⚡</span>
+                <div>
+                  <div class="branch-name">Neurociência Celular e Molecular</div>
+                  <div class="branch-latin">neuron · a unidade que pensa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o neurônio — sua estrutura (corpo celular, dendritos, axônio), o potencial de ação (despolarização e repolarização via canais iônicos de sódio e potássio) e a transmissão sináptica (liberação de neurotransmissores na fenda sináptica). A bomba de sódio-potássio mantém o gradiente elétrico em repouso. Glia (astrócitos, oligodendrócitos, micróglia) não apenas sustenta neurônios mas participa ativamente da sinalização. A bainha de mielina acelera drasticamente a condução do impulso nervoso.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Potencial de ação</span><span class="branch-topic-tag">Sinapse</span><span class="branch-topic-tag">Neurotransmissores</span><span class="branch-topic-tag">Mielina</span><span class="branch-topic-tag">Glia</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neuroanatomia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neuroanatomia">🧠</span>
+                <div>
+                  <div class="branch-name">Neuroanatomia</div>
+                  <div class="branch-latin">anatomia neuralis · a geografia do cérebro</div>
+                </div>
+              </div>
+              <div class="branch-desc">Mapeia a estrutura do sistema nervoso central e periférico. O córtex cerebral organiza-se em lobos (frontal, parietal, temporal, occipital) e áreas funcionais especializadas (Brodmann). Estruturas subcorticais — tálamo, hipotálamo, gânglios da base, hipocampo, amígdala — formam o sistema límbico e regulam emoção, memória e funções vitais. O cerebelo coordena movimento e equilíbrio. O tronco encefálico controla funções vitais automáticas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Córtex cerebral</span><span class="branch-topic-tag">Sistema límbico</span><span class="branch-topic-tag">Hipocampo</span><span class="branch-topic-tag">Amígdala</span><span class="branch-topic-tag">Áreas de Brodmann</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-sensorial-e-percepcao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-sensorial-e-percepcao">👁️</span>
+                <div>
+                  <div class="branch-name">Neurociência Sensorial e Percepção</div>
+                  <div class="branch-latin">sensus · do estímulo à experiência</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como os sistemas nervosos transformam estímulos físicos (luz, som, pressão, química) em percepção consciente. Visão (retina, córtex visual primário, vias do "o quê" e "onde"), audição (cóclea, vias auditivas), tato (mecanorreceptores, córtex somatossensorial), olfato e paladar têm circuitos neurais distintos e fascinantes. Ilusões de óptica e percepção revelam que a mente constrói ativamente a realidade — não a registra passivamente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Córtex visual</span><span class="branch-topic-tag">Retina</span><span class="branch-topic-tag">Vias auditivas</span><span class="branch-topic-tag">Somatossensorial</span><span class="branch-topic-tag">Ilusões perceptivas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-motora" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-motora">🦵</span>
+                <div>
+                  <div class="branch-name">Neurociência Motora</div>
+                  <div class="branch-latin">motus · do pensamento à ação</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como o sistema nervoso planeja e executa o movimento. O córtex motor primário, a área motora suplementar, os gânglios da base (controle do movimento voluntário, comprometidos no Parkinson) e o cerebelo (coordenação e equilíbrio) formam circuitos hierárquicos complexos. Neurônios-espelho — descobertos em macacos, ativados tanto ao agir quanto ao observar a ação de outros — geraram décadas de pesquisa sobre empatia, imitação e linguagem.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Córtex motor</span><span class="branch-topic-tag">Gânglios da base</span><span class="branch-topic-tag">Cerebelo</span><span class="branch-topic-tag">Neurônios-espelho</span><span class="branch-topic-tag">Parkinson</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-cognitiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-cognitiva">💭</span>
+                <div>
+                  <div class="branch-name">Neurociência Cognitiva</div>
+                  <div class="branch-latin">cognitio · as bases neurais do pensamento</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga as bases neurais de processos cognitivos superiores — atenção, memória, linguagem, raciocínio e funções executivas. Memória de trabalho (córtex pré-frontal), memória de longo prazo (hipocampo para consolidação, córtex para armazenamento), as áreas de Broca e Wernicke para linguagem. A neuroimagem funcional (fMRI, EEG, MEG) revolucionou o campo ao permitir observar o cérebro em atividade durante tarefas cognitivas em humanos vivos — sem necessidade de lesão ou cirurgia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Memória de trabalho</span><span class="branch-topic-tag">Hipocampo</span><span class="branch-topic-tag">Broca · Wernicke</span><span class="branch-topic-tag">fMRI</span><span class="branch-topic-tag">Funções executivas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-afetiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-afetiva">😊</span>
+                <div>
+                  <div class="branch-name">Neurociência Afetiva</div>
+                  <div class="branch-latin">affectus · onde sentimos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as bases neurais das emoções e do humor. A amígdala processa medo e ameaça; o córtex pré-frontal regula respostas emocionais; o sistema de recompensa (núcleo accumbens, dopamina) governa prazer e motivação. Neurotransmissores — serotonina, dopamina, noradrenalina — moldam estados emocionais e são alvo de antidepressivos e ansiolíticos. Depressão, ansiedade e transtorno bipolar são hoje compreendidos como disfunções de circuitos neurais específicos, não apenas "desequilíbrios químicos" simplificados.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Amígdala</span><span class="branch-topic-tag">Sistema de recompensa</span><span class="branch-topic-tag">Dopamina · serotonina</span><span class="branch-topic-tag">Depressão</span><span class="branch-topic-tag">Ansiedade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-do-desenvolvimento" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-do-desenvolvimento">🌱</span>
+                <div>
+                  <div class="branch-name">Neurociência do Desenvolvimento</div>
+                  <div class="branch-latin">ontogenesis · o cérebro que se constrói</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como o sistema nervoso se desenvolve, do tubo neural embrionário ao cérebro adulto. Neurogênese (formação de neurônios), migração neuronal, sinaptogênese (formação de sinapses) e poda sináptica (eliminação de conexões não-utilizadas) moldam o cérebro ao longo da vida — especialmente intensamente na infância e adolescência. Períodos críticos (janelas de plasticidade máxima, como na aquisição de linguagem) e neurogênese adulta no hipocampo desafiaram dogmas antigos sobre cérebros "fixos" após o desenvolvimento.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Neurogênese</span><span class="branch-topic-tag">Sinaptogênese</span><span class="branch-topic-tag">Poda sináptica</span><span class="branch-topic-tag">Períodos críticos</span><span class="branch-topic-tag">Plasticidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurologia-clinica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurologia-clinica">🩺</span>
+                <div>
+                  <div class="branch-name">Neurologia Clínica</div>
+                  <div class="branch-latin">pathos neuralis · quando o sistema falha</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda e trata as doenças do sistema nervoso. Doenças neurodegenerativas (Alzheimer, Parkinson, esclerose lateral amiotrófica), epilepsia, acidente vascular cerebral (AVC), esclerose múltipla, enxaqueca e neuropatias periféricas são seu objeto. O Alzheimer — caracterizado por placas de beta-amiloide e emaranhados de tau — afeta mais de 55 milhões de pessoas globalmente. A neurologia conecta-se intimamente à neurociência básica para desenvolver diagnósticos precoces e terapias modificadoras de doença.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Alzheimer</span><span class="branch-topic-tag">Parkinson</span><span class="branch-topic-tag">AVC</span><span class="branch-topic-tag">Epilepsia</span><span class="branch-topic-tag">Esclerose múltipla</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-computacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-computacional">💻</span>
+                <div>
+                  <div class="branch-name">Neurociência Computacional</div>
+                  <div class="branch-latin">computatio neuralis · modelar o cérebro</div>
+                </div>
+              </div>
+              <div class="branch-desc">Usa modelos matemáticos e computacionais para entender como o sistema nervoso processa informação. Modelos de neurônios (Hodgkin-Huxley), redes neurais biologicamente plausíveis, codificação neural (como populações de neurônios representam informação) e teoria da informação aplicada ao cérebro. As redes neurais artificiais da IA moderna foram inspiradas — ainda que distantes — pela arquitetura biológica. O conectoma (mapa completo de conexões neurais) é o santo graal computacional do campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Hodgkin-Huxley</span><span class="branch-topic-tag">Codificação neural</span><span class="branch-topic-tag">Conectoma</span><span class="branch-topic-tag">Redes neurais biológicas</span><span class="branch-topic-tag">Modelagem cerebral</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurotecnologia-e-interfaces-cerebro-maquina" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurotecnologia-e-interfaces-cerebro-maquina">🔌</span>
+                <div>
+                  <div class="branch-name">Neurotecnologia e Interfaces Cérebro-Máquina</div>
+                  <div class="branch-latin">techne neuralis · conectar mente e máquina</div>
+                </div>
+              </div>
+              <div class="branch-desc">Desenvolve dispositivos que leem ou estimulam atividade neural. Estimulação cerebral profunda (DBS) trata Parkinson e depressão resistente. Interfaces cérebro-computador (BCI) permitem que pacientes paralisados controlem cursores, próteses e até falem através do pensamento — Neuralink e BrainGate são líderes neste campo. Optogenética (controlar neurônios com luz usando proteínas sensíveis) revolucionou a pesquisa básica ao permitir ativar ou silenciar circuitos neurais específicos com precisão temporal milissegundo a milissegundo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">BCI · Neuralink</span><span class="branch-topic-tag">Estimulação cerebral profunda</span><span class="branch-topic-tag">Optogenética</span><span class="branch-topic-tag">Próteses neurais</span><span class="branch-topic-tag">Eletrodos implantáveis</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-da-consciencia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-da-consciencia">🌀</span>
+                <div>
+                  <div class="branch-name">Neurociência da Consciência</div>
+                  <div class="branch-latin">conscientia · o problema mais difícil</div>
+                </div>
+              </div>
+              <div class="branch-desc">Busca os correlatos neurais da consciência — quais processos cerebrais são necessários e suficientes para a experiência subjetiva. A Teoria da Informação Integrada (Tononi) propõe que consciência corresponde à integração informacional (medida por Φ). A Teoria do Espaço de Trabalho Global (Dehaene, Baars) propõe que consciência emerge quando informação é amplamente difundida pelo córtex. O "problema difícil" (Chalmers) — por que processos físicos produzem experiência subjetiva — permanece sem solução consensual.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Correlatos neurais</span><span class="branch-topic-tag">Teoria da Informação Integrada</span><span class="branch-topic-tag">Espaço de trabalho global</span><span class="branch-topic-tag">Problema difícil</span><span class="branch-topic-tag">Tononi · Dehaene</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="neurociencia--neurociencia-comparada-e-evolutiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="neurociencia--neurociencia-comparada-e-evolutiva">🦗</span>
+                <div>
+                  <div class="branch-name">Neurociência Comparada e Evolutiva</div>
+                  <div class="branch-latin">phylogenesis · o cérebro através das espécies</div>
+                </div>
+              </div>
+              <div class="branch-desc">Compara sistemas nervosos entre espécies para entender a evolução do cérebro e identificar circuitos conservados. Organismos modelo (Drosophila, C. elegans com seu conectoma de 302 neurônios completamente mapeado, peixe-zebra, camundongo) permitem manipulação experimental impossível em humanos. A "tríplice constituição cerebral" (Triune Brain, MacLean) — embora simplificada demais — popularizou a ideia de camadas evolutivas no cérebro. A encefalização (aumento da razão cérebro-corpo) ao longo da evolução de primatas é tema central.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">C. elegans</span><span class="branch-topic-tag">Conectoma</span><span class="branch-topic-tag">Encefalização</span><span class="branch-topic-tag">Organismos modelo</span><span class="branch-topic-tag">Evolução do cérebro</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Celular Molecular</span><span class="conn-arrow">→</span><span class="conn-node root">Neuroanatomia</span><span class="conn-arrow">→</span><span class="conn-node">Sensorial</span><span class="conn-arrow">↔</span><span class="conn-node">Motora</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Cognitiva</span><span class="conn-arrow">↔</span><span class="conn-node">Afetiva</span><span class="conn-arrow">·</span><span class="conn-node root">Desenvolvimento</span><span class="conn-arrow">↔</span><span class="conn-node">Clínica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Computacional</span><span class="conn-arrow">↔</span><span class="conn-node">Neurotecnologia</span><span class="conn-arrow">·</span><span class="conn-node">Consciência</span><span class="conn-arrow">↔</span><span class="conn-node">Comparada</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-neu-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-neu-cronologia">
+          <div class="sec-title">Cronologia da Neurociência</div>
+          <div class="sec-subtitle">Da frenologia ao conectoma e às interfaces cérebro-máquina</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O cérebro humano é a coisa mais complexa que conhecemos no universo."</div>
+            <div class="quote-author">— Christof Koch</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XVIII</div>
+              <div class="hist-event">Dos Primeiros Modelos ao Sistema Nervoso como Objeto Científico</div>
+              <div class="hist-detail">Os egípcios consideravam o cérebro irrelevante (removido na mumificação); o coração era a sede da mente. Hipócrates (~400 a.C.) propõe corretamente que o cérebro é a origem das sensações e do pensamento — visão à frente de seu tempo. Galeno (~150 d.C.) dissecciona animais e propõe que os ventrículos cerebrais armazenam "espíritos animais". Descartes propõe o dualismo mente-corpo e localiza erroneamente a interação na glândula pineal (~1640). Gall propõe a frenologia (~1800) — pseudociência influente que tentava ler personalidade pelo formato do crânio, mas que corretamente intuiu a localização funcional cerebral.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hipócrates</span><span class="hist-name-tag">Galeno</span><span class="hist-name-tag">Descartes</span><span class="hist-name-tag">Gall · Frenologia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1848–1900</div>
+              <div class="hist-event">Phineas Gage, Broca e a Localização Funcional</div>
+              <div class="hist-detail">Phineas Gage sobrevive em 1848 a uma haste de ferro atravessando seu lobo frontal — sua mudança radical de personalidade torna-se o caso fundador da neuropsicologia, demonstrando que diferentes regiões cerebrais controlam funções diferentes. Paul Broca identifica a área da fala no córtex frontal esquerdo (1861) examinando o cérebro de um paciente que só podia dizer "tan". Carl Wernicke identifica uma segunda área de linguagem (1874). Santiago Ramón y Cajal usa a coloração de Golgi para demonstrar que o sistema nervoso é composto de células discretas (neurônios), não uma rede contínua — a "doutrina do neurônio" (1888–1906, Nobel compartilhado com Golgi em 1906, apesar de discordarem completamente).</div>
+              <div class="hist-names"><span class="hist-name-tag">Phineas Gage</span><span class="hist-name-tag">Broca</span><span class="hist-name-tag">Wernicke</span><span class="hist-name-tag">Cajal</span><span class="hist-name-tag">Doutrina do neurônio</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1950</div>
+              <div class="hist-event">Sherrington, EEG e os Primeiros Mapas Funcionais</div>
+              <div class="hist-detail">Charles Sherrington cunha o termo "sinapse" (1897) e estabelece os princípios da integração neural — reflexos, inibição recíproca (Nobel 1932). Hans Berger registra o primeiro EEG humano (1924) — eletroencefalografia revela a atividade elétrica cerebral não-invasivamente. Wilder Penfield mapeia o córtex motor e sensorial estimulando eletricamente cérebros de pacientes acordados durante neurocirurgias (~1930–50) — produzindo o famoso "homúnculo" de Penfield. Otto Loewi demonstra a transmissão química nas sinapses (1921) — descoberta da acetilcolina como neurotransmissor.</div>
+              <div class="hist-names"><span class="hist-name-tag">Sherrington</span><span class="hist-name-tag">Hans Berger · EEG</span><span class="hist-name-tag">Penfield</span><span class="hist-name-tag">Loewi</span><span class="hist-name-tag">Homúnculo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1952–1970</div>
+              <div class="hist-event">Hodgkin-Huxley, Hubel-Wiesel e o Mapeamento Sensorial</div>
+              <div class="hist-detail">Hodgkin e Huxley descrevem matematicamente o potencial de ação usando o axônio gigante da lula (1952) — modelo que ainda hoje fundamenta a neurociência computacional (Nobel 1963). Hubel e Wiesel mapeiam o córtex visual de gatos, descobrindo neurônios que respondem seletivamente a orientações específicas de linhas — revelando como o cérebro constrói representações visuais hierárquicas (Nobel 1981). Eric Kandel inicia seus estudos da memória usando a lesma marinha <em>Aplysia</em> — modelo simples que revelaria os mecanismos moleculares da plasticidade sináptica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hodgkin · Huxley</span><span class="hist-name-tag">Hubel · Wiesel</span><span class="hist-name-tag">Kandel</span><span class="hist-name-tag">Aplysia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1970–1990</div>
+              <div class="hist-event">Plasticidade Sináptica, Neurotransmissores e os Primeiros Antidepressivos</div>
+              <div class="hist-detail">Kandel demonstra que a memória envolve mudanças físicas nas sinapses — potenciação de longo prazo (LTP, descoberta por Bliss e Lømo em 1973) torna-se o mecanismo celular líder para explicar como memórias se formam (Kandel, Nobel 2000). A descoberta dos receptores de neurotransmissores e o desenvolvimento da fluoxetina (Prozac, 1987) — primeiro inibidor seletivo de recaptação de serotonina (ISRS) — revolucionam o tratamento da depressão e validam a hipótese monoaminérgica do humor, embora hoje sabidamente incompleta. Os primeiros scanners de tomografia por emissão de pósitrons (PET) permitem observar atividade metabólica cerebral em humanos vivos.</div>
+              <div class="hist-names"><span class="hist-name-tag">LTP</span><span class="hist-name-tag">Kandel</span><span class="hist-name-tag">Fluoxetina</span><span class="hist-name-tag">PET scan</span><span class="hist-name-tag">Hipótese monoaminérgica</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1990–2010</div>
+              <div class="hist-event">fMRI, a "Década do Cérebro" e o Conectoma de C. elegans</div>
+              <div class="hist-detail">George Bush declara os anos 1990 a "Década do Cérebro" nos EUA — financiamento massivo impulsiona o campo. A ressonância magnética funcional (fMRI) torna-se a ferramenta dominante para estudar cérebros humanos vivos não-invasivamente, medindo fluxo sanguíneo como proxy de atividade neural. O conectoma completo de <em>C. elegans</em> (302 neurônios, 7.000 sinapses) é finalizado (1986, refinado depois) — primeiro mapa neural completo de qualquer organismo. A neurogênese adulta é confirmada em humanos no hipocampo (Eriksson et al., 1998), derrubando o dogma de que cérebros adultos não formam novos neurônios.</div>
+              <div class="hist-names"><span class="hist-name-tag">fMRI</span><span class="hist-name-tag">Década do Cérebro</span><span class="hist-name-tag">Conectoma C. elegans</span><span class="hist-name-tag">Neurogênese adulta</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2005 – Presente</div>
+              <div class="hist-event">Optogenética, BCIs e os Grandes Projetos do Cérebro</div>
+              <div class="hist-detail">Deisseroth e Boyden desenvolvem a optogenética (2005) — controlar neurônios geneticamente modificados com pulsos de luz, com precisão temporal sem precedente — revolucionando a pesquisa básica. A União Europeia lança o Human Brain Project (2013) e os EUA lançam o BRAIN Initiative (2013) — bilhões de dólares para mapear e entender o cérebro. Neuralink (Musk, fundada 2016) implanta com sucesso o primeiro chip cerebral em humano (2024), permitindo controle de computador por pensamento. Cientistas mapeiam o conectoma completo da mosca-das-frutas (2023). A IA e a neurociência convergem cada vez mais — modelos de linguagem inspiram novas hipóteses sobre processamento neural.</div>
+              <div class="hist-names"><span class="hist-name-tag">Optogenética</span><span class="hist-name-tag">BRAIN Initiative</span><span class="hist-name-tag">Neuralink</span><span class="hist-name-tag">Conectoma da Drosophila</span><span class="hist-name-tag">Deisseroth</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Você, suas alegrias e tristezas, suas memórias e ambições, seu senso de identidade pessoal e livre-arbítrio, são na realidade nada mais que o comportamento de um vasto conjunto de neurônios."</div>
+            <div class="quote-author">— Francis Crick, <em>The Astonishing Hypothesis</em>, 1994</div>
+          </div>
+        </div>
+        <!-- /panel-neu-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-neu-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Somos uma coleção temporária e instável de moléculas, organizada de tal forma que essa coleção experimenta a si mesma como permanente e singular."</div>
+            <div class="quote-author">— V. S. Ramachandran</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Kandel</div>
+              <div class="ref-info">
+                <div class="ref-title">Princípios de Neurociências</div>
+                <div class="ref-author">Kandel, Schwartz, Jessell et al. · 6ª ed. 2021 · McGraw-Hill</div>
+                <div class="ref-note">A bíblia da neurociência — o texto mais completo e autoritativo do campo, escrito sob liderança de Eric Kandel (Nobel 2000). Cobre desde biofísica de membranas neuronais até cognição, linguagem e doenças neurológicas e psiquiátricas com profundidade incomparável. Adotado em programas de neurociência, medicina e psicologia em todo o mundo. Mais de 1700 páginas — referência definitiva, não leitura linear.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Sacks</div>
+              <div class="ref-info">
+                <div class="ref-title">O Homem que Confundiu sua Mulher com um Chapéu</div>
+                <div class="ref-author">Oliver Sacks · 1985 · Summit Books</div>
+                <div class="ref-note">Uma coleção de estudos de caso neurológicos narrados com humanidade e erudição extraordinárias. Sacks usa casos extremos e bizarros de pacientes neurológicos para iluminar como o cérebro normal constrói percepção, identidade e realidade. Acessível, comovente e cientificamente rigoroso — o livro que mais despertou interesse popular pela neurociência no séc. XX. Ponto de entrada ideal para qualquer leitor, independentemente de formação técnica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Damásio</div>
+              <div class="ref-info">
+                <div class="ref-title">O Erro de Descartes</div>
+                <div class="ref-author">António Damásio · 1994 · Putnam</div>
+                <div class="ref-note">Argumenta de forma revolucionária que emoção não é o oposto da razão, mas sua base — pacientes com lesões no córtex pré-frontal perdem a capacidade de tomar boas decisões precisamente porque perdem o acesso a sinais emocionais. Damásio refuta o dualismo cartesiano com evidência neurológica rigorosa. Transformou profundamente como neurocientistas, economistas comportamentais e filósofos pensam sobre a relação entre emoção, corpo e cognição racional.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Doidge</div>
+              <div class="ref-info">
+                <div class="ref-title">O Cérebro que se Transforma</div>
+                <div class="ref-author">Norman Doidge · 2007 · Viking</div>
+                <div class="ref-note">A introdução mais acessível à neuroplasticidade — a capacidade do cérebro adulto de se reorganizar estruturalmente ao longo da vida, derrubando o dogma de que o cérebro é fixo após o desenvolvimento. Doidge narra casos extraordinários de recuperação de derrames, cegueira e dano cerebral através de reabilitação que explora a plasticidade neural. Cientificamente sólido e emocionalmente envolvente — leitura essencial sobre o tema mais otimista da neurociência moderna.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Eagleman</div>
+              <div class="ref-info">
+                <div class="ref-title">Incógnito: As Vidas Secretas do Cérebro</div>
+                <div class="ref-author">David Eagleman · 2011 · Pantheon</div>
+                <div class="ref-note">Uma exploração envolvente de quanto da atividade cerebral acontece fora da consciência — processos inconscientes governam a maior parte de nossas decisões, percepções e comportamentos. Eagleman conecta neurociência a direito, livre-arbítrio e responsabilidade moral com clareza e exemplos memoráveis. Acessível ao público geral, mas cientificamente atualizado — excelente ponte entre pesquisa de ponta e leitor curioso sem formação técnica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Koch</div>
+              <div class="ref-info">
+                <div class="ref-title">The Feeling of Life Itself</div>
+                <div class="ref-author">Christof Koch · 2019 · MIT Press</div>
+                <div class="ref-note">A exposição mais clara da Teoria da Informação Integrada (IIT) de consciência, escrita por um dos neurocientistas mais influentes no estudo da consciência. Koch argumenta que a consciência é uma propriedade fundamental de sistemas que integram informação — não exclusiva de cérebros biológicos. Levanta questões provocativas sobre consciência em IA, animais e até sistemas físicos simples. Denso mas recompensador para quem quer entender a fronteira científica mais radical da neurociência.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-neu-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-neu-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="neu-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="estrutura">Estrutura cerebral</option>
+                <option value="conceito">Conceito</option>
+                <option value="doença">Doença / transtorno</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="neu-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Celular Molecular">Neurociência Celular e Molecular</option>
+                <option value="Neuroanatomia">Neuroanatomia</option>
+                <option value="Sensorial">Neurociência Sensorial</option>
+                <option value="Motora">Neurociência Motora</option>
+                <option value="Cognitiva">Neurociência Cognitiva</option>
+                <option value="Afetiva">Neurociência Afetiva</option>
+                <option value="Desenvolvimento">Neurociência do Desenvolvimento</option>
+                <option value="Clínica">Neurologia Clínica</option>
+                <option value="Computacional">Neurociência Computacional</option>
+                <option value="Neurotecnologia">Neurotecnologia e BCI</option>
+                <option value="Consciência">Neurociência da Consciência</option>
+                <option value="Comparada">Neurociência Comparada</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="neu-note-textarea" placeholder="Escreva sua anotação sobre estrutura, conceito, doença ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteNeu()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="neu-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesNeu('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesNeu('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesNeu('estrutura', this)">Estruturas</button>
+            <button class="notes-filter-btn" onclick="filterNotesNeu('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesNeu('doença', this)">Doenças</button>
+            <button class="notes-filter-btn" onclick="filterNotesNeu('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="neu-notes-list"></div>
+        </div>
+        <!-- /panel-neu-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-neu-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="portugues--minijogos">🧠</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Neurociência serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Qual a Estrutura?</span>
+              <span class="game-coming-tag">Neurotransmissor Certo</span>
+              <span class="game-coming-tag">Caso Clínico</span>
+              <span class="game-coming-tag">Trace o Circuito</span>
+              <span class="game-coming-tag">Lesão e Função</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-neu-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-neurociencia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('neurociencia', 'Neurociência'); });</script>
+  </body>
+</html>

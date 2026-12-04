@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Direito — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="direito">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: DIREITO ════ -->
+    <div class="view" id="view-direito">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Aplicadas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Ius</em><br />— a arte do justo e do bom.</h1>
+            <p class="mat-hero-desc">Do latim <em>ius</em>, "direito, lei, justiça". O conjunto de normas que regula a conduta humana em sociedade, estabelece direitos e obrigações e é garantido pela força coercitiva do Estado. Ciência, técnica e arte ao mesmo tempo — o Direito é o sistema pelo qual as sociedades organizam o poder e resolvem conflitos.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~4000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="dir-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabDir('dir-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabDir('dir-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabDir('dir-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabDir('dir-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabDir('dir-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-dir-ramos">
+          <div class="sec-title">Ramos do Direito</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de regulação</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--teoria-geral-do-direito-e-filosofia-juridica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--teoria-geral-do-direito-e-filosofia-juridica">📜</span>
+                <div>
+                  <div class="branch-name">Teoria Geral do Direito e Filosofia Jurídica</div>
+                  <div class="branch-latin">ius naturale · o fundamento do fundamento</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga os fundamentos do Direito — o que é a norma jurídica, de onde vem sua validade e obrigatoriedade, qual a relação entre direito e moral, e como os sistemas jurídicos funcionam. Kelsen propõe o positivismo jurídico puro (norma fundante básica). Hart distingue regras primárias e secundárias. Dworkin defende que o direito inclui princípios morais. A teoria do direito natural (Tomás de Aquino, Locke) contrapõe-se ao positivismo. Ponto de partida indispensável para qualquer jurista que quer entender o que faz.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Positivismo jurídico</span><span class="branch-topic-tag">Kelsen</span><span class="branch-topic-tag">Hart</span><span class="branch-topic-tag">Dworkin</span><span class="branch-topic-tag">Direito natural</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-constitucional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-constitucional">🏛️</span>
+                <div>
+                  <div class="branch-name">Direito Constitucional</div>
+                  <div class="branch-latin">constitutio · a lei das leis</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a Constituição como lei suprema — organização do Estado, separação dos poderes, direitos e garantias fundamentais e o controle de constitucionalidade. No Brasil, a CF/88 é o texto central — com direitos sociais, cláusulas pétreas, ação direta de inconstitucionalidade (ADI) e o papel do STF como guardião da Constituição. A teoria dos direitos fundamentais (Alexy e a ponderação de princípios), a jurisdição constitucional e o neoconstitucionalismo são seus debates contemporâneos centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CF/88</span><span class="branch-topic-tag">Direitos fundamentais</span><span class="branch-topic-tag">Controle de constitucionalidade</span><span class="branch-topic-tag">STF</span><span class="branch-topic-tag">Ponderação de Alexy</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-administrativo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-administrativo">⚙️</span>
+                <div>
+                  <div class="branch-name">Direito Administrativo</div>
+                  <div class="branch-latin">administratio publica · o Estado age sob a lei</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula a organização e a atuação da Administração Pública — atos administrativos, contratos administrativos, licitações, servidores públicos, bens públicos, poder de polícia e controle da Administração. No Brasil, regido por princípios constitucionais (LIMPE — legalidade, impessoalidade, moralidade, publicidade, eficiência). A Lei de Licitações (Lei 14.133/21), a LINDB reformada e a Lei de Acesso à Informação são marcos legislativos recentes que transformaram a prática administrativa.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ato administrativo</span><span class="branch-topic-tag">Licitação</span><span class="branch-topic-tag">LIMPE</span><span class="branch-topic-tag">Poder de polícia</span><span class="branch-topic-tag">Controle externo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-civil" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-civil">👨‍👩‍👧</span>
+                <div>
+                  <div class="branch-name">Direito Civil</div>
+                  <div class="branch-latin">ius civile · as relações entre particulares</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula as relações entre pessoas privadas — físicas e jurídicas. Direito das pessoas (personalidade, capacidade, domicílio), família (casamento, união estável, filiação, tutela, curatela), sucessões (herança, testamento), obrigações (fontes, modalidades, inadimplemento) e contratos (formação, vícios, extinção) e direitos reais (propriedade, posse, usufruto, penhor, hipoteca) compõem o Código Civil (Lei 10.406/02 no Brasil). A função social dos contratos e da propriedade reequilibram o individualismo clássico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Contratos</span><span class="branch-topic-tag">Responsabilidade civil</span><span class="branch-topic-tag">Propriedade</span><span class="branch-topic-tag">Família</span><span class="branch-topic-tag">Sucessões</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-penal" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-penal">🔒</span>
+                <div>
+                  <div class="branch-name">Direito Penal</div>
+                  <div class="branch-latin">poena · crime, pena e garantias</div>
+                </div>
+              </div>
+              <div class="branch-desc">Define crimes e contravenções, estabelece penas e regula a aplicação do poder punitivo do Estado. Princípios fundamentais: legalidade (nullum crimen sine lege), culpabilidade, proporcionalidade, humanidade das penas. Teoria do crime (fato típico, ilícito e culpável), excludentes de ilicitude (legítima defesa, estado de necessidade), punibilidade, dosimetria da pena. Direito Penal do Inimigo (Jakobs) vs. garantismo penal (Ferrajoli) é o grande debate contemporâneo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Teoria do crime</span><span class="branch-topic-tag">Legalidade penal</span><span class="branch-topic-tag">Culpabilidade</span><span class="branch-topic-tag">Dosimetria</span><span class="branch-topic-tag">Garantismo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-processual" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-processual">⚖️</span>
+                <div>
+                  <div class="branch-name">Direito Processual</div>
+                  <div class="branch-latin">processus · o caminho até a decisão</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula o exercício da jurisdição — como os litígios são levados ao judiciário e resolvidos. Direito Processual Civil (CPC/2015 — ação, processo, competência, provas, sentença, recursos e execução), Processual Penal (CPP — inquérito, denúncia, instrução, júri, recursos) e Processual do Trabalho. Princípios do contraditório, ampla defesa, devido processo legal e razoável duração do processo são garantias constitucionais. A arbitragem e a mediação crescem como alternativas ao processo judicial.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CPC/2015</span><span class="branch-topic-tag">Contraditório</span><span class="branch-topic-tag">Provas</span><span class="branch-topic-tag">Recursos</span><span class="branch-topic-tag">Arbitragem</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-empresarial-e-comercial" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-empresarial-e-comercial">💼</span>
+                <div>
+                  <div class="branch-name">Direito Empresarial e Comercial</div>
+                  <div class="branch-latin">commercium · o direito dos negócios</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula a atividade empresarial — tipos societários (LTDA, S/A, EIRELI, SLU), contratos mercantis, títulos de crédito (cheque, duplicata, nota promissória, letra de câmbio), recuperação judicial e falência (Lei 11.101/05), propriedade intelectual e direito do consumidor. A Lei das S/As (Lei 6.404/76) e o Código Civil regulam a maioria das sociedades brasileiras. O direito de startups e empresas de tecnologia (Lei Complementar 182/21) é a fronteira mais dinâmica do campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sociedades</span><span class="branch-topic-tag">Títulos de crédito</span><span class="branch-topic-tag">Recuperação judicial</span><span class="branch-topic-tag">Propriedade intelectual</span><span class="branch-topic-tag">S/A</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-do-trabalho-e-previdenciario" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-do-trabalho-e-previdenciario">👷</span>
+                <div>
+                  <div class="branch-name">Direito do Trabalho e Previdenciário</div>
+                  <div class="branch-latin">labor · o trabalhador protegido pela lei</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula a relação de emprego e as condições de trabalho — contrato de trabalho, jornada, remuneração, férias, FGTS, rescisão e negociação coletiva. A CLT (1943) é o diploma central, modificada profundamente pela Reforma Trabalhista (Lei 13.467/17). O Direito Previdenciário cuida do sistema de seguridade social — aposentadoria, auxílios e benefícios do INSS. O STF e o TST produzem jurisprudência que frequentemente redefine o campo — súmulas vinculantes e entendimentos sobre terceirização, pejotização e teletrabalho.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CLT</span><span class="branch-topic-tag">Reforma trabalhista</span><span class="branch-topic-tag">FGTS</span><span class="branch-topic-tag">Previdência</span><span class="branch-topic-tag">Negociação coletiva</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-tributario" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-tributario">💰</span>
+                <div>
+                  <div class="branch-name">Direito Tributário</div>
+                  <div class="branch-latin">tributum · o poder de tributar e seus limites</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula a relação entre o Estado (fisco) e os contribuintes na arrecadação de tributos. O CTN (Código Tributário Nacional, Lei 5.172/66) define tributos, obrigação tributária, lançamento, crédito e extinção. Princípios constitucionais tributários: legalidade, anterioridade, irretroatividade, capacidade contributiva, vedação ao confisco e não-cumulatividade. O contencioso tributário brasileiro é gigantesco — estoque de R$ 5+ trilhões em dívida tributária em disputa. A reforma tributária (EC 132/23) cria o IBS, CBS e IS — a maior mudança desde 1988.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CTN</span><span class="branch-topic-tag">Obrigação tributária</span><span class="branch-topic-tag">Legalidade tributária</span><span class="branch-topic-tag">Reforma tributária</span><span class="branch-topic-tag">IBS · CBS</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-internacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-internacional">🌍</span>
+                <div>
+                  <div class="branch-name">Direito Internacional</div>
+                  <div class="branch-latin">inter gentes · o direito além das fronteiras</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula as relações entre Estados soberanos e entre pessoas em contexto transnacional. Direito Internacional Público (tratados, organismos internacionais, direito do mar, direito humanitário, direito dos refugiados — Convenção de Genebra, ONU, CIJ) e Privado (conflito de leis, reconhecimento de sentenças estrangeiras, arbitragem internacional). O Estatuto de Roma criou o TPI (Tribunal Penal Internacional). Direito Internacional dos Direitos Humanos — CIDH, Corte Europeia — é sua área de maior expansão.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tratados</span><span class="branch-topic-tag">CIJ</span><span class="branch-topic-tag">TPI</span><span class="branch-topic-tag">Direitos humanos internacionais</span><span class="branch-topic-tag">Direito do mar</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-ambiental" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-ambiental">🌿</span>
+                <div>
+                  <div class="branch-name">Direito Ambiental</div>
+                  <div class="branch-latin">natura · o meio ambiente como bem jurídico</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula a proteção do meio ambiente como bem jurídico difuso — pertencente a toda a coletividade. No Brasil: CF/88 art. 225 (direito ao meio ambiente ecologicamente equilibrado), Código Florestal (Lei 12.651/12), Lei de Crimes Ambientais (Lei 9.605/98), SISNAMA e CONAMA. Princípios: prevenção, precaução, poluidor-pagador, reparação integral. O licenciamento ambiental, as áreas de preservação permanente (APP), a reserva legal e as mudanças climáticas como questão jurídica são seus temas centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Licenciamento ambiental</span><span class="branch-topic-tag">Código Florestal</span><span class="branch-topic-tag">Poluidor-pagador</span><span class="branch-topic-tag">APP · Reserva legal</span><span class="branch-topic-tag">Precaução</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="direito--direito-digital-e-protecao-de-dados" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="direito--direito-digital-e-protecao-de-dados">💻</span>
+                <div>
+                  <div class="branch-name">Direito Digital e Proteção de Dados</div>
+                  <div class="branch-latin">digitalis · o direito na era dos dados</div>
+                </div>
+              </div>
+              <div class="branch-desc">Campo emergente que regula as relações jurídicas no ambiente digital. No Brasil: LGPD (Lei Geral de Proteção de Dados, Lei 13.709/18) — inspirada na GDPR europeia — regula coleta, tratamento e transferência de dados pessoais, cria a ANPD. Marco Civil da Internet (Lei 12.965/14) estabelece princípios de neutralidade de rede, privacidade e responsabilidade de plataformas. Crimes cibernéticos, contratos eletrônicos, IA e responsabilidade algorítmica, deepfakes e desinformação são fronteiras urgentes.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">LGPD</span><span class="branch-topic-tag">GDPR</span><span class="branch-topic-tag">ANPD</span><span class="branch-topic-tag">Marco Civil</span><span class="branch-topic-tag">Responsabilidade de plataformas</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Teoria Geral</span><span class="conn-arrow">→</span><span class="conn-node root">Constitucional</span><span class="conn-arrow">→</span><span class="conn-node">Administrativo</span><span class="conn-arrow">↔</span><span class="conn-node">Tributário</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Civil</span><span class="conn-arrow">↔</span><span class="conn-node">Processual</span><span class="conn-arrow">·</span><span class="conn-node root">Penal</span><span class="conn-arrow">↔</span><span class="conn-node">Proc. Penal</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Empresarial</span><span class="conn-arrow">↔</span><span class="conn-node">Trabalho</span><span class="conn-arrow">·</span><span class="conn-node">Internacional</span><span class="conn-arrow">↔</span><span class="conn-node">Ambiental · Digital</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-dir-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-dir-cronologia">
+          <div class="sec-title">Cronologia do Direito</div>
+          <div class="sec-subtitle">Do Código de Hamurabi à LGPD e ao direito da IA</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Ubi societas, ibi ius." (Onde há sociedade, há direito.)</div>
+            <div class="quote-author">— Máxima do Direito Romano</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 2100–500 a.C.</div>
+              <div class="hist-event">Os Primeiros Códigos — Hamurabi, Moisés e Roma Nascente</div>
+              <div class="hist-detail">O Código de Ur-Nammu (~2100 a.C., Suméria) é o mais antigo conjunto de leis preservado. O Código de Hamurabi (~1754 a.C., Babilônia) é o mais famoso — 282 leis gravadas em estela de diorito, cobrindo propriedade, família, salários e punições (princípio de talião: "olho por olho"). A Torah judaica codifica direito religioso e civil. As Doze Tábuas romanas (~450 a.C.) são a primeira codificação jurídica romana — base do desenvolvimento posterior do Direito Romano, o mais influente sistema jurídico da história ocidental.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hamurabi</span><span class="hist-name-tag">Ur-Nammu</span><span class="hist-name-tag">Doze Tábuas</span><span class="hist-name-tag">Talião</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. I a.C. – séc. VI d.C.</div>
+              <div class="hist-event">O Direito Romano — Ius Civile, Ius Gentium e o Corpus Iuris</div>
+              <div class="hist-detail">Roma desenvolve o sistema jurídico mais sofisticado do mundo antigo. Cícero sistematiza o direito natural. Os grandes jurisconsultos (Gaio, Papiniano, Ulpiano, Paulo, Modestino) desenvolvem a ciência jurídica. O Imperador Justiniano compila o <em>Corpus Iuris Civilis</em> (529–534 d.C.) — Digesto, Código, Institutas e Novelas — que preserva o Direito Romano clássico e o transmite à Europa medieval. Este corpo de leis será redescoberto em Bolonha no séc. XI e tornará-se a base do direito europeu continental.</div>
+              <div class="hist-names"><span class="hist-name-tag">Cícero</span><span class="hist-name-tag">Ulpiano</span><span class="hist-name-tag">Justiniano</span><span class="hist-name-tag">Corpus Iuris Civilis</span><span class="hist-name-tag">Digesto</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XI–XVII</div>
+              <div class="hist-event">Bolonha, Direito Canônico e o Jusnaturalismo Moderno</div>
+              <div class="hist-detail">A Universidade de Bolonha (fundada ~1088) é a primeira universidade ocidental e nasce ensinando direito romano — Irnerius e os Glosadores comentam o Corpus Iuris. O Direito Canônico da Igreja Católica (Decreto de Graciano, ~1140) desenvolve técnicas jurídicas sofisticadas. A Magna Carta (1215) limita o poder do rei inglês e anuncia direitos dos barões — semente do constitucionalismo. Grócio publica <em>De Iure Belli ac Pacis</em> (1625) — fundação do Direito Internacional e do jusnaturalismo moderno.</div>
+              <div class="hist-names"><span class="hist-name-tag">Bolonha</span><span class="hist-name-tag">Graciano</span><span class="hist-name-tag">Magna Carta</span><span class="hist-name-tag">Grócio</span><span class="hist-name-tag">Irnerius</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1789–1804</div>
+              <div class="hist-event">Revolução Francesa, Direitos do Homem e o Código Napoleão</div>
+              <div class="hist-detail">A Declaração dos Direitos do Homem e do Cidadão (1789) proclama liberdade, igualdade e fraternidade como princípios jurídicos universais — fundando o constitucionalismo moderno. O Código Civil Napoleônico (Code Civil, 1804) sistematiza o direito privado com clareza e racionalidade que o tornam modelo para dezenas de países — incluindo o Brasil, via Portugal. Napoleão espalha este modelo pela Europa. A ideia de que o direito deve ser escrito, claro, sistemático e acessível a todos transforma a prática jurídica mundial.</div>
+              <div class="hist-names"><span class="hist-name-tag">Declaração de 1789</span><span class="hist-name-tag">Napoleão</span><span class="hist-name-tag">Code Civil 1804</span><span class="hist-name-tag">Constitucionalismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XIX – 1945</div>
+              <div class="hist-event">Codificações, Positivismo Jurídico e os Totalitarismos</div>
+              <div class="hist-detail">O séc. XIX vê grandes codificações civis na Europa — BGB alemão (1900), influente em todo o mundo. Savigny funda a escola histórica do direito — o direito emana do "espírito do povo". Kelsen publica a <em>Teoria Pura do Direito</em> (1934) — positivismo jurídico rigoroso que separa direito e moral. Os totalitarismos do séc. XX demonstram o horror do "direito" sem limites morais — leis nazistas que perseguiam judeus eram "válidas" no sentido kelseniano. O Holocausto cria a urgência de fundar o direito em valores humanos irredutíveis.</div>
+              <div class="hist-names"><span class="hist-name-tag">Savigny</span><span class="hist-name-tag">Kelsen</span><span class="hist-name-tag">BGB</span><span class="hist-name-tag">Positivismo jurídico</span><span class="hist-name-tag">Totalitarismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1988</div>
+              <div class="hist-event">Direitos Humanos, Descolonização e as Constituições Pós-Guerra</div>
+              <div class="hist-detail">A Declaração Universal dos Direitos Humanos (1948) e os Tratados de Genebra (1949) fundam o Direito Internacional dos Direitos Humanos. O Tribunal de Nuremberg (1945–46) julga crimes contra a humanidade — criando precedente para o TPI. As constituições da Alemanha (1949), Itália (1947) e depois Portugal (1976) e Espanha (1978) incorporam direitos fundamentais com força vinculante. A descolonização cria dezenas de novos Estados com ordens jurídicas próprias. No Brasil, a ditadura militar (1964–85) culmina na redemocratização e na CF/88.</div>
+              <div class="hist-names"><span class="hist-name-tag">DUDH 1948</span><span class="hist-name-tag">Nuremberg</span><span class="hist-name-tag">ONU</span><span class="hist-name-tag">CF/88</span><span class="hist-name-tag">Convenção de Genebra</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1988 – Presente</div>
+              <div class="hist-event">Neoconstitucionalismo, Judicialização e o Direito Digital</div>
+              <div class="hist-detail">A CF/88 — "Constituição Cidadã" — é um dos documentos mais abrangentes e progressivos do mundo, com rol extenso de direitos sociais e mecanismos de controle de constitucionalidade. A judicialização da política — STF decidindo sobre saúde, educação, aborto, demarcação de terras, descriminalização de drogas — é o fenômeno mais debatido do direito brasileiro contemporâneo. A LGPD (2020) e o Marco Civil da Internet regulam o espaço digital. IA e Direito emergem como campo urgente — quem é responsável pelas decisões de algoritmos? Regulação da IA avança na UE (AI Act, 2024).</div>
+              <div class="hist-names"><span class="hist-name-tag">CF/88</span><span class="hist-name-tag">Judicialização</span><span class="hist-name-tag">LGPD</span><span class="hist-name-tag">AI Act UE</span><span class="hist-name-tag">STF</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A lei é a razão livre de paixão."</div>
+            <div class="quote-author">— Aristóteles, <em>Política</em></div>
+          </div>
+        </div>
+        <!-- /panel-dir-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-dir-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"O direito é a arte do bom e do justo."</div>
+            <div class="quote-author">— Celso, jurisconsulto romano, séc. II d.C.</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Kelsen</div>
+              <div class="ref-info">
+                <div class="ref-title">Teoria Pura do Direito</div>
+                <div class="ref-author">Hans Kelsen · 1934 (2ª ed. 1960) · Franz Steiner Verlag</div>
+                <div class="ref-note">O livro mais influente da teoria do direito do séc. XX. Kelsen propõe uma ciência jurídica pura — separada da moral, da política e da sociologia. O sistema jurídico como pirâmide de normas com validade derivada de normas superiores e uma "norma fundante básica" no topo. Indispensável para qualquer estudante de direito que quer entender por que as normas obrigam e como os sistemas jurídicos funcionam. Polêmico — mas impossível de ignorar.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Dworkin</div>
+              <div class="ref-info">
+                <div class="ref-title">Levando os Direitos a Sério</div>
+                <div class="ref-author">Ronald Dworkin · 1977 · Harvard University Press</div>
+                <div class="ref-note">A crítica mais influente ao positivismo de Hart e o manifesto do direito como integridade. Dworkin argumenta que o direito inclui princípios morais — não apenas regras — e que os juízes os aplicam ao decidir casos difíceis. O juiz Hércules, com tempo e sabedoria ilimitados, encontraria sempre a resposta correta. Fundamental para o debate constitucionalismo vs. positivismo e para entender a teoria dos princípios que permeia o direito brasileiro contemporâneo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Alexy</div>
+              <div class="ref-info">
+                <div class="ref-title">Teoria dos Direitos Fundamentais</div>
+                <div class="ref-author">Robert Alexy · 1986 · Suhrkamp</div>
+                <div class="ref-note">A obra que moldou o constitucionalismo brasileiro contemporâneo. Alexy distingue regras (aplicadas tudo ou nada) de princípios (mandamentos de otimização ponderados conforme o caso). A ponderação de princípios via máxima da proporcionalidade é hoje a técnica padrão do STF para resolver colisões entre direitos fundamentais. Criticado por dar margem excessiva ao arbítrio judicial, mas incontornável para qualquer estudioso do direito constitucional moderno.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Ferrajoli</div>
+              <div class="ref-info">
+                <div class="ref-title">Direito e Razão: Teoria do Garantismo Penal</div>
+                <div class="ref-author">Luigi Ferrajoli · 1989 · Laterza</div>
+                <div class="ref-note">O texto fundador do garantismo penal — a teoria que constrói o direito penal sobre dez garantias (princípios de legalidade, materialidade, lesividade, culpabilidade, jurisdicionalidade, acusatoriedade, ônus da prova, defesa, publicidade e oralidade). Ferrajoli redefine o Estado democrático de direito como sistema de limites ao poder punitivo. Influência profunda no direito penal e processual penal brasileiros — citado constantemente pelo STF e por processualistas.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Barroso</div>
+              <div class="ref-info">
+                <div class="ref-title">Curso de Direito Constitucional Contemporâneo</div>
+                <div class="ref-author">Luís Roberto Barroso · 9ª ed. 2020 · Saraiva</div>
+                <div class="ref-note">O texto mais completo e atualizado de direito constitucional brasileiro, escrito pelo atual Presidente do STF. Cobre teoria da Constituição, interpretação constitucional, estrutura do Estado, direitos fundamentais e controle de constitucionalidade com profundidade teórica e contextualização jurisprudencial rigorosas. Indispensável para concursos, OAB e qualquer estudante de direito constitucional que queira dominar o pensamento constitucional brasileiro contemporâneo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Reale</div>
+              <div class="ref-info">
+                <div class="ref-title">Lições Preliminares de Direito</div>
+                <div class="ref-author">Miguel Reale · 27ª ed. 2002 · Saraiva</div>
+                <div class="ref-note">A introdução ao direito mais adotada nas faculdades brasileiras por décadas. Reale — filósofo, jurista e mentor do Código Civil/02 — apresenta a Teoria Tridimensional do Direito (fato, valor e norma como elementos inseparáveis), os fundamentos da ciência jurídica e as grandes escolas do pensamento jurídico com clareza e profundidade únicas. Para qualquer calouro de direito, é o ponto de partida que molda a forma de pensar juridicamente.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-dir-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-dir-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="dir-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="princípio">Princípio jurídico</option>
+                <option value="lei">Lei / norma</option>
+                <option value="jurisprudência">Jurisprudência</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="dir-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Teoria Geral">Teoria Geral e Filosofia Jurídica</option>
+                <option value="Constitucional">Direito Constitucional</option>
+                <option value="Administrativo">Direito Administrativo</option>
+                <option value="Civil">Direito Civil</option>
+                <option value="Penal">Direito Penal</option>
+                <option value="Processual">Direito Processual</option>
+                <option value="Empresarial">Direito Empresarial</option>
+                <option value="Trabalho">Direito do Trabalho</option>
+                <option value="Tributário">Direito Tributário</option>
+                <option value="Internacional">Direito Internacional</option>
+                <option value="Ambiental">Direito Ambiental</option>
+                <option value="Digital">Direito Digital</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="dir-note-textarea" placeholder="Escreva seu princípio, lei, jurisprudência ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteDir()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="dir-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesDir('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesDir('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesDir('princípio', this)">Princípios</button>
+            <button class="notes-filter-btn" onclick="filterNotesDir('lei', this)">Leis</button>
+            <button class="notes-filter-btn" onclick="filterNotesDir('jurisprudência', this)">Jurisprudência</button>
+            <button class="notes-filter-btn" onclick="filterNotesDir('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="dir-notes-list"></div>
+        </div>
+        <!-- /panel-dir-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-dir-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="biologia--minijogos">⚖️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Direito serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Qual o Ramo?</span>
+              <span class="game-coming-tag">Princípio Aplicado</span>
+              <span class="game-coming-tag">Crime ou Contravenção?</span>
+              <span class="game-coming-tag">Constitucional ou Não?</span>
+              <span class="game-coming-tag">Quem Julga?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-dir-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-direito -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('direito', 'Direito'); });</script>
+  </body>
+</html>

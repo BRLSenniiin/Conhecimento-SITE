@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comunismo — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="pol-comunismo">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <div class="view" id="view-pol-comunismo">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ideologias Políticas · Ramo</div>
+            <h1 class="mat-hero-title"><em>Communismus</em><br />— estudo do comunismo.</h1>
+            <p class="mat-hero-desc">Do latim <em>communis</em>, "comum". Página estruturada em dez seções, reservadas para organizar o estudo do tema.</p>
+          </div>
+          <div class="gente-hero">
+            <div class="gente-lab">Os grandes nomes</div>
+            <div class="gente-row">
+              <!-- PENSADOR 1 (topo): troque nome e anos; imagem: img/comunismo/pensador-1.png -->
+              <div class="gente-p"><div class="gente-ph"><img src="img/comunismo/pensador-1.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div><b>Nome</b><i>anos</i></div>
+              <!-- PENSADOR 2 (topo): troque nome e anos; imagem: img/comunismo/pensador-2.png -->
+              <div class="gente-p"><div class="gente-ph"><img src="img/comunismo/pensador-2.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div><b>Nome</b><i>anos</i></div>
+              <!-- PENSADOR 3 (topo): troque nome e anos; imagem: img/comunismo/pensador-3.png -->
+              <div class="gente-p"><div class="gente-ph"><img src="img/comunismo/pensador-3.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div><b>Nome</b><i>anos</i></div>
+              <!-- PENSADOR 4 (topo): troque nome e anos; imagem: img/comunismo/pensador-4.png -->
+              <div class="gente-p"><div class="gente-ph"><img src="img/comunismo/pensador-4.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div><b>Nome</b><i>anos</i></div>
+            </div>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Seções</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabCom('com-historia', this)">História cronológica</button>
+          <button class="tab-btn" onclick="switchTabCom('com-usuarios', this)">Usuários</button>
+          <button class="tab-btn" onclick="switchTabCom('com-obras', this)">Obras e documentos</button>
+          <button class="tab-btn" onclick="switchTabCom('com-fundamentos', this)">Fundamentos filosóficos e ideológicos</button>
+          <button class="tab-btn" onclick="switchTabCom('com-contexto', this)">Contexto econômico e social</button>
+          <button class="tab-btn" onclick="switchTabCom('com-propostas', this)">Propostas e funcionamento político</button>
+          <button class="tab-btn" onclick="switchTabCom('com-aplicacao', this)">Aplicação prática e experimentos históricos</button>
+          <button class="tab-btn" onclick="switchTabCom('com-criticas', this)">Críticas e contradições</button>
+          <button class="tab-btn" onclick="switchTabCom('com-situacao', this)">Situação atual</button>
+          <button class="tab-btn" onclick="switchTabCom('com-conclusao', this)">Minha conclusão</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- SEÇÃO: História cronológica -->
+        <div class="tab-panel active" id="panel-com-historia">
+          <div class="sec-title">História cronológica</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">📜</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-historia -->
+
+        <!-- SEÇÃO: Usuários -->
+        <div class="tab-panel" id="panel-com-usuarios">
+          <div class="sec-title">Usuários</div>
+          <div class="sec-subtitle">Retratos e destaques — a definir</div>
+          <div class="gente-grid">
+            <!-- PENSADOR 1 (aba): troque nome, anos, legenda e obra; imagem: img/comunismo/pensador-1.png -->
+            <div class="gente-card">
+              <div class="gente-ph"><img src="img/comunismo/pensador-1.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div>
+              <div class="gente-card-info">
+                <div class="gente-card-name">Nome</div>
+                <div class="gente-card-anos">anos</div>
+                <div class="gente-card-leg">Legenda curta.</div>
+                <div class="gente-card-obra">Obra principal: —</div>
+              </div>
+            </div>
+            <!-- PENSADOR 2 (aba): troque nome, anos, legenda e obra; imagem: img/comunismo/pensador-2.png -->
+            <div class="gente-card">
+              <div class="gente-ph"><img src="img/comunismo/pensador-2.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div>
+              <div class="gente-card-info">
+                <div class="gente-card-name">Nome</div>
+                <div class="gente-card-anos">anos</div>
+                <div class="gente-card-leg">Legenda curta.</div>
+                <div class="gente-card-obra">Obra principal: —</div>
+              </div>
+            </div>
+            <!-- PENSADOR 3 (aba): troque nome, anos, legenda e obra; imagem: img/comunismo/pensador-3.png -->
+            <div class="gente-card">
+              <div class="gente-ph"><img src="img/comunismo/pensador-3.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div>
+              <div class="gente-card-info">
+                <div class="gente-card-name">Nome</div>
+                <div class="gente-card-anos">anos</div>
+                <div class="gente-card-leg">Legenda curta.</div>
+                <div class="gente-card-obra">Obra principal: —</div>
+              </div>
+            </div>
+            <!-- PENSADOR 4 (aba): troque nome, anos, legenda e obra; imagem: img/comunismo/pensador-4.png -->
+            <div class="gente-card">
+              <div class="gente-ph"><img src="img/comunismo/pensador-4.png" alt="" style="display:none" onload="this.style.display='block'; this.nextElementSibling.style.display='none'"><span class="gente-ph-icon">👤</span></div>
+              <div class="gente-card-info">
+                <div class="gente-card-name">Nome</div>
+                <div class="gente-card-anos">anos</div>
+                <div class="gente-card-leg">Legenda curta.</div>
+                <div class="gente-card-obra">Obra principal: —</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-com-usuarios -->
+
+        <!-- SEÇÃO: Obras e documentos -->
+        <div class="tab-panel" id="panel-com-obras">
+          <div class="sec-title">Obras e documentos</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">📚</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-obras -->
+
+        <!-- SEÇÃO: Fundamentos filosóficos e ideológicos -->
+        <div class="tab-panel" id="panel-com-fundamentos">
+          <div class="sec-title">Fundamentos filosóficos e ideológicos</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">🧠</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-fundamentos -->
+
+        <!-- SEÇÃO: Contexto econômico e social -->
+        <div class="tab-panel" id="panel-com-contexto">
+          <div class="sec-title">Contexto econômico e social</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">💰</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-contexto -->
+
+        <!-- SEÇÃO: Propostas e funcionamento político -->
+        <div class="tab-panel" id="panel-com-propostas">
+          <div class="sec-title">Propostas e funcionamento político</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">🏛️</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-propostas -->
+
+        <!-- SEÇÃO: Aplicação prática e experimentos históricos -->
+        <div class="tab-panel" id="panel-com-aplicacao">
+          <div class="sec-title">Aplicação prática e experimentos históricos</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">🧪</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-aplicacao -->
+
+        <!-- SEÇÃO: Críticas e contradições -->
+        <div class="tab-panel" id="panel-com-criticas">
+          <div class="sec-title">Críticas e contradições</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">⚖️</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-criticas -->
+
+        <!-- SEÇÃO: Situação atual -->
+        <div class="tab-panel" id="panel-com-situacao">
+          <div class="sec-title">Situação atual</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">🌍</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-situacao -->
+
+        <!-- SEÇÃO: Minha conclusão -->
+        <div class="tab-panel" id="panel-com-conclusao">
+          <div class="sec-title">Minha conclusão</div>
+          <div class="sec-subtitle">Seção em branco — a definir</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">✍️</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Seção reservada. O conteúdo e o formato serão definidos depois.</div>
+          </div>
+        </div>
+        <!-- /panel-com-conclusao -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-pol-comunismo -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('pol-comunismo', 'Comunismo'); });</script>
+  </body>
+</html>

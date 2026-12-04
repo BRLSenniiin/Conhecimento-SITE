@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ideologias Políticas — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="pol-ideologias">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <div class="view" id="view-pol-ideologias">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciência Política · Ramo</div>
+            <h1 class="mat-hero-title"><em>Ideologia</em><br />— as ideias que movem o poder.</h1>
+            <p class="mat-hero-desc">Do francês <em>idéologie</em>, "ciência das ideias". Liberalismo, socialismo, comunismo, fascismo: sistemas de ideias que explicam o mundo e organizam regimes inteiros. Este ramo traz a base teórica e dá atenção especial à história do comunismo no Brasil.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">27</span><span class="mat-stat-label">Tópicos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~180</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="ide-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabIde('ide-topicos', this)">Tópicos</button>
+          <button class="tab-btn" onclick="switchTabIde('ide-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabIde('ide-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabIde('ide-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabIde('ide-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: TÓPICOS -->
+        <div class="tab-panel active" id="panel-ide-topicos">
+          <div class="sec-title">Ideologias</div>
+          <div class="sec-subtitle">Famílias de ideias que explicam o mundo e orientam a política</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--liberalismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--liberalismo">🗽</span>
+                <div>
+                  <div class="branch-name">Liberalismo</div>
+                  <div class="branch-latin">liberalis · a liberdade individual</div>
+                </div>
+              </div>
+              <div class="branch-desc">Nasce com o Iluminismo e as revoluções dos séc. XVII–XVIII. Defende direitos individuais, império da lei, separação de poderes, propriedade privada e liberdade econômica. É a base das democracias representativas modernas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Locke</span><span class="branch-topic-tag">Montesquieu</span><span class="branch-topic-tag">Adam Smith</span><span class="branch-topic-tag">Stuart Mill</span><span class="branch-topic-tag">Estado de direito</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--neoliberalismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--neoliberalismo">📈</span>
+                <div>
+                  <div class="branch-name">Neoliberalismo</div>
+                  <div class="branch-latin">novus liberalismus · o mercado como regra</div>
+                </div>
+              </div>
+              <div class="branch-desc">Retomada do liberalismo econômico no séc. XX: Estado mínimo na economia, privatizações, desregulação e disciplina fiscal. Ganha força nos anos 1970–80 com Thatcher e Reagan e chega à América Latina nos anos 1990. O termo é muitas vezes usado como crítica por seus adversários.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Hayek</span><span class="branch-topic-tag">Friedman</span><span class="branch-topic-tag">Thatcher</span><span class="branch-topic-tag">Reagan</span><span class="branch-topic-tag">Privatização</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('pol-conservadorismo', 'Conservadorismo')" style="cursor: pointer">
+              <div class="img-slot" data-img="pol-ideologias--conservadorismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--conservadorismo">🏛️</span>
+                <div>
+                  <div class="branch-name">Conservadorismo</div>
+                  <div class="branch-latin">conservare · preservar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Tem como marco Edmund Burke, em Reflexões sobre a Revolução em França (1790). Defende tradição, instituições, família, religião e mudança gradual em vez de rupturas. Há variantes liberal-conservadoras, tradicionalistas e reacionárias (Joseph de Maistre).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Burke</span><span class="branch-topic-tag">Tradição</span><span class="branch-topic-tag">Ordem</span><span class="branch-topic-tag">Gradualismo</span><span class="branch-topic-tag">Joseph de Maistre</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--nacionalismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--nacionalismo">🚩</span>
+                <div>
+                  <div class="branch-name">Nacionalismo</div>
+                  <div class="branch-latin">natio · nascimento, origem</div>
+                </div>
+              </div>
+              <div class="branch-desc">Defende que a nação é a base legítima do Estado e da identidade política. No séc. XIX impulsiona as unificações da Itália e da Alemanha e as independências; pode ser cívico (cidadania comum) ou étnico (origem comum) e, em versões extremas, leva à xenofobia e à guerra.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Estado-nação</span><span class="branch-topic-tag">Autodeterminação</span><span class="branch-topic-tag">Nacionalismo cívico</span><span class="branch-topic-tag">Nacionalismo étnico</span><span class="branch-topic-tag">Unificações</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--socialismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--socialismo">🤝</span>
+                <div>
+                  <div class="branch-name">Socialismo</div>
+                  <div class="branch-latin">socialis · a sociedade em comum</div>
+                </div>
+              </div>
+              <div class="branch-desc">Reúne correntes que criticam a desigualdade do capitalismo e propõem propriedade social ou controle coletivo dos meios de produção. Vai do socialismo utópico (Owen, Fourier, Saint-Simon) ao científico de Marx, e divide-se entre reformistas e revolucionários.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Owen</span><span class="branch-topic-tag">Fourier</span><span class="branch-topic-tag">Saint-Simon</span><span class="branch-topic-tag">Reforma ou revolução</span><span class="branch-topic-tag">Cooperativismo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--marxismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--marxismo">📖</span>
+                <div>
+                  <div class="branch-name">Marxismo</div>
+                  <div class="branch-latin">marxismus · a crítica do capital</div>
+                </div>
+              </div>
+              <div class="branch-desc">Teoria de Marx e Engels: materialismo histórico, luta de classes, mais-valia e crítica da economia política (O Capital, 1867). Influencia economia, sociologia e história, e é a origem do comunismo e de várias correntes socialistas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Materialismo histórico</span><span class="branch-topic-tag">Luta de classes</span><span class="branch-topic-tag">Mais-valia</span><span class="branch-topic-tag">Alienação</span><span class="branch-topic-tag">Gramsci</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('pol-comunismo', 'Comunismo')" style="cursor: pointer">
+              <div class="img-slot" data-img="pol-ideologias--comunismo-marxismo-leninismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--comunismo-marxismo-leninismo">☭</span>
+                <div>
+                  <div class="branch-name">Comunismo (Marxismo-Leninismo)</div>
+                  <div class="branch-latin">communis · tudo em comum</div>
+                </div>
+              </div>
+              <div class="branch-desc">Objetivo final: sociedade sem classes e sem propriedade privada dos meios de produção. Lênin acrescenta o partido de vanguarda e a ditadura do proletariado; na prática, os regimes de inspiração soviética foram de partido único e economia planificada.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Lênin</span><span class="branch-topic-tag">Partido de vanguarda</span><span class="branch-topic-tag">Planificação</span><span class="branch-topic-tag">URSS</span><span class="branch-topic-tag">Komintern</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--trotskismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--trotskismo">⚡</span>
+                <div>
+                  <div class="branch-name">Trotskismo</div>
+                  <div class="branch-latin">trotskismus · a revolução permanente</div>
+                </div>
+              </div>
+              <div class="branch-desc">Corrente de Leon Trótski, opositor de Stálin: defende a revolução permanente e a organização internacional, e critica a burocratização da URSS. Trótski foi expulso em 1929, criou a Quarta Internacional (1938) e foi assassinado no México em 1940.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Trótski</span><span class="branch-topic-tag">Revolução permanente</span><span class="branch-topic-tag">Quarta Internacional</span><span class="branch-topic-tag">Oposição de Esquerda</span><span class="branch-topic-tag">PSTU</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--anarquismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--anarquismo">Ⓐ</span>
+                <div>
+                  <div class="branch-name">Anarquismo</div>
+                  <div class="branch-latin">an-archos · sem governante</div>
+                </div>
+              </div>
+              <div class="branch-desc">Defende a abolição do Estado e da hierarquia em favor da livre associação. Pensadores: Proudhon, Bakunin e Kropotkin. Foi forte no sindicalismo do início do séc. XX; no Brasil, imigrantes anarquistas tiveram papel central na greve geral de 1917, em São Paulo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Proudhon</span><span class="branch-topic-tag">Bakunin</span><span class="branch-topic-tag">Kropotkin</span><span class="branch-topic-tag">Anarcossindicalismo</span><span class="branch-topic-tag">Greve geral de 1917</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--social-democracia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--social-democracia">🌹</span>
+                <div>
+                  <div class="branch-name">Social-democracia</div>
+                  <div class="branch-latin">socialis democratia · reforma pelo voto</div>
+                </div>
+              </div>
+              <div class="branch-desc">Surge do socialismo reformista (Bernstein, 1899): busca igualdade por eleições, sindicatos e políticas públicas, sem abolir o capitalismo. Gerou o Estado de bem-estar social, sobretudo na Europa ocidental e nos países nórdicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bernstein</span><span class="branch-topic-tag">Estado de bem-estar</span><span class="branch-topic-tag">Reformismo</span><span class="branch-topic-tag">Sindicatos</span><span class="branch-topic-tag">Países nórdicos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--populismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--populismo">📣</span>
+                <div>
+                  <div class="branch-name">Populismo</div>
+                  <div class="branch-latin">populus · o povo contra as elites</div>
+                </div>
+              </div>
+              <div class="branch-desc">Divide a sociedade entre o "povo puro" e as "elites corruptas" e se apresenta como voz direta do povo (definição de Cas Mudde). Pode ser de esquerda ou de direita: Perón na Argentina, Chávez na Venezuela e líderes atuais em vários países. No Brasil, o termo foi aplicado ao varguismo e ao trabalhismo pré-1964, uso que os historiadores discutem.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Perón</span><span class="branch-topic-tag">Cas Mudde</span><span class="branch-topic-tag">Líder carismático</span><span class="branch-topic-tag">Povo × elite</span><span class="branch-topic-tag">Esquerda e direita</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--feminismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--feminismo">♀️</span>
+                <div>
+                  <div class="branch-name">Feminismo</div>
+                  <div class="branch-latin">femina · igualdade de direitos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Movimento e ideologia pela igualdade política, econômica e social entre mulheres e homens. Primeira onda: sufrágio (séc. XIX–XX); segunda: anos 1960–70, trabalho e direitos reprodutivos; ondas seguintes trazem a interseccionalidade. No Brasil, o voto feminino foi conquistado em 1932.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sufrágio</span><span class="branch-topic-tag">Simone de Beauvoir</span><span class="branch-topic-tag">Bertha Lutz</span><span class="branch-topic-tag">Interseccionalidade</span><span class="branch-topic-tag">Voto feminino 1932</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--ecologismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--ecologismo">🌱</span>
+                <div>
+                  <div class="branch-name">Ecologismo</div>
+                  <div class="branch-latin">oikos · a política da natureza</div>
+                </div>
+              </div>
+              <div class="branch-desc">Coloca a proteção do meio ambiente no centro da política: limites ao crescimento, sustentabilidade e justiça climática. Cresce nos anos 1970 (Conferência de Estocolmo, 1972) e origina os partidos verdes (Alemanha, 1980). Divide-se entre reformistas (desenvolvimento sustentável) e radicais (ecologia profunda, decrescimento).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Estocolmo 1972</span><span class="branch-topic-tag">Partidos Verdes</span><span class="branch-topic-tag">Sustentabilidade</span><span class="branch-topic-tag">Justiça climática</span><span class="branch-topic-tag">Ecologia profunda</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--comunismo-no-brasil" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--comunismo-no-brasil">🇧🇷</span>
+                <div>
+                  <div class="branch-name">Comunismo no Brasil</div>
+                  <div class="branch-latin">communismus brasiliensis · do PCB aos dias de hoje</div>
+                </div>
+              </div>
+              <div class="branch-desc">PCB fundado em 1922 (Niterói); levantes de 1935 ligados à ANL e a Prestes, derrotados por Vargas; registro cassado em 1947; racha que cria o PCdoB (1962); repressão após 1964 e Guerrilha do Araguaia (1966–74); legalização em 1985. Hoje PCB, PCdoB, PCO e UP existem legalmente, com votação pequena.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">PCB 1922</span><span class="branch-topic-tag">Intentona 1935</span><span class="branch-topic-tag">Cassação 1947</span><span class="branch-topic-tag">Araguaia</span><span class="branch-topic-tag">Legalização 1985</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--integralismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--integralismo">🌿</span>
+                <div>
+                  <div class="branch-name">Integralismo</div>
+                  <div class="branch-latin">integralismus · Deus, Pátria e Família</div>
+                </div>
+              </div>
+              <div class="branch-desc">Movimento brasileiro de inspiração fascista (os historiadores divergem sobre o grau): Ação Integralista Brasileira, fundada em 1932 por Plínio Salgado, com camisas-verdes e a saudação "Anauê". Apoiou Vargas no início, tentou um levante em 1938 e foi fechado pelo Estado Novo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Plínio Salgado</span><span class="branch-topic-tag">AIB</span><span class="branch-topic-tag">Camisas-verdes</span><span class="branch-topic-tag">Anauê</span><span class="branch-topic-tag">Levante de 1938</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--anticomunismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--anticomunismo">🛑</span>
+                <div>
+                  <div class="branch-name">Anticomunismo</div>
+                  <div class="branch-latin">contra communismum · o oposto do comunismo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Oposição ao comunismo por motivos variados (liberais, conservadores, religiosos, fascistas). No Brasil teve ondas em 1935–37 e 1961–64: o Plano Cohen (1937), documento forjado, e a Marcha da Família (19/3/1964). Hoje o Brasil é democracia constitucional com livre iniciativa (CF/1988, art. 170); no debate, uns veem agenda socialista em correntes de esquerda e outros dizem que o rótulo mistura social-democracia com comunismo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Plano Cohen</span><span class="branch-topic-tag">Marcha da Família</span><span class="branch-topic-tag">Segurança Nacional</span><span class="branch-topic-tag">Guerra Fria</span><span class="branch-topic-tag">Polarização</span></div>
+            </div>
+
+          </div>
+          <div class="sec-title" style="margin-top:36px">Totalitarismos</div>
+          <div class="sec-subtitle">Controle total da sociedade por ideologia, partido único, polícia política, propaganda e terror (conceito de Arendt; a classificação é debatida)</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--fascismo-italiano" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--fascismo-italiano">⚔️</span>
+                <div>
+                  <div class="branch-name">Fascismo italiano</div>
+                  <div class="branch-latin">fascio · feixe, unidade (Itália, 1922–1943)</div>
+                </div>
+              </div>
+              <div class="branch-desc">Criado por Mussolini, que chega ao poder após a Marcha sobre Roma (1922). Partido único, culto ao Duce, corporativismo, nacionalismo imperial e violência contra opositores. Lema: "tudo no Estado, nada fora do Estado, nada contra o Estado". Mussolini cai em 1943 e é executado em 1945.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mussolini</span><span class="branch-topic-tag">Camisas-negras</span><span class="branch-topic-tag">Corporativismo</span><span class="branch-topic-tag">Duce</span><span class="branch-topic-tag">Marcha sobre Roma</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--nazismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--nazismo">🦅</span>
+                <div>
+                  <div class="branch-name">Nazismo</div>
+                  <div class="branch-latin">nationalsozialismus · Alemanha, 1933–1945</div>
+                </div>
+              </div>
+              <div class="branch-desc">Hitler assume o poder em janeiro de 1933. Partido Nazista, Führerprinzip (poder absoluto do líder), propaganda (Goebbels), SS e Gestapo, racismo de Estado (Leis de Nuremberg, 1935) e Holocausto (cerca de 6 milhões de judeus mortos). Leva à Segunda Guerra e cai em 1945.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Hitler</span><span class="branch-topic-tag">SS e Gestapo</span><span class="branch-topic-tag">Leis de Nuremberg</span><span class="branch-topic-tag">Holocausto</span><span class="branch-topic-tag">Lebensraum</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--stalinismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--stalinismo">🔨</span>
+                <div>
+                  <div class="branch-name">Stalinismo</div>
+                  <div class="branch-latin">stalinismus · URSS, c. 1927–1953</div>
+                </div>
+              </div>
+              <div class="branch-desc">Stálin concentra o poder na URSS: culto à personalidade, planos quinquenais, coletivização forçada, fome de 1932–33, Grande Terror (1937–38) e Gulag. Em 1956, Khruschov denuncia seus crimes, na chamada desestalinização.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Stálin</span><span class="branch-topic-tag">Planos quinquenais</span><span class="branch-topic-tag">Grande Terror</span><span class="branch-topic-tag">Gulag</span><span class="branch-topic-tag">Desestalinização</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--maoismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--maoismo">📕</span>
+                <div>
+                  <div class="branch-name">Maoísmo</div>
+                  <div class="branch-latin">maoismus · China, 1949–1976</div>
+                </div>
+              </div>
+              <div class="branch-desc">Mao Tsé-Tung lidera a Revolução Chinesa (1949). O Grande Salto Adiante (1958–62) é seguido de fome em massa, com dezenas de milhões de mortes (as estimativas variam muito); a Revolução Cultural (1966–76) traz perseguições e culto a Mao, com o Livro Vermelho.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mao Tsé-Tung</span><span class="branch-topic-tag">Grande Salto Adiante</span><span class="branch-topic-tag">Revolução Cultural</span><span class="branch-topic-tag">Livro Vermelho</span><span class="branch-topic-tag">Guardas Vermelhos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--khmer-vermelho" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--khmer-vermelho">💀</span>
+                <div>
+                  <div class="branch-name">Khmer Vermelho</div>
+                  <div class="branch-latin">khmer rouge · Camboja, 1975–1979</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regime comunista radical de Pol Pot: esvazia as cidades, abole moeda e propriedade e persegue intelectuais e minorias. Estima-se de 1,5 a 2 milhões de mortos, cerca de um quarto da população, por execuções, trabalho forçado e fome. Cai com a invasão vietnamita (1979).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Pol Pot</span><span class="branch-topic-tag">Ano Zero</span><span class="branch-topic-tag">Tuol Sleng (S-21)</span><span class="branch-topic-tag">Genocídio cambojano</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--coreia-do-norte-juche" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--coreia-do-norte-juche">🏯</span>
+                <div>
+                  <div class="branch-name">Coreia do Norte (Juche)</div>
+                  <div class="branch-latin">juche · autossuficiência (desde 1948)</div>
+                </div>
+              </div>
+              <div class="branch-desc">Fundada em 1948 por Kim Il-sung. Ideologia Juche ("autossuficiência"), poder hereditário da família Kim, partido único, culto ao líder, campos de prisioneiros políticos e forte isolamento. É frequentemente classificada como totalitária.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Kim Il-sung</span><span class="branch-topic-tag">Juche</span><span class="branch-topic-tag">Dinastia Kim</span><span class="branch-topic-tag">Partido do Trabalho</span><span class="branch-topic-tag">Campos políticos</span></div>
+            </div>
+
+          </div>
+          <div class="sec-title" style="margin-top:36px">Outros Regimes Autoritários</div>
+          <div class="sec-subtitle">Poder concentrado, com menos controle sobre a vida privada que nos totalitarismos — inclui os regimes autoritários do Brasil</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--cuba-1959-hoje" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--cuba-1959-hoje">🌴</span>
+                <div>
+                  <div class="branch-name">Cuba (1959–hoje)</div>
+                  <div class="branch-latin">revolutio cubana · partido único</div>
+                </div>
+              </div>
+              <div class="branch-desc">A Revolução de 1959, liderada por Fidel Castro, derruba Batista; em 1961 o regime se declara socialista e adota o marxismo-leninismo. Tem Partido Comunista único e economia estatal, com avanços em saúde e educação e restrições às liberdades políticas. Sofre embargo dos EUA desde 1960–62.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Fidel Castro</span><span class="branch-topic-tag">Che Guevara</span><span class="branch-topic-tag">Partido único</span><span class="branch-topic-tag">Embargo</span><span class="branch-topic-tag">Crise dos Mísseis</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--franquismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--franquismo">🇪🇸</span>
+                <div>
+                  <div class="branch-name">Franquismo</div>
+                  <div class="branch-latin">franquismo · Espanha, 1939–1975</div>
+                </div>
+              </div>
+              <div class="branch-desc">Franco vence a Guerra Civil (1936–39) e governa até morrer, em 1975: ditadura conservadora, católica e anticomunista, com partido único (Falange) e repressão a republicanos, catalães e bascos. Segue-se a transição à democracia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Franco</span><span class="branch-topic-tag">Guerra Civil</span><span class="branch-topic-tag">Falange</span><span class="branch-topic-tag">Nacional-catolicismo</span><span class="branch-topic-tag">Transição</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--salazarismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--salazarismo">🇵🇹</span>
+                <div>
+                  <div class="branch-name">Salazarismo</div>
+                  <div class="branch-latin">estado novo português · 1933–1974</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regime corporativista, católico e autoritário de António de Oliveira Salazar, com polícia política (PIDE) e censura. As guerras coloniais na África (1961–74) desgastam o regime, derrubado pela Revolução dos Cravos (25/4/1974).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Salazar</span><span class="branch-topic-tag">PIDE</span><span class="branch-topic-tag">Guerra Colonial</span><span class="branch-topic-tag">Revolução dos Cravos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--estado-novo-de-vargas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--estado-novo-de-vargas">📻</span>
+                <div>
+                  <div class="branch-name">Estado Novo de Vargas</div>
+                  <div class="branch-latin">estado novo · Brasil, 1937–1945</div>
+                </div>
+              </div>
+              <div class="branch-desc">Golpe de 10/11/1937, sob o pretexto do Plano Cohen. Constituição de 1937 (a "Polaca"), fim dos partidos, censura pelo DIP, repressão a comunistas e integralistas, e também leis trabalhistas (CLT, 1943) e culto ao líder. Termina em 1945.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Getúlio Vargas</span><span class="branch-topic-tag">DIP</span><span class="branch-topic-tag">CLT</span><span class="branch-topic-tag">Constituição de 1937</span><span class="branch-topic-tag">Plano Cohen</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="pol-ideologias--ditadura-militar-brasileira" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="pol-ideologias--ditadura-militar-brasileira">🪖</span>
+                <div>
+                  <div class="branch-name">Ditadura Militar brasileira</div>
+                  <div class="branch-latin">regimen militare · Brasil, 1964–1985</div>
+                </div>
+              </div>
+              <div class="branch-desc">Golpe de 31/3–1/4/1964 contra João Goulart; cinco generais-presidentes, bipartidarismo, AI-5 (1968), censura, tortura e desaparecimentos (a Comissão Nacional da Verdade, em 2014, reconheceu 434 mortos e desaparecidos). Abertura lenta: Anistia (1979), Diretas Já (1984) e fim em 1985.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">AI-5</span><span class="branch-topic-tag">Segurança Nacional</span><span class="branch-topic-tag">Comissão da Verdade</span><span class="branch-topic-tag">Diretas Já</span><span class="branch-topic-tag">Anistia</span></div>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- /panel-ide-topicos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-ide-cronologia">
+          <div class="sec-title">Cronologia das Ideologias Políticas</div>
+          <div class="sec-subtitle">De 1848 ao presente — marcos do comunismo no mundo e no Brasil</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Um espectro ronda a Europa — o espectro do comunismo."</div>
+            <div class="quote-author">— Karl Marx e Friedrich Engels, <em>Manifesto do Partido Comunista</em>, 1848</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1848</div>
+              <div class="hist-event">O Manifesto do Partido Comunista</div>
+              <div class="hist-detail">Marx e Engels publicam o Manifesto, em Londres, com a frase de abertura "Um espectro ronda a Europa — o espectro do comunismo". É o texto fundador do movimento comunista.</div>
+              <div class="hist-names"><span class="hist-name-tag">Marx</span><span class="hist-name-tag">Engels</span><span class="hist-name-tag">Luta de classes</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1917–1922</div>
+              <div class="hist-event">Revolução Russa e União Soviética</div>
+              <div class="hist-detail">Os bolcheviques tomam o poder (1917), vencem a guerra civil e criam a URSS (1922). A Internacional Comunista (1919) passa a orientar partidos comunistas de vários países.</div>
+              <div class="hist-names"><span class="hist-name-tag">Lênin</span><span class="hist-name-tag">Bolcheviques</span><span class="hist-name-tag">Komintern</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1922</div>
+              <div class="hist-event">Nasce o PCB; Mussolini chega ao poder</div>
+              <div class="hist-detail">Em março, o Partido Comunista do Brasil (hoje PCB) é fundado em Niterói por militantes ligados ao Komintern. No mesmo ano, Mussolini assume o governo italiano.</div>
+              <div class="hist-names"><span class="hist-name-tag">Astrojildo Pereira</span><span class="hist-name-tag">Niterói</span><span class="hist-name-tag">Mussolini</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1925–1935</div>
+              <div class="hist-event">Coluna Prestes e Aliança Nacional Libertadora</div>
+              <div class="hist-detail">A Coluna Prestes (1925–27) percorre o país contra o governo. Prestes adere ao PCB em 1934; em 1935 a ANL reúne a esquerda, mas é fechada por Vargas em julho.</div>
+              <div class="hist-names"><span class="hist-name-tag">Luís Carlos Prestes</span><span class="hist-name-tag">Coluna Prestes</span><span class="hist-name-tag">ANL</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1935</div>
+              <div class="hist-event">A "Intentona Comunista"</div>
+              <div class="hist-detail">Em novembro, levantes militares eclodem em Natal, Recife e Rio de Janeiro. São rapidamente derrotados, e a repressão atinge centenas de militantes; Olga Benário, companheira de Prestes, é deportada à Alemanha nazista.</div>
+              <div class="hist-names"><span class="hist-name-tag">Natal</span><span class="hist-name-tag">Recife</span><span class="hist-name-tag">Olga Benário</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1937</div>
+              <div class="hist-event">Plano Cohen e Estado Novo</div>
+              <div class="hist-detail">Um documento forjado, o Plano Cohen, apresentado como plano comunista de tomada do poder, serve de pretexto para o golpe de Vargas em 10 de novembro e para o Estado Novo (1937–45).</div>
+              <div class="hist-names"><span class="hist-name-tag">Plano Cohen</span><span class="hist-name-tag">Getúlio Vargas</span><span class="hist-name-tag">Estado Novo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1947</div>
+              <div class="hist-event">Legalidade e cassação do PCB</div>
+              <div class="hist-detail">Com a redemocratização, Prestes é solto, o PCB é legalizado e elege senador e deputados. Em 1947, no início da Guerra Fria, o TSE cassa o registro do partido; os mandatos caem em 1948.</div>
+              <div class="hist-names"><span class="hist-name-tag">Prestes senador</span><span class="hist-name-tag">TSE</span><span class="hist-name-tag">Guerra Fria</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1956–1962</div>
+              <div class="hist-event">Desestalinização e racha</div>
+              <div class="hist-detail">O relatório de Khruschov contra Stálin (1956) abala o movimento. O PCB adota o caminho pacífico (Declaração de Março, 1958) e, em 1962, dissidentes fundam o PCdoB.</div>
+              <div class="hist-names"><span class="hist-name-tag">Khruschov</span><span class="hist-name-tag">Declaração de Março</span><span class="hist-name-tag">PCdoB</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1964–1985</div>
+              <div class="hist-event">Ditadura e anticomunismo de Estado</div>
+              <div class="hist-detail">O golpe de 1964 é justificado pelo combate ao "perigo comunista". A repressão cresce após o AI-5 (1968); grupos armados e a Guerrilha do Araguaia (1966–74) são esmagados.</div>
+              <div class="hist-names"><span class="hist-name-tag">AI-5</span><span class="hist-name-tag">Araguaia</span><span class="hist-name-tag">Marighella</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1979–hoje</div>
+              <div class="hist-event">Anistia, legalização e o presente</div>
+              <div class="hist-detail">A Anistia (1979) permite o retorno dos exilados; PCB e PCdoB são legalizados em 1985. Após o fim da URSS, o PCB se divide em 1992 (surge o PPS) e é refundado, com registro em 1996. Os partidos comunistas atuais são pequenos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Anistia 1979</span><span class="hist-name-tag">PPS</span><span class="hist-name-tag">Constituição 1988</span></div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-ide-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-ide-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Fontes de diferentes perspectivas sobre o tema</div>
+          <div class="quote-block">
+            <div class="quote-text">"Os filósofos apenas interpretaram o mundo de diferentes maneiras; o que importa é transformá-lo."</div>
+            <div class="quote-author">— Karl Marx, <em>Teses sobre Feuerbach</em>, 1845 (11ª tese)</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Marx</div>
+              <div class="ref-info">
+                <div class="ref-title">Manifesto do Partido Comunista</div>
+                <div class="ref-author">Karl Marx e Friedrich Engels · 1848 · Londres</div>
+                <div class="ref-note">Texto curto e fundador: expõe a visão de história como luta de classes e o programa comunista. Essencial para conhecer a teoria direto da fonte.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Arendt</div>
+              <div class="ref-info">
+                <div class="ref-title">As Origens do Totalitarismo</div>
+                <div class="ref-author">Hannah Arendt · 1951 · Harcourt Brace</div>
+                <div class="ref-note">Estuda antissemitismo, imperialismo e os regimes nazista e stalinista, mostrando como o totalitarismo domina pela ideologia e pelo terror.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hobsbawm</div>
+              <div class="ref-info">
+                <div class="ref-title">Era dos Extremos: o Breve Século XX (1914–1991)</div>
+                <div class="ref-author">Eric Hobsbawm · 1994 · Michael Joseph</div>
+                <div class="ref-note">Panorama do século das guerras, da Revolução Russa, do fascismo e da Guerra Fria, escrito por um historiador marxista.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Courtois</div>
+              <div class="ref-info">
+                <div class="ref-title">O Livro Negro do Comunismo</div>
+                <div class="ref-author">Stéphane Courtois (org.) · 1997 · Robert Laffont</div>
+                <div class="ref-note">Obra coletiva sobre a repressão e as mortes nos regimes comunistas. É influente e polêmica: a cifra total de vítimas proposta na introdução é contestada, inclusive por co-autores.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Motta</div>
+              <div class="ref-info">
+                <div class="ref-title">Em Guarda contra o Perigo Vermelho: o Anticomunismo no Brasil (1917–1964)</div>
+                <div class="ref-author">Rodrigo Patto Sá Motta · 2002 · Perspectiva</div>
+                <div class="ref-note">Estudo de referência sobre como Igreja, militares e elites construíram a imagem do "perigo vermelho" e a usaram politicamente.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Gorender</div>
+              <div class="ref-info">
+                <div class="ref-title">Combate nas Trevas: a Esquerda Brasileira</div>
+                <div class="ref-author">Jacob Gorender · 1987 · Ática</div>
+                <div class="ref-note">História da esquerda brasileira, do PCB à luta armada, escrita por um ex-militante comunista.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-ide-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-ide-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por tópico — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="ide-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Personagem</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="ide-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Liberalismo">Liberalismo</option>
+                <option value="Neoliberalismo">Neoliberalismo</option>
+                <option value="Conservadorismo">Conservadorismo</option>
+                <option value="Nacionalismo">Nacionalismo</option>
+                <option value="Socialismo">Socialismo</option>
+                <option value="Marxismo">Marxismo</option>
+                <option value="Comunismo (Marxismo-Leninismo)">Comunismo (Marxismo-Leninismo)</option>
+                <option value="Trotskismo">Trotskismo</option>
+                <option value="Anarquismo">Anarquismo</option>
+                <option value="Social-democracia">Social-democracia</option>
+                <option value="Populismo">Populismo</option>
+                <option value="Feminismo">Feminismo</option>
+                <option value="Ecologismo">Ecologismo</option>
+                <option value="Comunismo no Brasil">Comunismo no Brasil</option>
+                <option value="Integralismo">Integralismo</option>
+                <option value="Anticomunismo">Anticomunismo</option>
+                <option value="Fascismo italiano">Fascismo italiano</option>
+                <option value="Nazismo">Nazismo</option>
+                <option value="Stalinismo">Stalinismo</option>
+                <option value="Maoísmo">Maoísmo</option>
+                <option value="Khmer Vermelho">Khmer Vermelho</option>
+                <option value="Coreia do Norte (Juche)">Coreia do Norte (Juche)</option>
+                <option value="Cuba (1959–hoje)">Cuba (1959–hoje)</option>
+                <option value="Franquismo">Franquismo</option>
+                <option value="Salazarismo">Salazarismo</option>
+                <option value="Estado Novo de Vargas">Estado Novo de Vargas</option>
+                <option value="Ditadura Militar brasileira">Ditadura Militar brasileira</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="ide-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteIde()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="ide-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesIde('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesIde('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesIde('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesIde('personagem', this)">Personagens</button>
+            <button class="notes-filter-btn" onclick="filterNotesIde('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesIde('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="ide-notes-list"></div>
+        </div>
+        <!-- /panel-ide-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-ide-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">🧭</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Ideologias Políticas serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Linha do Tempo do PCB</span>
+              <span class="game-coming-tag">Qual a Ideologia?</span>
+              <span class="game-coming-tag">Comunismo, Socialismo ou Social-democracia?</span>
+              <span class="game-coming-tag">Fato ou Rótulo?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-ide-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-pol-ideologias -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('pol-ideologias', 'Ideologias Políticas'); });</script>
+  </body>
+</html>

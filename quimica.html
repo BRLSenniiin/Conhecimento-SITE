@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Química — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="quimica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: QUÍMICA ════ -->
+    <div class="view" id="view-quimica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Chemia</em><br />— a ciência da matéria.</h1>
+            <p class="mat-hero-desc">Do árabe <em>al-kīmiyā</em>, possivelmente do grego χυμεία (khymeía), "fusão de metais". A ciência que estuda a composição, estrutura, propriedades e transformações da matéria — dos átomos às moléculas, das reações às sínteses que sustentam a vida e a civilização.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~300</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="qui-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabQui('qui-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabQui('qui-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabQui('qui-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabQui('qui-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabQui('qui-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-qui-ramos">
+          <div class="sec-title">Ramos da Química</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-geral-e-inorganica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-geral-e-inorganica">⚗️</span>
+                <div>
+                  <div class="branch-name">Química Geral e Inorgânica</div>
+                  <div class="branch-latin">materia · a base de tudo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os elementos, compostos inorgânicos e as leis fundamentais que governam a matéria — teoria atômica, tabela periódica, ligações químicas (iônica, covalente, metálica), estequiometria, equilíbrio e termodinâmica química. Ácidos, bases, sais, óxidos e reações de oxirredução são seus temas centrais. É o ponto de partida obrigatório de toda a química — a base sobre a qual os ramos especializados se constroem.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tabela periódica</span><span class="branch-topic-tag">Ligações químicas</span><span class="branch-topic-tag">Estequiometria</span><span class="branch-topic-tag">Ácidos e bases</span><span class="branch-topic-tag">Óxido-redução</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-organica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-organica">🔗</span>
+                <div>
+                  <div class="branch-name">Química Orgânica</div>
+                  <div class="branch-latin">organicus · a química do carbono</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo dos compostos de carbono e suas reações — a base molecular da vida. Funções orgânicas (hidrocarbonetos, alcoóis, aldeídos, cetonas, ácidos carboxílicos, aminas, ésteres), isomeria, mecanismos de reação (substituição, adição, eliminação) e síntese orgânica. O carbono forma 4 ligações, cria cadeias e anéis de complexidade ilimitada — os 10 milhões de compostos orgânicos conhecidos superam todos os outros elementos combinados.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Funções orgânicas</span><span class="branch-topic-tag">Isomeria</span><span class="branch-topic-tag">Mecanismos de reação</span><span class="branch-topic-tag">Síntese orgânica</span><span class="branch-topic-tag">Aromáticos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--fisico-quimica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--fisico-quimica">⚡</span>
+                <div>
+                  <div class="branch-name">Físico-Química</div>
+                  <div class="branch-latin">physica chemia · energia e transformação</div>
+                </div>
+              </div>
+              <div class="branch-desc">A ponte entre física e química — estuda as bases energéticas e cinéticas das reações. Termodinâmica química (entalpia, entropia, energia livre de Gibbs), cinética química (velocidade de reação, lei de velocidade, energia de ativação, catálise), equilíbrio químico (constante de equilíbrio, princípio de Le Chatelier) e eletroquímica (pilhas, eletrólise, potencial padrão) constituem seus pilares.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Termodinâmica</span><span class="branch-topic-tag">Cinética química</span><span class="branch-topic-tag">Equilíbrio</span><span class="branch-topic-tag">Le Chatelier</span><span class="branch-topic-tag">Eletroquímica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-quantica-e-estrutura-eletronica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-quantica-e-estrutura-eletronica">⚛️</span>
+                <div>
+                  <div class="branch-name">Química Quântica e Estrutura Eletrônica</div>
+                  <div class="branch-latin">quantum chemia · elétrons e orbitais</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica a mecânica quântica à estrutura eletrônica dos átomos e moléculas. Orbitais atômicos e moleculares, hibridização (sp, sp², sp³), teoria do funcional de densidade (DFT), método de Hartree-Fock e cálculo ab initio explicam propriedades moleculares a partir de primeiros princípios. É a teoria mais fundamental da química — todo o resto é consequência das equações de Schrödinger aplicadas a núcleos e elétrons.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Orbitais moleculares</span><span class="branch-topic-tag">Hibridização</span><span class="branch-topic-tag">DFT</span><span class="branch-topic-tag">Hartree-Fock</span><span class="branch-topic-tag">Ab initio</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--bioquimica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--bioquimica">🧬</span>
+                <div>
+                  <div class="branch-name">Bioquímica</div>
+                  <div class="branch-latin">bios + chemia · a química da vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as moléculas e reações químicas nos organismos vivos. As quatro grandes classes de biomoléculas — carboidratos, lipídeos, proteínas e ácidos nucleicos (DNA, RNA) — e seus metabolismos (glicólise, ciclo de Krebs, cadeia respiratória, fotossíntese). A estrutura de proteínas (primária, secundária, terciária, quaternária) determina sua função. A bioquímica moderna inclui proteômica, metabolômica e química de sistemas biológicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Proteínas</span><span class="branch-topic-tag">DNA e RNA</span><span class="branch-topic-tag">Metabolismo</span><span class="branch-topic-tag">Enzimas</span><span class="branch-topic-tag">Ciclo de Krebs</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-analitica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-analitica">🔬</span>
+                <div>
+                  <div class="branch-name">Química Analítica</div>
+                  <div class="branch-latin">analysis · identificar e quantificar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Desenvolve e aplica métodos para identificar (análise qualitativa) e quantificar (análise quantitativa) compostos em amostras complexas. Volumetria, gravimetria, espectroscopia (UV-Vis, IV, RMN, massa), cromatografia (CG, HPLC) e eletroanalítica (potenciometria, voltametria) são suas técnicas centrais. Fundamental para controle de qualidade, medicina forense, diagnóstico clínico, pesquisa ambiental e indústria farmacêutica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Espectroscopia</span><span class="branch-topic-tag">Cromatografia</span><span class="branch-topic-tag">RMN</span><span class="branch-topic-tag">Espectrometria de massa</span><span class="branch-topic-tag">Volumetria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-industrial-e-de-polimeros" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-industrial-e-de-polimeros">🏭</span>
+                <div>
+                  <div class="branch-name">Química Industrial e de Polímeros</div>
+                  <div class="branch-latin">industria · transformar em escala</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica a química à produção em larga escala — fertilizantes (processo Haber-Bosch para amônia), petroquímica (craqueamento, destilação fracionada), plásticos, fibras sintéticas, corantes, cimentos e semicondutores. A química de polímeros estuda macromoléculas — polietileno, nylon, borracha sintética, poliéster — suas sínteses (adição, condensação) e propriedades mecânicas e térmicas. Materiais avançados como nanotubos de carbono, grafeno e polímeros condutores são a fronteira.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Haber-Bosch</span><span class="branch-topic-tag">Polímeros</span><span class="branch-topic-tag">Petroquímica</span><span class="branch-topic-tag">Plásticos</span><span class="branch-topic-tag">Nanomateriais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-medicinal-e-farmaceutica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-medicinal-e-farmaceutica">💊</span>
+                <div>
+                  <div class="branch-name">Química Medicinal e Farmacêutica</div>
+                  <div class="branch-latin">medicina chemia · moléculas que curam</div>
+                </div>
+              </div>
+              <div class="branch-desc">Projeta e sintetiza moléculas com atividade biológica terapêutica. A relação estrutura-atividade (SAR) guia o design de fármacos — pequenas mudanças na estrutura alteram drasticamente a potência, seletividade e toxicidade. Drug discovery moderno usa triagem de alto rendimento (HTS), química combinatória e modelagem molecular. Farmacocinética (absorção, distribuição, metabolismo, excreção — ADME) determina se uma molécula promissora torna-se medicamento.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">SAR</span><span class="branch-topic-tag">Drug design</span><span class="branch-topic-tag">ADME</span><span class="branch-topic-tag">Síntese total</span><span class="branch-topic-tag">Química combinatória</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-ambiental-e-verde" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-ambiental-e-verde">🌿</span>
+                <div>
+                  <div class="branch-name">Química Ambiental e Verde</div>
+                  <div class="branch-latin">natura chemia · química sustentável</div>
+                </div>
+              </div>
+              <div class="branch-desc">A química ambiental estuda as transformações químicas nos ecossistemas — ciclo do carbono, nitrogênio e enxofre; poluentes orgânicos persistentes; metais pesados; destruição da camada de ozônio. A química verde (Anastas & Warner, 12 princípios, 1998) propõe redesenhar processos para eliminar resíduos na fonte, usar solventes seguros, economizar energia e usar matérias-primas renováveis. Catálise verde e química supercrítica são suas ferramentas centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">12 princípios</span><span class="branch-topic-tag">Poluentes</span><span class="branch-topic-tag">Catálise verde</span><span class="branch-topic-tag">Ciclo do carbono</span><span class="branch-topic-tag">Solventes verdes</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--eletroquimica-e-quimica-de-energia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--eletroquimica-e-quimica-de-energia">🔋</span>
+                <div>
+                  <div class="branch-name">Eletroquímica e Química de Energia</div>
+                  <div class="branch-latin">electrum · corrente e transformação</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a relação entre energia elétrica e reações químicas. Pilhas e baterias (Li-ion, estado sólido), células a combustível (H₂/O₂), eletrólise industrial (produção de alumínio, cloro, hidrogênio verde) e corrosão. A equação de Nernst relaciona concentração e potencial. O desenvolvimento de baterias de alta densidade energética é um dos desafios mais urgentes para a transição energética — mobilidade elétrica e armazenamento de renováveis dependem desta química.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Baterias Li-ion</span><span class="branch-topic-tag">Células a combustível</span><span class="branch-topic-tag">Hidrogênio verde</span><span class="branch-topic-tag">Nernst</span><span class="branch-topic-tag">Corrosão</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--quimica-de-materiais-e-estado-solido" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--quimica-de-materiais-e-estado-solido">🧱</span>
+                <div>
+                  <div class="branch-name">Química de Materiais e Estado Sólido</div>
+                  <div class="branch-latin">solidus · estrutura cristalina e propriedades</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a relação entre estrutura atômica/cristalina e propriedades macroscópicas de sólidos — metais, cerâmicas, semicondutores, supercondutores e materiais amorfos. Difração de raios-X revela estruturas cristalinas. Defeitos de rede, dopagem de semicondutores e transições de fase são seus temas. Materiais com propriedades extraordinárias — supercondutores de alta temperatura, metamateriais, MOFs (estruturas metal-orgânicas) — são sua fronteira mais ativa.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cristalografia</span><span class="branch-topic-tag">Semicondutores</span><span class="branch-topic-tag">Supercondutores</span><span class="branch-topic-tag">Defeitos de rede</span><span class="branch-topic-tag">MOFs</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="quimica--termodinamica-e-cinetica-quimica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="quimica--termodinamica-e-cinetica-quimica">🌡️</span>
+                <div>
+                  <div class="branch-name">Termodinâmica e Cinética Química</div>
+                  <div class="branch-latin">thermos + dynamis · calor e movimento</div>
+                </div>
+              </div>
+              <div class="branch-desc">A termodinâmica química responde "uma reação pode ocorrer?" — via variação de energia livre de Gibbs (ΔG = ΔH − TΔS). A cinética responde "com que velocidade ocorre?" — lei de velocidade, equação de Arrhenius e teoria do estado de transição. A catálise (heterogênea e enzimática) reduz a energia de ativação sem alterar o equilíbrio. Fotoquímica, reações em cadeia e reações explosivas são extensões do campo com aplicações industriais e de segurança críticas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Energia livre de Gibbs</span><span class="branch-topic-tag">Arrhenius</span><span class="branch-topic-tag">Catálise</span><span class="branch-topic-tag">Estado de transição</span><span class="branch-topic-tag">Fotoquímica</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Inorgânica</span><span class="conn-arrow">→</span><span class="conn-node root">Orgânica</span><span class="conn-arrow">→</span><span class="conn-node">Bioquímica</span><span class="conn-arrow">→</span><span class="conn-node">Medicinal</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Quântica</span><span class="conn-arrow">→</span><span class="conn-node root">Físico-Química</span><span class="conn-arrow">↔</span><span class="conn-node">Termodinâmica</span><span class="conn-arrow">↔</span><span class="conn-node">Eletroquímica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Analítica</span><span class="conn-arrow">↔</span><span class="conn-node">Ambiental</span><span class="conn-arrow">·</span><span class="conn-node">Industrial</span><span class="conn-arrow">↔</span><span class="conn-node">Materiais</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-qui-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-qui-cronologia">
+          <div class="sec-title">Cronologia da Química</div>
+          <div class="sec-subtitle">Da alquimia à química quântica e sustentável</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Nada se cria, nada se perde, tudo se transforma."</div>
+            <div class="quote-author">— Antoine Lavoisier, Lei da Conservação da Massa, 1789</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XVII</div>
+              <div class="hist-event">Alquimia — A Pré-história da Química</div>
+              <div class="hist-detail">Por milênios, a transformação da matéria foi domínio da alquimia — mistura de filosofia, espiritualidade e experimentação prática. Egípcios dominavam metalurgia, tingimento e fabricação de vidro. Alquimistas árabes (Jabir ibn Hayyan, ~750–815 d.C.) desenvolveram ácidos, álcalis e destilação — e introduziram o rigor experimental na tradição. A busca pela pedra filosofal (transmutação de metais em ouro) e pelo elixir da vida motivou séculos de experimentação que acumularam conhecimento prático sobre substâncias, mesmo sem teoria coerente. Paracelso (~1530) aplica substâncias químicas à medicina.</div>
+              <div class="hist-names"><span class="hist-name-tag">Jabir ibn Hayyan</span><span class="hist-name-tag">Paracelso</span><span class="hist-name-tag">Destilação</span><span class="hist-name-tag">Alquimia árabe</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1661–1789</div>
+              <div class="hist-event">Boyle, Stahl e o Fim do Flogisto</div>
+              <div class="hist-detail">Robert Boyle publica <em>The Sceptical Chymist</em> (1661) — separa química da alquimia e define elemento como substância que não pode ser decomposta. Formula a lei dos gases que leva seu nome (PV = constante a T fixo). Stahl propõe o flogisto (~1703) — substância hipotética liberada na combustão — teoria dominante por décadas. Priestley isola o oxigênio (1774). Scheele descobre vários elementos (cloro, manganês, bário). A teoria do flogisto só será derrubada por Lavoisier com experimentos quantitativos precisos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Boyle</span><span class="hist-name-tag">Stahl</span><span class="hist-name-tag">Priestley</span><span class="hist-name-tag">Scheele</span><span class="hist-name-tag">Flogisto</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1789–1830</div>
+              <div class="hist-event">Lavoisier, Dalton e o Nascimento da Química Moderna</div>
+              <div class="hist-detail">Lavoisier publica o <em>Traité Élémentaire de Chimie</em> (1789) — a revolução química. Com balança de precisão, demonstra a conservação da massa, derruba o flogisto, nomeia o oxigênio e o hidrogênio e sistematiza a nomenclatura química. É guilhotinado na Revolução Francesa (1794). John Dalton propõe a teoria atômica (1803–1808) — cada elemento é composto de átomos idênticos com massa característica. Gay-Lussac formula a lei dos volumes de gás. Berzelius introduz os símbolos químicos modernos (H, O, C, N...).</div>
+              <div class="hist-names"><span class="hist-name-tag">Lavoisier</span><span class="hist-name-tag">Dalton</span><span class="hist-name-tag">Berzelius</span><span class="hist-name-tag">Gay-Lussac</span><span class="hist-name-tag">Teoria atômica</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1828–1890</div>
+              <div class="hist-event">Síntese Orgânica, Tabela Periódica e Termodinâmica</div>
+              <div class="hist-detail">Wöhler sintetiza ureia a partir de substâncias inorgânicas (1828) — destrói o vitalismo e funda a química orgânica como disciplina. Kekulé propõe a estrutura hexagonal do benzeno (1865) — fundação da química aromática. Mendeleev publica a Tabela Periódica (1869) — ordena os 63 elementos conhecidos por massa atômica e prevê elementos ainda não descobertos (gálio, germânio, escândio). Clausius e Kelvin desenvolvem termodinâmica. Arrhenius propõe a teoria eletrolítica da dissociação (1887).</div>
+              <div class="hist-names"><span class="hist-name-tag">Wöhler</span><span class="hist-name-tag">Kekulé</span><span class="hist-name-tag">Mendeleev</span><span class="hist-name-tag">Clausius</span><span class="hist-name-tag">Arrhenius</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1890–1940</div>
+              <div class="hist-event">Química Quântica, Radioatividade e a Grande Síntese</div>
+              <div class="hist-detail">Marie e Pierre Curie descobrem polônio e rádio (1898) — inaugurando a química nuclear. Rutherford propõe o modelo atômico nuclear (1911). Bohr adiciona os níveis de energia (1913). A mecânica quântica de Schrödinger e Heisenberg (~1926) funda a química quântica. Haber e Bosch desenvolvem a síntese industrial de amônia (~1909–13) — processo que fertiliza metade dos alimentos do mundo. Lewis propõe a ligação covalente via pares de elétrons (1916). Pauling publica <em>The Nature of the Chemical Bond</em> (1939).</div>
+              <div class="hist-names"><span class="hist-name-tag">Marie Curie</span><span class="hist-name-tag">Rutherford</span><span class="hist-name-tag">Bohr</span><span class="hist-name-tag">Haber-Bosch</span><span class="hist-name-tag">Pauling</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1940–1980</div>
+              <div class="hist-event">Polímeros, Espectroscopia e a Revolução Biomolecular</div>
+              <div class="hist-detail">Nylon (Carothers/DuPont, 1935), polietileno, poliéster e borracha sintética transformam a indústria. Watson e Crick resolvem a estrutura do DNA (1953) com dados de difração de raios-X de Franklin — fundando a biologia molecular e a bioquímica moderna. Woodward realiza sínteses orgânicas totais de moléculas naturais complexas (colesterol, clorofila, vitamina B12). RMN (Ressonância Magnética Nuclear) torna-se ferramenta essencial de identificação molecular. Chromatografia e espectrometria de massa revolucionam a análise química.</div>
+              <div class="hist-names"><span class="hist-name-tag">Watson e Crick</span><span class="hist-name-tag">Rosalind Franklin</span><span class="hist-name-tag">Woodward</span><span class="hist-name-tag">RMN</span><span class="hist-name-tag">Polietileno</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2010</div>
+              <div class="hist-event">Nanotecnologia, Química Verde e Computacional</div>
+              <div class="hist-detail">Buckminster Fuller e Smalley descobrem os fulerenos C₆₀ (1985 — Nobel 1996). Iijima descobre nanotubos de carbono (1991). Novoselov e Geim isolam o grafeno (2004 — Nobel 2010). A química verde emerge como paradigma: Anastas e Warner publicam os 12 princípios (1998). A química computacional (DFT, dinâmica molecular) permite simular reações sem síntese laboratorial. Proteínas dobráveis são simuladas. O desenvolvimento de fármacos acelerado por triagem computacional transforma a indústria farmacêutica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Fulerenos</span><span class="hist-name-tag">Nanotubos</span><span class="hist-name-tag">Grafeno</span><span class="hist-name-tag">Química verde</span><span class="hist-name-tag">DFT</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2010 – Presente</div>
+              <div class="hist-event">AlphaFold, CRISPR-Química e a Transição Energética</div>
+              <div class="hist-detail">AlphaFold2 (DeepMind, 2020) resolve o problema do dobramento de proteínas em dias — 50 anos de desafio da bioquímica estrutural resolvido por IA. CRISPR-Cas9 (Doudna, Charpentier — Nobel 2020) é uma ferramenta química de edição genética de precisão. A corrida por baterias de estado sólido, hidrogênio verde e catalisadores de CO₂ mobiliza a química para a transição energética. Síntese automatizada com robôs e IA (Cronin Lab, IBM RXN) acelera a descoberta de novos materiais e fármacos dramaticamente.</div>
+              <div class="hist-names"><span class="hist-name-tag">AlphaFold</span><span class="hist-name-tag">CRISPR</span><span class="hist-name-tag">Baterias de estado sólido</span><span class="hist-name-tag">Hidrogênio verde</span><span class="hist-name-tag">Síntese robótica</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A química é a ciência das transformações da matéria — e toda transformação é uma oportunidade."</div>
+            <div class="quote-author">— Linus Pauling</div>
+          </div>
+        </div>
+        <!-- /panel-qui-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-qui-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A química é o estudo da matéria, mas eu prefiro dizer que ela é o estudo da mudança."</div>
+            <div class="quote-author">— Walter White, <em>Breaking Bad</em> (ficção) — mas a definição é precisa</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Atkins</div>
+              <div class="ref-info">
+                <div class="ref-title">Físico-Química</div>
+                <div class="ref-author">Peter Atkins &amp; Julio de Paula · 10ª ed. 2014 · Oxford University Press</div>
+                <div class="ref-note">O texto de referência mais adotado em físico-química no mundo — rigoroso, abrangente e bem escrito. Cobre termodinâmica, cinética, equilíbrio, eletroquímica, espectroscopia e estrutura molecular com profundidade e exemplos claros. Cada edição incorpora desenvolvimentos recentes. Para quem quer dominar a base quantitativa da química — das leis dos gases à mecânica quântica aplicada — este é o ponto de partida canônico.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Clayden</div>
+              <div class="ref-info">
+                <div class="ref-title">Organic Chemistry</div>
+                <div class="ref-author">Clayden, Greeves &amp; Warren · 2ª ed. 2012 · Oxford University Press</div>
+                <div class="ref-note">O melhor texto de química orgânica já escrito — clareza, profundidade e elegância raras. Clayden não apenas descreve reações: explica os mecanismos com lógica arrow-pushing, conecta estrutura a reatividade e ensina a pensar como químico. Considerado por estudantes e professores a obra que mais claramente transmite o "pensamento orgânico". Leitura obrigatória para qualquer estudante sério de química orgânica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Pauling</div>
+              <div class="ref-info">
+                <div class="ref-title">The Nature of the Chemical Bond</div>
+                <div class="ref-author">Linus Pauling · 3ª ed. 1960 · Cornell University Press</div>
+                <div class="ref-note">Um dos livros mais citados da história da ciência. Pauling (único vencedor de dois Nobel não compartilhados — Química 1954 e Paz 1962) estabelece os princípios da ligação química — eletronegatividade, hibridização, ressonância, ligação de hidrogênio e geometria molecular. Transformou como químicos pensam sobre estrutura molecular. Ainda hoje leitura relevante para compreender os fundamentos conceituais da ligação química.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Stryer</div>
+              <div class="ref-info">
+                <div class="ref-title">Bioquímica</div>
+                <div class="ref-author">Berg, Tymoczko, Stryer &amp; Gatto · 9ª ed. 2019 · W. H. Freeman</div>
+                <div class="ref-note">O texto de bioquímica mais adotado em cursos de medicina, biologia e farmácia no mundo. Cobre estrutura e função de proteínas, enzimas, metabolismo (glicólise, ciclo de Krebs, cadeia respiratória, fotossíntese), ácidos nucleicos e biossinalização com clareza e riqueza visual incomparáveis. Cada edição reflete os avanços mais recentes — de estruturas por crioEM a sistemas CRISPR. Indispensável na graduação e além.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Housecroft</div>
+              <div class="ref-info">
+                <div class="ref-title">Química Inorgânica</div>
+                <div class="ref-author">Housecroft &amp; Sharpe · 5ª ed. 2018 · Pearson</div>
+                <div class="ref-note">O texto mais completo e atualizado de química inorgânica para graduação e pós-graduação. Cobre tabela periódica e tendências periódicas, grupos principais, metais de transição, organometálicos, química de coordenação, bioinorgânica e materiais sólidos com rigor e profundidade. As tabelas de dados e ilustrações de estruturas cristalinas são referência constante. Complementar ao Shriver para quem quer dois pontos de vista sobre o mesmo material.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Chang</div>
+              <div class="ref-info">
+                <div class="ref-title">Química Geral: Os Conceitos Essenciais</div>
+                <div class="ref-author">Raymond Chang &amp; Jason Overby · 7ª ed. 2016 · McGraw-Hill</div>
+                <div class="ref-note">O livro introdutório de química geral mais adotado no mundo em nível universitário — claro, bem estruturado e rico em exemplos e problemas resolvidos. Cobre estequiometria, termodinâmica, cinética, equilíbrio, eletroquímica e química nuclear com progressão pedagógica cuidadosa. Ponto de entrada ideal para quem inicia a graduação em qualquer área das ciências exatas, biológicas ou da saúde.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-qui-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-qui-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="qui-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="reação">Reação</option>
+                <option value="conceito">Conceito</option>
+                <option value="fórmula">Fórmula / equação</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="qui-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Inorgânica">Química Geral e Inorgânica</option>
+                <option value="Orgânica">Química Orgânica</option>
+                <option value="Físico-Química">Físico-Química</option>
+                <option value="Quântica">Química Quântica</option>
+                <option value="Bioquímica">Bioquímica</option>
+                <option value="Analítica">Química Analítica</option>
+                <option value="Industrial">Química Industrial e Polímeros</option>
+                <option value="Medicinal">Química Medicinal</option>
+                <option value="Ambiental">Química Ambiental e Verde</option>
+                <option value="Eletroquímica">Eletroquímica e Energia</option>
+                <option value="Materiais">Química de Materiais</option>
+                <option value="Termodinâmica">Termodinâmica e Cinética</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="qui-note-textarea" placeholder="Escreva sua anotação sobre reação, conceito, fórmula ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteQui()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="qui-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesQui('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesQui('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesQui('reação', this)">Reações</button>
+            <button class="notes-filter-btn" onclick="filterNotesQui('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesQui('fórmula', this)">Fórmulas</button>
+            <button class="notes-filter-btn" onclick="filterNotesQui('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="qui-notes-list"></div>
+        </div>
+        <!-- /panel-qui-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-qui-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="administracao--minijogos">🧪</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Química serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Balanceie a Equação</span>
+              <span class="game-coming-tag">Qual o Elemento?</span>
+              <span class="game-coming-tag">Função Orgânica</span>
+              <span class="game-coming-tag">Tabela Periódica</span>
+              <span class="game-coming-tag">Reação ou Não?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-qui-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-quimica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('quimica', 'Química'); });</script>
+  </body>
+</html>

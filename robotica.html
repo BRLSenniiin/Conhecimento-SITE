@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Robótica — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="robotica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ROBÓTICA ════ -->
+    <div class="view" id="view-robotica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Robotica</em><br />— máquinas que agem no mundo.</h1>
+            <p class="mat-hero-desc">Do tcheco <em>robota</em> (servidão, trabalho forçado), cunhado por Karel Čapek em 1920. A ciência e engenharia de sistemas mecânicos autônomos ou semiautônomos capazes de perceber, raciocinar e agir — integrando mecânica, eletrônica, computação e inteligência artificial.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~70</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="rob-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabRob('rob-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabRob('rob-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabRob('rob-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabRob('rob-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabRob('rob-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-rob-ramos">
+          <div class="sec-title">Ramos da Robótica</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de projeto e estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--cinematica-e-dinamica-de-robos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--cinematica-e-dinamica-de-robos">⚙️</span>
+                <div>
+                  <div class="branch-name">Cinemática e Dinâmica de Robôs</div>
+                  <div class="branch-latin">kinema · o movimento das máquinas</div>
+                </div>
+              </div>
+              <div class="branch-desc">A base matemática de todo robô manipulador — como os elos e juntas se movem no espaço. Cinemática direta calcula a posição do efetuador dado os ângulos das juntas; a inversa faz o caminho oposto (problema mais difícil, com múltiplas soluções). A dinâmica adiciona forças, torques e inércia. Matrizes de transformação homogênea (Denavit-Hartenberg), Jacobiano e espaço de configuração são suas ferramentas centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cinemática direta e inversa</span><span class="branch-topic-tag">Denavit-Hartenberg</span><span class="branch-topic-tag">Jacobiano</span><span class="branch-topic-tag">Espaço de juntas</span><span class="branch-topic-tag">Dinâmica de Newton-Euler</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--navegacao-localizacao-e-mapeamento-slam" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--navegacao-localizacao-e-mapeamento-slam">🗺️</span>
+                <div>
+                  <div class="branch-name">Navegação, Localização e Mapeamento (SLAM)</div>
+                  <div class="branch-latin">navigatio · saber onde estou e para onde ir</div>
+                </div>
+              </div>
+              <div class="branch-desc">O problema central da robótica móvel: um robô precisa simultaneamente construir um mapa do ambiente e localizar-se nele — SLAM (Simultaneous Localization and Mapping). Filtros de Kalman, filtros de partículas, grafos de pose e técnicas de visão computacional são suas ferramentas. O planejamento de trajetória (RRT, A*, Dijkstra) complementa ao definir caminhos seguros de um ponto a outro em ambientes com obstáculos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">SLAM</span><span class="branch-topic-tag">Filtro de Kalman</span><span class="branch-topic-tag">RRT · A*</span><span class="branch-topic-tag">Planejamento de trajetória</span><span class="branch-topic-tag">Odometria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--percepcao-e-visao-robotica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--percepcao-e-visao-robotica">👁️</span>
+                <div>
+                  <div class="branch-name">Percepção e Visão Robótica</div>
+                  <div class="branch-latin">perceptio · o robô que enxerga e interpreta</div>
+                </div>
+              </div>
+              <div class="branch-desc">Equipa robôs com capacidade de interpretar o ambiente por câmeras, LiDAR, radar, sonares e outros sensores. Detecção e rastreamento de objetos, estimativa de pose 6D, segmentação semântica de cenas e fusão de sensores são suas tarefas. Redes convolucionais (CNNs) revolucionaram a visão robótica — YOLO, PointNet e redes de profundidade monocular tornam robôs capazes de entender cenas complexas em tempo real.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Visão computacional</span><span class="branch-topic-tag">LiDAR</span><span class="branch-topic-tag">Detecção de objetos</span><span class="branch-topic-tag">Fusão de sensores</span><span class="branch-topic-tag">Pose 6D</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--controle-de-robos-e-sistemas-de-atuacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--controle-de-robos-e-sistemas-de-atuacao">🤖</span>
+                <div>
+                  <div class="branch-name">Controle de Robôs e Sistemas de Atuação</div>
+                  <div class="branch-latin">actio · transformar decisão em movimento</div>
+                </div>
+              </div>
+              <div class="branch-desc">Traduz decisões em movimentos físicos — motores, servos, atuadores pneumáticos, hidráulicos e músculos artificiais. Controle PID clássico, controle por torque computado, controle adaptativo e controle preditivo por modelo (MPC) são as abordagens principais. Impedância e controle de força permitem interação segura com objetos e humanos. Atuadores suaves (soft robotics) adicionam conformidade mecânica para tarefas delicadas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">PID</span><span class="branch-topic-tag">Controle por torque</span><span class="branch-topic-tag">MPC</span><span class="branch-topic-tag">Atuadores suaves</span><span class="branch-topic-tag">Controle de força</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--aprendizado-por-reforco-e-ia-robotica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--aprendizado-por-reforco-e-ia-robotica">🧠</span>
+                <div>
+                  <div class="branch-name">Aprendizado por Reforço e IA Robótica</div>
+                  <div class="branch-latin">reinforcementum · aprender fazendo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Robôs que aprendem comportamentos por tentativa e erro — recebem recompensas por ações bem-sucedidas e penalidades por falhas. Deep Reinforcement Learning (DRL) combinou redes neurais profundas com RL — o AlphaGo, o OpenAI Five e os robôs de manipulação da Boston Dynamics e Agility Robotics usam DRL. Sim-to-real transfer (treinar em simulação, implantar no mundo real) e imitation learning são fronteiras ativas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Aprendizado por reforço</span><span class="branch-topic-tag">DRL</span><span class="branch-topic-tag">Sim-to-real</span><span class="branch-topic-tag">Imitation learning</span><span class="branch-topic-tag">Políticas neurais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--robotica-colaborativa-cobots" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--robotica-colaborativa-cobots">🤝</span>
+                <div>
+                  <div class="branch-name">Robótica Colaborativa (Cobots)</div>
+                  <div class="branch-latin">collaboratio · homem e máquina juntos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Robôs projetados para trabalhar lado a lado com humanos com segurança — sem grades de proteção. Detecção de colisão, controle de força suave, interfaces intuitivas de programação e certificações de segurança (ISO/TS 15066) definem o campo. Universal Robots, FANUC CR-series e ABB YuMi são líderes de mercado. Cobots transformaram manufatura de pequenas e médias empresas — programáveis por não especialistas em minutos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Segurança colaborativa</span><span class="branch-topic-tag">ISO/TS 15066</span><span class="branch-topic-tag">Programação intuitiva</span><span class="branch-topic-tag">Universal Robots</span><span class="branch-topic-tag">Força limitada</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--veiculos-autonomos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--veiculos-autonomos">🚗</span>
+                <div>
+                  <div class="branch-name">Veículos Autônomos</div>
+                  <div class="branch-latin">autonomia · o robô que dirige</div>
+                </div>
+              </div>
+              <div class="branch-desc">Veículos capazes de navegar sem intervenção humana — carros, caminhões, drones, navios e aeronaves autônomos. A pilha tecnológica inclui LiDAR, câmeras, radar, GPS, fusão de sensores, SLAM, predição de comportamento de outros agentes e planejamento de missão. Os níveis SAE (0–5) classificam a autonomia. Waymo, Tesla Autopilot e Cruise são os projetos mais avançados. Regulação, ética de colisões e responsabilidade legal são seus desafios centrais não-técnicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Níveis SAE</span><span class="branch-topic-tag">LiDAR · radar</span><span class="branch-topic-tag">Predição de comportamento</span><span class="branch-topic-tag">Waymo</span><span class="branch-topic-tag">Ética de colisões</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--robotica-medica-e-reabilitacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--robotica-medica-e-reabilitacao">🦿</span>
+                <div>
+                  <div class="branch-name">Robótica Médica e Reabilitação</div>
+                  <div class="branch-latin">medicina + machina · precisão cirúrgica</div>
+                </div>
+              </div>
+              <div class="branch-desc">Robôs que auxiliam cirurgiões, reabilitam pacientes e substituem membros perdidos. O sistema Da Vinci realiza cirurgias minimamente invasivas com precisão submilimétrica. Exoesqueletos (Ekso, ReWalk) restauram mobilidade a paraplégicos. Próteses mioelétricas controladas por sinais musculares (EMG) e interfaces neurais diretas representam a fronteira. Robôs de reabilitação como o Lokomat automatizam fisioterapia intensiva com dados quantitativos de progresso.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Da Vinci</span><span class="branch-topic-tag">Exoesqueletos</span><span class="branch-topic-tag">Próteses mioelétricas</span><span class="branch-topic-tag">Interface neural</span><span class="branch-topic-tag">Lokomat</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--robotica-de-exploracao-e-ambientes-extremos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--robotica-de-exploracao-e-ambientes-extremos">🌊</span>
+                <div>
+                  <div class="branch-name">Robótica de Exploração e Ambientes Extremos</div>
+                  <div class="branch-latin">exploratio · onde humanos não podem ir</div>
+                </div>
+              </div>
+              <div class="branch-desc">Robôs projetados para ambientes inacessíveis ou perigosos para humanos — espaço exterior, fundos oceânicos, zonas de desastre nuclear e interior de vulcões. Os rovers Curiosity e Perseverance exploram Marte autonomamente com latências de comunicação de até 24 minutos. ROVs (veículos operados remotamente) exploram o fundo do oceano. Robôs de desastre (DARPA Robotics Challenge) navegam ambientes pós-catástrofe. Cada ambiente impõe restrições únicas de energia, comunicação e autonomia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Rovers de Marte</span><span class="branch-topic-tag">ROVs oceânicos</span><span class="branch-topic-tag">Autonomia com latência</span><span class="branch-topic-tag">DARPA Challenge</span><span class="branch-topic-tag">Ambientes hostis</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--robotica-de-enxame-e-sistemas-multiagente" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--robotica-de-enxame-e-sistemas-multiagente">🐜</span>
+                <div>
+                  <div class="branch-name">Robótica de Enxame e Sistemas Multiagente</div>
+                  <div class="branch-latin">examen · inteligência coletiva distribuída</div>
+                </div>
+              </div>
+              <div class="branch-desc">Inspirada em insetos sociais — abelhas, formigas, térmitas — a robótica de enxame coordena centenas ou milhares de robôs simples para emergir comportamentos complexos sem controle centralizado. Cada robô segue regras locais simples; o comportamento global emerge da interação. Aplicações em busca e resgate, mapeamento de áreas extensas, construção coletiva e vigilância distribuída. A Intel coreografou 1.000 drones em luz sincronizada usando enxame — paradigma de espetáculos modernos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Comportamento emergente</span><span class="branch-topic-tag">Regras locais</span><span class="branch-topic-tag">Drones em enxame</span><span class="branch-topic-tag">Busca e resgate</span><span class="branch-topic-tag">Stigmergia</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="robotica--soft-robotics-e-robotica-bioinspirada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="robotica--soft-robotics-e-robotica-bioinspirada">🧬</span>
+                <div>
+                  <div class="branch-name">Soft Robotics e Robótica Bioinspirada</div>
+                  <div class="branch-latin">mollis · a máquina que imita a vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">Robôs construídos com materiais macios, flexíveis e deformáveis — silicone, hidrogéis, polímeros eletricamente ativos — inspirados em tentáculos de polvos, línguas de camaleões e barbatanas de peixes. Sem juntas rígidas, adaptam-se naturalmente a objetos irregulares — ideais para manipulação de alimentos, assistência a idosos e exploração de ambientes não estruturados. Robôtica bioinspirada também estuda locomoção (robô-cobra, robô-guepardo) para eficiência energética superior.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Materiais macios</span><span class="branch-topic-tag">Atuadores pneumáticos suaves</span><span class="branch-topic-tag">Bioinspiração</span><span class="branch-topic-tag">Polvo robótico</span><span class="branch-topic-tag">Cheetah MIT</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Cinemática</span><span class="conn-arrow">→</span><span class="conn-node root">Controle</span><span class="conn-arrow">↔</span><span class="conn-node">IA Robótica</span><span class="conn-arrow">→</span><span class="conn-node">Veículos Autônomos</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Percepção</span><span class="conn-arrow">↔</span><span class="conn-node">SLAM</span><span class="conn-arrow">·</span><span class="conn-node root">Cobots</span><span class="conn-arrow">↔</span><span class="conn-node">Rob. Médica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Enxame</span><span class="conn-arrow">↔</span><span class="conn-node">Soft Robotics</span><span class="conn-arrow">·</span><span class="conn-node">Exploração</span><span class="conn-arrow">↔</span><span class="conn-node">IA Robótica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-rob-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-rob-cronologia">
+          <div class="sec-title">Cronologia da Robótica</div>
+          <div class="sec-subtitle">De Čapek ao robô humanoide e à IA incorporada</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Um robô não pode ferir um ser humano ou, por inação, permitir que um ser humano seja ferido."</div>
+            <div class="quote-author">— Isaac Asimov, Primeira Lei da Robótica, <em>Runaround</em>, 1942</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – 1920</div>
+              <div class="hist-event">Autômatos, Relógios e a Pré-história da Robótica</div>
+              <div class="hist-detail">Muito antes dos robôs modernos, engenheiros construíam autômatos mecânicos. Hero de Alexandria (~60 d.C.) criou dispositivos a vapor com movimento automático. Al-Jazari (~1206) projetou autômatos músicos movidos a água. Leonardo da Vinci esboçou um cavaleiro mecânico articulado (~1495). Vaucanson construiu um pato mecânico que "comia e digeria" grãos (~1739). Os jacquard de tecelagem automática (~1801) inspiraram Babbage e a computação. Karel Čapek cunha "robot" na peça <em>R.U.R.</em> (1920) — o termo que definirá a área.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hero de Alexandria</span><span class="hist-name-tag">Al-Jazari</span><span class="hist-name-tag">Vaucanson</span><span class="hist-name-tag">Čapek</span><span class="hist-name-tag">R.U.R.</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1940–1960</div>
+              <div class="hist-event">Asimov, Wiener e os Fundamentos Teóricos</div>
+              <div class="hist-detail">Isaac Asimov formula as Três Leis da Robótica em <em>Runaround</em> (1942) — framework ético fictício que influenciou décadas de debate real sobre segurança de IA. Norbert Wiener publica <em>Cybernetics</em> (1948) — a ciência dos sistemas de controle e comunicação em animais e máquinas, fundando a cibernética. George Devol patenteia o primeiro robô industrial programável (1954) — "Unimate". Devol e Joseph Engelberger instalam o primeiro Unimate na linha de montagem da General Motors em Ewing Township (1961).</div>
+              <div class="hist-names"><span class="hist-name-tag">Asimov</span><span class="hist-name-tag">Wiener</span><span class="hist-name-tag">George Devol</span><span class="hist-name-tag">Unimate</span><span class="hist-name-tag">General Motors</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1960–1980</div>
+              <div class="hist-event">Robôs Industriais, Shakey e os Primeiros Robôs Móveis</div>
+              <div class="hist-detail">A indústria automotiva adota robôs soldadores e pintores em larga escala. Shakey (SRI International, 1966–72) é o primeiro robô móvel com raciocínio — combina câmera, sensor de distância e planejamento lógico para navegar em ambientes simples. O braço PUMA (Unimation, 1978) torna-se o robô manipulador mais usado em laboratórios e fábricas. Stanford Arm, MIT Silver Arm e o SCARA são desenvolvidos para montagem de precisão. A robótica espacial avança com os rovers lunares Lunokhod soviéticos (1970–73).</div>
+              <div class="hist-names"><span class="hist-name-tag">Shakey</span><span class="hist-name-tag">PUMA</span><span class="hist-name-tag">Lunokhod</span><span class="hist-name-tag">Stanford Arm</span><span class="hist-name-tag">SCARA</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2000</div>
+              <div class="hist-event">Robótica Comportamental, ROS e a Revolução dos Sensores</div>
+              <div class="hist-detail">Rodney Brooks propõe a arquitetura de subsunção (1986) — robôs sem modelos internos do mundo, apenas comportamentos reativos em camadas. Cria o iRobot e o robô Cog (humanoide). O Honda P2/ASIMO demonstra locomoção bípede estável (~1996–2000). O Mars Pathfinder com o rover Sojourner (1997) é o primeiro rover marciano operacional. Sensores MEMS tornam acelerômetros e giroscópios baratos e miniaturizados. O ROS (Robot Operating System, 2007) nasce no Stanford AI Lab e torna-se o middleware padrão global.</div>
+              <div class="hist-names"><span class="hist-name-tag">Rodney Brooks</span><span class="hist-name-tag">ASIMO</span><span class="hist-name-tag">Sojourner</span><span class="hist-name-tag">ROS</span><span class="hist-name-tag">iRobot</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000–2015</div>
+              <div class="hist-event">DARPA Challenges, Boston Dynamics e a Era da Locomoção</div>
+              <div class="hist-detail">O DARPA Grand Challenge (2004–05) dispara a corrida por veículos autônomos — Stanley da Stanford vence em 2005. O DARPA Robotics Challenge (2011–15) estimula robôs humanoides para desastres — HUBO/DRC-HUBO vence. Boston Dynamics lança BigDog (2005), Atlas (2013) e Spot — robôs com locomoção dinâmica em terrenos irregulares que chocam o mundo. Curiosity chega a Marte (2012) e opera com autonomia crescente. DJI torna drones acessíveis ao público (~2013). O Roomba vende mais de 30 milhões de unidades de robôs domésticos.</div>
+              <div class="hist-names"><span class="hist-name-tag">DARPA Challenge</span><span class="hist-name-tag">Boston Dynamics</span><span class="hist-name-tag">Atlas</span><span class="hist-name-tag">Curiosity</span><span class="hist-name-tag">DJI</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2015–2020</div>
+              <div class="hist-event">Deep Learning, Cobots e a Robótica Logística</div>
+              <div class="hist-detail">Deep Learning transforma a percepção robótica — detecção de objetos, segmentação e estimativa de profundidade atingem nível humano. Amazon Robotics (ex-Kiva) implanta 200.000+ robôs em centros de distribuição. OpenAI treina mãos robóticas Dexterous Hand a resolver cubo de Rubik com RL (2019). Universal Robots lidera o mercado de cobots. A fusão de ROS2 com DDS standardiza comunicação em tempo real. Agility Robotics lança Cassie e depois Digit — robôs bípedes para logística de última milha.</div>
+              <div class="hist-names"><span class="hist-name-tag">Amazon Robotics</span><span class="hist-name-tag">OpenAI Dexterous Hand</span><span class="hist-name-tag">Universal Robots</span><span class="hist-name-tag">ROS2</span><span class="hist-name-tag">Digit</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2020 – Presente</div>
+              <div class="hist-event">Foundation Models, Humanoides e a Nova Era da Robótica Geral</div>
+              <div class="hist-detail">Modelos de linguagem e visão grandes (LLMs/VLMs) integram-se a robôs — RT-2 (Google DeepMind, 2023) transfere raciocínio de linguagem para ações físicas. Tesla Optimus, Figure 01, Agility Digit e Boston Dynamics Atlas elétrico competem no mercado de humanoides para manufatura. Perseverance coleta amostras de Marte para retorno futuro. Cirurgias autônomas supervisionadas (Verb Surgical, Intuitive) avançam. O debate sobre autonomia, alinhamento e responsabilidade de robôs com IA geral torna-se urgência pública.</div>
+              <div class="hist-names"><span class="hist-name-tag">RT-2</span><span class="hist-name-tag">Tesla Optimus</span><span class="hist-name-tag">Figure 01</span><span class="hist-name-tag">Perseverance</span><span class="hist-name-tag">Robótica geral</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O problema com robôs é que eles fazem exatamente o que você manda — não o que você quer."</div>
+            <div class="quote-author">— Rodney Brooks</div>
+          </div>
+        </div>
+        <!-- /panel-rob-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-rob-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Robótica é a engenharia de sistemas que percebem, raciocinam e agem."</div>
+            <div class="quote-author">— Bruno Siciliano</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Siciliano</div>
+              <div class="ref-info">
+                <div class="ref-title">Robotics: Modelling, Planning and Control</div>
+                <div class="ref-author">Siciliano, Sciavicco, Villani, Oriolo · 2009 · Springer</div>
+                <div class="ref-note">O texto de referência mais completo de robótica de manipuladores. Cobre cinemática direta e inversa, dinâmica, planejamento de trajetória, controle de posição e força com rigor matemático e exemplos práticos. Adotado em cursos de pós-graduação em todo o mundo. Disponível em parte gratuitamente. Para quem quer dominar os fundamentos matemáticos de braços robóticos — este é o ponto de partida canônico.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Thrun</div>
+              <div class="ref-info">
+                <div class="ref-title">Probabilistic Robotics</div>
+                <div class="ref-author">Sebastian Thrun, Wolfram Burgard, Dieter Fox · 2005 · MIT Press</div>
+                <div class="ref-note">A bíblia da robótica probabilística — SLAM, localização, mapeamento e planejamento sob incerteza. Thrun liderou o Stanley (vencedor do DARPA 2005) e fundou o projeto de carro autônomo do Google. O livro apresenta filtros de Kalman, filtros de partículas e redes bayesianas aplicados a robôs móveis com clareza e profundidade. Disponível gratuitamente em PDF no site dos autores — leitura obrigatória para robótica móvel.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Sutton</div>
+              <div class="ref-info">
+                <div class="ref-title">Reinforcement Learning: An Introduction</div>
+                <div class="ref-author">Sutton &amp; Barto · 2ª ed. 2018 · MIT Press</div>
+                <div class="ref-note">O texto fundador do aprendizado por reforço — base teórica de toda a robótica aprendente moderna. Cobre MDPs, Q-learning, gradiente de políticas, actor-critic e aproximação de funções de valor com clareza e rigor. Disponível gratuitamente online. Indispensável para qualquer pesquisador de robótica que queira entender como robôs aprendem comportamentos por interação com o ambiente — de OpenAI Five a Dexterous Hand.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Brooks</div>
+              <div class="ref-info">
+                <div class="ref-title">Flesh and Machines: How Robots Will Change Us</div>
+                <div class="ref-author">Rodney A. Brooks · 2002 · Pantheon Books</div>
+                <div class="ref-note">Uma reflexão profunda sobre a natureza dos robôs e o que eles revelam sobre a vida e a inteligência. Brooks — fundador do iRobot e criador da arquitetura de subsunção — questiona a linha entre máquina e ser vivo com honestidade intelectual rara. Acessível ao público geral e provocador para especialistas. Para quem quer pensar sobre robótica além dos algoritmos — nas implicações filosóficas, sociais e biológicas da criação de máquinas que se comportam.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Murray</div>
+              <div class="ref-info">
+                <div class="ref-title">A Mathematical Introduction to Robotic Manipulation</div>
+                <div class="ref-author">Murray, Li, Sastry · 1994 · CRC Press</div>
+                <div class="ref-note">Introdução à robótica baseada em geometria diferencial e teoria de Lie — abordagem elegante e matematicamente unificada que trata cinemática, dinâmica e controle num único framework de grupo de Lie SE(3). Disponível gratuitamente em PDF. Para estudantes com sólida base em álgebra linear e cálculo que querem o tratamento mais rigoroso e elegante da cinemática robótica — alternativa sofisticada ao convencional Denavit-Hartenberg.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Wiener</div>
+              <div class="ref-info">
+                <div class="ref-title">Cibernética: Controle e Comunicação no Animal e na Máquina</div>
+                <div class="ref-author">Norbert Wiener · 1948 · MIT Press</div>
+                <div class="ref-note">O livro fundador da cibernética — a ciência dos sistemas de controle e comunicação que uniu engenharia, biologia e computação e antecipou a robótica, a IA e as neurociências cognitivas. Wiener demonstra que retroalimentação (feedback) é o mecanismo universal de controle em máquinas e organismos. Obra histórica essencial para entender as raízes intelectuais de toda a robótica e da teoria de controle modernas.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-rob-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-rob-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="rob-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="algoritmo">Algoritmo</option>
+                <option value="sistema">Sistema / robô</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="rob-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Cinemática">Cinemática e Dinâmica</option>
+                <option value="SLAM">Navegação e SLAM</option>
+                <option value="Percepção">Percepção e Visão</option>
+                <option value="Controle">Controle e Atuação</option>
+                <option value="IA Robótica">IA e Aprendizado por Reforço</option>
+                <option value="Cobots">Robótica Colaborativa</option>
+                <option value="Veículos Autônomos">Veículos Autônomos</option>
+                <option value="Rob. Médica">Robótica Médica</option>
+                <option value="Exploração">Robótica de Exploração</option>
+                <option value="Enxame">Robótica de Enxame</option>
+                <option value="Soft Robotics">Soft Robotics e Bioinspirada</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="rob-note-textarea" placeholder="Escreva sua anotação sobre conceito, algoritmo, sistema ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteRob()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="rob-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesRob('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesRob('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesRob('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesRob('algoritmo', this)">Algoritmos</button>
+            <button class="notes-filter-btn" onclick="filterNotesRob('sistema', this)">Sistemas</button>
+            <button class="notes-filter-btn" onclick="filterNotesRob('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="rob-notes-list"></div>
+        </div>
+        <!-- /panel-rob-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-rob-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="quimica--minijogos">🦾</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Robótica serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Cinemática Inversa</span>
+              <span class="game-coming-tag">Qual o Sensor?</span>
+              <span class="game-coming-tag">Nível SAE</span>
+              <span class="game-coming-tag">Lei de Asimov</span>
+              <span class="game-coming-tag">Monte o Robô</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-rob-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-robotica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('robotica', 'Robótica'); });</script>
+  </body>
+</html>

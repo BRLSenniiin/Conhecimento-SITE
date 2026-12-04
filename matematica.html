@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matemática — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="matematica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: MATEMÁTICA ════ -->
+    <div class="view" id="view-matematica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Mathematica</em><br />— a ciência da estrutura.</h1>
+            <p class="mat-hero-desc">Do grego μάθημα (máthēma), "aprendizado, conhecimento". O estudo das quantidades, estruturas, espaços, relações e mudanças — e a linguagem precisa que une todas as ciências.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~3000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTab('ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTab('historia', this)">Origem &amp; História</button>
+          <button class="tab-btn" onclick="switchTab('referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTab('anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTab('minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-ramos">
+          <div class="sec-title">Ramos da Matemática</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+            <div class="branch-card" onclick="goPage('aritmetica', 'Aritmética')" style="cursor: pointer">
+              <div class="img-slot" data-img="matematica--aritmetica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--aritmetica">🔢</span>
+                <div>
+                  <div class="branch-name">Aritmética</div>
+                  <div class="branch-latin">arithmetica · o início de tudo</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo dos números e das operações elementares sobre eles. É a base histórica e cognitiva de toda matemática — contagem, divisibilidade, fatoração e as propriedades dos inteiros.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Inteiros</span><span class="branch-topic-tag">Divisibilidade</span><span class="branch-topic-tag">Primos</span><span class="branch-topic-tag">MMC · MDC</span><span class="branch-topic-tag">Bases numéricas</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('algebra', 'Álgebra')" style="cursor: pointer">
+              <div class="img-slot" data-img="matematica--algebra" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--algebra">𝑥</span>
+                <div>
+                  <div class="branch-name">Álgebra</div>
+                  <div class="branch-latin">al-jabr · a restauração</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo de símbolos e das regras para manipulá-los. Generaliza a aritmética ao usar letras para representar quantidades desconhecidas ou variáveis — equações, polinômios e estruturas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Equações</span><span class="branch-topic-tag">Polinômios</span><span class="branch-topic-tag">Funções</span><span class="branch-topic-tag">Fatoração</span><span class="branch-topic-tag">Inequações</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('geometria','Geometria')" style="cursor:pointer">
+              <div class="img-slot" data-img="matematica--geometria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--geometria">△</span>
+                <div>
+                  <div class="branch-name">Geometria</div>
+                  <div class="branch-latin">geometria · medida da terra</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo das formas, tamanhos, posições e propriedades do espaço. De Euclides ao espaço hiperbólico, a geometria evoluiu para descrever tanto o mundo físico quanto estruturas puramente abstratas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Plana</span><span class="branch-topic-tag">Espacial</span><span class="branch-topic-tag">Analítica</span><span class="branch-topic-tag">Projetiva</span><span class="branch-topic-tag">Diferencial</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('trigonometria','Trigonometria')" style="cursor:pointer">
+              <div class="img-slot" data-img="matematica--trigonometria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--trigonometria">sin</span>
+                <div>
+                  <div class="branch-name">Trigonometria</div>
+                  <div class="branch-latin">trigōnon + metron · medida do triângulo</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo das relações entre ângulos e lados de triângulos, com extensão às funções periódicas. É a ponte entre geometria e análise, essencial em física, engenharia e processamento de sinais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Seno · Cosseno</span><span class="branch-topic-tag">Identidades</span><span class="branch-topic-tag">Lei dos Senos</span><span class="branch-topic-tag">Funções periódicas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--calculo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--calculo">∫</span>
+                <div>
+                  <div class="branch-name">Cálculo</div>
+                  <div class="branch-latin">calculus · pedra de contar</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo da variação contínua através de limites, derivadas e integrais. Desenvolvido independentemente por Newton e Leibniz, é a ferramenta central da física e de toda ciência quantitativa moderna.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Limites</span><span class="branch-topic-tag">Derivadas</span><span class="branch-topic-tag">Integrais</span><span class="branch-topic-tag">Séries</span><span class="branch-topic-tag">Multivariável</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--algebra-linear" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--algebra-linear">⃗v</span>
+                <div>
+                  <div class="branch-name">Álgebra Linear</div>
+                  <div class="branch-latin">estruturas vetoriais e transformações</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo de espaços vetoriais e transformações lineares entre eles. Ubíqua na computação, física e estatística — matrizes, autovalores, decomposições e a geometria de altas dimensões.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Vetores</span><span class="branch-topic-tag">Matrizes</span><span class="branch-topic-tag">Autovalores</span><span class="branch-topic-tag">Espaços vetoriais</span><span class="branch-topic-tag">Transformações lineares</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--equacoes-diferenciais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--equacoes-diferenciais">dy/dx</span>
+                <div>
+                  <div class="branch-name">Equações Diferenciais</div>
+                  <div class="branch-latin">relações entre funções e suas derivadas</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo de equações que relacionam funções às suas próprias taxas de variação. Modelam desde o movimento de planetas até o crescimento de populações, circuitos elétricos e difusão de calor.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">EDOs</span><span class="branch-topic-tag">EDPs</span><span class="branch-topic-tag">Sistemas dinâmicos</span><span class="branch-topic-tag">Transformada de Laplace</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--estatistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--estatistica">σ</span>
+                <div>
+                  <div class="branch-name">Estatística</div>
+                  <div class="branch-latin">coleta, análise e interpretação de dados</div>
+                </div>
+              </div>
+              <div class="branch-desc">A ciência de coletar, organizar, analisar e interpretar dados. Distingue entre o que é padrão e o que é ruído — descritiva e inferencial, é indispensável em toda ciência empírica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Média · Variância</span><span class="branch-topic-tag">Distribuições</span><span class="branch-topic-tag">Inferência</span><span class="branch-topic-tag">Regressão</span><span class="branch-topic-tag">Testes de hipótese</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--probabilidade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--probabilidade">🎲</span>
+                <div>
+                  <div class="branch-name">Probabilidade</div>
+                  <div class="branch-latin">a matemática da incerteza</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo formal do acaso e da incerteza. Fornece a base matemática para a estatística, a mecânica quântica, a teoria da informação e todos os modelos estocásticos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Espaços amostrais</span><span class="branch-topic-tag">Variáveis aleatórias</span><span class="branch-topic-tag">Teorema de Bayes</span><span class="branch-topic-tag">Lei dos grandes números</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--logica-matematica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--logica-matematica">∀∃</span>
+                <div>
+                  <div class="branch-name">Lógica Matemática</div>
+                  <div class="branch-latin">os fundamentos do raciocínio formal</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo dos princípios formais do raciocínio válido. Inclui cálculo proposicional, lógica de predicados, teoria dos modelos e os teoremas de incompletude de Gödel — as fronteiras do que pode ser provado.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Proposições</span><span class="branch-topic-tag">Quantificadores</span><span class="branch-topic-tag">Teoria dos conjuntos</span><span class="branch-topic-tag">Gödel</span><span class="branch-topic-tag">Demonstrações</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--teoria-dos-numeros" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--teoria-dos-numeros">ℕ</span>
+                <div>
+                  <div class="branch-name">Teoria dos Números</div>
+                  <div class="branch-latin">arithmetica — a rainha das matemáticas</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo profundo dos inteiros e suas propriedades. Gauss a chamou de "rainha das matemáticas" — primos, congruências, equações diofantinas e o Último Teorema de Fermat são seu território.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Números primos</span><span class="branch-topic-tag">Congruências</span><span class="branch-topic-tag">Função de Euler</span><span class="branch-topic-tag">Distribuição de primos</span><span class="branch-topic-tag">Criptografia</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="matematica--analise" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="matematica--analise">ε-δ</span>
+                <div>
+                  <div class="branch-name">Análise</div>
+                  <div class="branch-latin">análysis · rigor do cálculo</div>
+                </div>
+              </div>
+              <div class="branch-desc">A versão rigorosa do cálculo — o estudo de limites, continuidade, convergência e estruturas métricas com plena formalidade. Fundamenta toda a matemática moderna e ramifica-se em análise real, complexa e funcional.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sequências</span><span class="branch-topic-tag">Continuidade</span><span class="branch-topic-tag">Séries de Fourier</span><span class="branch-topic-tag">Espaços métricos</span><span class="branch-topic-tag">Análise complexa</span></div>
+            </div>
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Aritmética</span><span class="conn-arrow">→</span><span class="conn-node">Álgebra</span><span class="conn-arrow">→</span><span class="conn-node root">Cálculo</span><span class="conn-arrow">→</span><span class="conn-node">Análise</span><span class="conn-arrow">→</span><span class="conn-node">Eq. Diferenciais</span>
+              <span style="width: 100%; flex-basis: 100%"></span>
+              <span class="conn-node">Geometria</span><span class="conn-arrow">↔</span><span class="conn-node">Trigonometria</span><span class="conn-arrow">→</span><span class="conn-node root">Cálculo</span><span class="conn-arrow">↔</span><span class="conn-node">Álgebra Linear</span>
+              <span style="width: 100%; flex-basis: 100%"></span>
+              <span class="conn-node">Lógica</span><span class="conn-arrow">→</span><span class="conn-node">Teoria dos Números</span><span class="conn-arrow">↔</span><span class="conn-node">Álgebra</span><span class="conn-arrow">·</span><span class="conn-node">Probabilidade</span><span class="conn-arrow">→</span><span class="conn-node">Estatística</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-ramos -->
+
+        <!-- TAB: HISTÓRIA -->
+        <div class="tab-panel" id="panel-historia">
+          <div class="sec-title">Origem &amp; História da Matemática</div>
+          <div class="sec-subtitle">Uma cronologia de ~3000 anos de desenvolvimento humano</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Matemática é a rainha das ciências, e a Aritmética é a rainha da Matemática."</div>
+            <div class="quote-author">— Carl Friedrich Gauss, c. 1830</div>
+          </div>
+
+          <div class="history-timeline">
+            <div class="hist-entry">
+              <div class="hist-period">c. 3000–500 a.C.</div>
+              <div class="hist-event">Matemática Pré-Clássica — Babilônia e Egito</div>
+              <div class="hist-detail">Sistemas de numeração posicional base 60 (babilônios) e base 10 (egípcios). Cálculos de área de terra, volume de grãos, astronomia prática. O Papiro de Rhind (~1650 a.C.) registra 84 problemas matemáticos com frações e álgebra primitiva. Tábuas babilônicas já continham soluções para equações quadráticas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Papiro de Rhind</span><span class="hist-name-tag">Tábua de Plimpton 322</span></div>
+            </div>
+            <div class="hist-entry">
+              <div class="hist-period">c. 600–300 a.C.</div>
+              <div class="hist-event">Matemática Grega — Rigor e Demonstração</div>
+              <div class="hist-detail">Tales de Mileto introduz o conceito de demonstração. Pitágoras e seus discípulos estabelecem a relação entre os lados de triângulos retângulos e descobrem os irracionais — um choque filosófico profundo. Euclides sistematiza toda a geometria conhecida nos 13 livros dos <em>Elementos</em>, modelo de rigor axiomático que durou 2000 anos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tales</span><span class="hist-name-tag">Pitágoras</span><span class="hist-name-tag">Euclides</span><span class="hist-name-tag">Arquimedes</span><span class="hist-name-tag">Eratóstenes</span></div>
+            </div>
+            <div class="hist-entry">
+              <div class="hist-period">c. 300 a.C. – 400 d.C.</div>
+              <div class="hist-event">Helenismo e Alexandria — Cálculo e Álgebra Primitivos</div>
+              <div class="hist-detail">Arquimedes usa métodos de exaustão para calcular áreas e volumes — antecipando o cálculo integral. Apolônio estuda as cônicas. Diofanto de Alexandria desenvolve a álgebra simbólica e as equações com soluções inteiras, que hoje levam seu nome.</div>
+              <div class="hist-names"><span class="hist-name-tag">Arquimedes</span><span class="hist-name-tag">Apolônio</span><span class="hist-name-tag">Diofanto</span><span class="hist-name-tag">Hipatia</span></div>
+            </div>
+            <div class="hist-entry">
+              <div class="hist-period">c. 400–1200 d.C.</div>
+              <div class="hist-event">Matemática Indiana e Islâmica — Álgebra, Zero e Numeração</div>
+              <div class="hist-detail">Aryabhata e Brahmagupta sistematizam a aritmética com zero e números negativos. Al-Khwarizmi escreve o tratado que originou a palavra "álgebra" (~830 d.C.). Omar Khayyam avança na trigonometria e nas equações cúbicas. Fibonacci leva o sistema indo-arábico para a Europa.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aryabhata</span><span class="hist-name-tag">Brahmagupta</span><span class="hist-name-tag">Al-Khwarizmi</span><span class="hist-name-tag">Omar Khayyam</span><span class="hist-name-tag">Fibonacci</span></div>
+            </div>
+            <div class="hist-entry">
+              <div class="hist-period">c. 1500–1700</div>
+              <div class="hist-event">Renascimento e Nascimento do Cálculo</div>
+              <div class="hist-detail">Cardano e Tartaglia resolvem equações cúbicas e quárticas — e revelam os números complexos como necessidade. Descartes une álgebra e geometria com o sistema de coordenadas. Newton e Leibniz, independentemente, desenvolvem o cálculo infinitesimal — talvez o maior avanço matemático de todos os tempos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Cardano</span><span class="hist-name-tag">Descartes</span><span class="hist-name-tag">Newton</span><span class="hist-name-tag">Leibniz</span><span class="hist-name-tag">Pascal</span><span class="hist-name-tag">Fermat</span></div>
+            </div>
+            <div class="hist-entry">
+              <div class="hist-period">c. 1700–1900</div>
+              <div class="hist-event">Era do Rigor — Euler, Gauss e a Análise Moderna</div>
+              <div class="hist-detail">Euler domina quase todos os campos — notação moderna, análise, teoria dos grafos, teoria dos números. Gauss prova o teorema fundamental da álgebra. Cauchy, Weierstrass e Riemann estabelecem o rigor definitivo da análise. Galois cria a teoria de grupos para mostrar que a equação de 5º grau não tem solução geral por radicais — morrendo aos 20 anos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Euler</span><span class="hist-name-tag">Gauss</span><span class="hist-name-tag">Cauchy</span><span class="hist-name-tag">Riemann</span><span class="hist-name-tag">Galois</span><span class="hist-name-tag">Weierstrass</span></div>
+            </div>
+            <div class="hist-entry">
+              <div class="hist-period">c. 1900 – Presente</div>
+              <div class="hist-event">Matemática Contemporânea — Fundamentos, Abstração e Computação</div>
+              <div class="hist-detail">Hilbert propõe 23 problemas para o século XX. Gödel demonstra os teoremas de incompletude — há verdades que não podem ser provadas dentro de sistemas formais suficientemente ricos. Turing funda a teoria da computação. Wiles prova o Último Teorema de Fermat em 1994. Perelman resolve a Conjectura de Poincaré em 2003.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hilbert</span><span class="hist-name-tag">Gödel</span><span class="hist-name-tag">Turing</span><span class="hist-name-tag">Ramanujan</span><span class="hist-name-tag">Wiles</span><span class="hist-name-tag">Perelman</span></div>
+            </div>
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Matemática não tem fronteiras geográficas. É a única linguagem que todos os seres humanos poderiam compartilhar."</div>
+            <div class="quote-author">— David Hilbert</div>
+          </div>
+        </div>
+        <!-- /panel-historia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A Matemática em seu estado correto é aquela onde os objetos são perfeitamente definidos, as regras são perfeitamente precisas, e os argumentos são perfeitamente válidos."</div>
+            <div class="quote-author">— G. H. Hardy</div>
+          </div>
+          <div class="refs-grid">
+            <div class="ref-card">
+              <div class="ref-spine">Courant</div>
+              <div class="ref-info">
+                <div class="ref-title">What Is Mathematics?</div>
+                <div class="ref-author">Richard Courant &amp; Herbert Robbins · 1941</div>
+                <div class="ref-note">Uma das grandes obras de divulgação matemática. Cobre números naturais, teoria dos números, geometria, topologia e cálculo com profundidade e beleza raras. Revisado por Ian Stewart em 1996.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Pólya</div>
+              <div class="ref-info">
+                <div class="ref-title">How to Solve It</div>
+                <div class="ref-author">George Pólya · 1945 · Princeton University Press</div>
+                <div class="ref-note">O livro seminal sobre heurística matemática. Pólya apresenta quatro fases do pensamento matemático e um dicionário de estratégias de resolução. Fundação da educação matemática moderna.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Gowers</div>
+              <div class="ref-info">
+                <div class="ref-title">The Princeton Companion to Mathematics</div>
+                <div class="ref-author">Timothy Gowers et al. · 2008 · Princeton University Press</div>
+                <div class="ref-note">A enciclopédia definitiva da matemática moderna. 1057 páginas escritas pelos maiores matemáticos vivos. Cobre conceitos, ramos, problemas em aberto e história.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Garrity</div>
+              <div class="ref-info">
+                <div class="ref-title">All the Mathematics You Missed</div>
+                <div class="ref-author">Thomas Garrity · 2002 · Cambridge University Press</div>
+                <div class="ref-note">Mapa abrangente da matemática universitária. Álgebra linear, análise real, topologia, equações diferenciais, probabilidade e análise complexa — com ênfase nas intuições antes do rigor.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Aleksandrov</div>
+              <div class="ref-info">
+                <div class="ref-title">Mathematics: Its Content, Methods and Meaning</div>
+                <div class="ref-author">Aleksandrov, Kolmogorov et al. · 1956 · MIT Press</div>
+                <div class="ref-note">Obra monumental dos maiores matemáticos soviéticos. Cobre análise, geometria diferencial, probabilidade, teoria dos números e funções de variável complexa com rigor e clareza excepcionais.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">AoPS</div>
+              <div class="ref-info">
+                <div class="ref-title">Art of Problem Solving, Vol. 2</div>
+                <div class="ref-author">Rusczyk &amp; Lehoczky · 2006 · AoPS</div>
+                <div class="ref-note">Volume avançado para competições matemáticas. Cobre teoria dos números, combinatória, trigonometria avançada e álgebra com foco em olimpíadas — ideal para desenvolver raciocínio preciso.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="teorema">Teorema</option>
+                <option value="exercício">Exercício</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Aritmética">Aritmética</option>
+                <option value="Álgebra">Álgebra</option>
+                <option value="Geometria">Geometria</option>
+                <option value="Trigonometria">Trigonometria</option>
+                <option value="Cálculo">Cálculo</option>
+                <option value="Álgebra Linear">Álgebra Linear</option>
+                <option value="Eq. Diferenciais">Eq. Diferenciais</option>
+                <option value="Estatística">Estatística</option>
+                <option value="Probabilidade">Probabilidade</option>
+                <option value="Lógica">Lógica Matemática</option>
+                <option value="Teoria dos Números">Teoria dos Números</option>
+                <option value="Análise">Análise</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="note-textarea" placeholder="Escreva sua anotação, definição, teorema ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNote()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotes('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotes('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotes('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotes('teorema', this)">Teoremas</button>
+            <button class="notes-filter-btn" onclick="filterNotes('exercício', this)">Exercícios</button>
+            <button class="notes-filter-btn" onclick="filterNotes('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="notes-list"></div>
+        </div>
+        <!-- /panel-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="historia--minijogos">⚙️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Matemática serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Flashcards</span>
+              <span class="game-coming-tag">Quiz de Fórmulas</span>
+              <span class="game-coming-tag">Cálculo Mental</span>
+              <span class="game-coming-tag">Identificar Gráficos</span>
+              <span class="game-coming-tag">Ordenar Demonstrações</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-minijogos -->
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-matematica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('matematica', 'Matemática'); });</script>
+  </body>
+</html>

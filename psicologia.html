@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Psicologia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="psicologia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: PSICOLOGIA ════ -->
+    <div class="view" id="view-psicologia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Humanas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Psychologia</em><br />— a ciência da alma.</h1>
+            <p class="mat-hero-desc">Do grego ψυχή (psyché), "alma, mente" + λόγος (lógos), "estudo". A ciência que investiga o comportamento humano e os processos mentais — percepção, cognição, emoção, personalidade, memória e as relações entre mente, cérebro e sociedade.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~150</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="psi-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabPsi('psi-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabPsi('psi-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabPsi('psi-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabPsi('psi-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabPsi('psi-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-psi-ramos">
+          <div class="sec-title">Ramos da Psicologia</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de investigação</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-clinica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-clinica">🛋️</span>
+                <div>
+                  <div class="branch-name">Psicologia Clínica</div>
+                  <div class="branch-latin">clinice · à beira do leito</div>
+                </div>
+              </div>
+              <div class="branch-desc">A aplicação da psicologia ao diagnóstico, avaliação e tratamento de transtornos mentais e sofrimento psíquico. Integra diversas abordagens teóricas — psicanálise, TCC, humanista — na prática terapêutica. É o ramo mais conhecido do público e o que mais emprega psicólogos no mundo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Psicoterapia</span><span class="branch-topic-tag">Avaliação psicológica</span><span class="branch-topic-tag">Transtornos mentais</span><span class="branch-topic-tag">DSM</span><span class="branch-topic-tag">CID</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-experimental-e-cognitiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-experimental-e-cognitiva">🧬</span>
+                <div>
+                  <div class="branch-name">Psicologia Experimental e Cognitiva</div>
+                  <div class="branch-latin">experimentum · a mente sob método científico</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os processos mentais com rigor experimental — percepção, atenção, memória, linguagem, raciocínio e tomada de decisão. Herdeira do laboratório de Wundt (1879) e da revolução cognitiva dos anos 1950–60, que substituiu o behaviorismo como paradigma dominante. Conecta-se à neurociência e à inteligência artificial.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Percepção</span><span class="branch-topic-tag">Memória</span><span class="branch-topic-tag">Atenção</span><span class="branch-topic-tag">Linguagem</span><span class="branch-topic-tag">Tomada de decisão</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-do-desenvolvimento" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-do-desenvolvimento">👶</span>
+                <div>
+                  <div class="branch-name">Psicologia do Desenvolvimento</div>
+                  <div class="branch-latin">evolutio mentis · a mente que cresce</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como o ser humano se desenvolve psicologicamente ao longo da vida — da infância à velhice. Piaget mapeou o desenvolvimento cognitivo em estágios; Vygotsky enfatizou o papel da cultura e da linguagem; Erikson propôs oito crises psicossociais do nascimento à morte. Inclui também o desenvolvimento emocional, moral e da identidade.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Piaget</span><span class="branch-topic-tag">Vygotsky</span><span class="branch-topic-tag">Erikson</span><span class="branch-topic-tag">Apego</span><span class="branch-topic-tag">Desenvolvimento moral</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-social" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-social">🧑‍🤝‍🧑</span>
+                <div>
+                  <div class="branch-name">Psicologia Social</div>
+                  <div class="branch-latin">socius · o indivíduo entre os outros</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga como pensamentos, sentimentos e comportamentos são influenciados pela presença real ou imaginada de outros. Conformidade (Asch), obediência à autoridade (Milgram), dissonância cognitiva (Festinger) e preconceito são temas clássicos. Experimentos históricos redefiniram o que sabemos sobre o comportamento humano em grupo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Conformidade</span><span class="branch-topic-tag">Milgram</span><span class="branch-topic-tag">Dissonância cognitiva</span><span class="branch-topic-tag">Preconceito</span><span class="branch-topic-tag">Influência social</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--neuropsicologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--neuropsicologia">🧠</span>
+                <div>
+                  <div class="branch-name">Neuropsicologia</div>
+                  <div class="branch-latin">neuron + psyche · cérebro e mente unidos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a relação entre estruturas cerebrais e funções psicológicas — como lesões, doenças ou variações neurológicas afetam cognição, emoção e comportamento. O caso de Phineas Gage (1848), que sobreviveu a uma haste de ferro atravessando o lobo frontal com mudança radical de personalidade, é o marco histórico fundador do campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Lobo frontal</span><span class="branch-topic-tag">Memória e hipocampo</span><span class="branch-topic-tag">Afasias</span><span class="branch-topic-tag">Funções executivas</span><span class="branch-topic-tag">Phineas Gage</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-educacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-educacional">🎓</span>
+                <div>
+                  <div class="branch-name">Psicologia Educacional</div>
+                  <div class="branch-latin">paideia · aprendizagem e ensino</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica princípios psicológicos para compreender e melhorar o processo de aprendizagem. Motivação, estilos de aprendizagem, dificuldades de aprendizado (dislexia, TDAH), avaliação e relação professor-aluno são seus temas. Conecta-se à psicologia do desenvolvimento e à pedagogia, sendo essencial para formar educadores e psicólogos escolares.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Aprendizagem</span><span class="branch-topic-tag">Motivação</span><span class="branch-topic-tag">TDAH · Dislexia</span><span class="branch-topic-tag">Avaliação</span><span class="branch-topic-tag">Zona de desenvolvimento proximal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-organizacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-organizacional">🏭</span>
+                <div>
+                  <div class="branch-name">Psicologia Organizacional</div>
+                  <div class="branch-latin">organizatio · comportamento no trabalho</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o comportamento humano em contextos de trabalho e organizações. Motivação, liderança, clima organizacional, seleção de pessoal, bem-estar no trabalho e gestão de conflitos são seus temas. Uma das áreas de maior empregabilidade para psicólogos — também chamada de Psicologia do Trabalho ou I/O Psychology no mundo anglófono.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Motivação</span><span class="branch-topic-tag">Liderança</span><span class="branch-topic-tag">Seleção</span><span class="branch-topic-tag">Clima organizacional</span><span class="branch-topic-tag">Bem-estar no trabalho</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-da-personalidade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-da-personalidade">😤</span>
+                <div>
+                  <div class="branch-name">Psicologia da Personalidade</div>
+                  <div class="branch-latin">persona · a máscara que somos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga as diferenças individuais estáveis no comportamento, emoção e pensamento — o que nos torna quem somos. Os Cinco Grandes Fatores (Big Five: abertura, conscienciosidade, extroversão, amabilidade, neuroticismo) são o modelo mais validado empiricamente. Freud, Jung, Adler, Rogers e Maslow construíram teorias influentes mas menos verificáveis.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Big Five</span><span class="branch-topic-tag">Tipos de personalidade</span><span class="branch-topic-tag">Temperamento</span><span class="branch-topic-tag">Identidade</span><span class="branch-topic-tag">Traços vs. estados</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicopatologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicopatologia">😰</span>
+                <div>
+                  <div class="branch-name">Psicopatologia</div>
+                  <div class="branch-latin">pathos · o sofrimento da mente</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo científico dos transtornos mentais — suas causas, manifestações, classificação e prognóstico. DSM-5 e CID-11 são os sistemas de classificação padrão. Abrange transtornos de ansiedade, depressão, esquizofrenia, transtorno bipolar, TOC, TEPT, transtornos de personalidade e muito mais. Conecta psicologia clínica, neurociência e psiquiatria.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">DSM-5</span><span class="branch-topic-tag">Ansiedade</span><span class="branch-topic-tag">Depressão</span><span class="branch-topic-tag">Esquizofrenia</span><span class="branch-topic-tag">TEPT</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicologia-positiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicologia-positiva">🌱</span>
+                <div>
+                  <div class="branch-name">Psicologia Positiva</div>
+                  <div class="branch-latin">eudaimonia · o florescimento humano</div>
+                </div>
+              </div>
+              <div class="branch-desc">Fundada por Martin Seligman e Mihaly Csikszentmihalyi no final dos anos 1990, estuda as condições e processos que contribuem para o florescimento humano — bem-estar, resiliência, gratidão, flow, virtudes e sentido de vida. Reação ao foco histórico da psicologia em patologia — propõe estudar o que torna a vida boa, não apenas o que a torna difícil.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bem-estar</span><span class="branch-topic-tag">Flow</span><span class="branch-topic-tag">Resiliência</span><span class="branch-topic-tag">Seligman</span><span class="branch-topic-tag">Csikszentmihalyi</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--behaviorismo-e-analise-do-comportamento" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--behaviorismo-e-analise-do-comportamento">🐀</span>
+                <div>
+                  <div class="branch-name">Behaviorismo e Análise do Comportamento</div>
+                  <div class="branch-latin">behaviora · somente o observável</div>
+                </div>
+              </div>
+              <div class="branch-desc">Paradigma que propôs estudar apenas o comportamento observável, rejeitando estados mentais internos como objeto científico. Watson inaugurou o programa; Skinner o levou ao auge com o condicionamento operante e a caixa de Skinner. Embora superado como teoria geral, a análise do comportamento aplicada (ABA) tem ampla eficácia no tratamento do autismo e em educação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Condicionamento clássico</span><span class="branch-topic-tag">Condicionamento operante</span><span class="branch-topic-tag">Reforço</span><span class="branch-topic-tag">Skinner</span><span class="branch-topic-tag">ABA</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="psicologia--psicanalise-e-psicologia-profunda" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="psicologia--psicanalise-e-psicologia-profunda">🌀</span>
+                <div>
+                  <div class="branch-name">Psicanálise e Psicologia Profunda</div>
+                  <div class="branch-latin">analysis psyches · o inconsciente revelado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Fundada por Sigmund Freud no final do séc. XIX, propõe que o comportamento humano é largamente determinado por processos inconscientes, desejos reprimidos e conflitos internos. Jung ampliou o modelo com o inconsciente coletivo e os arquétipos. Adler enfatizou o sentimento de inferioridade. Lacan releu Freud com a linguística estrutural. Influência cultural imensurável, estatuto científico debatido.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Inconsciente</span><span class="branch-topic-tag">Freud</span><span class="branch-topic-tag">Jung</span><span class="branch-topic-tag">Transferência</span><span class="branch-topic-tag">Arquétipos</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Experimental</span><span class="conn-arrow">→</span><span class="conn-node">Neuropsicologia</span><span class="conn-arrow">→</span><span class="conn-node root">Clínica</span><span class="conn-arrow">→</span><span class="conn-node">Psicopatologia</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Desenvolvimento</span><span class="conn-arrow">↔</span><span class="conn-node">Educacional</span><span class="conn-arrow">·</span><span class="conn-node root">Personalidade</span><span class="conn-arrow">↔</span><span class="conn-node">Clínica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Social</span><span class="conn-arrow">↔</span><span class="conn-node">Organizacional</span><span class="conn-arrow">·</span><span class="conn-node">Behaviorismo</span><span class="conn-arrow">→</span><span class="conn-node">Ps. Positiva</span><span class="conn-arrow">↔</span><span class="conn-node">Psicanálise</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-psi-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-psi-cronologia">
+          <div class="sec-title">Cronologia da Psicologia</div>
+          <div class="sec-subtitle">Da filosofia da mente à neurociência contemporânea</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A psicologia tem um longo passado, mas apenas uma curta história."</div>
+            <div class="quote-author">— Hermann Ebbinghaus, 1908</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XVIII</div>
+              <div class="hist-event">O Longo Passado — Filosofia da Mente</div>
+              <div class="hist-detail">Antes de existir como ciência, a psicologia era território da filosofia e da teologia. Aristóteles escreveu <em>De Anima</em> (~350 a.C.), primeiro tratado sistemático sobre a alma e as faculdades mentais. Descartes propôs o dualismo mente-corpo e localizou a alma na glândula pineal. Locke argumentou que a mente nasce como tabula rasa — toda experiência vem dos sentidos. Hume e Kant investigaram a percepção, a causalidade e os limites do conhecimento humano — fundamentos filosóficos sobre os quais a psicologia científica seria erguida.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aristóteles</span><span class="hist-name-tag">Descartes</span><span class="hist-name-tag">Locke</span><span class="hist-name-tag">Hume</span><span class="hist-name-tag">Kant</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1879–1900</div>
+              <div class="hist-event">Nascimento da Psicologia Científica — Wundt e James</div>
+              <div class="hist-detail">Wilhelm Wundt funda o primeiro laboratório de psicologia experimental em Leipzig (1879) — marco convencional do nascimento da psicologia como ciência autônoma. Seu método, a introspecção controlada, buscava decompor a consciência em elementos. Nos EUA, William James publica <em>Principles of Psychology</em> (1890) — obra monumental que define o funcionalismo americano. Francis Galton inaugura a psicologia diferencial e a mensuração das capacidades humanas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Wilhelm Wundt</span><span class="hist-name-tag">William James</span><span class="hist-name-tag">Francis Galton</span><span class="hist-name-tag">Laboratório de Leipzig</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1895–1930</div>
+              <div class="hist-event">Freud e o Inconsciente — A Psicanálise</div>
+              <div class="hist-detail">Sigmund Freud, neurologista vienense, desenvolve a psicanálise a partir do trabalho com Josef Breuer sobre histeria. <em>A Interpretação dos Sonhos</em> (1900) propõe que o inconsciente é a maior parte da mente e molda o comportamento. A teoria da sexualidade infantil, os mecanismos de defesa e o complexo de Édipo revolucionam — e escandizam — a cultura ocidental. Discípulos como Jung, Adler e Ferenczi ampliam e contestam o modelo freudiano, criando suas próprias escolas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Freud</span><span class="hist-name-tag">Jung</span><span class="hist-name-tag">Adler</span><span class="hist-name-tag">Breuer</span><span class="hist-name-tag">Anna Freud</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1913–1950</div>
+              <div class="hist-event">Behaviorismo — A Psicologia Sem Mente</div>
+              <div class="hist-detail">John B. Watson declara em 1913 que a psicologia deve estudar apenas comportamento observável, banindo a introspecção e os estados mentais. O experimento do "Pequeno Albert" demonstra o condicionamento do medo em bebês. Ivan Pavlov, estudando reflexos em cães, havia descoberto o condicionamento clássico. B. F. Skinner desenvolve o condicionamento operante — reforço e punição moldam o comportamento — e propõe que toda a vida mental pode ser explicada sem recorrer a estados internos. O behaviorismo domina a psicologia americana por décadas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Watson</span><span class="hist-name-tag">Pavlov</span><span class="hist-name-tag">Skinner</span><span class="hist-name-tag">Thorndike</span><span class="hist-name-tag">Pequeno Albert</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1930–1960</div>
+              <div class="hist-event">Gestalt, Desenvolvimento e a Psicologia Humanista</div>
+              <div class="hist-detail">A psicologia da Gestalt (Wertheimer, Köhler, Koffka) mostra que a percepção é organizada em totalidades — "o todo é mais que a soma das partes". Jean Piaget mapeia o desenvolvimento cognitivo infantil em estágios (sensório-motor, pré-operacional, operacional concreto, formal). Lev Vygotsky enfatiza o papel da linguagem e da cultura. Abraham Maslow propõe a hierarquia de necessidades (1943) e Carl Rogers desenvolve a psicologia centrada na pessoa — ambos fundam o movimento humanista como alternativa ao behaviorismo e à psicanálise.</div>
+              <div class="hist-names"><span class="hist-name-tag">Piaget</span><span class="hist-name-tag">Vygotsky</span><span class="hist-name-tag">Maslow</span><span class="hist-name-tag">Rogers</span><span class="hist-name-tag">Köhler</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1950–1980</div>
+              <div class="hist-event">Revolução Cognitiva e os Experimentos Clássicos</div>
+              <div class="hist-detail">A "revolução cognitiva" devolve à psicologia o direito de estudar processos mentais internos — atenção, memória, linguagem, resolução de problemas — com rigor experimental. Miller (1956) demonstra que a memória de trabalho tem capacidade de 7±2 itens. Chomsky destrói o behaviorismo no campo da linguagem. Milgram (1961–63) choca o mundo com experimentos sobre obediência à autoridade. Asch demonstra a conformidade social. Kahneman e Tversky fundam a psicologia econômica — heurísticas e vieses cognitivos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Miller</span><span class="hist-name-tag">Chomsky</span><span class="hist-name-tag">Milgram</span><span class="hist-name-tag">Asch</span><span class="hist-name-tag">Kahneman</span><span class="hist-name-tag">Tversky</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2000</div>
+              <div class="hist-event">Neurociência Cognitiva e a Psicologia Baseada em Evidências</div>
+              <div class="hist-detail">A ressonância magnética funcional (fMRI) permite observar o cérebro em atividade — nascimento da neurociência cognitiva. O movimento da psicologia baseada em evidências exige que tratamentos sejam validados por ensaios clínicos. A Terapia Cognitivo-Comportamental (TCC), de Aaron Beck, torna-se a abordagem mais estudada e com mais evidências de eficácia. O DSM-III (1980) e o DSM-IV (1994) sistematizam o diagnóstico psiquiátrico. Daniel Goleman populariza a "inteligência emocional" (1995).</div>
+              <div class="hist-names"><span class="hist-name-tag">Aaron Beck</span><span class="hist-name-tag">fMRI</span><span class="hist-name-tag">DSM-III</span><span class="hist-name-tag">Goleman</span><span class="hist-name-tag">TCC</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Psicologia Positiva, Crise de Replicação e IA</div>
+              <div class="hist-detail">Seligman e Csikszentmihalyi lançam a Psicologia Positiva (2000) — estudo científico do bem-estar e florescimento. A crise de replicação (2011–2015) abala a psicologia social: centenas de estudos clássicos não se replicam, exigindo maior rigor metodológico. Neurociência e psicologia fundem-se cada vez mais. Inteligência artificial e modelos de linguagem reabrem debate sobre cognição, consciência e o que significa "pensar". A pandemia de COVID-19 (2020) dispara demanda por saúde mental globalmente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Seligman</span><span class="hist-name-tag">Crise de replicação</span><span class="hist-name-tag">Saúde mental digital</span><span class="hist-name-tag">Neurociência cognitiva</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O homem que não conhece sua história está condenado a repeti-la — inclusive sua própria."</div>
+            <div class="quote-author">— Erik Erikson</div>
+          </div>
+        </div>
+        <!-- /panel-psi-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-psi-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Até onde podemos alcançar a introspecção, não fazemos nada da vontade sem uma razão que nos satisfaça."</div>
+            <div class="quote-author">— William James, <em>Principles of Psychology</em>, 1890</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">James</div>
+              <div class="ref-info">
+                <div class="ref-title">Principles of Psychology</div>
+                <div class="ref-author">William James · 1890 · Henry Holt</div>
+                <div class="ref-note">A obra fundadora da psicologia americana. Em dois volumes densos, James cobre consciência, hábito, emoção, vontade, percepção e memória com profundidade filosófica e clareza literária raras. A versão condensada (<em>Psychology: Briefer Course</em>, 1892) é mais acessível. Ainda hoje surpreende pela modernidade das intuições.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Freud</div>
+              <div class="ref-info">
+                <div class="ref-title">A Interpretação dos Sonhos</div>
+                <div class="ref-author">Sigmund Freud · 1900 · Franz Deuticke</div>
+                <div class="ref-note">A obra que Freud considerou sua maior contribuição. Propõe que os sonhos são a "estrada real" para o inconsciente — realizações disfarçadas de desejos reprimidos. Fundação da psicanálise e uma das obras mais influentes do séc. XX, independentemente de seu valor científico debatido. Leitura indispensável para entender a cultura ocidental do século passado.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Kahneman</div>
+              <div class="ref-info">
+                <div class="ref-title">Thinking, Fast and Slow</div>
+                <div class="ref-author">Daniel Kahneman · 2011 · Farrar, Straus and Giroux</div>
+                <div class="ref-note">Síntese acessível de décadas de pesquisa sobre cognição e vieses. Kahneman distingue o Sistema 1 (rápido, intuitivo, automático) do Sistema 2 (lento, deliberado, analítico) e mostra como o primeiro domina e erra sistematicamente. Vencedor do Nobel de Economia (2002), Kahneman transformou economia, política e medicina com suas descobertas sobre julgamento humano.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Pinker</div>
+              <div class="ref-info">
+                <div class="ref-title">Como a Mente Funciona</div>
+                <div class="ref-author">Steven Pinker · 1997 · W. W. Norton</div>
+                <div class="ref-note">Síntese ambiciosa da psicologia evolucionista e da ciência cognitiva. Pinker argumenta que a mente é um sistema de órgãos computacionais moldados pela seleção natural. Cobre percepção, emoção, raciocínio social, artes e humor com erudição e humor. Polêmico mas estimulante — ponto de partida para a psicologia evolucionista.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Myers</div>
+              <div class="ref-info">
+                <div class="ref-title">Psychology</div>
+                <div class="ref-author">David G. Myers &amp; C. Nathan DeWall · 13ª ed. 2020 · Worth Publishers</div>
+                <div class="ref-note">O livro-texto de psicologia introdutória mais usado no mundo. Cobre todos os ramos com rigor, clareza e abundância de pesquisas atualizadas. Cada edição incorpora as descobertas mais recentes. Para quem quer uma visão completa e fundamentada de toda a psicologia — do neurônio ao grupo social — este é o ponto de partida canônico.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Seligman</div>
+              <div class="ref-info">
+                <div class="ref-title">Flourish — Uma Nova Compreensão sobre Felicidade e Bem-estar</div>
+                <div class="ref-author">Martin Seligman · 2011 · Free Press</div>
+                <div class="ref-note">O manifesto da Psicologia Positiva em sua forma madura. Seligman apresenta o modelo PERMA — Emoções positivas, Engajamento, Relacionamentos, Significado e Realizações — como os pilares do florescimento humano. Baseado em evidências e acessível, é a leitura essencial para quem quer entender o que a ciência diz sobre viver bem.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-psi-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-psi-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="psi-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="teoria">Teoria</option>
+                <option value="experimento">Experimento</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="psi-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Psicologia Clínica">Psicologia Clínica</option>
+                <option value="Psicologia Cognitiva">Psicologia Cognitiva</option>
+                <option value="Psicologia do Desenvolvimento">Psicologia do Desenvolvimento</option>
+                <option value="Psicologia Social">Psicologia Social</option>
+                <option value="Neuropsicologia">Neuropsicologia</option>
+                <option value="Psicologia Educacional">Psicologia Educacional</option>
+                <option value="Psicologia Organizacional">Psicologia Organizacional</option>
+                <option value="Personalidade">Psicologia da Personalidade</option>
+                <option value="Psicopatologia">Psicopatologia</option>
+                <option value="Psicologia Positiva">Psicologia Positiva</option>
+                <option value="Behaviorismo">Behaviorismo</option>
+                <option value="Psicanálise">Psicanálise</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="psi-note-textarea" placeholder="Escreva sua anotação, conceito, teoria ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNotePsi()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="psi-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesPsi('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPsi('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesPsi('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPsi('teoria', this)">Teorias</button>
+            <button class="notes-filter-btn" onclick="filterNotesPsi('experimento', this)">Experimentos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPsi('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="psi-notes-list"></div>
+        </div>
+        <!-- /panel-psi-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-psi-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="literatura--minijogos">🧠</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Psicologia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Identifique o Viés</span>
+              <span class="game-coming-tag">Quem Disse Isso?</span>
+              <span class="game-coming-tag">Diagnóstico Diferencial</span>
+              <span class="game-coming-tag">Escola ou Autor?</span>
+              <span class="game-coming-tag">Experimento Clássico</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-psi-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-psicologia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('psicologia', 'Psicologia'); });</script>
+  </body>
+</html>

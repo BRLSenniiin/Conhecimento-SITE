@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geografia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="geografia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: GEOGRAFIA ════ -->
+    <div class="view" id="view-geografia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Geografia &amp; Terra · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Geographia</em><br />— a escrita da Terra.</h1>
+            <p class="mat-hero-desc">Do grego γῆ (gê), "Terra" + γράφω (gráphō), "escrever, descrever". A ciência que estuda a superfície terrestre — seus lugares, paisagens, populações, dinâmicas naturais e as relações entre o espaço físico e as sociedades humanas.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~2500</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="geo-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabGeo('geo-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabGeo('geo-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabGeo('geo-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabGeo('geo-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabGeo('geo-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-geo-ramos">
+          <div class="sec-title">Ramos da Geografia</div>
+          <div class="sec-subtitle">Principais divisões entre o físico e o humano</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geografia-fisica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geografia-fisica">🏔️</span>
+                <div>
+                  <div class="branch-name">Geografia Física</div>
+                  <div class="branch-latin">physica terrae · a natureza do planeta</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os processos e formas naturais da superfície terrestre — relevo, clima, solos, hidrografia, vegetação e os ciclos que os conectam. Integra geomorfologia, climatologia, pedologia e biogeografia numa visão sistêmica do ambiente físico. É a base sobre a qual toda a geografia humana se assenta — as condições naturais constrangem e habilitam as atividades humanas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Relevo</span><span class="branch-topic-tag">Clima</span><span class="branch-topic-tag">Solos</span><span class="branch-topic-tag">Hidrografia</span><span class="branch-topic-tag">Vegetação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geomorfologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geomorfologia">🌋</span>
+                <div>
+                  <div class="branch-name">Geomorfologia</div>
+                  <div class="branch-latin">morphe terrae · as formas da Terra</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo das formas do relevo terrestre e dos processos que as originam e transformam — tectonismo, vulcanismo, erosão, sedimentação e intemperismo. As placas tectônicas (teoria consolidada nos anos 1960) explicam montanhas, fossas oceânicas, terremotos e vulcões. O ciclo geomorfológico de Davis e os modelos de evolução de encostas são seus fundamentos clássicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Placas tectônicas</span><span class="branch-topic-tag">Erosão</span><span class="branch-topic-tag">Vulcanismo</span><span class="branch-topic-tag">Sedimentação</span><span class="branch-topic-tag">Relevo cárstico</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--climatologia-e-meteorologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--climatologia-e-meteorologia">🌦️</span>
+                <div>
+                  <div class="branch-name">Climatologia e Meteorologia</div>
+                  <div class="branch-latin">klima · a inclinação do sol sobre a Terra</div>
+                </div>
+              </div>
+              <div class="branch-desc">A climatologia estuda os padrões de longa duração da atmosfera — zonas climáticas, massas de ar, circulação geral e mudanças climáticas. A meteorologia foca nos fenômenos de curto prazo — tempo, frentes, ciclones e previsão. A classificação de Köppen ainda organiza os climas mundiais. A crise climática tornou este o campo mais politicamente urgente de toda a geografia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Zonas climáticas</span><span class="branch-topic-tag">El Niño</span><span class="branch-topic-tag">Massas de ar</span><span class="branch-topic-tag">Mudança climática</span><span class="branch-topic-tag">Köppen</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geografia-humana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geografia-humana">👥</span>
+                <div>
+                  <div class="branch-name">Geografia Humana</div>
+                  <div class="branch-latin">anthropos et locus · o homem e o lugar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como as populações humanas se distribuem, organizam e transformam o espaço geográfico. Inclui geografia da população (densidade, migrações, transição demográfica), cultural (identidades, religiões, línguas no espaço), política (fronteiras, territórios, geopolítica) e econômica (localização de atividades, desenvolvimento regional). É a maior e mais diversa subdivisão da geografia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Migrações</span><span class="branch-topic-tag">Densidade demográfica</span><span class="branch-topic-tag">Território</span><span class="branch-topic-tag">Fronteiras</span><span class="branch-topic-tag">Transição demográfica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geografia-urbana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geografia-urbana">🏙️</span>
+                <div>
+                  <div class="branch-name">Geografia Urbana</div>
+                  <div class="branch-latin">urbs · a cidade como forma espacial</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa a cidade como fenômeno espacial — sua estrutura interna, crescimento, hierarquia urbana, metrópoles e megacidades, segregação socioespacial e fluxos. Pela primeira vez na história, mais de 50% da humanidade vive em cidades (2007). Os modelos clássicos de uso do solo urbano (Burgess, Hoyt, Harris & Ullman) e as teorias contemporâneas de gentrificação e direito à cidade (Lefebvre, Harvey) são seus referenciais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Metrópoles</span><span class="branch-topic-tag">Segregação</span><span class="branch-topic-tag">Gentrificação</span><span class="branch-topic-tag">Hierarquia urbana</span><span class="branch-topic-tag">Direito à cidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geografia-agraria-e-rural" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geografia-agraria-e-rural">🌾</span>
+                <div>
+                  <div class="branch-name">Geografia Agrária e Rural</div>
+                  <div class="branch-latin">ager · o campo e seus conflitos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o espaço rural — uso do solo agrícola, estrutura fundiária, modernização da agricultura, conflitos agrários e a relação campo-cidade. A teoria de Von Thünen (localização agrícola em anéis concêntricos) é o modelo clássico. No Brasil, a questão agrária — concentração fundiária, MST, agronegócio e agricultura familiar — é tema central de debate político e geográfico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Estrutura fundiária</span><span class="branch-topic-tag">Agronegócio</span><span class="branch-topic-tag">Von Thünen</span><span class="branch-topic-tag">Reforma agrária</span><span class="branch-topic-tag">Campo-cidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geopolitica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geopolitica">🌐</span>
+                <div>
+                  <div class="branch-name">Geopolítica</div>
+                  <div class="branch-latin">ge + politike · espaço e poder</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa a relação entre espaço geográfico e poder político — como território, recursos, posição e fronteiras influenciam a política internacional. Mackinder (teoria do Heartland), Mahan (poder marítimo) e Spykman (teoria do Rimland) fundaram a geopolítica clássica. A geopolítica contemporânea analisa disputas por recursos, zonas de influência, conflitos regionais e a ascensão de novos polos de poder.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Heartland</span><span class="branch-topic-tag">Poder marítimo</span><span class="branch-topic-tag">Recursos estratégicos</span><span class="branch-topic-tag">Fronteiras</span><span class="branch-topic-tag">Zonas de influência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--hidrografia-e-recursos-hidricos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--hidrografia-e-recursos-hidricos">🌊</span>
+                <div>
+                  <div class="branch-name">Hidrografia e Recursos Hídricos</div>
+                  <div class="branch-latin">hydor · a água que organiza o espaço</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os corpos d'água — rios, lagos, aquíferos, oceanos e a distribuição global da água doce. O ciclo hidrológico conecta atmosfera, superfície e subsolo. Bacias hidrográficas são unidades fundamentais de planejamento ambiental. A crise hídrica global — escassez, poluição e conflitos por água — tornou este campo estratégico para o séc. XXI.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bacias hidrográficas</span><span class="branch-topic-tag">Aquíferos</span><span class="branch-topic-tag">Ciclo hidrológico</span><span class="branch-topic-tag">Escassez hídrica</span><span class="branch-topic-tag">Gestão de recursos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--cartografia-e-geoprocessamento" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--cartografia-e-geoprocessamento">🗺️</span>
+                <div>
+                  <div class="branch-name">Cartografia e Geoprocessamento</div>
+                  <div class="branch-latin">charta · a representação do espaço</div>
+                </div>
+              </div>
+              <div class="branch-desc">A arte e ciência de representar o espaço geográfico — projeções cartográficas, escalas, simbologia e a leitura crítica de mapas. O geoprocessamento moderno usa Sistemas de Informação Geográfica (SIG/GIS), sensoriamento remoto por satélite e GPS. Todo mapa é uma representação com escolhas políticas — a projeção de Mercator superestima a Europa; a projeção de Peters corrige a distorção em área.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Projeções cartográficas</span><span class="branch-topic-tag">SIG · GIS</span><span class="branch-topic-tag">Sensoriamento remoto</span><span class="branch-topic-tag">GPS</span><span class="branch-topic-tag">Escala</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--biogeografia-e-biomas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--biogeografia-e-biomas">🌿</span>
+                <div>
+                  <div class="branch-name">Biogeografia e Biomas</div>
+                  <div class="branch-latin">bios + ge · vida e lugar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a distribuição geográfica dos seres vivos — por que certas espécies e ecossistemas ocorrem onde ocorrem. Biomas (floresta tropical, savana, tundra, deserto, campos), domínios morfoclimáticos (Ab'Saber, para o Brasil) e a biogeografia de ilhas (MacArthur & Wilson) são seus temas centrais. O desmatamento e as extinções em massa tornam a biogeografia urgentemente aplicada.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Biomas</span><span class="branch-topic-tag">Domínios morfoclimáticos</span><span class="branch-topic-tag">Desmatamento</span><span class="branch-topic-tag">Ab'Saber</span><span class="branch-topic-tag">Biodiversidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geografia-economica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geografia-economica">🏭</span>
+                <div>
+                  <div class="branch-name">Geografia Econômica</div>
+                  <div class="branch-latin">oikonomia et locus · onde e por quê</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa a localização e distribuição das atividades econômicas no espaço — indústrias, comércio, serviços, redes logísticas e desenvolvimento regional desigual. A teoria da localização industrial (Weber), os polos de desenvolvimento (Perroux) e a nova geografia econômica (Krugman, Nobel 2008) explicam por que certas regiões concentram riqueza e outras ficam para trás. Inclui o estudo de cadeias globais de valor.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Localização industrial</span><span class="branch-topic-tag">Desenvolvimento regional</span><span class="branch-topic-tag">Krugman</span><span class="branch-topic-tag">Cadeias globais</span><span class="branch-topic-tag">Desigualdade regional</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="geografia--geografia-regional-e-do-brasil" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="geografia--geografia-regional-e-do-brasil">🌍</span>
+                <div>
+                  <div class="branch-name">Geografia Regional e do Brasil</div>
+                  <div class="branch-latin">regio · o lugar singular no mundo</div>
+                </div>
+              </div>
+              <div class="branch-desc">A geografia regional integra elementos físicos, humanos e econômicos para compreender lugares específicos em sua singularidade e inserção global. A geografia do Brasil — suas regiões, disparidades Norte-Sul, questão amazônica, litoral e interior, urbanização desigual e fronteira agrícola — é tema central para o estudo do país. A regionalização do IBGE e as macrorregiões são ferramentas básicas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Regiões brasileiras</span><span class="branch-topic-tag">Amazônia</span><span class="branch-topic-tag">Disparidades regionais</span><span class="branch-topic-tag">Fronteira agrícola</span><span class="branch-topic-tag">IBGE</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Geomorfologia</span><span class="conn-arrow">→</span><span class="conn-node root">Geo. Física</span><span class="conn-arrow">↔</span><span class="conn-node">Climatologia</span><span class="conn-arrow">→</span><span class="conn-node">Biogeografia</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Geo. Humana</span><span class="conn-arrow">↔</span><span class="conn-node">Geo. Urbana</span><span class="conn-arrow">·</span><span class="conn-node root">Geopolítica</span><span class="conn-arrow">↔</span><span class="conn-node">Geo. Econômica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Cartografia</span><span class="conn-arrow">↔</span><span class="conn-node">Hidrografia</span><span class="conn-arrow">·</span><span class="conn-node">Geo. Agrária</span><span class="conn-arrow">↔</span><span class="conn-node">Geo. Regional</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-geo-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-geo-cronologia">
+          <div class="sec-title">Cronologia da Geografia</div>
+          <div class="sec-subtitle">Da descrição do mundo à ciência do espaço</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Geografia é o olho da História."</div>
+            <div class="quote-author">— Estrabão, <em>Geographica</em>, séc. I a.C.</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. VI a.C. – séc. II d.C.</div>
+              <div class="hist-event">A Geografia Antiga — Gregos, Romanos e os Primeiros Mapas</div>
+              <div class="hist-detail">Anaximandro de Mileto (~550 a.C.) desenha um dos primeiros mapas do mundo conhecido. Heródoto (~450 a.C.) integra descrição geográfica à história. Eratóstenes de Cirene (~240 a.C.) calcula a circunferência da Terra com notável precisão usando a diferença de ângulos solares entre Alexandria e Siena — fundador da geodésia. Estrabão escreve 17 volumes de <em>Geographica</em> (~20 a.C.). Ptolomeu (<em>Geographia</em>, ~150 d.C.) sistematiza a cartografia com coordenadas de latitude e longitude — obra que influenciará a Europa por 1400 anos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Eratóstenes</span><span class="hist-name-tag">Estrabão</span><span class="hist-name-tag">Ptolomeu</span><span class="hist-name-tag">Heródoto</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. VIII–XV</div>
+              <div class="hist-event">Geografia Islâmica e as Grandes Cartografias Medievais</div>
+              <div class="hist-detail">Enquanto a Europa medieval produzia mapas centrados em Jerusalém (mappae mundi), os geógrafos islâmicos avançavam o conhecimento do mundo. Al-Idrisi (~1154) produz para o rei normando da Sicília o mapa mais preciso do mundo medieval — com o Sul no topo, seguindo tradição árabe. Ibn Battuta (~1354) viaja 120.000 km e descreve geografias da África, Oriente Médio, Índia e China. Ibn Khaldun (~1377) conecta geografia, clima e organização social na <em>Muqaddimah</em>.</div>
+              <div class="hist-names"><span class="hist-name-tag">Al-Idrisi</span><span class="hist-name-tag">Ibn Battuta</span><span class="hist-name-tag">Ibn Khaldun</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1450–1600</div>
+              <div class="hist-event">Grandes Navegações e a Cartografia do Mundo Moderno</div>
+              <div class="hist-detail">As navegações portuguesas e espanholas expandem o conhecimento geográfico dramaticamente. Bartolomeu Dias dobra o Cabo da Boa Esperança (1488); Vasco da Gama chega à Índia (1498); Colombo chega às Américas (1492); Magalhães-Elcano completa a primeira circum-navegação (1519–22). Waldseemüller nomeia "América" num mapa de 1507. Mercator publica sua célebre projeção em 1569 — ideal para navegação, distorcendo as áreas dos continentes. A cartografia torna-se ferramenta de poder colonial.</div>
+              <div class="hist-names"><span class="hist-name-tag">Vasco da Gama</span><span class="hist-name-tag">Colombo</span><span class="hist-name-tag">Mercator</span><span class="hist-name-tag">Magalhães</span><span class="hist-name-tag">Waldseemüller</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1750–1850</div>
+              <div class="hist-event">Humboldt, Ritter e a Geografia como Ciência</div>
+              <div class="hist-detail">Alexander von Humboldt (~1799–1804) viaja pela América do Sul e Central colhendo dados sistemáticos de clima, altitude, vegetação e fauna — fundando a geografia científica moderna e a biogeografia. Sua obra <em>Cosmos</em> (1845–62) é síntese enciclopédica do conhecimento do mundo natural. Carl Ritter, seu contemporâneo, desenvolve a geografia regional comparativa na Alemanha. Ambos institucionalizam a geografia nas universidades e estabelecem seus métodos científicos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Humboldt</span><span class="hist-name-tag">Carl Ritter</span><span class="hist-name-tag">Biogeografia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1850–1950</div>
+              <div class="hist-event">Determinismo, Possibilismo e a Geopolítica Clássica</div>
+              <div class="hist-detail">O determinismo geográfico (Ratzel) propõe que o meio físico determina as sociedades humanas — ideia usada para justificar o colonialismo e o expansionismo alemão (Lebensraum). O possibilismo francês (Vidal de La Blache) reage: o meio oferece possibilidades, e a cultura humana escolhe. Mackinder formula a teoria do Heartland (1904) — quem controla a Eurásia controla o mundo — base da geopolítica do séc. XX. Davis formula o ciclo de erosão geomorfológico.</div>
+              <div class="hist-names"><span class="hist-name-tag">Ratzel</span><span class="hist-name-tag">Vidal de La Blache</span><span class="hist-name-tag">Mackinder</span><span class="hist-name-tag">Davis</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1950–1980</div>
+              <div class="hist-event">Revolução Quantitativa, Tectônica e a Nova Geografia</div>
+              <div class="hist-detail">A "revolução quantitativa" nos anos 1950–60 transforma a geografia numa ciência nomotética — busca leis espaciais universais com estatística e modelos matemáticos. A teoria da deriva continental de Wegener (1912), ignorada décadas, é confirmada pela teoria das placas tectônicas (~1960–70) — revolução na geomorfologia e geologia. A geography crítica e humanista reage ao positivismo nos anos 1970 — Yi-Fu Tuan introduz o conceito de "topofilia". Harvey marxista analisa o capitalismo como produtor do espaço.</div>
+              <div class="hist-names"><span class="hist-name-tag">Wegener</span><span class="hist-name-tag">Harvey</span><span class="hist-name-tag">Yi-Fu Tuan</span><span class="hist-name-tag">Placas tectônicas</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2000</div>
+              <div class="hist-event">SIG, Sensoriamento Remoto e a Virada Cultural</div>
+              <div class="hist-detail">Os Sistemas de Informação Geográfica (SIG/GIS) revolucionam a análise e visualização espacial — integram dados geográficos com estatística, banco de dados e cartografia digital. O sensoriamento remoto por satélite permite monitorar o planeta em tempo quase real — desmatamento, urbanização, mudanças climáticas. A "virada cultural" na geografia humana incorpora pós-estruturalismo, feminismo e estudos pós-coloniais — o espaço é construído socialmente e carregado de poder.</div>
+              <div class="hist-names"><span class="hist-name-tag">GIS</span><span class="hist-name-tag">Sensoriamento remoto</span><span class="hist-name-tag">Massey</span><span class="hist-name-tag">Soja</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Crise Climática, Big Geodata e a Nova Geopolítica</div>
+              <div class="hist-detail">A crise climática torna a climatologia e a geografia ambiental urgentemente aplicadas — mapeamento de riscos, vulnerabilidade e adaptação. O GPS no smartphone democratiza a geolocalização; Google Earth e Maps transformam a relação do público com mapas. Big Geodata (dados de localização em massa) abre novas possibilidades analíticas e éticas. A nova geopolítica do séc. XXI — ascensão da China, disputas no Ártico, tensões no Mar do Sul da China e conflitos por recursos — recoloca a geografia no centro do debate global.</div>
+              <div class="hist-names"><span class="hist-name-tag">Google Earth</span><span class="hist-name-tag">Crise climática</span><span class="hist-name-tag">Big Geodata</span><span class="hist-name-tag">Nova geopolítica</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Geografia é o destino." </div>
+            <div class="quote-author">— Napoleon Bonaparte (atribuído)</div>
+          </div>
+        </div>
+        <!-- /panel-geo-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-geo-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Os mapas são a maior invenção humana: permitem ver o invisível e navegar pelo desconhecido."</div>
+            <div class="quote-author">— Peter Whitfield, <em>New Found Lands</em></div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Humboldt</div>
+              <div class="ref-info">
+                <div class="ref-title">Cosmos: Esboço de uma Descrição Física do Mundo</div>
+                <div class="ref-author">Alexander von Humboldt · 1845–1862 · J. G. Cotta</div>
+                <div class="ref-note">A obra-síntese do pai da geografia científica moderna. Humboldt integra astronomia, geologia, botânica, climatologia e geografia humana numa visão unitária da natureza. Revolucionou como a ciência descreve o mundo e inspirou Darwin, Thoreau e gerações de naturalistas. A edição moderna organizada por Andrea Wulf (<em>A Invenção da Natureza</em>, 2015) é excelente ponto de entrada para a vida e obra de Humboldt.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Harvey</div>
+              <div class="ref-info">
+                <div class="ref-title">A Condição Pós-Moderna</div>
+                <div class="ref-author">David Harvey · 1989 · Blackwell</div>
+                <div class="ref-note">A análise marxista mais influente do espaço e do tempo no capitalismo tardio. Harvey demonstra que a compressão espaço-tempo — aceleração das comunicações e transportes — é característica fundamental do capitalismo pós-fordista. Fundacional para a geografia humana crítica e para quem quer entender globalização, urbanização e desigualdade espacial. Complementar: <em>O Direito à Cidade</em> (2008).</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Diamond</div>
+              <div class="ref-info">
+                <div class="ref-title">Armas, Germes e Aço</div>
+                <div class="ref-author">Jared Diamond · 1997 · W. W. Norton</div>
+                <div class="ref-note">Por que a Europa conquistou o mundo e não o contrário? Diamond responde com geografia, biologia e história: a orientação leste-oeste da Eurásia facilitou a difusão de culturas domesticáveis e animais; a América e a África tiveram menos sorte geográfica. Premiado com o Pulitzer, é leitura acessível e provocadora sobre como o ambiente físico moldou a história humana — embora criticado por geógrafos por determinismo excessivo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Ab'Saber</div>
+              <div class="ref-info">
+                <div class="ref-title">Os Domínios de Natureza no Brasil</div>
+                <div class="ref-author">Aziz Nacib Ab'Saber · 2003 · Ateliê Editorial</div>
+                <div class="ref-note">A obra de referência para a geografia física do Brasil. Ab'Saber define e descreve os seis domínios morfoclimáticos brasileiros — Amazônia, Cerrado, Caatinga, Mata Atlântica, Pampa e Pantanal — com rigor científico e sensibilidade ambiental. Obra fundamental para qualquer estudante brasileiro e referência insubstituível para o ENEM e vestibulares que cobram geografia do Brasil.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Kaplan</div>
+              <div class="ref-info">
+                <div class="ref-title">A Vingança da Geografia</div>
+                <div class="ref-author">Robert D. Kaplan · 2012 · Random House</div>
+                <div class="ref-note">Reafirmação contemporânea da importância da geografia para a política internacional. Kaplan revisita Mackinder, Mahan e Spykman e aplica suas lentes ao mundo atual — por que o Oriente Médio é instável, por que a China olha para os mares, por que a Rússia expande. Acessível e provocador, é ponto de partida para quem quer entender geopolítica sem o academicismo excessivo dos textos universitários.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Monmonier</div>
+              <div class="ref-info">
+                <div class="ref-title">How to Lie with Maps</div>
+                <div class="ref-author">Mark Monmonier · 1991 · University of Chicago Press</div>
+                <div class="ref-note">O guia essencial para a leitura crítica de mapas. Monmonier demonstra que todo mapa simplifica, seleciona e distorce — e que essas escolhas têm consequências políticas. Projeções que inflam ou diminuem continentes, mapas que ocultam fronteiras ou enfatizam certas regiões, visualizações que induzem conclusões falsas. Leitura obrigatória para qualquer cidadão que consome mapas — ou seja, todos nós.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-geo-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-geo-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="geo-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="lugar">Lugar / região</option>
+                <option value="processo">Processo</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="geo-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Geo. Física">Geografia Física</option>
+                <option value="Geomorfologia">Geomorfologia</option>
+                <option value="Climatologia">Climatologia e Meteorologia</option>
+                <option value="Geo. Humana">Geografia Humana</option>
+                <option value="Geo. Urbana">Geografia Urbana</option>
+                <option value="Geo. Agrária">Geografia Agrária e Rural</option>
+                <option value="Geopolítica">Geopolítica</option>
+                <option value="Hidrografia">Hidrografia e Recursos Hídricos</option>
+                <option value="Cartografia">Cartografia e Geoprocessamento</option>
+                <option value="Biogeografia">Biogeografia e Biomas</option>
+                <option value="Geo. Econômica">Geografia Econômica</option>
+                <option value="Geo. Regional">Geografia Regional e do Brasil</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="geo-note-textarea" placeholder="Escreva sua anotação sobre lugar, processo, conceito ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteGeo()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="geo-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesGeo('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesGeo('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesGeo('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesGeo('lugar', this)">Lugares</button>
+            <button class="notes-filter-btn" onclick="filterNotesGeo('processo', this)">Processos</button>
+            <button class="notes-filter-btn" onclick="filterNotesGeo('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="geo-notes-list"></div>
+        </div>
+        <!-- /panel-geo-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-geo-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="astronomia--minijogos">🗺️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Geografia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Mapa Mudo</span>
+              <span class="game-coming-tag">Qual o Bioma?</span>
+              <span class="game-coming-tag">Localiza o País</span>
+              <span class="game-coming-tag">Clima ou Tempo?</span>
+              <span class="game-coming-tag">Capital ou Cidade?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-geo-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-geografia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('geografia', 'Geografia'); });</script>
+  </body>
+</html>

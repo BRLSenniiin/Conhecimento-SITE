@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ciência Militar — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="militar">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <div class="view" id="view-militar">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Humanas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Ciência Militar</em><br />— a arte e a ciência do combate.</h1>
+            <p class="mat-hero-desc">Do latim <em>militaris</em>, "relativo ao soldado". Estudo organizado da guerra: estratégia, tática, logística, inteligência, armas e o direito que limita o combate. Serve para entender por que e como se luta, e o que decide uma batalha.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">13</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~2.500</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="mil-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabMil('mil-topicos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabMil('mil-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabMil('mil-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabMil('mil-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabMil('mil-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: TÓPICOS -->
+        <div class="tab-panel active" id="panel-mil-topicos">
+          <div class="sec-title">Fundamentos</div>
+          <div class="sec-subtitle">Os níveis e os princípios da condução da guerra</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--estrategia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--estrategia">🧭</span>
+                <div>
+                  <div class="branch-name">Estratégia</div>
+                  <div class="branch-latin">Gr. stratēgía — "comando de exército"</div>
+                </div>
+              </div>
+              <div class="branch-desc">Arte de empregar todos os meios de que um Estado dispõe — militares, econômicos, diplomáticos — para alcançar os objetivos políticos da guerra. Responde à pergunta "para quê lutar e com o quê".</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Objetivo político</span><span class="branch-topic-tag">Meios e fins</span><span class="branch-topic-tag">Dissuasão</span><span class="branch-topic-tag">Grande estratégia</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--tatica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--tatica">♟️</span>
+                <div>
+                  <div class="branch-name">Tática</div>
+                  <div class="branch-latin">Gr. taktiké — "arte de ordenar"</div>
+                </div>
+              </div>
+              <div class="branch-desc">Organização e emprego das forças no contato direto com o inimigo: manobra, fogo, terreno, formação. É o nível do combate em si, de pelotões a batalhões.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Manobra</span><span class="branch-topic-tag">Fogo e movimento</span><span class="branch-topic-tag">Terreno</span><span class="branch-topic-tag">Combate</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--arte-operacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--arte-operacional">🗺️</span>
+                <div>
+                  <div class="branch-name">Arte Operacional</div>
+                  <div class="branch-latin">Nível intermediário</div>
+                </div>
+              </div>
+              <div class="branch-desc">Liga a tática à estratégia: planeja e conduz campanhas e operações de grande porte, ordenando batalhas no tempo e no espaço para cumprir o objetivo estratégico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Campanha</span><span class="branch-topic-tag">Teatro de operações</span><span class="branch-topic-tag">Planejamento</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--doutrina-e-organizacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--doutrina-e-organizacao">📖</span>
+                <div>
+                  <div class="branch-name">Doutrina e Organização</div>
+                  <div class="branch-latin">Lat. doctrina — "ensino"</div>
+                </div>
+              </div>
+              <div class="branch-desc">Conjunto de princípios e procedimentos que orienta como a força combate, se organiza e se prepara: estrutura de comando, hierarquia, treinamento e manuais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Princípios de guerra</span><span class="branch-topic-tag">Comando e controle</span><span class="branch-topic-tag">Treinamento</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--lideranca-e-comando" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--lideranca-e-comando">🎖️</span>
+                <div>
+                  <div class="branch-name">Liderança e Comando</div>
+                  <div class="branch-latin">Gr. — arte de conduzir homens</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a liderança em combate: decisão sob incerteza, coesão da tropa, disciplina, moral e a relação entre o comandante e seus subordinados.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Decisão</span><span class="branch-topic-tag">Moral</span><span class="branch-topic-tag">Coesão</span><span class="branch-topic-tag">Disciplina</span></div>
+            </div>
+
+          </div>
+          <div class="sec-title" style="margin-top:36px">Meios, ambientes e apoio</div>
+          <div class="sec-subtitle">Onde, com quê e como se combate</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--logistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--logistica">📦</span>
+                <div>
+                  <div class="branch-name">Logística</div>
+                  <div class="branch-latin">Fr. logistique — "alojar, abastecer"</div>
+                </div>
+              </div>
+              <div class="branch-desc">Planejamento e execução do movimento e do sustento das forças: munição, combustível, alimentos, saúde, transporte. Sem ela, nenhuma manobra se sustenta.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Suprimento</span><span class="branch-topic-tag">Transporte</span><span class="branch-topic-tag">Manutenção</span><span class="branch-topic-tag">Linhas de comunicação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--inteligencia-e-contrainteligencia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--inteligencia-e-contrainteligencia">🕵️</span>
+                <div>
+                  <div class="branch-name">Inteligência e Contrainteligência</div>
+                  <div class="branch-latin">Lat. intelligentia</div>
+                </div>
+              </div>
+              <div class="branch-desc">Coleta e análise de informações sobre o inimigo, o terreno e as intenções adversárias, além da proteção das próprias informações. Informa a decisão antes e durante o combate.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Reconhecimento</span><span class="branch-topic-tag">Análise</span><span class="branch-topic-tag">Sigilo</span><span class="branch-topic-tag">Dissimulação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--guerra-terrestre-naval-e-aerea" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--guerra-terrestre-naval-e-aerea">⚔️</span>
+                <div>
+                  <div class="branch-name">Guerra Terrestre, Naval e Aérea</div>
+                  <div class="branch-latin">Os ambientes tradicionais do combate</div>
+                </div>
+              </div>
+              <div class="branch-desc">Cada ambiente tem lógica própria: o terreno e a infantaria, blindados e artilharia em terra; o controle do mar e a projeção de poder; o domínio do ar e o apoio aéreo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Exército</span><span class="branch-topic-tag">Marinha</span><span class="branch-topic-tag">Força Aérea</span><span class="branch-topic-tag">Operações conjuntas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--guerra-irregular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--guerra-irregular">🌿</span>
+                <div>
+                  <div class="branch-name">Guerra Irregular</div>
+                  <div class="branch-latin">Guerrilha, insurgência e contrainsurgência</div>
+                </div>
+              </div>
+              <div class="branch-desc">Conflitos em que um lado evita o confronto direto e usa emboscadas, apoio da população e desgaste. Estuda também como os Estados respondem a esse tipo de guerra.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Guerrilha</span><span class="branch-topic-tag">Insurgência</span><span class="branch-topic-tag">Contrainsurgência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--guerra-cibernetica-e-eletronica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--guerra-cibernetica-e-eletronica">💻</span>
+                <div>
+                  <div class="branch-name">Guerra Cibernética e Eletrônica</div>
+                  <div class="branch-latin">Novos domínios do conflito</div>
+                </div>
+              </div>
+              <div class="branch-desc">Ações no espaço cibernético, no espectro eletromagnético e no espaço: ataque e defesa de redes, guerra eletrônica, comunicações e comando em ambiente contestado.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ciberdefesa</span><span class="branch-topic-tag">Guerra eletrônica</span><span class="branch-topic-tag">Espaço</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--armas-e-tecnologia-militar" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--armas-e-tecnologia-militar">🛡️</span>
+                <div>
+                  <div class="branch-name">Armas e Tecnologia Militar</div>
+                  <div class="branch-latin">Do arco ao drone</div>
+                </div>
+              </div>
+              <div class="branch-desc">Evolução dos armamentos e de seu efeito sobre a forma de combater: pólvora, aço, motor, aviação, radar, armas nucleares, mísseis e sistemas não tripulados.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Armamento</span><span class="branch-topic-tag">Inovação</span><span class="branch-topic-tag">Revolução militar</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--direito-dos-conflitos-armados" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--direito-dos-conflitos-armados">⚖️</span>
+                <div>
+                  <div class="branch-name">Direito dos Conflitos Armados</div>
+                  <div class="branch-latin">Jus in bello e jus ad bellum</div>
+                </div>
+              </div>
+              <div class="branch-desc">Normas que limitam a guerra e protegem quem não combate: as Convenções de Genebra, a distinção entre combatentes e civis, a proporcionalidade e o tratamento de prisioneiros.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Convenções de Genebra</span><span class="branch-topic-tag">Proporcionalidade</span><span class="branch-topic-tag">Civis</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="militar--defesa-e-geopolitica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="militar--defesa-e-geopolitica">🇧🇷</span>
+                <div>
+                  <div class="branch-name">Defesa e Geopolítica</div>
+                  <div class="branch-latin">Segurança nacional e o Brasil</div>
+                </div>
+              </div>
+              <div class="branch-desc">Relação entre poder militar, território e política externa. No Brasil: Forças Armadas, Ministério da Defesa, fronteiras, Amazônia e Atlântico Sul.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Forças Armadas</span><span class="branch-topic-tag">Soberania</span><span class="branch-topic-tag">Fronteiras</span></div>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- /panel-mil-topicos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-mil-cronologia">
+          <div class="sec-title">Cronologia da Ciência Militar</div>
+          <div class="sec-subtitle">Da Antiguidade ao presente — marcos da guerra, da teoria militar e do Brasil</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A guerra é a continuação da política por outros meios."</div>
+            <div class="quote-author">— Carl von Clausewitz, <em>Da Guerra</em>, 1832 (livro I, cap. 1)</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Séc. V a.C.</div>
+              <div class="hist-event">A Arte da Guerra, de Sun Tzu</div>
+              <div class="hist-detail">Tratado chinês atribuído a Sun Tzu, de datação debatida. Defende conhecer o inimigo e a si mesmo, usar o engano e vencer, se possível, sem batalha decisiva. Segue como obra de base da estratégia.</div>
+              <div class="hist-names"><span class="hist-name-tag">Sun Tzu</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">490–479 a.C.</div>
+              <div class="hist-event">Guerras Médicas</div>
+              <div class="hist-detail">Gregos e persas se enfrentam em Maratona, Termópilas e Salamina. A batalha naval de Salamina (480 a.C.) mostra o valor do controle do mar e da escolha do terreno.</div>
+              <div class="hist-names"><span class="hist-name-tag">Temístocles</span><span class="hist-name-tag">Dario I</span><span class="hist-name-tag">Xerxes</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">216 a.C.</div>
+              <div class="hist-event">Canas</div>
+              <div class="hist-detail">Aníbal cerca e destrói o exército romano numa manobra de envolvimento duplo. Permanece como modelo de batalha de aniquilação estudado em academias militares.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aníbal</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1648</div>
+              <div class="hist-event">Paz de Vestfália</div>
+              <div class="hist-detail">O fim da Guerra dos Trinta Anos consolida o sistema de Estados soberanos. Os exércitos passam cada vez mais a ser permanentes e a depender do poder estatal.</div>
+              <div class="hist-names"></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1792–1815</div>
+              <div class="hist-event">Guerras Revolucionárias e Napoleônicas</div>
+              <div class="hist-detail">A "nação em armas" mobiliza exércitos de massa; Napoleão aperfeiçoa o corpo de exército e a manobra rápida. Austerlitz (1805) é um exemplo clássico.</div>
+              <div class="hist-names"><span class="hist-name-tag">Napoleão</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1832</div>
+              <div class="hist-event">Da Guerra, de Clausewitz</div>
+              <div class="hist-detail">Obra póstuma de Carl von Clausewitz, que define a guerra como "a continuação da política por outros meios" e trata de atrito, incerteza e moral. É a base da teoria militar moderna.</div>
+              <div class="hist-names"><span class="hist-name-tag">Clausewitz</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1865–1870</div>
+              <div class="hist-event">Guerra do Paraguai</div>
+              <div class="hist-detail">Brasil, Argentina e Uruguai lutam contra o Paraguai na maior guerra da América do Sul. Evidencia o peso da logística, dos rios e da mobilização nacional.</div>
+              <div class="hist-names"></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1890</div>
+              <div class="hist-event">Poder Marítimo, de Mahan</div>
+              <div class="hist-detail">Alfred Thayer Mahan publica "A Influência do Poder Marítimo sobre a História", que liga domínio do mar à grandeza nacional e inspira marinhas de todo o mundo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Mahan</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1914–1918</div>
+              <div class="hist-event">Primeira Guerra Mundial</div>
+              <div class="hist-detail">Guerra industrial: trincheiras, artilharia maciça, gás, aviação e, a partir de 1916, tanques. O impasse tático força a busca por novas formas de romper a linha inimiga.</div>
+              <div class="hist-names"></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1939–1945</div>
+              <div class="hist-event">Segunda Guerra Mundial</div>
+              <div class="hist-detail">Manobra mecanizada, poder aeronaval e mobilização industrial em escala global. Termina com as primeiras armas nucleares em Hiroshima e Nagasaki (1945). O Brasil envia a FEB à Itália (1944–45).</div>
+              <div class="hist-names"><span class="hist-name-tag">FEB</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1949</div>
+              <div class="hist-event">Convenções de Genebra</div>
+              <div class="hist-detail">Quatro convenções, revistas após a guerra, protegem feridos, náufragos, prisioneiros e civis. Os Protocolos Adicionais de 1977 ampliam essa proteção.</div>
+              <div class="hist-names"></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1991</div>
+              <div class="hist-event">Guerra Fria e dissuasão nuclear</div>
+              <div class="hist-detail">Estados Unidos e União Soviética evitam o confronto direto e disputam por guerras indiretas. A doutrina da dissuasão nuclear passa a organizar a estratégia dos dois lados.</div>
+              <div class="hist-names"></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1999</div>
+              <div class="hist-event">Ministério da Defesa do Brasil</div>
+              <div class="hist-detail">O Brasil cria o Ministério da Defesa, subordinando Marinha, Exército e Aeronáutica a um comando civil unificado.</div>
+              <div class="hist-names"></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2022–</div>
+              <div class="hist-event">Guerra na Ucrânia</div>
+              <div class="hist-detail">Invasão em larga escala da Ucrânia pela Rússia. Mostra de novo o peso da artilharia, da logística e da guerra de atrito, com uso massivo de drones.</div>
+              <div class="hist-names"></div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-mil-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-mil-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Fontes de diferentes perspectivas sobre o tema</div>
+          <div class="quote-block">
+            <div class="quote-text">"A suprema excelência consiste em quebrar a resistência do inimigo sem lutar."</div>
+            <div class="quote-author">— Sun Tzu, <em>A Arte da Guerra</em>, cap. 3 (tradução corrente)</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Sun Tzu</div>
+              <div class="ref-info">
+                <div class="ref-title">A Arte da Guerra</div>
+                <div class="ref-author">Sun Tzu · séc. V a.C. (atribuição e datação debatidas)</div>
+                <div class="ref-note">Tratado curto e fundador da estratégia. Ensina a vencer pela informação, pelo engano e pela escolha do momento, evitando o desgaste da batalha.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Clausewitz</div>
+              <div class="ref-info">
+                <div class="ref-title">Da Guerra</div>
+                <div class="ref-author">Carl von Clausewitz · 1832 · póstumo</div>
+                <div class="ref-note">A obra central da teoria militar ocidental. Liga guerra e política, e trata de atrito, "névoa" da guerra, moral e o papel do comandante.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Mahan</div>
+              <div class="ref-info">
+                <div class="ref-title">A Influência do Poder Marítimo sobre a História</div>
+                <div class="ref-author">Alfred Thayer Mahan · 1890</div>
+                <div class="ref-note">Argumenta que o domínio do mar decide o destino das nações. Base da estratégia naval moderna.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Liddell Hart</div>
+              <div class="ref-info">
+                <div class="ref-title">Estratégia</div>
+                <div class="ref-author">B. H. Liddell Hart · 1954</div>
+                <div class="ref-note">Defende a "aproximação indireta": desequilibrar o inimigo em vez de o atacar de frente. Percorre de exemplos antigos até a Segunda Guerra.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Keegan</div>
+              <div class="ref-info">
+                <div class="ref-title">A Face da Batalha</div>
+                <div class="ref-author">John Keegan · 1976</div>
+                <div class="ref-note">Estuda a batalha pela experiência de quem combate, usando Azincourt, Waterloo e o Somme. Útil para entender medo, moral e atrito.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tucídides</div>
+              <div class="ref-info">
+                <div class="ref-title">História da Guerra do Peloponeso</div>
+                <div class="ref-author">Tucídides · séc. V a.C.</div>
+                <div class="ref-note">Relato de Atenas contra Esparta que analisa poder, medo e interesse. Precursor da análise política e estratégica dos conflitos.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-mil-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-mil-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por tópico — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="mil-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Personagem</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="mil-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Estratégia">Estratégia</option>
+                <option value="Tática">Tática</option>
+                <option value="Arte Operacional">Arte Operacional</option>
+                <option value="Doutrina e Organização">Doutrina e Organização</option>
+                <option value="Liderança e Comando">Liderança e Comando</option>
+                <option value="Logística">Logística</option>
+                <option value="Inteligência e Contrainteligência">Inteligência e Contrainteligência</option>
+                <option value="Guerra Terrestre, Naval e Aérea">Guerra Terrestre, Naval e Aérea</option>
+                <option value="Guerra Irregular">Guerra Irregular</option>
+                <option value="Guerra Cibernética e Eletrônica">Guerra Cibernética e Eletrônica</option>
+                <option value="Armas e Tecnologia Militar">Armas e Tecnologia Militar</option>
+                <option value="Direito dos Conflitos Armados">Direito dos Conflitos Armados</option>
+                <option value="Defesa e Geopolítica">Defesa e Geopolítica</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="mil-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteMil()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="mil-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesMil('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesMil('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesMil('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesMil('personagem', this)">Personagens</button>
+            <button class="notes-filter-btn" onclick="filterNotesMil('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesMil('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="mil-notes-list"></div>
+        </div>
+        <!-- /panel-mil-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-mil-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-justica--minijogos">🎖️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Ciência Militar serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Linha do Tempo das Guerras</span>
+              <span class="game-coming-tag">Estratégia, Operação ou Tática?</span>
+              <span class="game-coming-tag">Quem Escreveu?</span>
+              <span class="game-coming-tag">Batalha ou Campanha?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-mil-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-militar -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('militar', 'Ciência Militar'); });</script>
+  </body>
+</html>

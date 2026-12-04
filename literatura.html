@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Literatura — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="literatura">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: LITERATURA ════ -->
+    <div class="view" id="view-literatura">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Linguagens &amp; Artes · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Literatura</em><br />— letras que iluminam.</h1>
+            <p class="mat-hero-desc">Do latim <em>litteratura</em>, "escrita, gramática". A arte da palavra escrita — o conjunto das obras que uma cultura produz e preserva como expressão estética, ética e imaginativa. Estudar literatura é estudar o que significa ser humano através do tempo.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~4000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="lit-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabLit('lit-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabLit('lit-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabLit('lit-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabLit('lit-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabLit('lit-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-lit-ramos">
+          <div class="sec-title">Ramos da Literatura</div>
+          <div class="sec-subtitle">Gêneros, correntes e formas de estudo do texto literário</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--literatura-classica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--literatura-classica">🏛️</span>
+                <div>
+                  <div class="branch-name">Literatura Clássica</div>
+                  <div class="branch-latin">classicus · o que serve de modelo</div>
+                </div>
+              </div>
+              <div class="branch-desc">A produção literária da Grécia e Roma antigas — as obras que definiram os gêneros, os temas e os padrões estéticos do Ocidente. Homero (<em>Ilíada</em>, <em>Odisseia</em>), Virgílio (<em>Eneida</em>), Sófocles, Eurípides, Ovídio, Horácio e Cícero. Os conceitos de épica, tragédia, comédia, lírica e retórica nascem aqui e continuam a organizar o pensamento literário até hoje.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Homero</span><span class="branch-topic-tag">Tragédia grega</span><span class="branch-topic-tag">Épica</span><span class="branch-topic-tag">Virgílio</span><span class="branch-topic-tag">Lírica latina</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--literatura-medieval-e-renascentista" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--literatura-medieval-e-renascentista">📜</span>
+                <div>
+                  <div class="branch-name">Literatura Medieval e Renascentista</div>
+                  <div class="branch-latin">medium aevum · a palavra entre fé e razão</div>
+                </div>
+              </div>
+              <div class="branch-desc">Da queda de Roma ao séc. XVII, a literatura oscila entre o religioso e o humanista. Dante (<em>Divina Comédia</em>), Petrarca (sonetos), Boccaccio (<em>Decameron</em>), Camões (<em>Os Lusíadas</em>), Shakespeare, Cervantes (<em>Dom Quixote</em>) e Montaigne são seus pilares. O Renascimento recupera a Antiguidade e inventa o sujeito moderno como tema literário.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Dante</span><span class="branch-topic-tag">Shakespeare</span><span class="branch-topic-tag">Camões</span><span class="branch-topic-tag">Cervantes</span><span class="branch-topic-tag">Soneto</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--romantismo-e-realismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--romantismo-e-realismo">🌹</span>
+                <div>
+                  <div class="branch-name">Romantismo e Realismo</div>
+                  <div class="branch-latin">romanticus · o coração contra a razão</div>
+                </div>
+              </div>
+              <div class="branch-desc">O Romantismo (séc. XVIII–XIX) exalta emoção, natureza, nacionalismo e o eu — Byron, Shelley, Goethe, Victor Hugo, José de Alencar, Álvares de Azevedo. O Realismo reage ao excesso sentimental e volta o olhar para a sociedade com frieza analítica — Flaubert, Dostoiévski, Tolstói, Eça de Queirós, Machado de Assis. O Naturalismo (Zola, Aluísio Azevedo) radicaliza o determinismo social.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Byron</span><span class="branch-topic-tag">Victor Hugo</span><span class="branch-topic-tag">Flaubert</span><span class="branch-topic-tag">Dostoiévski</span><span class="branch-topic-tag">Machado de Assis</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--modernismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--modernismo">💥</span>
+                <div>
+                  <div class="branch-name">Modernismo</div>
+                  <div class="branch-latin">modernus · romper com o passado</div>
+                </div>
+              </div>
+              <div class="branch-desc">A grande ruptura literária do séc. XX. O modernismo desafia formas, narrativas lineares e a linguagem convencional. Joyce (<em>Ulisses</em>), Woolf, Kafka, Proust, T.S. Eliot, Pound, e no Brasil a Semana de Arte Moderna de 1922 — Mário de Andrade, Oswald de Andrade, Manuel Bandeira. O fluxo de consciência, o verso livre e a fragmentação tornam-se marcas do período.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Joyce</span><span class="branch-topic-tag">Kafka</span><span class="branch-topic-tag">Proust</span><span class="branch-topic-tag">Semana de 22</span><span class="branch-topic-tag">Fluxo de consciência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--realismo-magico-e-literatura-latino-americana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--realismo-magico-e-literatura-latino-americana">🪄</span>
+                <div>
+                  <div class="branch-name">Realismo Mágico e Literatura Latino-Americana</div>
+                  <div class="branch-latin">boom latinoamericano · a voz de um continente</div>
+                </div>
+              </div>
+              <div class="branch-desc">O realismo mágico entrelaça o extraordinário ao cotidiano sem espanto — García Márquez (<em>Cem Anos de Solidão</em>), Rulfo (<em>Pedro Páramo</em>), Carpentier. O "Boom" latino-americano dos anos 1960–70 projetou a região no mapa literário mundial: Cortázar, Vargas Llosa, Fuentes, Donoso. No Brasil, Guimarães Rosa cria uma linguagem única em <em>Grande Sertão: Veredas</em>.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">García Márquez</span><span class="branch-topic-tag">Guimarães Rosa</span><span class="branch-topic-tag">Cortázar</span><span class="branch-topic-tag">Rulfo</span><span class="branch-topic-tag">Boom latino-americano</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--literatura-contemporanea-e-pos-moderna" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--literatura-contemporanea-e-pos-moderna">🔬</span>
+                <div>
+                  <div class="branch-name">Literatura Contemporânea e Pós-Moderna</div>
+                  <div class="branch-latin">postmodernus · a desconstrução do texto</div>
+                </div>
+              </div>
+              <div class="branch-desc">Da segunda metade do séc. XX ao presente. O pós-modernismo questiona a autoridade do autor, a coerência narrativa e os grandes relatos. Metaficção, intertextualidade, pastiche e ironia são suas marcas. Borges, Calvino, Pynchon, DeLillo, Nabokov, Saramago, Coetzee, Toni Morrison. A literatura contemporânea incorpora vozes antes excluídas — feminista, pós-colonial, LGBTQ+.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Borges</span><span class="branch-topic-tag">Saramago</span><span class="branch-topic-tag">Toni Morrison</span><span class="branch-topic-tag">Metaficção</span><span class="branch-topic-tag">Pós-colonial</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--literaturas-nacionais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--literaturas-nacionais">🌍</span>
+                <div>
+                  <div class="branch-name">Literaturas Nacionais</div>
+                  <div class="branch-latin">litterae nationum · cada povo, seus autores</div>
+                </div>
+              </div>
+              <div class="branch-desc">A literatura organizada por país e por língua: cada tradição nacional com seus autores e obras, de qualquer época ou gênero. No Brasil, do Barroco (Padre Vieira, Gregório de Matos) ao Romantismo (Alencar), ao Realismo (Machado de Assis), ao Modernismo (Drummond, Clarice Lispector, Guimarães Rosa) e ao Contemporâneo. Nos Estados Unidos, de Poe e Melville a Faulkner e a H. P. Lovecraft, mestre do horror cósmico. Também a Inglaterra (Shakespeare, Austen), a Rússia (Dostoiévski, Tolstói), a França, a Alemanha, Portugal (Camões, Pessoa, Saramago) e qualquer outro país.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Brasil</span><span class="branch-topic-tag">Estados Unidos</span><span class="branch-topic-tag">Lovecraft</span><span class="branch-topic-tag">Machado de Assis</span><span class="branch-topic-tag">Dostoiévski</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--poesia-e-teoria-do-verso" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--poesia-e-teoria-do-verso">🎭</span>
+                <div>
+                  <div class="branch-name">Poesia e Teoria do Verso</div>
+                  <div class="branch-latin">poiesis · a criação pela palavra</div>
+                </div>
+              </div>
+              <div class="branch-desc">A poesia é a forma literária mais antiga e mais estudada. Métrica, ritmo, rima, verso livre, soneto, ode, haiku, épica e lírica são seus gêneros. A teoria do verso estuda como o som, o silêncio e a disposição das palavras criam sentido e emoção. De Safo a Fernando Pessoa (e seus heterônimos), de Whitman a Drummond — a poesia atravessa todas as culturas e todos os períodos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Soneto</span><span class="branch-topic-tag">Verso livre</span><span class="branch-topic-tag">Fernando Pessoa</span><span class="branch-topic-tag">Métrica</span><span class="branch-topic-tag">Lírica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--teoria-e-critica-literaria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--teoria-e-critica-literaria">📚</span>
+                <div>
+                  <div class="branch-name">Teoria e Crítica Literária</div>
+                  <div class="branch-latin">critice · o julgamento fundamentado</div>
+                </div>
+              </div>
+              <div class="branch-desc">O campo que investiga o que é literatura, como funciona e como deve ser interpretada. Formalismo russo, New Criticism, Estruturalismo (Barthes, Todorov), Desconstrução (Derrida), Estudos Culturais e Pós-coloniais são suas principais escolas. A morte do autor (Barthes, 1967), a hermenêutica (Gadamer) e os estudos de recepção (Jauss) redefiniram a relação entre texto, autor e leitor.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Formalismo russo</span><span class="branch-topic-tag">Barthes</span><span class="branch-topic-tag">Derrida</span><span class="branch-topic-tag">Desconstrução</span><span class="branch-topic-tag">Hermenêutica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--literatura-de-genero" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--literatura-de-genero">🚀</span>
+                <div>
+                  <div class="branch-name">Literatura de Gênero</div>
+                  <div class="branch-latin">genera · ficção científica, fantasia e além</div>
+                </div>
+              </div>
+              <div class="branch-desc">Ficção científica (Verne, Wells, Asimov, Dick, Le Guin), fantasia (Tolkien, Ursula Le Guin), terror (Poe, Lovecraft, Stephen King), policial (Conan Doyle, Agatha Christie, Chandler) e romance (no sentido de gênero popular). Frequentemente subestimados pela crítica acadêmica, esses gêneros exploram temas filosóficos profundos — identidade, poder, alteridade, o futuro da humanidade.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ficção científica</span><span class="branch-topic-tag">Tolkien</span><span class="branch-topic-tag">Poe</span><span class="branch-topic-tag">Asimov</span><span class="branch-topic-tag">Agatha Christie</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="literatura--literatura-mundial-e-pos-colonial" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="literatura--literatura-mundial-e-pos-colonial">🌍</span>
+                <div>
+                  <div class="branch-name">Literatura Mundial e Pós-Colonial</div>
+                  <div class="branch-latin">orbis litterarum · vozes do mundo</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo da literatura além do cânone europeu e norte-americano. Literaturas africanas (Chinua Achebe, Ngugi wa Thiong'o), asiáticas (Mishima, Naguib Mahfouz, Mo Yan), árabe, indiana (Tagore, Rushdie) e a questão de escrever na língua do colonizador. O pós-colonialismo (Frantz Fanon, Edward Said, Homi Bhabha) oferece ferramentas para ler estas literaturas politicamente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Chinua Achebe</span><span class="branch-topic-tag">Tagore</span><span class="branch-topic-tag">Said</span><span class="branch-topic-tag">Rushdie</span><span class="branch-topic-tag">Pós-colonial</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Clássica</span><span class="conn-arrow">→</span><span class="conn-node">Medieval</span><span class="conn-arrow">→</span><span class="conn-node root">Romantismo</span><span class="conn-arrow">→</span><span class="conn-node">Modernismo</span><span class="conn-arrow">→</span><span class="conn-node">Pós-Moderno</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Teoria Crítica</span><span class="conn-arrow">↔</span><span class="conn-node">Lit. Brasileira</span><span class="conn-arrow">·</span><span class="conn-node root">Poesia</span><span class="conn-arrow">↔</span><span class="conn-node">Lit. Mundial</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Realismo Mágico</span><span class="conn-arrow">↔</span><span class="conn-node">Lit. Latino-Am.</span><span class="conn-arrow">·</span><span class="conn-node">Lit. de Gênero</span><span class="conn-arrow">↔</span><span class="conn-node">Pós-Colonial</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-lit-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-lit-cronologia">
+          <div class="sec-title">Cronologia da Literatura</div>
+          <div class="sec-subtitle">Dos primeiros textos ao romance contemporâneo</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A literatura é a arte de descobrir algo extraordinário sobre pessoas comuns e dizer com palavras comuns coisas extraordinárias."</div>
+            <div class="quote-author">— Boris Pasternak</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 2100–500 a.C.</div>
+              <div class="hist-event">As Primeiras Narrativas — Épica de Gilgamesh e Homero</div>
+              <div class="hist-detail">A <em>Épica de Gilgamesh</em> (suméria, ~2100 a.C.) é o texto literário mais antigo preservado — narra a busca pela imortalidade do rei de Uruk e inclui um dilúvio anterior ao bíblico. Os poemas homéricos <em>Ilíada</em> e <em>Odisseia</em> (~séc. VIII a.C.) sintetizam séculos de tradição oral grega e definem a épica como gênero fundador do Ocidente. O Mahabharata e o Ramayana surgem na Índia (~séc. IV a.C.). O Livro de Jó, os Salmos e o Eclesiastes dão forma literária à experiência religiosa hebraica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Gilgamesh</span><span class="hist-name-tag">Homero</span><span class="hist-name-tag">Ilíada</span><span class="hist-name-tag">Odisseia</span><span class="hist-name-tag">Mahabharata</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">500 a.C. – 500 d.C.</div>
+              <div class="hist-event">Teatro Grego, Lírica Latina e a Virgem Épica de Roma</div>
+              <div class="hist-detail">Ésquilo, Sófocles e Eurípides criam a tragédia grega — o gênero que Shakespeare, Racine e Ibsen ainda habitam. Aristófanes inventa a comédia política. Platão usa o diálogo como forma literária. Roma produz Virgílio (<em>Eneida</em>), Ovídio (<em>Metamorfoses</em>), Horácio, Cícero e Sêneca. A poesia lírica de Safo (~séc. VI a.C.) sobrevive fragmentada mas permanece influente. Calídasa escreve <em>Shakuntala</em> na Índia Gupta.</div>
+              <div class="hist-names"><span class="hist-name-tag">Sófocles</span><span class="hist-name-tag">Eurípides</span><span class="hist-name-tag">Virgílio</span><span class="hist-name-tag">Ovídio</span><span class="hist-name-tag">Safo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">500–1400</div>
+              <div class="hist-event">Literatura Medieval — Entre o Sagrado e o Profano</div>
+              <div class="hist-detail">A literatura medieval europeia oscila entre o religioso (hagiografias, poesia litúrgica, visões místicas de Hildegard de Bingen) e o secular (canções de gesta, troubadours, romances arturianos). O <em>Beowulf</em> anglosaxão (~séc. VIII) e o <em>Song of Roland</em> francês são épicas medievais. A poesia árabe e persa floresce — Rumi, Hafiz, As Mil e Uma Noites. Murasaki Shikibu escreve <em>A História de Genji</em> no Japão (~1000 d.C.) — considerado o primeiro romance da história.</div>
+              <div class="hist-names"><span class="hist-name-tag">Dante</span><span class="hist-name-tag">Murasaki Shikibu</span><span class="hist-name-tag">Rumi</span><span class="hist-name-tag">Beowulf</span><span class="hist-name-tag">Hildegard</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1300–1600</div>
+              <div class="hist-event">Renascimento — O Humano como Centro</div>
+              <div class="hist-detail">Dante (<em>Divina Comédia</em>, ~1320), Petrarca e Boccaccio (<em>Decameron</em>, 1353) inauguram o humanismo literário italiano. A imprensa de Gutenberg (1450) transforma a circulação do texto. Camões publica <em>Os Lusíadas</em> (1572) — épica que funde a mitologia clássica ao Portugal marítimo. Montaigne inventa o ensaio moderno (~1580). Shakespeare escreve suas 37 peças e 154 sonetos. Cervantes publica <em>Dom Quixote</em> (1605–15) — frequentemente considerado o primeiro romance moderno.</div>
+              <div class="hist-names"><span class="hist-name-tag">Shakespeare</span><span class="hist-name-tag">Cervantes</span><span class="hist-name-tag">Camões</span><span class="hist-name-tag">Montaigne</span><span class="hist-name-tag">Petrarca</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1700–1850</div>
+              <div class="hist-event">Iluminismo, Romantismo e o Romance como Forma Dominante</div>
+              <div class="hist-detail">O romance consolida-se como o gênero literário moderno por excelência — Defoe (<em>Robinson Crusoé</em>, 1719), Richardson, Fielding, Jane Austen. O Romantismo exalta a subjetividade, a natureza e a nação: Goethe (<em>Werther</em>), Byron, Shelley, Keats, Victor Hugo (<em>Os Miseráveis</em>), Poe. No Brasil, o Romantismo produz José de Alencar (<em>Iracema</em>) e Castro Alves. Mary Shelley escreve <em>Frankenstein</em> (1818) — pioneira da ficção científica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Goethe</span><span class="hist-name-tag">Jane Austen</span><span class="hist-name-tag">Victor Hugo</span><span class="hist-name-tag">Poe</span><span class="hist-name-tag">Mary Shelley</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1850–1900</div>
+              <div class="hist-event">Realismo, Naturalismo e os Grandes Romancistas</div>
+              <div class="hist-detail">O Realismo vira o olhar para a sociedade burguesa com frieza analítica. Flaubert (<em>Madame Bovary</em>, 1857) torna o estilo uma questão moral. Tolstói (<em>Guerra e Paz</em>, 1869; <em>Anna Karenina</em>, 1878) e Dostoiévski (<em>Crime e Castigo</em>, <em>Os Irmãos Karamazov</em>) elevam o romance russo à grandeza filosófica. No Brasil, Machado de Assis cria um realismo próprio e perturbador — <em>Memórias Póstumas de Brás Cubas</em> (1881), <em>Dom Casmurro</em> (1899). Zola e Eça de Queirós lideram o Naturalismo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Flaubert</span><span class="hist-name-tag">Tolstói</span><span class="hist-name-tag">Dostoiévski</span><span class="hist-name-tag">Machado de Assis</span><span class="hist-name-tag">Zola</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1950</div>
+              <div class="hist-event">Modernismo — A Grande Ruptura</div>
+              <div class="hist-detail">O modernismo literário rompe com a linearidade, a onisciência narrativa e a linguagem transparente. Joyce (<em>Ulisses</em>, 1922) e Woolf (<em>Mrs. Dalloway</em>, 1925) reinventam o romance com o fluxo de consciência. Kafka cria uma alegoria burocrática do absurdo (<em>A Metamorfose</em>, 1915; <em>O Processo</em>, 1925). Proust (<em>Em Busca do Tempo Perdido</em>, 1913–27) explora a memória em escala monumental. No Brasil, a Semana de 22 libera a literatura do academicismo — Mário de Andrade, Oswald, Manuel Bandeira, Drummond.</div>
+              <div class="hist-names"><span class="hist-name-tag">Joyce</span><span class="hist-name-tag">Kafka</span><span class="hist-name-tag">Proust</span><span class="hist-name-tag">Woolf</span><span class="hist-name-tag">Mário de Andrade</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1950–1980</div>
+              <div class="hist-event">Existencialismo, Boom Latino e o Pós-Modernismo</div>
+              <div class="hist-detail">Sartre, Camus e Simone de Beauvoir dão à literatura francesa dimensão filosófica e política. Samuel Beckett (<em>Esperando Godot</em>) leva o absurdo ao palco. O "Boom" latino-americano explode: García Márquez (<em>Cem Anos de Solidão</em>, 1967, Nobel 1982), Cortázar, Vargas Llosa, Fuentes. Guimarães Rosa publica <em>Grande Sertão: Veredas</em> (1956). Clarice Lispector reinventa a prosa introspectiva brasileira. Nabokov, Borges e Calvino experimentam com a metaficção e a autorreferencialidade.</div>
+              <div class="hist-names"><span class="hist-name-tag">García Márquez</span><span class="hist-name-tag">Beckett</span><span class="hist-name-tag">Clarice Lispector</span><span class="hist-name-tag">Borges</span><span class="hist-name-tag">Calvino</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980 – Presente</div>
+              <div class="hist-event">Vozes Plurais, Literatura Digital e o Cânone Expandido</div>
+              <div class="hist-detail">A literatura contemporânea incorpora vozes historicamente marginalizadas — Toni Morrison (Nobel, 1993), Chimamanda Adichie, Salman Rushdie, Haruki Murakami, Mo Yan (Nobel, 2012), Herta Müller. O debate sobre o cânone se intensifica: quem decide quais obras "importam"? A literatura digital e os hipertextos experimentam novas formas de narrativa. O auto-ficção (Karl Ove Knausgård) e o romance gráfico (Art Spiegelman, <em>Maus</em>) expandem o conceito de literário.</div>
+              <div class="hist-names"><span class="hist-name-tag">Toni Morrison</span><span class="hist-name-tag">Murakami</span><span class="hist-name-tag">Adichie</span><span class="hist-name-tag">Saramago</span><span class="hist-name-tag">Coetzee</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Um leitor vive mil vidas antes de morrer. O homem que nunca lê vive apenas uma."</div>
+            <div class="quote-author">— George R. R. Martin</div>
+          </div>
+        </div>
+        <!-- /panel-lit-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-lit-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"O clássico é um livro que nunca terminou de dizer o que tinha para dizer."</div>
+            <div class="quote-author">— Italo Calvino, <em>Por que ler os clássicos</em>, 1991</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Calvino</div>
+              <div class="ref-info">
+                <div class="ref-title">Por que ler os clássicos</div>
+                <div class="ref-author">Italo Calvino · 1991 · Einaudi</div>
+                <div class="ref-note">Coleção de ensaios em que Calvino define e defende a leitura dos clássicos com elegância e precisão incomparáveis. Por que Homero ainda importa? O que faz um livro ser "clássico"? Leitura obrigatória para qualquer estudante de literatura — e modelo de como escrever sobre livros. Curto, denso, indispensável.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Bloom</div>
+              <div class="ref-info">
+                <div class="ref-title">O Cânone Ocidental</div>
+                <div class="ref-author">Harold Bloom · 1994 · Harcourt Brace</div>
+                <div class="ref-note">A defesa mais apaixonada e polêmica do cânone literário ocidental. Bloom elege Shakespeare como centro gravitacional e analisa 26 autores fundamentais. Criticado por ignorar vozes não-ocidentais e não-brancas, é leitura essencial precisamente porque provoca: força o leitor a pensar sobre valor literário, tradição e o que a literatura pode e deve fazer.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Eagleton</div>
+              <div class="ref-info">
+                <div class="ref-title">Teoria da Literatura: Uma Introdução</div>
+                <div class="ref-author">Terry Eagleton · 1983 · Basil Blackwell</div>
+                <div class="ref-note">A introdução mais acessível e inteligente às teorias literárias do séc. XX. Eagleton percorre formalismo russo, new criticism, fenomenologia, hermenêutica, estruturalismo, semiótica, pós-estruturalismo e marxismo com clareza e senso crítico. Leitura fundamental para quem quer entender como os críticos pensam e por quê isso importa.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Compagnon</div>
+              <div class="ref-info">
+                <div class="ref-title">O Demônio da Teoria</div>
+                <div class="ref-author">Antoine Compagnon · 1998 · Seuil</div>
+                <div class="ref-note">Exame lúcido das grandes questões da teoria literária contemporânea: o que é literatura, o que é o autor, o que é o leitor, o que é a história literária. Compagnon apresenta cada debate com rigor e equilíbrio, sem tomar partido excessivo. Manual essencial para qualquer estudante de Letras que queira entender o que está em jogo nas discussões teóricas.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Candido</div>
+              <div class="ref-info">
+                <div class="ref-title">Formação da Literatura Brasileira</div>
+                <div class="ref-author">Antonio Candido · 1959 · Martins</div>
+                <div class="ref-note">A obra fundamental da crítica literária brasileira. Candido traça a formação de um sistema literário nacional do Arcadismo ao Romantismo com rigor sociológico e sensibilidade estética. Seu conceito de "literatura como sistema" — autor, obra, público — tornou-se instrumento analítico indispensável. Complementar: <em>A Educação pela Noite</em> e os ensaios reunidos em <em>Literatura e Sociedade</em>.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Todorov</div>
+              <div class="ref-info">
+                <div class="ref-title">Introdução à Literatura Fantástica</div>
+                <div class="ref-author">Tzvetan Todorov · 1970 · Seuil</div>
+                <div class="ref-note">Análise estruturalista do gênero fantástico — o que distingue o maravilhoso, o estranho e o fantástico propriamente dito. Todorov define o fantástico pela hesitação do leitor entre explicação natural e sobrenatural. Obra-modelo de como a teoria pode iluminar um gênero específico — e de como o estruturalismo funciona na prática da análise literária.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-lit-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-lit-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="lit-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="obra">Obra</option>
+                <option value="autor">Autor</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="lit-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Literatura Clássica">Literatura Clássica</option>
+                <option value="Literatura Medieval">Literatura Medieval e Renascentista</option>
+                <option value="Romantismo">Romantismo e Realismo</option>
+                <option value="Modernismo">Modernismo</option>
+                <option value="Realismo Mágico">Realismo Mágico e Latino-Americana</option>
+                <option value="Contemporânea">Literatura Contemporânea e Pós-Moderna</option>
+                <option value="Literaturas Nacionais">Literaturas Nacionais</option>
+                <option value="Poesia">Poesia e Teoria do Verso</option>
+                <option value="Teoria Crítica">Teoria e Crítica Literária</option>
+                <option value="Literatura de Gênero">Literatura de Gênero</option>
+                <option value="Literatura Mundial">Literatura Mundial e Pós-Colonial</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="lit-note-textarea" placeholder="Escreva sua anotação sobre obra, autor, conceito ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteLit()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="lit-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesLit('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLit('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesLit('obra', this)">Obras</button>
+            <button class="notes-filter-btn" onclick="filterNotesLit('autor', this)">Autores</button>
+            <button class="notes-filter-btn" onclick="filterNotesLit('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLit('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="lit-notes-list"></div>
+        </div>
+        <!-- /panel-lit-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-lit-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="politica--minijogos">📖</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Literatura serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">De Quem é a Obra?</span>
+              <span class="game-coming-tag">Escola Literária</span>
+              <span class="game-coming-tag">Trecho Misterioso</span>
+              <span class="game-coming-tag">Ordem Cronológica</span>
+              <span class="game-coming-tag">Personagem ou Autor?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-lit-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-literatura -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('literatura', 'Literatura'); });</script>
+  </body>
+</html>

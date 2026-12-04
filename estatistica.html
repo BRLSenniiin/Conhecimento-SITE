@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estatística — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="estatistica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ESTATÍSTICA ════ -->
+    <div class="view" id="view-estatistica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Statistica</em><br />— a ciência dos dados.</h1>
+            <p class="mat-hero-desc">Do italiano <em>statistica</em>, "ciência do Estado", derivado do latim <em>status</em>. A disciplina que coleta, organiza, analisa e interpreta dados para extrair informação, testar hipóteses e apoiar decisões sob incerteza — fundamento de toda a ciência empírica e da era dos dados.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~300</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="est-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabEst('est-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabEst('est-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabEst('est-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabEst('est-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabEst('est-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-est-ramos">
+          <div class="sec-title">Ramos da Estatística</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de análise</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--estatistica-descritiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--estatistica-descritiva">📊</span>
+                <div>
+                  <div class="branch-name">Estatística Descritiva</div>
+                  <div class="branch-latin">descriptio · resumir e visualizar dados</div>
+                </div>
+              </div>
+              <div class="branch-desc">Organiza, resume e apresenta dados de forma clara sem fazer inferências além da amostra observada. Medidas de tendência central (média, mediana, moda), de dispersão (variância, desvio padrão, amplitude, IQR), de forma (assimetria, curtose) e representações gráficas (histograma, boxplot, dispersão) são suas ferramentas. A análise exploratória de dados (EDA) de Tukey expandiu o campo com técnicas visuais robustas para descobrir padrões antes da modelagem formal.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Média · mediana · moda</span><span class="branch-topic-tag">Desvio padrão</span><span class="branch-topic-tag">Histograma · boxplot</span><span class="branch-topic-tag">EDA</span><span class="branch-topic-tag">Assimetria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--inferencia-estatistica-frequentista" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--inferencia-estatistica-frequentista">🔭</span>
+                <div>
+                  <div class="branch-name">Inferência Estatística Frequentista</div>
+                  <div class="branch-latin">frequentia · concluir sobre populações a partir de amostras</div>
+                </div>
+              </div>
+              <div class="branch-desc">O paradigma dominante da estatística do séc. XX — estima parâmetros populacionais e testa hipóteses com base em frequências de longo prazo. Estimação pontual e intervalar (intervalos de confiança), testes de hipóteses (valor-p, nível de significância α, erros tipo I e II), poder estatístico e tamanho de efeito. A controvérsia sobre o valor-p (ASA, 2016) revelou crises de replicabilidade em ciências sociais e biomédicas — o frequentismo mal aplicado distorceu décadas de pesquisa.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Valor-p</span><span class="branch-topic-tag">Intervalo de confiança</span><span class="branch-topic-tag">Hipótese nula</span><span class="branch-topic-tag">Poder estatístico</span><span class="branch-topic-tag">Erros tipo I e II</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--inferencia-bayesiana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--inferencia-bayesiana">🧠</span>
+                <div>
+                  <div class="branch-name">Inferência Bayesiana</div>
+                  <div class="branch-latin">prior et posterior · atualizar com evidência</div>
+                </div>
+              </div>
+              <div class="branch-desc">Trata parâmetros como variáveis aleatórias com distribuições de probabilidade — atualiza crenças (prior) com dados (verossimilhança) para obter a distribuição posterior. Credibility intervals (não confundir com intervalos de confiança), seleção de modelos por fator de Bayes e redes bayesianas são suas ferramentas. MCMC (Monte Carlo via Cadeias de Markov) tornou computacionalmente viável a inferência bayesiana em modelos complexos. A batalha frequentista vs. bayesiana é a maior disputa filosófica da estatística.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Prior · posterior</span><span class="branch-topic-tag">MCMC</span><span class="branch-topic-tag">Fator de Bayes</span><span class="branch-topic-tag">Credibility interval</span><span class="branch-topic-tag">Stan · PyMC</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--regressao-e-modelos-lineares" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--regressao-e-modelos-lineares">📈</span>
+                <div>
+                  <div class="branch-name">Regressão e Modelos Lineares</div>
+                  <div class="branch-latin">regressio · modelar relações entre variáveis</div>
+                </div>
+              </div>
+              <div class="branch-desc">O conjunto de técnicas mais usado em estatística aplicada — modela a relação entre uma variável resposta e uma ou mais variáveis explicativas. Regressão linear simples e múltipla (MQO), regressão logística, modelos lineares generalizados (GLMs — Poisson, binomial, gamma), modelos mistos e equações de estimação generalizadas (GEE). Diagnóstico de resíduos, multicolinearidade, heterocedasticidade e seleção de variáveis (AIC, BIC, LASSO) são suas ferramentas de validação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">MQO</span><span class="branch-topic-tag">Regressão logística</span><span class="branch-topic-tag">GLMs</span><span class="branch-topic-tag">Diagnóstico de resíduos</span><span class="branch-topic-tag">LASSO · Ridge</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--delineamento-de-experimentos-doe" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--delineamento-de-experimentos-doe">🧪</span>
+                <div>
+                  <div class="branch-name">Delineamento de Experimentos (DOE)</div>
+                  <div class="branch-latin">experimentum · controlar para concluir</div>
+                </div>
+              </div>
+              <div class="branch-desc">A ciência de planejar experimentos para extrair o máximo de informação com o mínimo de recursos — e para que conclusões causais sejam válidas. Fisher fundou o campo (~1920–35) com aleatorização, bloqueamento e replicação como princípios universais. ANOVA (análise de variância), experimentos fatoriais, designs de resposta de superfície e ensaios clínicos randomizados (RCTs) são seus métodos. A inferência causal de Rubin e Pearl — contrafactuais e grafos causais — é a extensão teórica moderna.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">ANOVA</span><span class="branch-topic-tag">Aleatorização</span><span class="branch-topic-tag">Fisher</span><span class="branch-topic-tag">RCTs</span><span class="branch-topic-tag">Inferência causal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--series-temporais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--series-temporais">📅</span>
+                <div>
+                  <div class="branch-name">Séries Temporais</div>
+                  <div class="branch-latin">tempus · dados que evoluem no tempo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Modela e prevê dados coletados sequencialmente no tempo — observações que não são independentes entre si. Decomposição (tendência, sazonalidade, ciclo, resíduo), autocorrelação, modelos ARIMA (Box-Jenkins), modelos de espaço de estados, GARCH (volatilidade financeira) e redes neurais recorrentes (LSTM) para previsão. Aplicações em previsão de demanda, séries financeiras, clima, epidemiologia e qualquer fenômeno que evolui no tempo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">ARIMA</span><span class="branch-topic-tag">Autocorrelação</span><span class="branch-topic-tag">Sazonalidade</span><span class="branch-topic-tag">GARCH</span><span class="branch-topic-tag">Previsão</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--analise-multivariada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--analise-multivariada">🗂️</span>
+                <div>
+                  <div class="branch-name">Análise Multivariada</div>
+                  <div class="branch-latin">multivariatus · muitas variáveis simultaneamente</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa dados com muitas variáveis simultaneamente — redução de dimensionalidade, descoberta de grupos e modelagem de estruturas latentes. Análise de componentes principais (PCA), análise fatorial, análise de cluster (K-means, hierárquica), análise discriminante, regressão PLS e modelos de equações estruturais (SEM) são suas técnicas. Essencial em psicologia, genômica, marketing e aprendizado de máquina — onde datasets têm centenas ou milhares de variáveis.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">PCA</span><span class="branch-topic-tag">Análise fatorial</span><span class="branch-topic-tag">Cluster</span><span class="branch-topic-tag">SEM</span><span class="branch-topic-tag">Redução dimensional</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--bioestatistica-e-epidemiologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--bioestatistica-e-epidemiologia">🏥</span>
+                <div>
+                  <div class="branch-name">Bioestatística e Epidemiologia</div>
+                  <div class="branch-latin">bios + statistica · saúde medida com rigor</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica métodos estatísticos a dados de saúde e medicina — ensaios clínicos, estudos observacionais (coorte, caso-controle, transversal), análise de sobrevivência (Kaplan-Meier, modelo de Cox), medidas de associação (risco relativo, odds ratio) e metanálise. A epidemiologia une bioestatística com investigação de causas de doenças em populações. A pandemia de COVID-19 expôs ao público conceitos de R₀, taxa de mortalidade, curvas de incidência e eficácia vacinal.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Kaplan-Meier</span><span class="branch-topic-tag">Odds ratio</span><span class="branch-topic-tag">Metanálise</span><span class="branch-topic-tag">Ensaio clínico</span><span class="branch-topic-tag">R₀</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--aprendizado-de-maquina-estatistico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--aprendizado-de-maquina-estatistico">🤖</span>
+                <div>
+                  <div class="branch-name">Aprendizado de Máquina Estatístico</div>
+                  <div class="branch-latin">machina discens · aprender padrões dos dados</div>
+                </div>
+              </div>
+              <div class="branch-desc">A intersecção entre estatística e ciência da computação — algoritmos que aprendem padrões em dados sem programação explícita. Aprendizado supervisionado (regressão, classificação — árvores, florestas aleatórias, SVM, redes neurais), não-supervisionado (clustering, PCA, autoencoders) e por reforço. Validação cruzada, bias-variance tradeoff, regularização e interpretabilidade de modelos (SHAP, LIME) são suas práticas de rigor. A estatística fornece os fundamentos teóricos do ML moderno.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Validação cruzada</span><span class="branch-topic-tag">Bias-variance tradeoff</span><span class="branch-topic-tag">Florestas aleatórias</span><span class="branch-topic-tag">SVM</span><span class="branch-topic-tag">SHAP</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--amostragem-e-surveys" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--amostragem-e-surveys">🎲</span>
+                <div>
+                  <div class="branch-name">Amostragem e Surveys</div>
+                  <div class="branch-latin">sampla · representar o todo pela parte</div>
+                </div>
+              </div>
+              <div class="branch-desc">A teoria e prática de selecionar amostras representativas de populações para estimar características sem censurar todos os elementos. Amostragem aleatória simples, estratificada, por conglomerados e sistemática são os métodos clássicos. O design de questionários, o viés de não-resposta, a ponderação e a estimação de variância em designs complexos são seus desafios técnicos. Pesquisas eleitorais, censos populacionais e surveys de saúde são suas aplicações mais visíveis.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Amostragem aleatória</span><span class="branch-topic-tag">Estratificação</span><span class="branch-topic-tag">Viés de não-resposta</span><span class="branch-topic-tag">Erro amostral</span><span class="branch-topic-tag">Surveys</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="estatistica--estatistica-nao-parametrica-e-robusta" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="estatistica--estatistica-nao-parametrica-e-robusta">📉</span>
+                <div>
+                  <div class="branch-name">Estatística Não-Paramétrica e Robusta</div>
+                  <div class="branch-latin">sine parametro · sem suposições de distribuição</div>
+                </div>
+              </div>
+              <div class="branch-desc">Métodos que não assumem uma forma paramétrica específica para a distribuição dos dados — úteis quando as suposições de normalidade ou homocedasticidade são violadas ou quando as amostras são pequenas. Testes de Wilcoxon, Mann-Whitney, Kruskal-Wallis, correlação de Spearman e métodos de bootstrap são os mais usados. Estimadores robustos (mediana, M-estimadores) resistem à influência de outliers que distorceriam estimativas clássicas como a média ou a variância.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bootstrap</span><span class="branch-topic-tag">Wilcoxon</span><span class="branch-topic-tag">Spearman</span><span class="branch-topic-tag">Kruskal-Wallis</span><span class="branch-topic-tag">M-estimadores</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Descritiva</span><span class="conn-arrow">→</span><span class="conn-node root">Inferência Freq.</span><span class="conn-arrow">↔</span><span class="conn-node">Bayesiana</span><span class="conn-arrow">→</span><span class="conn-node">Regressão</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">DOE</span><span class="conn-arrow">↔</span><span class="conn-node">Bioestatística</span><span class="conn-arrow">·</span><span class="conn-node root">ML Estatístico</span><span class="conn-arrow">↔</span><span class="conn-node">Multivariada</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Séries Temporais</span><span class="conn-arrow">↔</span><span class="conn-node">Amostragem</span><span class="conn-arrow">·</span><span class="conn-node">Não-Paramétrica</span><span class="conn-arrow">↔</span><span class="conn-node">Robusta</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-est-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-est-cronologia">
+          <div class="sec-title">Cronologia da Estatística</div>
+          <div class="sec-subtitle">Do cálculo de probabilidades à era do big data</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Todos os modelos estão errados, mas alguns são úteis."</div>
+            <div class="quote-author">— George E. P. Box, 1976</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVII–XVIII</div>
+              <div class="hist-event">Probabilidade, Mortalidade e as Primeiras Tabelas</div>
+              <div class="hist-detail">As raízes da estatística estão na probabilidade (Pascal e Fermat, 1654) e na aritmética política. John Graunt analisa as "Bills of Mortality" de Londres (1662) — primeiro estudo estatístico de dados de população, calculando taxas de mortalidade e esperança de vida. Halley constrói tábuas de mortalidade para Breslau (1693). Jakob Bernoulli prova a Lei dos Grandes Números (1713). De Moivre descobre a distribuição Normal como limite da Binomial (~1733). Bayes formula seu teorema (~1763). Laplace sistematiza tudo e aplica à astronomia e à demografia (1812).</div>
+              <div class="hist-names"><span class="hist-name-tag">Graunt</span><span class="hist-name-tag">Halley</span><span class="hist-name-tag">De Moivre</span><span class="hist-name-tag">Bayes</span><span class="hist-name-tag">Laplace</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1800–1880</div>
+              <div class="hist-event">Gauss, Quetelet e a Estatística Social</div>
+              <div class="hist-detail">Gauss desenvolve o método dos mínimos quadrados para ajuste de órbitas astronômicas (~1795–1809) e formaliza a distribuição Normal (hoje chamada Gaussiana). Quetelet (~1835) aplica a Normal ao "homem médio" — proporções corporais, crimes, nascimentos — inaugurando a estatística social e a ideia de que fenômenos humanos seguem leis estatísticas. Galton descobre a regressão à média estudando alturas de pais e filhos (~1886) e inventa a correlação. Pearson formaliza a correlação e o teste qui-quadrado (~1900).</div>
+              <div class="hist-names"><span class="hist-name-tag">Gauss</span><span class="hist-name-tag">Quetelet</span><span class="hist-name-tag">Galton</span><span class="hist-name-tag">Pearson</span><span class="hist-name-tag">Regressão à média</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1935</div>
+              <div class="hist-event">Fisher, Student e a Revolução da Inferência</div>
+              <div class="hist-detail">Ronald Fisher transforma a estatística em disciplina científica rigorosa. Em Rothamsted (~1919–33) inventa a ANOVA, o delineamento de experimentos (aleatorização, bloqueamento, replicação), a máxima verossimilhança e a distribuição F. William Gosset (pseudônimo "Student") desenvolve o teste t para amostras pequenas (~1908). Neyman e Egon Pearson formalizam o teste de hipóteses com erros tipo I e II e potência (~1928–38). A batalha Fisher vs. Neyman-Pearson sobre a interpretação do valor-p dura até hoje.</div>
+              <div class="hist-names"><span class="hist-name-tag">Fisher</span><span class="hist-name-tag">Student (Gosset)</span><span class="hist-name-tag">Neyman</span><span class="hist-name-tag">ANOVA</span><span class="hist-name-tag">Máxima verossimilhança</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1935–1960</div>
+              <div class="hist-event">Amostragem, Sobrevivência e os Primeiros Computadores</div>
+              <div class="hist-detail">Neyman formaliza a teoria da amostragem probabilística (1934) — base de todos os surveys modernos. Wald desenvolve a teoria da decisão estatística (~1950). Kaplan e Meier publicam o estimador de sobrevivência (1958) — hoje padrão em estudos clínicos. Cox propõe o modelo de riscos proporcionais (1972). Os primeiros computadores permitem cálculos estatísticos antes impossíveis. Tukey começa a desenvolver a análise exploratória de dados e cunha o termo "software" (~1958). A estatística torna-se ferramenta padrão nas ciências sociais e biomédicas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Neyman</span><span class="hist-name-tag">Wald</span><span class="hist-name-tag">Kaplan-Meier</span><span class="hist-name-tag">Tukey</span><span class="hist-name-tag">Cox</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1960–1990</div>
+              <div class="hist-event">EDA, Modelos Lineares Generalizados e a Revolução Computacional</div>
+              <div class="hist-detail">Tukey publica <em>Exploratory Data Analysis</em> (1977) — boxplots, stems-and-leafs e visualização como primeira etapa de qualquer análise. Nelder e Wedderburn propõem os GLMs (1972) — unificando regressão linear, logística e de Poisson num framework único. Efron propõe o bootstrap (1979) — simulação computacional para inferência sem suposições distributivas. MCMC (Gelfand e Smith, 1990) torna a inferência bayesiana computacionalmente viável. Software estatístico (SAS, SPSS, S — predecessor do R) democratiza métodos avançados.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tukey</span><span class="hist-name-tag">Nelder · Wedderburn</span><span class="hist-name-tag">Efron</span><span class="hist-name-tag">MCMC</span><span class="hist-name-tag">Bootstrap</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1990–2010</div>
+              <div class="hist-event">R, LASSO, SVMs e a Intersecção com Machine Learning</div>
+              <div class="hist-detail">R (Ihaka e Gentleman, 1993–96) torna-se o software livre de referência em estatística — hoje com 20.000+ pacotes. Tibshirani propõe o LASSO (1996) — regressão com regularização L1 que realiza seleção de variáveis automaticamente. Vapnik desenvolve SVMs (1995). Friedman propõe gradient boosting (1999) — base dos algoritmos XGBoost e LightGBM. O debate "estatística vs. machine learning" emerge: Leo Breiman descreve as "duas culturas" (2001). A crise de replicabilidade na psicologia (~2011–15) desafia práticas frequentistas padrão.</div>
+              <div class="hist-names"><span class="hist-name-tag">R</span><span class="hist-name-tag">LASSO</span><span class="hist-name-tag">SVM</span><span class="hist-name-tag">Gradient boosting</span><span class="hist-name-tag">Breiman</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2010 – Presente</div>
+              <div class="hist-event">Big Data, Inferência Causal e IA Probabilística</div>
+              <div class="hist-detail">Big Data — volume, velocidade e variedade de dados sem precedente — exige estatística escalável: Spark, bancos de dados colunares, amostragem de streaming. Pearl publica o framework completo de inferência causal com grafos acíclicos dirigidos (DAGs) e contrafactuais — impacto profundo em epidemiologia, economia e IA. Imbens e Angrist (Nobel Economia 2021) consolidam a "revolução da credibilidade" em econometria. Stan e PyMC democratizam a inferência bayesiana. LLMs levantam questões sobre o papel da estatística quando modelos aprendem padrões sem teoria explícita.</div>
+              <div class="hist-names"><span class="hist-name-tag">Pearl</span><span class="hist-name-tag">DAGs causais</span><span class="hist-name-tag">Imbens · Angrist</span><span class="hist-name-tag">Stan · PyMC</span><span class="hist-name-tag">Big Data</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Torturem os dados o suficiente e eles confessarão qualquer coisa."</div>
+            <div class="quote-author">— Ronald Coase (adaptado por críticos do p-hacking)</div>
+          </div>
+        </div>
+        <!-- /panel-est-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-est-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Em Deus confiamos. Todos os outros devem trazer dados."</div>
+            <div class="quote-author">— W. Edwards Deming</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Casella</div>
+              <div class="ref-info">
+                <div class="ref-title">Statistical Inference</div>
+                <div class="ref-author">Casella &amp; Berger · 2ª ed. 2002 · Duxbury Press</div>
+                <div class="ref-note">O texto de referência padrão em inferência estatística para pós-graduação. Cobre teoria da probabilidade, distribuições, estimação (método dos momentos, máxima verossimilhança), intervalos de confiança, testes de hipóteses, análise de variância e regressão com rigor matemático completo. Exigente — requer cálculo e álgebra linear — mas insubstituível para quem quer dominar a teoria por trás dos métodos que usa. O ponto de partida canônico para estatísticos sérios.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hastie</div>
+              <div class="ref-info">
+                <div class="ref-title">The Elements of Statistical Learning</div>
+                <div class="ref-author">Hastie, Tibshirani &amp; Friedman · 2ª ed. 2009 · Springer</div>
+                <div class="ref-note">A ponte definitiva entre estatística e machine learning. Cobre regressão, classificação, seleção de modelos, árvores de decisão, florestas aleatórias, boosting, SVMs, redes neurais, aprendizado não-supervisionado e muito mais com rigor estatístico. Disponível gratuitamente em PDF no site dos autores. Para quem quer entender ML com profundidade matemática — não apenas aplicar caixas-pretas — este é o texto essencial.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Gelman</div>
+              <div class="ref-info">
+                <div class="ref-title">Bayesian Data Analysis</div>
+                <div class="ref-author">Gelman, Carlin, Stern, Dunson, Vehtari, Rubin · 3ª ed. 2013 · CRC Press</div>
+                <div class="ref-note">A bíblia da análise de dados bayesiana. Cobre fundamentos da inferência bayesiana, modelos hierárquicos, MCMC, diagnóstico de convergência, seleção de modelos e aplicações em bioestística, ciências sociais e engenharia com profundidade sem igual. Gelman também é o autor do blog Statistical Modeling, que documenta a crise de replicabilidade. Disponível gratuitamente em PDF no site dos autores. Leitura obrigatória para qualquer estatístico bayesiano.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tukey</div>
+              <div class="ref-info">
+                <div class="ref-title">Exploratory Data Analysis</div>
+                <div class="ref-author">John W. Tukey · 1977 · Addison-Wesley</div>
+                <div class="ref-note">O livro que ensinou estatísticos a olhar para os dados antes de modelar. Tukey inventou o boxplot, o stem-and-leaf plot e dezenas de outras visualizações robustas para descobrir padrões, detectar outliers e formular hipóteses antes da inferência formal. A filosofia EDA — dados antes da teoria — influenciou profundamente a visualização de dados moderna e é o fundamento do que hoje chamamos de "análise exploratória" em qualquer pipeline de data science.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Pearl</div>
+              <div class="ref-info">
+                <div class="ref-title">Causalidade: Modelos, Raciocínio e Inferência</div>
+                <div class="ref-author">Judea Pearl · 2ª ed. 2009 · Cambridge University Press</div>
+                <div class="ref-note">O livro que fundamenta a inferência causal como campo matemático rigoroso — separando correlação de causalidade com precisão formal. Pearl introduz DAGs (grafos acíclicos dirigidos), o operador do (intervenção), a fórmula de ajuste e a hierarquia da causalidade (associação, intervenção, contrafactual). A versão popular <em>O Livro do Porquê</em> (2018, com Dana Mackenzie) é mais acessível e igualmente revolucionária para quem quer entender causalidade.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Montgomery</div>
+              <div class="ref-info">
+                <div class="ref-title">Design and Analysis of Experiments</div>
+                <div class="ref-author">Douglas C. Montgomery · 9ª ed. 2017 · Wiley</div>
+                <div class="ref-note">O texto de referência mundial em delineamento de experimentos — desde introduções básicas à ANOVA até designs fatoriais fracionados, superfície de resposta e Taguchi. Montgomery cobre a teoria com rigor e a prática com exemplos reais de engenharia, medicina e ciências. Cada edição reflete softwares modernos (JMP, Minitab, R). Para qualquer pessoa envolvida com experimentos controlados — da pesquisa clínica à indústria — é o ponto de partida canônico.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-est-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-est-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="est-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="teste">Teste estatístico</option>
+                <option value="fórmula">Fórmula</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="est-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Descritiva">Estatística Descritiva</option>
+                <option value="Inferência Freq.">Inferência Frequentista</option>
+                <option value="Bayesiana">Inferência Bayesiana</option>
+                <option value="Regressão">Regressão e Modelos Lineares</option>
+                <option value="DOE">Delineamento de Experimentos</option>
+                <option value="Séries Temporais">Séries Temporais</option>
+                <option value="Multivariada">Análise Multivariada</option>
+                <option value="Bioestatística">Bioestatística e Epidemiologia</option>
+                <option value="ML Estatístico">ML Estatístico</option>
+                <option value="Amostragem">Amostragem e Surveys</option>
+                <option value="Não-Paramétrica">Estatística Não-Paramétrica</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="est-note-textarea" placeholder="Escreva sua definição, teste, fórmula ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteEst()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="est-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesEst('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesEst('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesEst('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotesEst('teste', this)">Testes</button>
+            <button class="notes-filter-btn" onclick="filterNotesEst('fórmula', this)">Fórmulas</button>
+            <button class="notes-filter-btn" onclick="filterNotesEst('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="est-notes-list"></div>
+        </div>
+        <!-- /panel-est-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-est-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="calculo--minijogos">📊</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Estatística serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Qual o Teste?</span>
+              <span class="game-coming-tag">Interprete o p-valor</span>
+              <span class="game-coming-tag">Distribuição Misteriosa</span>
+              <span class="game-coming-tag">Correlação ou Causa?</span>
+              <span class="game-coming-tag">Monte a Amostra</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-est-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-estatistica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('estatistica', 'Estatística'); });</script>
+  </body>
+</html>

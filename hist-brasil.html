@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política do Brasil — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="hist-brasil">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <div class="view" id="view-hist-brasil">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">A Política dos Países · Brasil</div>
+            <h1 class="mat-hero-title"><em>Brasilia</em><br />— o poder no Brasil.</h1>
+            <p class="mat-hero-desc">Dos povos originários à democracia atual: o Brasil teve colônia portuguesa, Império, República oligárquica, Estado Novo, ditadura militar e redemocratização. A história política do país é uma sucessão de regimes e constituições.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">17</span><span class="mat-stat-label">Tópicos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">10 mil+</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="hbr-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabHBr('hbr-topicos', this)">Tópicos</button>
+          <button class="tab-btn" onclick="switchTabHBr('hbr-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabHBr('hbr-presidentes', this)">Presidentes</button>
+          <button class="tab-btn" onclick="switchTabHBr('hbr-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabHBr('hbr-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabHBr('hbr-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: TÓPICOS -->
+        <div class="tab-panel active" id="panel-hbr-topicos">
+          <div class="sec-title">Tópicos da Política no Brasil</div>
+          <div class="sec-subtitle">Os períodos, as constituições e o sistema político do país</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--primeiros-povoadores-c-12-mil-8-mil-anos-atras" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--primeiros-povoadores-c-12-mil-8-mil-anos-atras">🦴</span>
+                <div>
+                  <div class="branch-name">Primeiros Povoadores (c. 12 mil–8 mil anos atrás)</div>
+                  <div class="branch-latin">primi incolae · bandos de caçadores-coletores</div>
+                </div>
+              </div>
+              <div class="branch-desc">Os primeiros grupos humanos ocuparam o território há mais de 11 mil anos, como mostram os restos de Luzia, em Lagoa Santa (MG). Eram bandos pequenos de caçadores-coletores, aparentados entre si e em movimento. A política era a do grupo: lideranças ocasionais, por experiência e prestígio, decisões coletivas sobre deslocamentos, caça e alianças, e sem chefes permanentes nem propriedade da terra.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Luzia</span><span class="branch-topic-tag">Lagoa Santa</span><span class="branch-topic-tag">Bandos</span><span class="branch-topic-tag">Caçadores-coletores</span><span class="branch-topic-tag">Serra da Capivara</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--sambaquieiros-do-litoral-c-8-mil-1-mil-anos-atras" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--sambaquieiros-do-litoral-c-8-mil-1-mil-anos-atras">🐚</span>
+                <div>
+                  <div class="branch-name">Sambaquieiros do Litoral (c. 8 mil–1 mil anos atrás)</div>
+                  <div class="branch-latin">tumuli conchae · os montes de conchas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Ao longo da costa sul e sudeste, populações pescadoras e coletoras ergueram sambaquis, grandes montes de conchas, alguns com mais de 30 m de altura, usados como moradia e cemitério. Obras tão grandes exigiram cooperação, memória coletiva e regras para o uso do território. Era um poder comunitário e sem Estado, com algumas lideranças de prestígio e rituais funerários que marcavam diferenças entre pessoas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sambaquis</span><span class="branch-topic-tag">Pescadores-coletores</span><span class="branch-topic-tag">Ritos funerários</span><span class="branch-topic-tag">Cooperação</span><span class="branch-topic-tag">Sem Estado</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--ceramistas-e-manejo-da-floresta-c-7-mil-2-mil-anos-atras" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--ceramistas-e-manejo-da-floresta-c-7-mil-2-mil-anos-atras">🌳</span>
+                <div>
+                  <div class="branch-name">Ceramistas e Manejo da Floresta (c. 7 mil–2 mil anos atrás)</div>
+                  <div class="branch-latin">ceramica et silva · a floresta cultivada</div>
+                </div>
+              </div>
+              <div class="branch-desc">Na Amazônia surgiram uma das cerâmicas mais antigas das Américas (Taperinha, PA), o cultivo de mandioca e milho e o manejo de árvores e de solos, como a terra preta de índio. As aldeias cresceram e começaram a fazer obras coletivas, como os geoglifos do Acre, valas e recintos geométricos de cerca de 2 mil anos. O poder era dos chefes de linhagem e dos conselhos de aldeia, baseado em persuasão, reciprocidade e na organização do trabalho comum.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cerâmica de Taperinha</span><span class="branch-topic-tag">Terra preta</span><span class="branch-topic-tag">Geoglifos do Acre</span><span class="branch-topic-tag">Aldeias</span><span class="branch-topic-tag">Reciprocidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--chefias-da-amazonia-c-400-1500-d-c" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--chefias-da-amazonia-c-400-1500-d-c">🏺</span>
+                <div>
+                  <div class="branch-name">Chefias da Amazônia (c. 400–1500 d.C.)</div>
+                  <div class="branch-latin">principatus amazonici · as grandes aldeias e os cacicados</div>
+                </div>
+              </div>
+              <div class="branch-desc">Entre 400 e 1500 d.C. a Amazônia teve sociedades de grande escala: a marajoara (aterros e cerâmica elaborada, c. 400–1400), a de Santarém, de onde vêm os muiraquitãs (c. 1000–1500), e a rede de aldeias planejadas do Alto Xingu, com praças e estradas (a partir do séc. XIII). Muitos arqueólogos veem aí chefias hierárquicas, com autoridade hereditária, controle de trabalho e de trocas. O tema é debatido, e há quem veja sociedades mais igualitárias. Em 1542, Carvajal relatou povoações densas ao longo do rio Amazonas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Marajoara</span><span class="branch-topic-tag">Santarém</span><span class="branch-topic-tag">Alto Xingu</span><span class="branch-topic-tag">Chefias</span><span class="branch-topic-tag">Carvajal 1542</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--expansoes-tupi-je-e-guarani-c-2-mil-anos-1500" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--expansoes-tupi-je-e-guarani-c-2-mil-anos-1500">🧭</span>
+                <div>
+                  <div class="branch-name">Expansões Tupi, Jê e Guarani (c. 2 mil anos–1500)</div>
+                  <div class="branch-latin">migrationes · os grandes troncos linguísticos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Os troncos Tupi, Jê, Aruaque e Caribe ocuparam o território com formas diferentes de poder. Os Tupi se expandiram por cerca de dois mil anos até o litoral. Os Jê, nos planaltos, viviam em aldeias circulares divididas em metades, que regulavam casamentos, rituais e alianças. Entre os Guarani, o chefe (tuvichá) e o líder religioso (karaí) conduziam migrações em busca da "terra sem mal". Havia assim vários sistemas políticos, e não um só.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tupi</span><span class="branch-topic-tag">Jê</span><span class="branch-topic-tag">Guarani</span><span class="branch-topic-tag">Aldeia circular</span><span class="branch-topic-tag">Terra sem mal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--os-povos-as-vesperas-de-1500" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--os-povos-as-vesperas-de-1500">🏹</span>
+                <div>
+                  <div class="branch-name">Os Povos às Vésperas de 1500</div>
+                  <div class="branch-latin">pridie contactus · a política dos povos indígenas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Em 1500, estimativas indicam de 2 a mais de 5 milhões de pessoas e centenas de povos. No litoral, os Tupinambá viviam em aldeias de grandes casas coletivas, com chefes (morubixabas) de autoridade limitada, conselhos de homens e guerras de vingança que sustentavam alianças e inimizades entre povos. Para Pierre Clastres, muitos desses povos organizavam o poder para impedir que se tornasse coercitivo: uma "sociedade contra o Estado".</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tupinambá</span><span class="branch-topic-tag">Morubixaba</span><span class="branch-topic-tag">Conselho de aldeia</span><span class="branch-topic-tag">Clastres</span><span class="branch-topic-tag">Guerra e aliança</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--brasil-colonia-1500-1822" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--brasil-colonia-1500-1822">🏝️</span>
+                <div>
+                  <div class="branch-name">Brasil Colônia (1500–1822)</div>
+                  <div class="branch-latin">colonia · o domínio português</div>
+                </div>
+              </div>
+              <div class="branch-desc">Depois da chegada de Cabral (1500), Portugal dividiu a terra em capitanias hereditárias (1534) e criou o Governo-Geral (1549, Salvador). A economia girou em torno do açúcar, do ouro de Minas e da escravidão. Houve revoltas como a Inconfidência Mineira (1789) e a Conjuração Baiana (1798). Em 1808 a corte portuguesa fugiu de Napoleão para o Rio de Janeiro, e em 1815 o Brasil virou Reino Unido a Portugal e Algarves.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Capitanias hereditárias</span><span class="branch-topic-tag">Governo-Geral</span><span class="branch-topic-tag">Inconfidência Mineira</span><span class="branch-topic-tag">Vinda da corte 1808</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--independencia-1820-1825" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--independencia-1820-1825">📣</span>
+                <div>
+                  <div class="branch-name">Independência (1820–1825)</div>
+                  <div class="branch-latin">independentia · o rompimento</div>
+                </div>
+              </div>
+              <div class="branch-desc">A Revolução do Porto (1820) exigiu a volta de D. João VI e o fim da autonomia brasileira. Seu filho Pedro ficou no Brasil (Dia do Fico, 9 de janeiro de 1822) e proclamou a independência em 7 de setembro de 1822. Foi aclamado imperador, dissolveu a Assembleia Constituinte (1823) e outorgou a Constituição de 1824. Portugal reconheceu a independência em 1825, com mediação britânica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Revolução do Porto</span><span class="branch-topic-tag">Dia do Fico</span><span class="branch-topic-tag">7 de setembro de 1822</span><span class="branch-topic-tag">Constituição 1824</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--primeiro-reinado-e-regencia-1822-1840" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--primeiro-reinado-e-regencia-1822-1840">👑</span>
+                <div>
+                  <div class="branch-name">Primeiro Reinado e Regência (1822–1840)</div>
+                  <div class="branch-latin">imperium primum · o império em crise</div>
+                </div>
+              </div>
+              <div class="branch-desc">Pedro I enfrentou a Confederação do Equador (1824) e a Guerra da Cisplatina (1825–28), que levou à independência do Uruguai. Abdicou em 7 de abril de 1831, em favor do filho de cinco anos. As Regências foram marcadas por revoltas provinciais: Cabanagem, Farroupilha, Sabinada, Balaiada e a Revolta dos Malês. O Golpe da Maioridade (1840) antecipou o reinado de Pedro II.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Pedro I</span><span class="branch-topic-tag">Abdicação 1831</span><span class="branch-topic-tag">Regências</span><span class="branch-topic-tag">Farroupilha</span><span class="branch-topic-tag">Golpe da Maioridade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--segundo-reinado-1840-1889" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--segundo-reinado-1840-1889">🏛️</span>
+                <div>
+                  <div class="branch-name">Segundo Reinado (1840–1889)</div>
+                  <div class="branch-latin">imperium secundum · Pedro II</div>
+                </div>
+              </div>
+              <div class="branch-desc">Pedro II governou por quase meio século, com o Poder Moderador e um parlamentarismo próprio, em que Liberais e Conservadores se alternavam. O fim do tráfico negreiro (Lei Eusébio de Queirós, 1850), a Guerra do Paraguai (1864–70), a Lei do Ventre Livre (1871) e a Lei Áurea (13 de maio de 1888) marcam o período. A Questão Religiosa, a Questão Militar e o fim da escravidão corroeram a monarquia, derrubada em 15 de novembro de 1889.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Pedro II</span><span class="branch-topic-tag">Poder Moderador</span><span class="branch-topic-tag">Guerra do Paraguai</span><span class="branch-topic-tag">Lei Áurea</span><span class="branch-topic-tag">Queda 1889</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--republica-velha-1889-1930" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--republica-velha-1889-1930">☕</span>
+                <div>
+                  <div class="branch-name">República Velha (1889–1930)</div>
+                  <div class="branch-latin">respublica vetus · as oligarquias</div>
+                </div>
+              </div>
+              <div class="branch-desc">Proclamada por Deodoro da Fonseca, a República adotou o federalismo e o presidencialismo na Constituição de 1891. O poder ficou com as oligarquias estaduais: política dos governadores, "café com leite" (São Paulo e Minas), coronelismo e voto de cabresto. Houve Canudos (1896–97), Revolta da Vacina (1904), Revolta da Chibata (1910), Contestado (1912–16) e o tenentismo. A Revolução de 1930 encerrou o período.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Deodoro</span><span class="branch-topic-tag">Constituição 1891</span><span class="branch-topic-tag">Política dos governadores</span><span class="branch-topic-tag">Coronelismo</span><span class="branch-topic-tag">Tenentismo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--era-vargas-1930-1945" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--era-vargas-1930-1945">🏭</span>
+                <div>
+                  <div class="branch-name">Era Vargas (1930–1945)</div>
+                  <div class="branch-latin">aetas Vargas · o Estado forte</div>
+                </div>
+              </div>
+              <div class="branch-desc">Getúlio Vargas chegou ao poder em 1930. Enfrentou a Revolução Constitucionalista (1932) e promulgou a Constituição de 1934. Em 1937, com o pretexto do Plano Cohen, deu o golpe do Estado Novo e governou como ditador. Criou a legislação trabalhista (CLT, 1943) e enviou a FEB à Itália na Segunda Guerra. Foi deposto em outubro de 1945.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Revolução de 1930</span><span class="branch-topic-tag">Constituição 1934</span><span class="branch-topic-tag">Estado Novo 1937</span><span class="branch-topic-tag">CLT</span><span class="branch-topic-tag">FEB</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--republica-de-1946-1946-1964" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--republica-de-1946-1946-1964">🕊️</span>
+                <div>
+                  <div class="branch-name">República de 1946 (1946–1964)</div>
+                  <div class="branch-latin">respublica nova · a democracia populista</div>
+                </div>
+              </div>
+              <div class="branch-desc">A Constituição de 1946 restaurou a democracia. Vargas voltou eleito (1951) e se matou em 1954. Juscelino Kubitschek (1956–61) construiu Brasília, inaugurada em 1960. Jânio Quadros renunciou em 1961, e João Goulart assumiu num breve parlamentarismo (1961–63). As Reformas de Base e a polarização da Guerra Fria levaram ao golpe militar de 31 de março de 1964.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Constituição 1946</span><span class="branch-topic-tag">Suicídio de Vargas</span><span class="branch-topic-tag">JK e Brasília</span><span class="branch-topic-tag">Jango</span><span class="branch-topic-tag">Golpe de 1964</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--ditadura-militar-1964-1985" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--ditadura-militar-1964-1985">⚔️</span>
+                <div>
+                  <div class="branch-name">Ditadura Militar (1964–1985)</div>
+                  <div class="branch-latin">regimen militare · os anos de chumbo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Cinco generais-presidentes governaram com atos institucionais, bipartidarismo (ARENA e MDB), censura e repressão. O AI-5 (13 de dezembro de 1968) inaugurou o período mais duro, com tortura e desaparecimentos, e o "milagre econômico". A distensão começou com Geisel, e a Lei da Anistia é de 1979. O movimento Diretas Já (1983–84) mobilizou o país, e o Colégio Eleitoral elegeu Tancredo Neves em 1985.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ditadura 1964</span><span class="branch-topic-tag">AI-5</span><span class="branch-topic-tag">Anos de chumbo</span><span class="branch-topic-tag">Anistia 1979</span><span class="branch-topic-tag">Diretas Já</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--nova-republica-1985-hoje" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--nova-republica-1985-hoje">📜</span>
+                <div>
+                  <div class="branch-name">Nova República (1985–hoje)</div>
+                  <div class="branch-latin">respublica novissima · a democracia atual</div>
+                </div>
+              </div>
+              <div class="branch-desc">Com Sarney, a Constituinte produziu a Constituição de 1988. A eleição direta de 1989 elegeu Collor, que sofreu impeachment em 1992. O Plano Real (1994) estabilizou a economia, e se seguiram os governos de FHC e Lula. Dilma Rousseff sofreu impeachment em 2016. Os ataques de 8 de janeiro de 2023 às sedes dos Três Poderes foram um teste para as instituições.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Constituição de 1988</span><span class="branch-topic-tag">Collor</span><span class="branch-topic-tag">Plano Real</span><span class="branch-topic-tag">Impeachment 2016</span><span class="branch-topic-tag">8 de janeiro 2023</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--as-constituicoes-do-brasil" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--as-constituicoes-do-brasil">⚖️</span>
+                <div>
+                  <div class="branch-name">As Constituições do Brasil</div>
+                  <div class="branch-latin">constitutiones · as leis fundamentais</div>
+                </div>
+              </div>
+              <div class="branch-desc">O Brasil teve sete constituições: 1824 (Império, com Poder Moderador), 1891 (República federal), 1934 (direitos sociais e voto feminino), 1937 (Estado Novo, autoritária), 1946 (redemocratização), 1967 (ditadura, muito alterada pela Emenda de 1969) e 1988 (a atual, "Constituição Cidadã").</div>
+              <div class="branch-topics"><span class="branch-topic-tag">1824</span><span class="branch-topic-tag">1891</span><span class="branch-topic-tag">1934</span><span class="branch-topic-tag">1937</span><span class="branch-topic-tag">1946</span><span class="branch-topic-tag">1967</span><span class="branch-topic-tag">1988</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-brasil--o-sistema-politico-atual" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-brasil--o-sistema-politico-atual">🗳️</span>
+                <div>
+                  <div class="branch-name">O Sistema Político Atual</div>
+                  <div class="branch-latin">systema hodiernum · como funciona hoje</div>
+                </div>
+              </div>
+              <div class="branch-desc">República federativa presidencialista, formada pela União, 26 estados, o Distrito Federal e mais de 5 mil municípios. O Executivo é chefiado pelo presidente. O Legislativo é bicameral: Câmara dos Deputados e Senado. O Judiciário é encabeçado pelo STF. Há multipartidarismo, e o voto é obrigatório de 18 a 70 anos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Presidencialismo</span><span class="branch-topic-tag">Federalismo</span><span class="branch-topic-tag">Congresso bicameral</span><span class="branch-topic-tag">STF</span><span class="branch-topic-tag">Voto obrigatório</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+        </div>
+        <!-- /panel-hbr-topicos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-hbr-cronologia">
+          <div class="sec-title">Cronologia da Política no Brasil</div>
+          <div class="sec-subtitle">De 1500 a 2023 — marcos essenciais</div>
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1500–1549</div>
+              <div class="hist-event">Chegada dos portugueses e as capitanias</div>
+              <div class="hist-detail">Cabral chega à Bahia em 1500. A Coroa divide o território em capitanias hereditárias (1534) e, diante do fracasso de várias, cria o Governo-Geral em 1549.</div>
+              <div class="hist-names"><span class="hist-name-tag">Cabral</span><span class="hist-name-tag">Tomé de Sousa</span><span class="hist-name-tag">Capitanias</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1580–1640</div>
+              <div class="hist-event">União Ibérica</div>
+              <div class="hist-detail">Portugal e suas colônias ficam sob a Coroa espanhola. As fronteiras do Brasil se expandem para o oeste e o país sofre a invasão holandesa no Nordeste.</div>
+              <div class="hist-names"><span class="hist-name-tag">Filipe II</span><span class="hist-name-tag">Holandeses</span><span class="hist-name-tag">Bandeirantes</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1789–1798</div>
+              <div class="hist-event">Primeiras conjurações</div>
+              <div class="hist-detail">A Inconfidência Mineira (1789), reprimida, tem Tiradentes enforcado em 1792. A Conjuração Baiana (1798) é de caráter mais popular.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tiradentes</span><span class="hist-name-tag">Inconfidência Mineira</span><span class="hist-name-tag">Conjuração Baiana</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1808–1821</div>
+              <div class="hist-event">A corte no Brasil</div>
+              <div class="hist-detail">A família real portuguesa se instala no Rio. Abertura dos portos, criação do Banco do Brasil e elevação a Reino Unido (1815).</div>
+              <div class="hist-names"><span class="hist-name-tag">D. João VI</span><span class="hist-name-tag">Abertura dos portos</span><span class="hist-name-tag">Reino Unido</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1822</div>
+              <div class="hist-event">Independência</div>
+              <div class="hist-detail">Dia do Fico (9 de janeiro) e Grito do Ipiranga (7 de setembro). Pedro I é aclamado imperador em outubro.</div>
+              <div class="hist-names"><span class="hist-name-tag">Pedro I</span><span class="hist-name-tag">José Bonifácio</span><span class="hist-name-tag">Ipiranga</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1824</div>
+              <div class="hist-event">Constituição outorgada</div>
+              <div class="hist-detail">Depois de dissolver a Constituinte, Pedro I outorga a Constituição, que cria o Poder Moderador. Em Pernambuco, é proclamada a Confederação do Equador.</div>
+              <div class="hist-names"><span class="hist-name-tag">Poder Moderador</span><span class="hist-name-tag">Confederação do Equador</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1831–1840</div>
+              <div class="hist-event">Regência</div>
+              <div class="hist-detail">Pedro I abdica em 1831. O país é governado por regentes e sacudido por revoltas em várias províncias. O Golpe da Maioridade leva Pedro II ao trono aos 14 anos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Feijó</span><span class="hist-name-tag">Farroupilha</span><span class="hist-name-tag">Cabanagem</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1850</div>
+              <div class="hist-event">Fim do tráfico e Lei de Terras</div>
+              <div class="hist-detail">A Lei Eusébio de Queirós proíbe o tráfico de escravos para o Brasil. A Lei de Terras passa a exigir a compra para acesso à terra pública.</div>
+              <div class="hist-names"><span class="hist-name-tag">Eusébio de Queirós</span><span class="hist-name-tag">Lei de Terras</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1864–1870</div>
+              <div class="hist-event">Guerra do Paraguai</div>
+              <div class="hist-detail">Brasil, Argentina e Uruguai enfrentam o Paraguai de Solano López. Fortalece o Exército e aprofunda a crise do Império.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tríplice Aliança</span><span class="hist-name-tag">Duque de Caxias</span><span class="hist-name-tag">Solano López</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1871–1888</div>
+              <div class="hist-event">O fim da escravidão</div>
+              <div class="hist-detail">Lei do Ventre Livre (1871), Lei dos Sexagenários (1885) e Lei Áurea (13 de maio de 1888), assinada pela Princesa Isabel. O Brasil é o último país do continente a abolir a escravidão.</div>
+              <div class="hist-names"><span class="hist-name-tag">Ventre Livre</span><span class="hist-name-tag">Princesa Isabel</span><span class="hist-name-tag">Abolicionismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1889</div>
+              <div class="hist-event">Proclamação da República</div>
+              <div class="hist-detail">Em 15 de novembro, um golpe militar liderado por Deodoro da Fonseca derruba a monarquia, e Pedro II vai para o exílio.</div>
+              <div class="hist-names"><span class="hist-name-tag">Deodoro</span><span class="hist-name-tag">Pedro II</span><span class="hist-name-tag">Exílio</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1891–1894</div>
+              <div class="hist-event">Constituição e República da Espada</div>
+              <div class="hist-detail">A Constituição de 1891 cria a república federal. Deodoro renuncia e Floriano Peixoto governa com mão de ferro.</div>
+              <div class="hist-names"><span class="hist-name-tag">Floriano Peixoto</span><span class="hist-name-tag">Federalismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1894–1930</div>
+              <div class="hist-event">Oligarquias</div>
+              <div class="hist-detail">Os presidentes civis, apoiados em São Paulo e Minas Gerais, governam com a política dos governadores. Canudos, Contestado e o tenentismo expressam a insatisfação.</div>
+              <div class="hist-names"><span class="hist-name-tag">Campos Sales</span><span class="hist-name-tag">Café com leite</span><span class="hist-name-tag">Coluna Prestes</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1930</div>
+              <div class="hist-event">Revolução de 1930</div>
+              <div class="hist-detail">Após a eleição contestada de Júlio Prestes, a Aliança Liberal e os militares levam Vargas ao poder.</div>
+              <div class="hist-names"><span class="hist-name-tag">Vargas</span><span class="hist-name-tag">Aliança Liberal</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1932–1937</div>
+              <div class="hist-event">Constitucionalismo e polarização</div>
+              <div class="hist-detail">Revolução Constitucionalista (1932), Constituição de 1934, Intentona Comunista (1935) e o golpe do Estado Novo (1937).</div>
+              <div class="hist-names"><span class="hist-name-tag">1932</span><span class="hist-name-tag">Constituição 1934</span><span class="hist-name-tag">Plano Cohen</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1937–1945</div>
+              <div class="hist-event">Estado Novo</div>
+              <div class="hist-detail">Ditadura de Vargas: Congresso fechado, censura e propaganda (DIP), legislação trabalhista (CLT). Entra na guerra ao lado dos Aliados.</div>
+              <div class="hist-names"><span class="hist-name-tag">DIP</span><span class="hist-name-tag">CLT</span><span class="hist-name-tag">FEB</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1946</div>
+              <div class="hist-event">Constituição democrática</div>
+              <div class="hist-detail">Eleito em 1945, Dutra assume em 1946, e a nova Constituição restaura o regime democrático e o pluripartidarismo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Dutra</span><span class="hist-name-tag">Constituição 1946</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1951–1954</div>
+              <div class="hist-event">O retorno de Vargas</div>
+              <div class="hist-detail">Eleito pelo voto direto, Vargas enfrenta oposição crescente e se mata em 24 de agosto de 1954.</div>
+              <div class="hist-names"><span class="hist-name-tag">Vargas</span><span class="hist-name-tag">Carta-testamento</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1956–1961</div>
+              <div class="hist-event">JK e Brasília</div>
+              <div class="hist-detail">Plano de Metas ("50 anos em 5") e inauguração de Brasília, em 1960. Jânio Quadros renuncia em 1961.</div>
+              <div class="hist-names"><span class="hist-name-tag">Juscelino Kubitschek</span><span class="hist-name-tag">Brasília</span><span class="hist-name-tag">Jânio Quadros</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1961–1964</div>
+              <div class="hist-event">Crise e golpe</div>
+              <div class="hist-detail">Jango assume sob parlamentarismo, depois recupera o presidencialismo em plebiscito (1963). As Reformas de Base e a polarização levam ao golpe de 31 de março de 1964.</div>
+              <div class="hist-names"><span class="hist-name-tag">João Goulart</span><span class="hist-name-tag">Reformas de Base</span><span class="hist-name-tag">Golpe 1964</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1964–1968</div>
+              <div class="hist-event">Consolidação do regime</div>
+              <div class="hist-detail">Atos institucionais, cassações e bipartidarismo (ARENA e MDB). Em 1967 entra em vigor uma nova Constituição.</div>
+              <div class="hist-names"><span class="hist-name-tag">Castelo Branco</span><span class="hist-name-tag">AI-1</span><span class="hist-name-tag">Constituição 1967</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1968</div>
+              <div class="hist-event">AI-5</div>
+              <div class="hist-detail">Em 13 de dezembro, o Ato Institucional nº 5 dá poderes excepcionais ao governo, fecha o Congresso e suspende garantias individuais.</div>
+              <div class="hist-names"><span class="hist-name-tag">AI-5</span><span class="hist-name-tag">Costa e Silva</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1969–1974</div>
+              <div class="hist-event">Anos de chumbo</div>
+              <div class="hist-detail">Auge da repressão e da censura, com guerrilhas urbanas e rural (Araguaia) e crescimento econômico acelerado.</div>
+              <div class="hist-names"><span class="hist-name-tag">Médici</span><span class="hist-name-tag">Araguaia</span><span class="hist-name-tag">Milagre econômico</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1974–1985</div>
+              <div class="hist-event">Abertura e fim do regime</div>
+              <div class="hist-detail">A distensão de Geisel, a Anistia (1979), o fim do bipartidarismo e as Diretas Já levam ao fim do regime, em 1985.</div>
+              <div class="hist-names"><span class="hist-name-tag">Geisel</span><span class="hist-name-tag">Anistia 1979</span><span class="hist-name-tag">Diretas Já</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1985–1988</div>
+              <div class="hist-event">Redemocratização</div>
+              <div class="hist-detail">Tancredo Neves é eleito indiretamente e morre antes da posse, e assume Sarney. A Constituinte conclui a Constituição em 5 de outubro de 1988.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tancredo Neves</span><span class="hist-name-tag">Sarney</span><span class="hist-name-tag">Ulysses Guimarães</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1989–1994</div>
+              <div class="hist-event">Colapso e estabilização</div>
+              <div class="hist-detail">A primeira eleição direta em 29 anos elege Collor, que sofre impeachment (1992). Itamar Franco lança o Plano Real (1994).</div>
+              <div class="hist-names"><span class="hist-name-tag">Collor</span><span class="hist-name-tag">Itamar Franco</span><span class="hist-name-tag">Plano Real</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1995–2016</div>
+              <div class="hist-event">Alternâncias democráticas</div>
+              <div class="hist-detail">Governos de FHC (PSDB), Lula e Dilma (PT). Dilma sofre impeachment em 2016, e Michel Temer assume.</div>
+              <div class="hist-names"><span class="hist-name-tag">FHC</span><span class="hist-name-tag">Lula</span><span class="hist-name-tag">Dilma</span><span class="hist-name-tag">Temer</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2019–2023</div>
+              <div class="hist-event">Polarização</div>
+              <div class="hist-detail">Governo Bolsonaro (2019–22) e eleição de Lula em 2022. Em 8 de janeiro de 2023, as sedes dos Três Poderes são invadidas em Brasília.</div>
+              <div class="hist-names"><span class="hist-name-tag">Bolsonaro</span><span class="hist-name-tag">Lula</span><span class="hist-name-tag">8 de janeiro</span></div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-hbr-cronologia -->
+
+        <!-- TAB: PRESIDENTES -->
+        <div class="tab-panel" id="panel-hbr-presidentes">
+          <div class="sec-title">Presidentes do Brasil</div>
+          <div class="sec-subtitle">Quem governou, quando, e o que marcou cada mandato</div>
+          <!--
+            COMO ADICIONAR UM PRESIDENTE
+            1) Copie um bloco <div class="pres-item"> ... </div> inteiro e cole logo depois do último.
+            2) Troque nome, tempo, ficha (dt/dd) e resumo. Os temas (Economia, Segurança...) já vêm prontos e em branco.
+            3) Troque o nome do arquivo em data-img e data-icon (formato: hist-brasil--presidente-nome-sobrenome).
+               Retrato (PNG com fundo transparente): Images/IMAGENS/<nome>.png  (também aceita .webp)
+               Ícone: Images/ICONS/<nome>.webp
+            4) O retrato alterna sozinho: 1º à direita, 2º à esquerda, 3º à direita...
+          -->
+          <div class="pres-lista">
+
+            <div class="pres-item">
+              <!-- RETRATO (PNG/WEBP transparente): Images/IMAGENS/hist-brasil--presidente-juscelino-kubitschek.png — fica colado no topo do card -->
+              <div class="img-slot pres-retrato" data-img="hist-brasil--presidente-juscelino-kubitschek" hidden></div>
+              <details class="pres-card">
+                <summary class="pres-resumo">
+                  <span class="branch-icon" data-icon="hist-brasil--presidente-juscelino-kubitschek">🏗️</span>
+                  <span class="pres-resumo-texto">
+                    <span class="pres-nome">Juscelino Kubitschek</span>
+                    <span class="pres-tempo">1956–1961</span>
+                  </span>
+                  <span class="pres-seta" aria-hidden="true">▾</span>
+                </summary>
+                <div class="pres-corpo">
+
+                  <div class="pres-bloco-titulo">Informações básicas</div>
+                  <dl class="pres-ficha">
+                    <div><dt>Mandato</dt><dd>31/01/1956 a 31/01/1961</dd></div>
+                    <div><dt>Partido</dt><dd>PSD</dd></div>
+                    <div><dt>Vice</dt><dd>João Goulart (PTB)</dd></div>
+                    <div><dt>Eleição</dt><dd>3/10/1955, cerca de 36% dos votos</dd></div>
+                    <div><dt>Nascimento</dt><dd>12/09/1902, Diamantina (MG)</dd></div>
+                    <div><dt>Morte</dt><dd>22/08/1976, Resende (RJ)</dd></div>
+                    <div><dt>Período</dt><dd>República de 1946</dd></div>
+                    <div><dt>Antes</dt><dd>Médico, prefeito de Belo Horizonte, deputado federal e governador de Minas Gerais</dd></div>
+                  </dl>
+                  <p class="pres-texto">Presidente da República de 1956 a 1961, governou sob o lema "50 anos em 5", com o Plano de Metas e a construção de Brasília, inaugurada em 1960. Teve os direitos políticos cassados em 1964 pela ditadura militar.</p>
+
+                  <div class="pres-bloco-titulo">Temas de governo</div>
+                <div class="pres-grupo-titulo">Economia e Desenvolvimento</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">💰</span><span class="pres-tema-nome">Economia e Finanças</span><span class="pres-tema-dica">inflação, câmbio, juros, dívida pública, crescimento</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🏭</span><span class="pres-tema-nome">Indústria e Comércio</span><span class="pres-tema-dica">política industrial, exportações, tarifas, capital estrangeiro</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🌾</span><span class="pres-tema-nome">Agricultura e Reforma Agrária</span><span class="pres-tema-dica">produção, preços, terra, crédito rural</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🛣️</span><span class="pres-tema-nome">Infraestrutura e Transportes</span><span class="pres-tema-dica">rodovias, ferrovias, portos, obras, urbanização</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">⚡</span><span class="pres-tema-nome">Energia e Recursos Naturais</span><span class="pres-tema-dica">eletricidade, petróleo, minérios, siderurgia</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                <div class="pres-grupo-titulo">Estado e Instituições</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🛡️</span><span class="pres-tema-nome">Segurança Pública e Defesa</span><span class="pres-tema-dica">polícia, Forças Armadas, ordem interna, fronteiras</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">⚖️</span><span class="pres-tema-nome">Justiça e Instituições</span><span class="pres-tema-dica">Constituição, Judiciário, legalidade, liberdades</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🏛️</span><span class="pres-tema-nome">Congresso e Partidos</span><span class="pres-tema-dica">governabilidade, alianças, oposição, eleições</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🗂️</span><span class="pres-tema-nome">Administração Pública e Corrupção</span><span class="pres-tema-dica">burocracia, órgãos criados, gastos públicos, escândalos</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🗺️</span><span class="pres-tema-nome">Federalismo e Regiões</span><span class="pres-tema-dica">estados e municípios, desigualdades regionais</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                <div class="pres-grupo-titulo">Sociedade</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🎓</span><span class="pres-tema-nome">Educação</span><span class="pres-tema-dica">escolas, universidades, alfabetização, orçamento</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🩺</span><span class="pres-tema-nome">Saúde e Saneamento</span><span class="pres-tema-dica">hospitais, vacinação, água, esgoto</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">👷</span><span class="pres-tema-nome">Trabalho, Previdência e Assistência</span><span class="pres-tema-dica">salário mínimo, sindicatos, aposentadoria, pobreza</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">✊</span><span class="pres-tema-nome">Direitos e Questões Sociais</span><span class="pres-tema-dica">liberdades civis, minorias, movimentos sociais</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🎭</span><span class="pres-tema-nome">Cultura, Ciência e Tecnologia</span><span class="pres-tema-dica">artes, patrimônio, pesquisa, inovação</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🌿</span><span class="pres-tema-nome">Meio Ambiente</span><span class="pres-tema-dica">florestas, água, ocupação do território</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">📰</span><span class="pres-tema-nome">Comunicação e Imprensa</span><span class="pres-tema-dica">censura, rádio, televisão, opinião pública</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                <div class="pres-grupo-titulo">Mundo e Balanço</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🌐</span><span class="pres-tema-nome">Política Externa</span><span class="pres-tema-dica">alianças, comércio exterior, relação com outros países, organismos internacionais</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🔥</span><span class="pres-tema-nome">Crises e Conflitos</span><span class="pres-tema-dica">revoltas, tentativas de golpe, greves, escândalos</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">📌</span><span class="pres-tema-nome">Legado e Avaliação</span><span class="pres-tema-dica">o que ficou, as críticas, como a história o julga</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">📚</span><span class="pres-tema-nome">Leituras sobre ele</span><span class="pres-tema-dica">livros e fontes que você leu, com suas notas</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+
+                </div>
+              </details>
+            </div>
+
+            <div class="pres-item">
+              <!-- RETRATO (PNG/WEBP transparente): Images/IMAGENS/hist-brasil--presidente-getulio-vargas.png — fica colado no topo do card -->
+              <div class="img-slot pres-retrato" data-img="hist-brasil--presidente-getulio-vargas" hidden></div>
+              <details class="pres-card">
+                <summary class="pres-resumo">
+                  <span class="branch-icon" data-icon="hist-brasil--presidente-getulio-vargas">🏭</span>
+                  <span class="pres-resumo-texto">
+                    <span class="pres-nome">Getúlio Vargas</span>
+                    <span class="pres-tempo">1930–1945 · 1951–1954</span>
+                  </span>
+                  <span class="pres-seta" aria-hidden="true">▾</span>
+                </summary>
+                <div class="pres-corpo">
+
+                  <div class="pres-bloco-titulo">Informações básicas</div>
+                  <dl class="pres-ficha">
+                    <div><dt>Mandato</dt><dd>3/11/1930 a 29/10/1945 e 31/01/1951 a 24/08/1954</dd></div>
+                    <div><dt>Partido</dt><dd>PTB (no segundo governo)</dd></div>
+                    <div><dt>Vice</dt><dd>João Café Filho (PSP), no segundo governo</dd></div>
+                    <div><dt>Eleição</dt><dd>3/10/1950, cerca de 49% dos votos</dd></div>
+                    <div><dt>Nascimento</dt><dd>19/04/1882, São Borja (RS)</dd></div>
+                    <div><dt>Morte</dt><dd>24/08/1954, Rio de Janeiro (RJ)</dd></div>
+                    <div><dt>Período</dt><dd>Era Vargas e República de 1946</dd></div>
+                    <div><dt>Antes</dt><dd>Advogado, deputado, ministro da Fazenda e governador do Rio Grande do Sul</dd></div>
+                  </dl>
+                  <p class="pres-texto">Governou o Brasil por 15 anos seguidos, do Governo Provisório ao Estado Novo (1937–45, regime autoritário), e voltou eleito em 1951. Marcou a industrialização (CSN, Petrobras) e a legislação trabalhista (CLT). Morreu em 1954, por suicídio, no Palácio do Catete.</p>
+
+                  <div class="pres-bloco-titulo">Temas de governo</div>
+                <div class="pres-grupo-titulo">Economia e Desenvolvimento</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">💰</span><span class="pres-tema-nome">Economia e Finanças</span><span class="pres-tema-dica">inflação, câmbio, juros, dívida pública, crescimento</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🏭</span><span class="pres-tema-nome">Indústria e Comércio</span><span class="pres-tema-dica">política industrial, exportações, tarifas, capital estrangeiro</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🌾</span><span class="pres-tema-nome">Agricultura e Reforma Agrária</span><span class="pres-tema-dica">produção, preços, terra, crédito rural</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🛣️</span><span class="pres-tema-nome">Infraestrutura e Transportes</span><span class="pres-tema-dica">rodovias, ferrovias, portos, obras, urbanização</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">⚡</span><span class="pres-tema-nome">Energia e Recursos Naturais</span><span class="pres-tema-dica">eletricidade, petróleo, minérios, siderurgia</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                <div class="pres-grupo-titulo">Estado e Instituições</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🛡️</span><span class="pres-tema-nome">Segurança Pública e Defesa</span><span class="pres-tema-dica">polícia, Forças Armadas, ordem interna, fronteiras</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">⚖️</span><span class="pres-tema-nome">Justiça e Instituições</span><span class="pres-tema-dica">Constituição, Judiciário, legalidade, liberdades</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🏛️</span><span class="pres-tema-nome">Congresso e Partidos</span><span class="pres-tema-dica">governabilidade, alianças, oposição, eleições</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🗂️</span><span class="pres-tema-nome">Administração Pública e Corrupção</span><span class="pres-tema-dica">burocracia, órgãos criados, gastos públicos, escândalos</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🗺️</span><span class="pres-tema-nome">Federalismo e Regiões</span><span class="pres-tema-dica">estados e municípios, desigualdades regionais</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                <div class="pres-grupo-titulo">Sociedade</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🎓</span><span class="pres-tema-nome">Educação</span><span class="pres-tema-dica">escolas, universidades, alfabetização, orçamento</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🩺</span><span class="pres-tema-nome">Saúde e Saneamento</span><span class="pres-tema-dica">hospitais, vacinação, água, esgoto</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">👷</span><span class="pres-tema-nome">Trabalho, Previdência e Assistência</span><span class="pres-tema-dica">salário mínimo, sindicatos, aposentadoria, pobreza</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">✊</span><span class="pres-tema-nome">Direitos e Questões Sociais</span><span class="pres-tema-dica">liberdades civis, minorias, movimentos sociais</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🎭</span><span class="pres-tema-nome">Cultura, Ciência e Tecnologia</span><span class="pres-tema-dica">artes, patrimônio, pesquisa, inovação</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🌿</span><span class="pres-tema-nome">Meio Ambiente</span><span class="pres-tema-dica">florestas, água, ocupação do território</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">📰</span><span class="pres-tema-nome">Comunicação e Imprensa</span><span class="pres-tema-dica">censura, rádio, televisão, opinião pública</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                <div class="pres-grupo-titulo">Mundo e Balanço</div>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🌐</span><span class="pres-tema-nome">Política Externa</span><span class="pres-tema-dica">alianças, comércio exterior, relação com outros países, organismos internacionais</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">🔥</span><span class="pres-tema-nome">Crises e Conflitos</span><span class="pres-tema-dica">revoltas, tentativas de golpe, greves, escândalos</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">📌</span><span class="pres-tema-nome">Legado e Avaliação</span><span class="pres-tema-dica">o que ficou, as críticas, como a história o julga</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+                  <details class="pres-tema">
+                    <summary><span class="pres-tema-ico">📚</span><span class="pres-tema-nome">Leituras sobre ele</span><span class="pres-tema-dica">livros e fontes que você leu, com suas notas</span></summary>
+                    <div class="pres-tema-corpo"><p class="pres-vazio">Em branco. Espaço para o que você ler sobre este tema neste governo.</p></div>
+                  </details>
+
+                </div>
+              </details>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-hbr-presidentes -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-hbr-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Leituras para entender a política brasileira</div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Holanda</div>
+              <div class="ref-info">
+                <div class="ref-title">Raízes do Brasil</div>
+                <div class="ref-author">Sérgio Buarque de Holanda · 1936</div>
+                <div class="ref-note">Clássico sobre as origens da sociedade brasileira. Propõe a ideia do "homem cordial" e discute a dificuldade de separar o público do privado.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Caio Prado</div>
+              <div class="ref-info">
+                <div class="ref-title">Formação do Brasil Contemporâneo</div>
+                <div class="ref-author">Caio Prado Júnior · 1942</div>
+                <div class="ref-note">Interpreta a colônia como empresa voltada ao mercado externo, a partir do "sentido da colonização". Uma das bases da historiografia marxista brasileira.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Leal</div>
+              <div class="ref-info">
+                <div class="ref-title">Coronelismo, Enxada e Voto</div>
+                <div class="ref-author">Victor Nunes Leal · 1949</div>
+                <div class="ref-note">Explica o coronelismo como compromisso entre o poder público e os chefes locais. Chave para entender a República Velha.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Faoro</div>
+              <div class="ref-info">
+                <div class="ref-title">Os Donos do Poder</div>
+                <div class="ref-author">Raymundo Faoro · 1958</div>
+                <div class="ref-note">Tese do estamento burocrático: do Portugal medieval à República, um grupo que controla o Estado em seu próprio proveito.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Carvalho</div>
+              <div class="ref-info">
+                <div class="ref-title">A Construção da Ordem</div>
+                <div class="ref-author">José Murilo de Carvalho · 1980</div>
+                <div class="ref-note">Estudo da elite política do Império: formação, unidade ideológica e papel na manutenção do Estado e da escravidão.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Carvalho</div>
+              <div class="ref-info">
+                <div class="ref-title">Cidadania no Brasil: o Longo Caminho</div>
+                <div class="ref-author">José Murilo de Carvalho · 2001</div>
+                <div class="ref-note">Síntese da história política brasileira pelo prisma dos direitos civis, políticos e sociais, do Império à Constituição de 1988.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Fausto</div>
+              <div class="ref-info">
+                <div class="ref-title">História do Brasil</div>
+                <div class="ref-author">Boris Fausto · 1994</div>
+                <div class="ref-note">Manual de referência, do período colonial à atualidade. Equilibra os aspectos políticos, econômicos e sociais.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Schwarcz</div>
+              <div class="ref-info">
+                <div class="ref-title">As Barbas do Imperador: D. Pedro II</div>
+                <div class="ref-author">Lilia Schwarcz · 1998</div>
+                <div class="ref-note">Biografia de Pedro II e estudo do simbolismo e da imagem do monarca durante o Segundo Reinado.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Gomes</div>
+              <div class="ref-info">
+                <div class="ref-title">1808 · 1822 · 1889</div>
+                <div class="ref-author">Laurentino Gomes · 2007–2013</div>
+                <div class="ref-note">Trilogia de divulgação sobre a corte no Brasil, a independência e a queda do Império. Narrativa acessível, com ampla pesquisa.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Schwarcz</div>
+              <div class="ref-info">
+                <div class="ref-title">Brasil: uma biografia</div>
+                <div class="ref-author">Lilia Schwarcz e Heloisa Starling · 2015</div>
+                <div class="ref-note">Panorama da história do Brasil do período colonial ao presente, com foco em política e sociedade.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Gaspari</div>
+              <div class="ref-info">
+                <div class="ref-title">A Ditadura Envergonhada</div>
+                <div class="ref-author">Elio Gaspari · 2002</div>
+                <div class="ref-note">Primeiro de cinco volumes sobre a ditadura militar, seguidos de A Ditadura Escancarada, Derrotada, Encurralada e Acabada (a série vai até 2016). Baseia-se em arquivos e fontes dos próprios militares.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Reis</div>
+              <div class="ref-info">
+                <div class="ref-title">Ditadura e Democracia no Brasil</div>
+                <div class="ref-author">Daniel Aarão Reis · 2014</div>
+                <div class="ref-note">Visão de conjunto da ditadura (1964–85) e de sua herança na democracia, com discussão sobre as memórias do período.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-hbr-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-hbr-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por tópico — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="hbr-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Figura histórica</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="hbr-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Brasil Colônia (1500–1822)">Brasil Colônia (1500–1822)</option>
+                <option value="Independência (1820–1825)">Independência (1820–1825)</option>
+                <option value="Primeiro Reinado e Regência (1822–1840)">Primeiro Reinado e Regência (1822–1840)</option>
+                <option value="Segundo Reinado (1840–1889)">Segundo Reinado (1840–1889)</option>
+                <option value="República Velha (1889–1930)">República Velha (1889–1930)</option>
+                <option value="Era Vargas (1930–1945)">Era Vargas (1930–1945)</option>
+                <option value="República de 1946 (1946–1964)">República de 1946 (1946–1964)</option>
+                <option value="Ditadura Militar (1964–1985)">Ditadura Militar (1964–1985)</option>
+                <option value="Nova República (1985–hoje)">Nova República (1985–hoje)</option>
+                <option value="As Constituições do Brasil">As Constituições do Brasil</option>
+                <option value="O Sistema Político Atual">O Sistema Político Atual</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="hbr-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteHBr()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="hbr-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesHBr('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHBr('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesHBr('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHBr('personagem', this)">Figuras</button>
+            <button class="notes-filter-btn" onclick="filterNotesHBr('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHBr('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="hbr-notes-list"></div>
+        </div>
+        <!-- /panel-hbr-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-hbr-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="pol-ideologias--minijogos">🇧🇷</div>
+            <div class="games-placeholder-title">Em branco</div>
+            <div class="games-placeholder-text">Esta aba está vazia por enquanto.</div>
+          </div>
+        </div>
+        <!-- /panel-hbr-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-hist-brasil -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('hist-brasil', 'Política do Brasil'); });</script>
+  </body>
+</html>

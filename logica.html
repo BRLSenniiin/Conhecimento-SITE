@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lógica — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="logica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: LÓGICA ════ -->
+    <div class="view" id="view-logica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Logike</em><br />— a arte do raciocínio correto.</h1>
+            <p class="mat-hero-desc">Do grego λογική (logiké), "relativa à razão, ao discurso". A ciência que estuda as leis do pensamento válido — as formas de raciocínio que preservam a verdade. Fundamento da matemática, da filosofia, da computação e de qualquer argumento rigoroso.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~2400</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="log-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabLog('log-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabLog('log-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabLog('log-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabLog('log-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabLog('log-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-log-ramos">
+          <div class="sec-title">Ramos da Lógica</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-aristotelica-e-silogistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-aristotelica-e-silogistica">📜</span>
+                <div>
+                  <div class="branch-name">Lógica Aristotélica e Silogística</div>
+                  <div class="branch-latin">syllogismos · o raciocínio em forma</div>
+                </div>
+              </div>
+              <div class="branch-desc">A lógica fundada por Aristóteles nos <em>Organon</em> (~350 a.C.) — dominante por dois milênios. O silogismo é seu instrumento central: duas premissas e uma conclusão necessária ("Todo homem é mortal; Sócrates é homem; logo, Sócrates é mortal"). Aristóteles catalogou 14 formas válidas de silogismo nas quatro figuras. A lógica medieval escolástica (Pedro Abelardo, Guilherme de Ockham) refinou e expandiu o sistema aristotélico sem abandonar seus fundamentos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Silogismo</span><span class="branch-topic-tag">Premissa e conclusão</span><span class="branch-topic-tag">Figuras silogísticas</span><span class="branch-topic-tag">Dedução</span><span class="branch-topic-tag">Organon</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-proposicional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-proposicional">⊃</span>
+                <div>
+                  <div class="branch-name">Lógica Proposicional</div>
+                  <div class="branch-latin">propositio · verdade e falsidade das sentenças</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as relações lógicas entre proposições completas — sentenças declarativas que são verdadeiras ou falsas. Os conectivos lógicos (¬ negação, ∧ conjunção, ∨ disjunção, → condicional, ↔ bicondicional) combinam proposições simples em complexas. Tabelas-verdade (Wittgenstein/Post, 1921) calculam o valor de qualquer fórmula. Tautologias, contradições e contingências classificam as fórmulas. Base de toda a lógica matemática e dos circuitos digitais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tabela-verdade</span><span class="branch-topic-tag">Conectivos lógicos</span><span class="branch-topic-tag">Tautologia</span><span class="branch-topic-tag">Implicação</span><span class="branch-topic-tag">Equivalência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-de-predicados-primeira-ordem" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-de-predicados-primeira-ordem">∀</span>
+                <div>
+                  <div class="branch-name">Lógica de Predicados (Primeira Ordem)</div>
+                  <div class="branch-latin">praedicatum · propriedades e relações</div>
+                </div>
+              </div>
+              <div class="branch-desc">Expande a lógica proposicional com quantificadores (∀ "para todo", ∃ "existe") e predicados — permite expressar proposições sobre objetos e suas propriedades. Frege a inventou em 1879 (<em>Begriffsschrift</em>). "Todo número primo maior que 2 é ímpar" só é exprimível em lógica de predicados. É a linguagem formal da matemática moderna — teoremas de Gödel, teorema da completude (Gödel 1930) e indecidibilidade (Church-Turing) são resultados sobre esta lógica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Quantificadores ∀ ∃</span><span class="branch-topic-tag">Predicados</span><span class="branch-topic-tag">Frege</span><span class="branch-topic-tag">Completude</span><span class="branch-topic-tag">Satisfatibilidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--algebra-booleana-e-logica-digital" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--algebra-booleana-e-logica-digital">🔢</span>
+                <div>
+                  <div class="branch-name">Álgebra Booleana e Lógica Digital</div>
+                  <div class="branch-latin">Boolean · a lógica nos circuitos</div>
+                </div>
+              </div>
+              <div class="branch-desc">George Boole (1854) algebrizou a lógica — reduziu operações lógicas a uma álgebra com valores 0 e 1. Shannon (1938) demonstrou que circuitos elétricos realizam álgebra booleana — AND, OR, NOT como portas lógicas. Todo computador digital é uma implementação física da álgebra booleana. Minimização de circuitos, mapas de Karnaugh e projeto de circuitos combinacionais e sequenciais são suas aplicações práticas essenciais para engenheiros e cientistas da computação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">AND · OR · NOT</span><span class="branch-topic-tag">Portas lógicas</span><span class="branch-topic-tag">Boole</span><span class="branch-topic-tag">Shannon</span><span class="branch-topic-tag">Karnaugh</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-modal" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-modal">🌐</span>
+                <div>
+                  <div class="branch-name">Lógica Modal</div>
+                  <div class="branch-latin">modus · necessidade e possibilidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda raciocínios sobre necessidade (□ "é necessário que"), possibilidade (◇ "é possível que"), obrigação e conhecimento. A semântica de mundos possíveis (Kripke, 1959) revolucionou a lógica modal — uma proposição é necessária se verdadeira em todos os mundos possíveis acessíveis. Lógica deôntica (obrigação moral), epistêmica (conhecimento), temporal e provabilidade são suas extensões com aplicações em filosofia, IA e verificação formal de software.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Necessidade e possibilidade</span><span class="branch-topic-tag">Mundos possíveis</span><span class="branch-topic-tag">Kripke</span><span class="branch-topic-tag">Lógica deôntica</span><span class="branch-topic-tag">Lógica temporal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--metamatematica-e-teoremas-de-godel" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--metamatematica-e-teoremas-de-godel">∞</span>
+                <div>
+                  <div class="branch-name">Metamatemática e Teoremas de Gödel</div>
+                  <div class="branch-latin">meta · a matemática sobre a matemática</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo das propriedades dos sistemas formais — consistência, completude e decidibilidade. Os teoremas da incompletude de Gödel (1931) são o resultado mais profundo da lógica do séc. XX: (1) Qualquer sistema formal suficientemente poderoso contém proposições verdadeiras mas indemonstráveis; (2) Tal sistema não pode provar sua própria consistência. Destroçaram o programa de Hilbert de fundamentar toda a matemática num sistema completo e consistente. O teorema da indecidibilidade de Church-Turing é corolário direto.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Incompletude de Gödel</span><span class="branch-topic-tag">Consistência</span><span class="branch-topic-tag">Completude</span><span class="branch-topic-tag">Decidibilidade</span><span class="branch-topic-tag">Programa de Hilbert</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-intuicionista-e-construtiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-intuicionista-e-construtiva">🔀</span>
+                <div>
+                  <div class="branch-name">Lógica Intuicionista e Construtiva</div>
+                  <div class="branch-latin">intuitus · só existe o que se constrói</div>
+                </div>
+              </div>
+              <div class="branch-desc">Brouwer (~1908) rejeitou o princípio do terceiro excluído (toda proposição é verdadeira ou falsa) — na matemática intuicionista, uma proposição só é verdadeira se houver uma construção explícita que o demonstre. A lógica intuicionista rejeita a dupla negação eliminação (¬¬P → P) e a prova por contradição em sua forma plena. Embora minoritária, tornou-se central na computação: a correspondência de Curry-Howard conecta provas intuicionistas a programas de computador — tipos são proposições, programas são provas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Brouwer</span><span class="branch-topic-tag">Terceiro excluído</span><span class="branch-topic-tag">Construção explícita</span><span class="branch-topic-tag">Curry-Howard</span><span class="branch-topic-tag">Tipos dependentes</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-fuzzy-e-nao-classica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-fuzzy-e-nao-classica">🌫️</span>
+                <div>
+                  <div class="branch-name">Lógica Fuzzy e Não-Clássica</div>
+                  <div class="branch-latin">fuzzy · graus de verdade</div>
+                </div>
+              </div>
+              <div class="branch-desc">A lógica clássica admite apenas verdadeiro (1) ou falso (0). A lógica fuzzy (Zadeh, 1965) admite graus de verdade em [0,1] — capturando a imprecisão da linguagem natural ("alto", "quente", "jovem"). Aplicações em controles industriais, eletrodomésticos inteligentes e sistemas de decisão. Outras lógicas não-clássicas: paraconsistente (tolera contradições sem explosão), relevante (a implicação exige conexão semântica), e de valores múltiplos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Graus de verdade</span><span class="branch-topic-tag">Zadeh</span><span class="branch-topic-tag">Conjuntos fuzzy</span><span class="branch-topic-tag">Lógica paraconsistente</span><span class="branch-topic-tag">Controle fuzzy</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--teoria-da-prova-e-deducao-automatica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--teoria-da-prova-e-deducao-automatica">🧩</span>
+                <div>
+                  <div class="branch-name">Teoria da Prova e Dedução Automática</div>
+                  <div class="branch-latin">demonstratio · a estrutura formal da prova</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a estrutura formal das provas matemáticas — dedução natural, cálculo de sequentes (Gentzen) e resolução (Robinson). A dedução automática aplica algoritmos para encontrar provas ou refutações de fórmulas lógicas — base dos provadores de teoremas (Coq, Lean, Isabelle) e dos assistentes de prova que estão revolucionando a matemática formal. SAT solvers verificam satisfatibilidade de fórmulas proposicionais com aplicações em verificação de hardware e software.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Dedução natural</span><span class="branch-topic-tag">Gentzen</span><span class="branch-topic-tag">Resolução</span><span class="branch-topic-tag">SAT solvers</span><span class="branch-topic-tag">Provadores de teoremas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="logica--logica-e-inteligencia-artificial" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="logica--logica-e-inteligencia-artificial">🧠</span>
+                <div>
+                  <div class="branch-name">Lógica e Inteligência Artificial</div>
+                  <div class="branch-latin">machina logica · raciocínio automatizado</div>
+                </div>
+              </div>
+              <div class="branch-desc">A lógica foi o paradigma dominante da IA clássica (anos 1950–80) — sistemas especialistas, Prolog, representação do conhecimento e raciocínio automático. A lógica descritiva (DL) fundamenta a Web Semântica e as ontologias (OWL). O raciocínio não-monotônico (revisão de crenças quando novas informações contradizem as antigas) é um desafio central. Hoje, lógica e aprendizado de máquina convergem em neuro-lógica simbólica — sistemas que combinam raciocínio lógico e redes neurais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Prolog</span><span class="branch-topic-tag">Sistemas especialistas</span><span class="branch-topic-tag">Web Semântica</span><span class="branch-topic-tag">Raciocínio não-monotônico</span><span class="branch-topic-tag">Neuro-simbólico</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Silogística</span><span class="conn-arrow">→</span><span class="conn-node root">Proposicional</span><span class="conn-arrow">→</span><span class="conn-node">Predicados</span><span class="conn-arrow">→</span><span class="conn-node">Metamatemática</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Booleana</span><span class="conn-arrow">↔</span><span class="conn-node">Teoria da Prova</span><span class="conn-arrow">·</span><span class="conn-node root">Lógica Modal</span><span class="conn-arrow">↔</span><span class="conn-node">IA Lógica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Intuicionista</span><span class="conn-arrow">↔</span><span class="conn-node">Curry-Howard</span><span class="conn-arrow">·</span><span class="conn-node">Fuzzy</span><span class="conn-arrow">↔</span><span class="conn-node">Não-Clássica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-log-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-log-cronologia">
+          <div class="sec-title">Cronologia da Lógica</div>
+          <div class="sec-subtitle">Do silogismo de Aristóteles à lógica quântica e neuro-simbólica</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Deus é simplesmente a verificação da proposição de que existe um ser necessário — e eu provarei isso com lógica pura."</div>
+            <div class="quote-author">— Gottfried Wilhelm Leibniz</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">~350 a.C.</div>
+              <div class="hist-event">Aristóteles e a Invenção da Lógica Formal</div>
+              <div class="hist-detail">Aristóteles cria a lógica formal nos seis tratados do <em>Organon</em> — especialmente nas <em>Analíticas Anteriores</em>, onde sistematiza o silogismo. É possivelmente a contribuição intelectual individual mais influente da história: uma disciplina rigorosa do raciocínio válido criada quase do zero. Os estoicos (~300 a.C.) desenvolvem a lógica proposicional (proposições conectadas por "e", "ou", "se...então") — complementar ao silogismo aristotélico mas menos influente na Idade Média.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aristóteles</span><span class="hist-name-tag">Organon</span><span class="hist-name-tag">Silogismo</span><span class="hist-name-tag">Estoicos</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XI–XIV</div>
+              <div class="hist-event">Lógica Medieval e os Escolásticos</div>
+              <div class="hist-detail">A lógica aristotélica é redescoberta na Europa medieval via tradução árabe — Al-Farabi e Avicena comentam e expandem Aristóteles no mundo islâmico. Abelardo (~1120) distingue proposições universais e particulares com precisão. Guilherme de Ockham (~1320) desenvolve a lógica terminista e a "navalha de Ockham" — princípio de parcimônia. Buridan trata de paradoxos autoreferenciais (o asno de Buridan, o Mentiroso). A lógica medieval atinge sofisticação considerável sem ferramentas matemáticas modernas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Abelardo</span><span class="hist-name-tag">Ockham</span><span class="hist-name-tag">Avicena</span><span class="hist-name-tag">Buridan</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1620–1750</div>
+              <div class="hist-event">Leibniz e o Sonho da Língua Universal</div>
+              <div class="hist-detail">Leibniz (~1679) sonha com uma <em>characteristica universalis</em> — uma linguagem formal universal capaz de expressar todo o pensamento humano — e um <em>calculus ratiocinator</em> — um cálculo mecânico que resolveria qualquer disputa ("Calculemos!"). Inventa o cálculo binário (0 e 1) como base desta linguagem. Embora não realizados em vida, estes sonhos antecipam em 200 anos a lógica matemática moderna, a computação e a IA. Locke e Hume exploram a lógica da indução — problema de Hume sobre a justificação da indução ainda não resolvido.</div>
+              <div class="hist-names"><span class="hist-name-tag">Leibniz</span><span class="hist-name-tag">Characteristica universalis</span><span class="hist-name-tag">Cálculo binário</span><span class="hist-name-tag">Hume</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1847–1879</div>
+              <div class="hist-event">Boole, De Morgan e Frege — A Lógica Matemática Nasce</div>
+              <div class="hist-detail">Boole publica <em>The Mathematical Analysis of Logic</em> (1847) e <em>An Investigation of the Laws of Thought</em> (1854) — algebriza a lógica com variáveis e operações matemáticas. De Morgan formula as leis que levam seu nome (¬(P∧Q) ≡ ¬P∨¬Q). Frege publica a <em>Begriffsschrift</em> (1879) — o sistema mais revolucionário da história da lógica: quantificadores, variáveis ligadas e a lógica de predicados completa. Russell chamou a <em>Begriffsschrift</em> de "a obra mais importante da lógica desde Aristóteles".</div>
+              <div class="hist-names"><span class="hist-name-tag">Boole</span><span class="hist-name-tag">De Morgan</span><span class="hist-name-tag">Frege</span><span class="hist-name-tag">Begriffsschrift</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1913</div>
+              <div class="hist-event">Russell, Whitehead e a Crise dos Fundamentos</div>
+              <div class="hist-detail">Russell descobre o paradoxo que leva seu nome (1901) — o conjunto de todos os conjuntos que não se contêm a si mesmos — e destrói o sistema de Frege. Russell e Whitehead publicam os <em>Principia Mathematica</em> (1910–13) — tentativa heroica de fundar toda a matemática na lógica (logicismo) em 3 volumes e 2000 páginas. Hilbert lança o "programa de Hilbert" (1900): axiomatizar toda a matemática de forma completa, consistente e decidível. Zermelo e Fraenkel desenvolvem a teoria dos conjuntos axiomática (ZFC) como alternativa.</div>
+              <div class="hist-names"><span class="hist-name-tag">Russell</span><span class="hist-name-tag">Whitehead</span><span class="hist-name-tag">Principia Mathematica</span><span class="hist-name-tag">Hilbert</span><span class="hist-name-tag">Zermelo-Fraenkel</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1930–1936</div>
+              <div class="hist-event">Gödel, Church e Turing — O Colapso do Programa de Hilbert</div>
+              <div class="hist-detail">Gödel prova o teorema da completude da lógica de predicados (1930) e então, no mesmo ano, os teoremas da incompletude (1931) — resultado que destrói o sonho de Hilbert. Qualquer sistema formal suficientemente expressivo é incompleto ou inconsistente. Church (1936) e Turing (1936) provam independentemente a indecidibilidade do problema da parada — não existe algoritmo geral que determine se um programa termina. Turing inventa a máquina de Turing como modelo de computação — fundando a ciência da computação como extensão da lógica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Gödel</span><span class="hist-name-tag">Church</span><span class="hist-name-tag">Turing</span><span class="hist-name-tag">Incompletude</span><span class="hist-name-tag">Indecidibilidade</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1938–1970</div>
+              <div class="hist-event">Shannon, Kripke e a Lógica nos Computadores</div>
+              <div class="hist-detail">Shannon (1938) demonstra que circuitos elétricos realizam álgebra booleana — fundando o design de hardware digital. Os primeiros computadores são implementações físicas da lógica de Boole. Gentzen desenvolve o cálculo de sequentes (1935) e a teoria da prova. Kripke (1959–63) dá semântica formal à lógica modal com mundos possíveis — transformando a metafísica analítica. A lógica temporal (Prior) e a lógica deôntica expandem as aplicações filosóficas. Prolog é criado (Colmerauer, 1972) como linguagem de programação lógica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Shannon</span><span class="hist-name-tag">Gentzen</span><span class="hist-name-tag">Kripke</span><span class="hist-name-tag">Prior</span><span class="hist-name-tag">Prolog</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1965 – Presente</div>
+              <div class="hist-event">Lógica Fuzzy, Assistentes de Prova e IA Neuro-Simbólica</div>
+              <div class="hist-detail">Zadeh propõe a lógica fuzzy (1965) — graus de verdade para capturar imprecisão. A correspondência de Curry-Howard (~1969–80) conecta lógica intuicionista e teoria dos tipos — provas são programas. Assistentes de prova (Coq, Lean, Isabelle) permitem verificar formalmente teoremas matemáticos — o Teorema das Quatro Cores e o Teorema de Feit-Thompson foram verificados mecanicamente. SAT solvers modernos resolvem fórmulas com milhões de variáveis. A IA neuro-simbólica tenta combinar redes neurais com raciocínio lógico — fronteira ativa da IA contemporânea.</div>
+              <div class="hist-names"><span class="hist-name-tag">Zadeh</span><span class="hist-name-tag">Curry-Howard</span><span class="hist-name-tag">Coq · Lean</span><span class="hist-name-tag">SAT solvers</span><span class="hist-name-tag">Neuro-simbólico</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A proposição 'P e não-P' é falsa — mas uma teoria que a implica pode ainda ser verdadeira."</div>
+            <div class="quote-author">— Niels Bohr, sobre os paradoxos da mecânica quântica</div>
+          </div>
+        </div>
+        <!-- /panel-log-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-log-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A lógica cuida de si mesma; tudo o que temos de fazer é olhar para como ela faz isso."</div>
+            <div class="quote-author">— Ludwig Wittgenstein, <em>Tractatus Logico-Philosophicus</em>, 1921</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Frege</div>
+              <div class="ref-info">
+                <div class="ref-title">Begriffsschrift (Escrita Conceitual)</div>
+                <div class="ref-author">Gottlob Frege · 1879 · Louis Nebert</div>
+                <div class="ref-note">O livro mais importante da história da lógica desde o <em>Organon</em>. Em 88 páginas Frege inventa a lógica de predicados com quantificadores, variáveis ligadas e um sistema de prova completo — superando 2000 anos de lógica aristotélica. Difícil pela notação bidimensional original de Frege (hoje substituída pela notação padrão). Leitura histórica obrigatória para qualquer lógico ou filósofo da matemática.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Enderton</div>
+              <div class="ref-info">
+                <div class="ref-title">A Mathematical Introduction to Logic</div>
+                <div class="ref-author">Herbert B. Enderton · 2ª ed. 2001 · Academic Press</div>
+                <div class="ref-note">A introdução mais clara e rigorosa à lógica matemática para estudantes com base em matemática. Cobre lógica proposicional, lógica de predicados, completude, compacidade, Löwenheim-Skolem e introdução à teoria dos modelos com precisão e legibilidade raras. Melhor ponto de entrada para quem quer dominar a lógica matemática de primeira ordem com rigor — antes de Gödel e da teoria da computabilidade.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Nagel</div>
+              <div class="ref-info">
+                <div class="ref-title">Gödel's Proof</div>
+                <div class="ref-author">Ernest Nagel &amp; James R. Newman · 1958 · New York University Press</div>
+                <div class="ref-note">A melhor explicação acessível dos teoremas da incompletude de Gödel — considerados por muitos o resultado mais profundo e perturbador da matemática do séc. XX. Nagel e Newman explicam o que os teoremas dizem, o que provam e o que não provam com clareza modelar. Prefácio de Douglas Hofstadter na edição de 2001. Leitura obrigatória antes de tentar Gödel no original — que exige lógica matemática avançada.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hofstadter</div>
+              <div class="ref-info">
+                <div class="ref-title">Gödel, Escher, Bach: Um Eterno Entrelaçamento Dourado</div>
+                <div class="ref-author">Douglas Hofstadter · 1979 · Basic Books</div>
+                <div class="ref-note">Vencedor do Pulitzer de 1980 — uma das obras intelectuais mais originais do séc. XX. Hofstadter explora autorreferência, loops estranhos, consciência e os teoremas de Gödel através de diálogos, analogias com Bach e Escher e matemática rigorosa. Transformou como uma geração de cientistas e filósofos pensa sobre mente, máquina e matemática. Longo mas absolutamente único — nada mais se parece com este livro.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Priest</div>
+              <div class="ref-info">
+                <div class="ref-title">An Introduction to Non-Classical Logic</div>
+                <div class="ref-author">Graham Priest · 2ª ed. 2008 · Cambridge University Press</div>
+                <div class="ref-note">O texto mais abrangente de lógicas não-clássicas — modal, intuicionista, relevante, paraconsistente, fuzzy e livre. Priest apresenta cada sistema com semântica de mundos possíveis e quadros de prova, comparando com a lógica clássica. Essencial para qualquer estudante de lógica que quer ir além da clássica — e para filósofos, cientistas da computação e linguistas interessados em raciocínio não-padrão.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Russell</div>
+              <div class="ref-info">
+                <div class="ref-title">Introdução à Filosofia Matemática</div>
+                <div class="ref-author">Bertrand Russell · 1919 · George Allen &amp; Unwin</div>
+                <div class="ref-note">Escrito por Russell na prisão durante a Primeira Guerra Mundial — uma introdução acessível à lógica, à teoria dos conjuntos e aos fundamentos da matemática. Cobre números, séries, limites, continuidade, ordem e os paradoxos que motivaram os <em>Principia</em>. Mais acessível que os <em>Principia</em> e excelente retrato de como um dos maiores lógicos do séc. XX via a relação entre lógica e matemática.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-log-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-log-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="log-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="teorema">Teorema</option>
+                <option value="argumento">Argumento</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="log-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Silogística">Lógica Aristotélica e Silogística</option>
+                <option value="Proposicional">Lógica Proposicional</option>
+                <option value="Predicados">Lógica de Predicados</option>
+                <option value="Booleana">Álgebra Booleana e Lógica Digital</option>
+                <option value="Modal">Lógica Modal</option>
+                <option value="Metamatemática">Metamatemática e Gödel</option>
+                <option value="Intuicionista">Lógica Intuicionista</option>
+                <option value="Fuzzy">Lógica Fuzzy e Não-Clássica</option>
+                <option value="Teoria da Prova">Teoria da Prova</option>
+                <option value="IA Lógica">Lógica e IA</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="log-note-textarea" placeholder="Escreva sua definição, teorema, argumento ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteLog()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="log-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesLog('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLog('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesLog('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotesLog('teorema', this)">Teoremas</button>
+            <button class="notes-filter-btn" onclick="filterNotesLog('argumento', this)">Argumentos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLog('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="log-notes-list"></div>
+        </div>
+        <!-- /panel-log-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-log-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="filosofia--minijogos">∀</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Lógica serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Valide o Argumento</span>
+              <span class="game-coming-tag">Tabela-Verdade</span>
+              <span class="game-coming-tag">Silogismo Correto?</span>
+              <span class="game-coming-tag">Qual o Conectivo?</span>
+              <span class="game-coming-tag">Paradoxo ou Falácia?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-log-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-logica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('logica', 'Lógica'); });</script>
+  </body>
+</html>

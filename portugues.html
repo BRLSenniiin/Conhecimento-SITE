@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Língua Portuguesa — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="portugues">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: LÍNGUA PORTUGUESA ════ -->
+    <div class="view" id="view-portugues">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Linguagens &amp; Artes · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Lingua Portucalensis</em><br />— a última flor do Lácio.</h1>
+            <p class="mat-hero-desc">Do latim vulgar levado à península ibérica, transformado por séculos em uma das línguas mais faladas do mundo. O estudo sistemático da gramática, da norma culta, da produção textual e da variação linguística do português — ferramenta de comunicação, pensamento e identidade cultural.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~900</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="por-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabPor('por-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabPor('por-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabPor('por-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabPor('por-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabPor('por-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-por-ramos">
+          <div class="sec-title">Ramos da Língua Portuguesa</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--fonetica-e-fonologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--fonetica-e-fonologia">🔤</span>
+                <div>
+                  <div class="branch-name">Fonética e Fonologia</div>
+                  <div class="branch-latin">phone · os sons da língua</div>
+                </div>
+              </div>
+              <div class="branch-desc">A fonética estuda os sons da fala em sua realização física — como são produzidos (articulatória), transmitidos (acústica) e percebidos (auditiva). A fonologia estuda como esses sons se organizam em sistema dentro de uma língua específica — os fonemas do português (vogais orais e nasais, ditongos, consoantes) e seus padrões de distribuição. Encontro vocálico, encontro consonantal e dígrafo são fenômenos centrais para a alfabetização e a ortografia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Fonemas</span><span class="branch-topic-tag">Ditongos</span><span class="branch-topic-tag">Dígrafos</span><span class="branch-topic-tag">Sílaba tônica</span><span class="branch-topic-tag">Encontros vocálicos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--morfologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--morfologia">📖</span>
+                <div>
+                  <div class="branch-name">Morfologia</div>
+                  <div class="branch-latin">morphe · a forma das palavras</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a estrutura interna das palavras e os processos de formação de novas palavras. Classes gramaticais (substantivo, adjetivo, verbo, advérbio, pronome, preposição, conjunção, interjeição, artigo, numeral), flexão (gênero, número, grau, tempo, modo, pessoa) e processos de formação de palavras (derivação prefixal, sufixal, parassintética; composição por justaposição ou aglutinação) são seus temas centrais. Radical, tema, desinência e afixos são as peças com que a morfologia trabalha.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Classes gramaticais</span><span class="branch-topic-tag">Flexão verbal</span><span class="branch-topic-tag">Derivação</span><span class="branch-topic-tag">Composição</span><span class="branch-topic-tag">Radical e afixos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--sintaxe" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--sintaxe">🔗</span>
+                <div>
+                  <div class="branch-name">Sintaxe</div>
+                  <div class="branch-latin">syntaxis · a ordem que constrói sentido</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como as palavras se combinam para formar frases, orações e períodos com sentido. Termos essenciais (sujeito, predicado), integrantes (complementos verbais e nominais) e acessórios (adjunto adnominal, adjunto adverbial, aposto, vocativo) organizam a oração. Período simples e composto (por coordenação e subordinação), concordância verbal e nominal, regência verbal e nominal e colocação pronominal são os pilares da norma culta escrita, altamente cobrados em vestibulares e concursos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sujeito e predicado</span><span class="branch-topic-tag">Orações subordinadas</span><span class="branch-topic-tag">Concordância</span><span class="branch-topic-tag">Regência</span><span class="branch-topic-tag">Crase</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--semantica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--semantica">💭</span>
+                <div>
+                  <div class="branch-name">Semântica</div>
+                  <div class="branch-latin">semantikos · o sentido das palavras</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o significado — como palavras, frases e textos produzem sentido. Sinonímia, antonímia, polissemia, homonímia e paronímia organizam as relações entre significados. Denotação (sentido literal) e conotação (sentido figurado) distinguem usos objetivos e subjetivos da linguagem. Figuras de linguagem (metáfora, metonímia, ironia, hipérbole, eufemismo) são recursos semânticos centrais para interpretação textual e produção literária, amplamente cobrados em provas de interpretação de texto.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Polissemia</span><span class="branch-topic-tag">Denotação e conotação</span><span class="branch-topic-tag">Figuras de linguagem</span><span class="branch-topic-tag">Ambiguidade</span><span class="branch-topic-tag">Campo semântico</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--ortografia-e-acentuacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--ortografia-e-acentuacao">📝</span>
+                <div>
+                  <div class="branch-name">Ortografia e Acentuação</div>
+                  <div class="branch-latin">orthos + graphe · a escrita correta</div>
+                </div>
+              </div>
+              <div class="branch-desc">Regula a representação escrita padronizada da língua. As regras de acentuação (oxítonas, paroxítonas, proparoxítonas, hiatos, ditongos abertos), o uso de letras (x/ch, s/z/ss, g/j) e o Acordo Ortográfico da Língua Portuguesa (1990, vigente no Brasil desde 2009) — que alterou trema, hífen e acentuação diferencial — são seus objetos centrais. A ortografia é a área mais cobrada em provas objetivas por ter regras fixas e verificáveis, embora conceitualmente seja a camada mais superficial da língua.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Acentuação gráfica</span><span class="branch-topic-tag">Acordo Ortográfico 1990</span><span class="branch-topic-tag">Uso do hífen</span><span class="branch-topic-tag">Homófonos</span><span class="branch-topic-tag">Paroxítonas · proparoxítonas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--interpretacao-e-leitura-de-textos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--interpretacao-e-leitura-de-textos">🔍</span>
+                <div>
+                  <div class="branch-name">Interpretação e Leitura de Textos</div>
+                  <div class="branch-latin">interpretatio · decifrar o sentido do texto</div>
+                </div>
+              </div>
+              <div class="branch-desc">Desenvolve a capacidade de compreender, inferir e analisar criticamente textos de diferentes gêneros. Ideia principal, ideias secundárias, inferência, pressuposto, ambiguidade proposital, intertextualidade e a distinção entre fato e opinião são habilidades centrais. Gêneros textuais (narrativo, dissertativo-argumentativo, descritivo, injuntivo, expositivo) exigem estratégias de leitura distintas. É a competência mais cobrada no ENEM e em concursos — combina conhecimento linguístico com raciocínio crítico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Inferência</span><span class="branch-topic-tag">Intertextualidade</span><span class="branch-topic-tag">Gêneros textuais</span><span class="branch-topic-tag">Coesão e coerência</span><span class="branch-topic-tag">Fato e opinião</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--producao-textual" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--producao-textual">✍️</span>
+                <div>
+                  <div class="branch-name">Produção Textual</div>
+                  <div class="branch-latin">productio · escrever com propósito</div>
+                </div>
+              </div>
+              <div class="branch-desc">Ensina a produzir textos coesos, coerentes e adequados a diferentes situações comunicativas. A redação dissertativo-argumentativa — modelo do ENEM — exige tese, argumentação, repertório sociocultural e proposta de intervenção. Coesão (elementos que conectam partes do texto — conectivos, pronomes, sinônimos) e coerência (sentido lógico global) são competências centrais. Parágrafo, tópico frasal, introdução, desenvolvimento e conclusão organizam a estrutura textual convencional.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Dissertação argumentativa</span><span class="branch-topic-tag">Coesão textual</span><span class="branch-topic-tag">Redação ENEM</span><span class="branch-topic-tag">Tese e argumentação</span><span class="branch-topic-tag">Proposta de intervenção</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--variacao-linguistica-e-sociolinguistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--variacao-linguistica-e-sociolinguistica">🗣️</span>
+                <div>
+                  <div class="branch-name">Variação Linguística e Sociolinguística</div>
+                  <div class="branch-latin">variatio · a língua viva e diversa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como a língua varia conforme região (variação diatópica — sotaques e regionalismos), classe social e escolaridade (diastrática), situação comunicativa (diafásica — registro formal vs. informal) e tempo (diacrônica — mudanças históricas). Combate o preconceito linguístico ao demonstrar que não há "erro" linguístico, apenas variedades adequadas a contextos diferentes — a norma culta é uma variedade de prestígio social, não superioridade linguística intrínseca. Marcos Bagno é referência central deste debate no Brasil.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Variação diatópica</span><span class="branch-topic-tag">Norma culta</span><span class="branch-topic-tag">Preconceito linguístico</span><span class="branch-topic-tag">Registro formal e informal</span><span class="branch-topic-tag">Sociolinguística</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--gramatica-historica-e-filologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--gramatica-historica-e-filologia">🏛️</span>
+                <div>
+                  <div class="branch-name">Gramática Histórica e Filologia</div>
+                  <div class="branch-latin">philologia · a língua através do tempo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a evolução histórica da língua portuguesa desde o latim vulgar. O galego-português medieval (cantigas trovadorescas), a formação do português arcaico e a padronização do português moderno a partir do Renascimento são seus marcos. Mudanças fonéticas, morfológicas e sintáticas ao longo dos séculos explicam irregularidades hoje aparentemente arbitrárias. A filologia analisa textos antigos e sua transmissão — essencial para editar criticamente obras clássicas da literatura portuguesa e brasileira.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Latim vulgar</span><span class="branch-topic-tag">Galego-português</span><span class="branch-topic-tag">Português arcaico</span><span class="branch-topic-tag">Mudança linguística</span><span class="branch-topic-tag">Crítica textual</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--o-portugues-no-mundo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--o-portugues-no-mundo">🌍</span>
+                <div>
+                  <div class="branch-name">O Português no Mundo</div>
+                  <div class="branch-latin">lusofonia · uma língua, muitos países</div>
+                </div>
+              </div>
+              <div class="branch-desc">O português é falado por mais de 260 milhões de pessoas em 9 países (Brasil, Portugal, Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe, Timor-Leste e Guiné Equatorial), constituindo a Comunidade dos Países de Língua Portuguesa (CPLP). As diferenças entre o português brasileiro e o europeu — fonéticas, lexicais, sintáticas (colocação pronominal, uso do gerúndio) — são objeto de estudo comparativo rico. Os crioulos de base portuguesa nas ex-colônias africanas e asiáticas revelam processos fascinantes de contato linguístico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CPLP</span><span class="branch-topic-tag">Português brasileiro e europeu</span><span class="branch-topic-tag">Lusofonia</span><span class="branch-topic-tag">Crioulos</span><span class="branch-topic-tag">Português africano</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="portugues--generos-textuais-e-discursivos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="portugues--generos-textuais-e-discursivos">📚</span>
+                <div>
+                  <div class="branch-name">Gêneros Textuais e Discursivos</div>
+                  <div class="branch-latin">genus · as formas que os textos assumem</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os diferentes formatos textuais que circulam socialmente — notícia, reportagem, editorial, carta, e-mail, resenha, artigo de opinião, conto, crônica, poema, propaganda, meme, post de rede social. Bakhtin fundamentou a teoria dos gêneros do discurso como formas relativamente estáveis de enunciados vinculadas a esferas sociais de uso da linguagem. Reconhecer o gênero de um texto é essencial para compreender sua função comunicativa, seu público-alvo e as estratégias linguísticas empregadas — habilidade central do ENEM e de qualquer prova de português contemporânea.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Gêneros discursivos</span><span class="branch-topic-tag">Bakhtin</span><span class="branch-topic-tag">Esferas sociais de uso</span><span class="branch-topic-tag">Multimodalidade</span><span class="branch-topic-tag">Gêneros digitais</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Fonética</span><span class="conn-arrow">→</span><span class="conn-node root">Morfologia</span><span class="conn-arrow">→</span><span class="conn-node">Sintaxe</span><span class="conn-arrow">→</span><span class="conn-node">Semântica</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Ortografia</span><span class="conn-arrow">↔</span><span class="conn-node">Gramática Histórica</span><span class="conn-arrow">·</span><span class="conn-node root">Interpretação</span><span class="conn-arrow">↔</span><span class="conn-node">Produção Textual</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Variação Linguística</span><span class="conn-arrow">↔</span><span class="conn-node">Português no Mundo</span><span class="conn-arrow">·</span><span class="conn-node">Gêneros Textuais</span><span class="conn-arrow">↔</span><span class="conn-node">Interpretação</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-por-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-por-cronologia">
+          <div class="sec-title">Cronologia da Língua Portuguesa</div>
+          <div class="sec-subtitle">Do latim vulgar à norma culta contemporânea</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Minha pátria é a minha língua."</div>
+            <div class="quote-author">— Fernando Pessoa, <em>Livro do Desassossego</em></div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. III a.C. – séc. V d.C.</div>
+              <div class="hist-event">O Latim Vulgar e a Romanização da Península Ibérica</div>
+              <div class="hist-detail">Roma conquista a Península Ibérica (~218 a.C. – 19 a.C.) e impõe o latim como língua administrativa e cotidiana. O latim vulgar (falado, distinto do latim clássico literário) mistura-se com os substratos linguísticos pré-romanos (celtibero, lusitano). Com a queda do Império Romano do Ocidente (476 d.C.), o latim vulgar na península evolui isoladamente, sem a força unificadora de Roma, começando a diferenciar-se em direção às futuras línguas ibero-românicas — galego-português, castelhano, catalão.</div>
+              <div class="hist-names"><span class="hist-name-tag">Romanização</span><span class="hist-name-tag">Latim vulgar</span><span class="hist-name-tag">Substrato pré-romano</span><span class="hist-name-tag">Península Ibérica</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. IX–XIII</div>
+              <div class="hist-event">O Galego-Português e as Cantigas Trovadorescas</div>
+              <div class="hist-detail">O galego-português emerge como língua vernácula distinta do latim, atestada nos primeiros documentos escritos (Notícia de Fiadores, ~1175; Testamento de Afonso II, 1214). Durante os séculos XII–XIV, floresce a lírica trovadoresca galego-portuguesa — cantigas de amor, de amigo e de escárnio e maldizer — preservadas em cancioneiros (Cancioneiro da Ajuda, Cancioneiro da Vaticana). D. Dinis, rei-trovador português, é o mais prolífico dos trovadores. Esta é a primeira grande produção literária em língua vernácula ibérica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Galego-português</span><span class="hist-name-tag">Cantigas trovadorescas</span><span class="hist-name-tag">D. Dinis</span><span class="hist-name-tag">Cancioneiros</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XIV–XVI</div>
+              <div class="hist-event">Português Arcaico e a Expansão Marítima</div>
+              <div class="hist-detail">O português diferencia-se definitivamente do galego a partir do séc. XIV, tornando-se língua nacional de Portugal independente. Fernão Lopes escreve as primeiras grandes crônicas históricas em prosa portuguesa (~1420–50). As Grandes Navegações (séc. XV–XVI) levam o português a três continentes — Brasil, África, Ásia — iniciando sua trajetória como língua global. Gil Vicente funda o teatro português (~1502–36). Camões publica Os Lusíadas (1572) — épica que consolida o português como língua de alta literatura, comparável ao latim e ao grego clássicos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Fernão Lopes</span><span class="hist-name-tag">Gil Vicente</span><span class="hist-name-tag">Camões</span><span class="hist-name-tag">Grandes Navegações</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1500–1822</div>
+              <div class="hist-event">O Português no Brasil Colonial</div>
+              <div class="hist-detail">Com a chegada portuguesa ao Brasil (1500), o português entra em contato com centenas de línguas indígenas — o tupi antigo torna-se "língua geral" de comunicação por séculos, influenciando profundamente o léxico brasileiro (nomes de lugares, plantas, animais). A escravização de milhões de africanos introduz vocabulário de línguas bantas e iorubás. Estes contatos linguísticos plurais começam a diferenciar o português brasileiro do europeu — processo que se intensificaria após a independência (1822) e continua até hoje.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tupi antigo</span><span class="hist-name-tag">Língua geral</span><span class="hist-name-tag">Línguas africanas</span><span class="hist-name-tag">Contato linguístico</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1822–1900</div>
+              <div class="hist-event">Romantismo, Independência e a Diferenciação Brasileira</div>
+              <div class="hist-detail">Com a independência do Brasil (1822), intensifica-se o debate sobre a identidade linguística nacional. Os românticos brasileiros (José de Alencar) defendem a incorporação de indianismos e coloquialismos brasileiros como afirmação de identidade nacional contra o "purismo" lusitano. Machado de Assis eleva a prosa brasileira a padrão de excelência estilística internacional. O debate entre "português do Brasil" e "português de Portugal" torna-se questão de identidade cultural e política, não apenas linguística.</div>
+              <div class="hist-names"><span class="hist-name-tag">José de Alencar</span><span class="hist-name-tag">Machado de Assis</span><span class="hist-name-tag">Identidade nacional</span><span class="hist-name-tag">Romantismo brasileiro</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1922–1990</div>
+              <div class="hist-event">Modernismo, Reformas Ortográficas e a Norma Culta Brasileira</div>
+              <div class="hist-detail">A Semana de Arte Moderna (1922) e o Modernismo brasileiro (Mário de Andrade, Oswald de Andrade) reivindicam a liberdade linguística e a valorização da fala brasileira coloquial na literatura — "Macunaíma" e o "Manifesto Antropófago" celebram o português brasileiro autônomo. Sucessivas reformas ortográficas (1911, 1943, 1971) tentam padronizar a escrita. Celso Cunha e Evanildo Bechara consolidam a gramática normativa de referência no Brasil na segunda metade do século. Marcos Bagno inicia crítica sociolinguística ao preconceito contra variedades populares do português (~1999).</div>
+              <div class="hist-names"><span class="hist-name-tag">Modernismo</span><span class="hist-name-tag">Mário de Andrade</span><span class="hist-name-tag">Celso Cunha</span><span class="hist-name-tag">Bagno</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1990 – Presente</div>
+              <div class="hist-event">Acordo Ortográfico, ENEM e o Português Digital</div>
+              <div class="hist-detail">O Acordo Ortográfico da Língua Portuguesa (1990), buscando unificar a escrita entre os países lusófonos, entra em vigor no Brasil em 2009 (obrigatório desde 2016) — elimina o trema, altera regras de hífen e acentuação. O ENEM (criado em 1998, reformulado em 2009) torna-se o principal exame de referência para o ensino de português no Brasil, valorizando interpretação textual, gêneros discursivos e a redação dissertativo-argumentativa. A comunicação digital (redes sociais, mensagens instantâneas, memes) cria novos gêneros textuais e acelera mudanças linguísticas informais, gerando debates contínuos sobre norma culta versus uso real da língua.</div>
+              <div class="hist-names"><span class="hist-name-tag">Acordo Ortográfico 1990</span><span class="hist-name-tag">ENEM</span><span class="hist-name-tag">Gêneros digitais</span><span class="hist-name-tag">Comunicação digital</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A língua portuguesa é minha pátria — e eu não tenho pátria: tenho mátrias."</div>
+            <div class="quote-author">— Caetano Veloso, "Língua"</div>
+          </div>
+        </div>
+        <!-- /panel-por-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-por-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Não existe erro de português — existe adequação ou inadequação ao contexto de uso."</div>
+            <div class="quote-author">— Marcos Bagno, <em>Preconceito Linguístico</em>, 1999</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Cunha</div>
+              <div class="ref-info">
+                <div class="ref-title">Nova Gramática do Português Contemporâneo</div>
+                <div class="ref-author">Celso Cunha &amp; Lindley Cintra · 6ª ed. 2013 · Lexikon</div>
+                <div class="ref-note">A gramática normativa mais respeitada e citada do português brasileiro e europeu — combina rigor descritivo com atenção à norma culta. Cobre fonética, morfologia, sintaxe e semântica com profundidade acadêmica e exemplos extraídos de literatura de qualidade. Referência obrigatória para concursos, vestibulares e qualquer estudo sério da gramática normativa — o padrão-ouro contra o qual outras gramáticas são comparadas.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Bechara</div>
+              <div class="ref-info">
+                <div class="ref-title">Moderna Gramática Portuguesa</div>
+                <div class="ref-author">Evanildo Bechara · 38ª ed. 2015 · Nova Fronteira</div>
+                <div class="ref-note">Uma das gramáticas mais influentes e didaticamente organizadas do português brasileiro — Bechara foi membro fundamental na elaboração do Acordo Ortográfico de 1990. Cobre toda a estrutura gramatical com clareza pedagógica excepcional, equilibrando tradição normativa com atualização linguística. Amplamente adotada em cursos de Letras e como referência de consulta para professores de português em todo o Brasil.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Bagno</div>
+              <div class="ref-info">
+                <div class="ref-title">Preconceito Linguístico: O Que É, Como Se Faz</div>
+                <div class="ref-author">Marcos Bagno · 1999 · Loyola</div>
+                <div class="ref-note">O livro que revolucionou o debate sobre variação linguística no Brasil. Bagno desmonta com rigor sociolinguístico os "mitos" sobre erro de português, defendendo que toda variedade linguística tem lógica interna e legitimidade comunicativa — apenas a norma culta tem prestígio social, não superioridade intrínseca. Provocativo, acessível e fundamental para qualquer professor ou estudante que quer entender língua além da gramática prescritiva.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Fiorin</div>
+              <div class="ref-info">
+                <div class="ref-title">Introdução à Linguística</div>
+                <div class="ref-author">José Luiz Fiorin (org.) · 2ª ed. 2003 · Contexto</div>
+                <div class="ref-note">A introdução mais adotada à ciência linguística nas universidades brasileiras — organiza contribuições de diversos linguistas sobre fonologia, morfologia, sintaxe, semântica, sociolinguística e história da língua. Combina rigor teórico com acessibilidade didática. Ponto de partida essencial para quem quer entender a língua portuguesa cientificamente, não apenas normativamente — a ponte entre a gramática escolar e a linguística acadêmica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Houaiss</div>
+              <div class="ref-info">
+                <div class="ref-title">Dicionário Houaiss da Língua Portuguesa</div>
+                <div class="ref-author">Antônio Houaiss (org.) · 2001 · Objetiva</div>
+                <div class="ref-note">O dicionário mais completo e cientificamente rigoroso do português contemporâneo, com mais de 228.000 verbetes, etimologias detalhadas e datação histórica de cada acepção. Fruto de décadas de pesquisa lexicográfica liderada por Antônio Houaiss — filólogo, tradutor e ex-ministro da Cultura. Referência indispensável não apenas para consulta rápida, mas para pesquisa etimológica e histórica séria da língua portuguesa.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Koch</div>
+              <div class="ref-info">
+                <div class="ref-title">A Coesão Textual</div>
+                <div class="ref-author">Ingedore Villaça Koch · 22ª ed. 2009 · Contexto</div>
+                <div class="ref-note">O texto de referência definitivo sobre os mecanismos de coesão que tornam um texto compreensível e bem articulado — referenciação, substituição, elipse, conjunção. Koch é uma das maiores linguistas textuais do Brasil, e este livro (junto com "A Coerência Textual", da mesma autora) é leitura obrigatória para quem quer entender profissionalmente como textos funcionam — essencial para professores de redação e produção textual.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-por-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-por-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="por-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="regra">Regra gramatical</option>
+                <option value="exemplo">Exemplo</option>
+                <option value="pegadinha">Pegadinha / exceção</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="por-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Fonética">Fonética e Fonologia</option>
+                <option value="Morfologia">Morfologia</option>
+                <option value="Sintaxe">Sintaxe</option>
+                <option value="Semântica">Semântica</option>
+                <option value="Ortografia">Ortografia e Acentuação</option>
+                <option value="Interpretação">Interpretação de Textos</option>
+                <option value="Produção Textual">Produção Textual</option>
+                <option value="Variação Linguística">Variação Linguística</option>
+                <option value="Gramática Histórica">Gramática Histórica e Filologia</option>
+                <option value="Português no Mundo">O Português no Mundo</option>
+                <option value="Gêneros Textuais">Gêneros Textuais e Discursivos</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="por-note-textarea" placeholder="Escreva sua regra, exemplo, pegadinha ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNotePor()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="por-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesPor('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPor('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesPor('regra', this)">Regras</button>
+            <button class="notes-filter-btn" onclick="filterNotesPor('exemplo', this)">Exemplos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPor('pegadinha', this)">Pegadinhas</button>
+            <button class="notes-filter-btn" onclick="filterNotesPor('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="por-notes-list"></div>
+        </div>
+        <!-- /panel-por-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-por-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="fisica--minijogos">🖊️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Língua Portuguesa serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Acentue Certo</span>
+              <span class="game-coming-tag">Classifique a Oração</span>
+              <span class="game-coming-tag">Crase ou Não?</span>
+              <span class="game-coming-tag">Qual a Figura?</span>
+              <span class="game-coming-tag">Concordância Correta</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-por-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-portugues -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('portugues', 'Língua Portuguesa'); });</script>
+  </body>
+</html>

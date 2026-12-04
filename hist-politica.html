@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>História Política — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="hist-politica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <div class="view" id="view-hist-politica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">História · Ramo</div>
+            <h1 class="mat-hero-title"><em>Res Publica</em><br />— poder, estado e governo.</h1>
+            <p class="mat-hero-desc">Do latim <em>res publica</em>, "coisa pública". A história política estuda o exercício do poder: como Estados nascem, se organizam, entram em guerra e colapsam, e como governantes e governados disputam e legitimam a autoridade.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">8</span><span class="mat-stat-label">Tópicos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~5000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="hpol-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabHPol('hpol-topicos', this)">Tópicos</button>
+          <button class="tab-btn" onclick="switchTabHPol('hpol-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabHPol('hpol-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabHPol('hpol-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabHPol('hpol-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: TÓPICOS -->
+        <div class="tab-panel active" id="panel-hpol-topicos">
+          <div class="sec-title">Tópicos da História Política</div>
+          <div class="sec-subtitle">Os fatos e processos do poder ao longo do tempo — conceitos e ideologias ficam em Ciência Política</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--o-estado-e-suas-origens" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--o-estado-e-suas-origens">🏛️</span>
+                <div>
+                  <div class="branch-name">O Estado e suas Origens</div>
+                  <div class="branch-latin">status · da cidade-estado ao Estado soberano</div>
+                </div>
+              </div>
+              <div class="branch-desc">O Estado surge das primeiras cidades-estado (Suméria, Grécia) e dos grandes impérios, e só ganha a forma moderna com a Paz de Vestfália (1648): territórios com soberania reconhecida. Para Max Weber, o Estado é quem detém o monopólio da violência legítima num território.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cidade-Estado</span><span class="branch-topic-tag">Império</span><span class="branch-topic-tag">Soberania</span><span class="branch-topic-tag">Vestfália</span><span class="branch-topic-tag">Monopólio da força</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--monarquia-e-absolutismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--monarquia-e-absolutismo">👑</span>
+                <div>
+                  <div class="branch-name">Monarquia e Absolutismo</div>
+                  <div class="branch-latin">monarchia · o poder concentrado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Entre os séc. XVI e XVIII, monarcas centralizam o poder com exército permanente, burocracia e impostos, justificando-o pelo direito divino. Luís XIV é o símbolo; Hobbes oferece a defesa teórica no Leviatã (1651).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Direito divino</span><span class="branch-topic-tag">Luís XIV</span><span class="branch-topic-tag">Centralização</span><span class="branch-topic-tag">Mercantilismo</span><span class="branch-topic-tag">Hobbes</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--republicas-e-democracia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--republicas-e-democracia">🗳️</span>
+                <div>
+                  <div class="branch-name">Repúblicas e Democracia</div>
+                  <div class="branch-latin">res publica · o poder partilhado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Atenas inventa a democracia direta (séc. V a.C.), restrita a homens livres; Roma cria a República (509–27 a.C.) com cônsules e Senado. A democracia representativa moderna combina eleições, divisão de poderes e ampliação gradual da cidadania.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Atenas</span><span class="branch-topic-tag">República Romana</span><span class="branch-topic-tag">Senado</span><span class="branch-topic-tag">Cidadania</span><span class="branch-topic-tag">Representação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--revolucoes" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--revolucoes">🔥</span>
+                <div>
+                  <div class="branch-name">Revoluções</div>
+                  <div class="branch-latin">revolutio · a ruptura da ordem</div>
+                </div>
+              </div>
+              <div class="branch-desc">Revoluções derrubam regimes e redefinem quem governa: a Inglesa (1688, Bill of Rights), a Americana (1776), a Francesa (1789), a Haitiana (1791–1804) e a Russa (1917). As três primeiras difundem constituições, direitos e soberania popular.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Revolução Gloriosa</span><span class="branch-topic-tag">Independência dos EUA</span><span class="branch-topic-tag">Revolução Francesa</span><span class="branch-topic-tag">Haiti</span><span class="branch-topic-tag">Revolução Russa</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--guerra-e-diplomacia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--guerra-e-diplomacia">⚔️</span>
+                <div>
+                  <div class="branch-name">Guerra e Diplomacia</div>
+                  <div class="branch-latin">bellum et pax · força e negociação</div>
+                </div>
+              </div>
+              <div class="branch-desc">Guerras e tratados moldam a ordem entre Estados: Vestfália (1648), Congresso de Viena (1814–15) e seu equilíbrio de poder, Versalhes (1919) e a ONU (1945). Clausewitz resume: a guerra é a continuação da política por outros meios.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Equilíbrio de poder</span><span class="branch-topic-tag">Congresso de Viena</span><span class="branch-topic-tag">Versalhes</span><span class="branch-topic-tag">ONU</span><span class="branch-topic-tag">Clausewitz</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--nacionalismo-e-imperios" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--nacionalismo-e-imperios">🚩</span>
+                <div>
+                  <div class="branch-name">Nacionalismo e Impérios</div>
+                  <div class="branch-latin">natio · imperium</div>
+                </div>
+              </div>
+              <div class="branch-desc">No séc. XIX o nacionalismo funda Estados-nação (Itália 1861, Alemanha 1871) e abala impérios multiétnicos. Ao mesmo tempo, potências europeias partilham a África (Berlim, 1884–85); a descolonização pós-1945 desfaz boa parte desse sistema.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Unificações</span><span class="branch-topic-tag">Comunidades imaginadas</span><span class="branch-topic-tag">Neocolonialismo</span><span class="branch-topic-tag">Conferência de Berlim</span><span class="branch-topic-tag">Descolonização</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-politica--o-seculo-xx-guerras-totalitarismos-e-guerra-fria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--o-seculo-xx-guerras-totalitarismos-e-guerra-fria">🌐</span>
+                <div>
+                  <div class="branch-name">O Século XX: Guerras, Totalitarismos e Guerra Fria</div>
+                  <div class="branch-latin">saeculum XX · o século dos extremos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Duas guerras mundiais (1914–18 e 1939–45), a Revolução Russa (1917), a ascensão do fascismo e do nazismo, o Holocausto e a Guerra Fria (1947–91) entre EUA e URSS redesenham o mapa do poder. O ciclo se encerra com a queda do Muro (1989) e o fim da URSS (1991).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Primeira Guerra</span><span class="branch-topic-tag">Revolução Russa</span><span class="branch-topic-tag">Segunda Guerra</span><span class="branch-topic-tag">Guerra Fria</span><span class="branch-topic-tag">Queda do Muro</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('hist-paises', 'A Política dos Países')" style="cursor: pointer">
+              <div class="img-slot" data-img="hist-politica--a-politica-dos-paises" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-politica--a-politica-dos-paises">🇧🇷</span>
+                <div>
+                  <div class="branch-name">A Política dos Países</div>
+                  <div class="branch-latin">brasilia · colônia, império, república</div>
+                </div>
+              </div>
+              <div class="branch-desc">Colônia portuguesa até a Independência (1822), Império até 1889, depois República marcada por oligarquias (República Velha), Vargas (1930–45), democracia de 1946, ditadura militar (1964–85) e a Constituição de 1988, base do regime atual.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Independência 1822</span><span class="branch-topic-tag">República 1889</span><span class="branch-topic-tag">Era Vargas</span><span class="branch-topic-tag">Ditadura 1964</span><span class="branch-topic-tag">Constituição 1988</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="quote-block">
+            <div class="quote-text">Divisão de estudo: aqui está o que aconteceu (fatos, regimes e processos no tempo). Conceitos, teorias, instituições e ideologias políticas estão em Ciência Política — veja <a onclick="goPage('pol-ideologias', 'Ideologias Políticas')" style="cursor:pointer;text-decoration:underline">Ideologias Políticas</a>.</div>
+          </div>
+
+        </div>
+        <!-- /panel-hpol-topicos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-hpol-cronologia">
+          <div class="sec-title">Cronologia da História Política</div>
+          <div class="sec-subtitle">Dos primeiros Estados ao mundo atual — marcos essenciais</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A guerra é a continuação da política por outros meios."</div>
+            <div class="quote-author">— Carl von Clausewitz, <em>Da Guerra</em>, 1832</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">~3200–500 a.C.</div>
+              <div class="hist-event">Primeiros Estados e Cidades-Estado</div>
+              <div class="hist-detail">Escrita, templos e burocracias na Mesopotâmia e no Egito dão origem aos primeiros Estados. O Código de Hamurábi (~1754 a.C.) é um dos primeiros conjuntos de leis escritas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Suméria</span><span class="hist-name-tag">Egito faraônico</span><span class="hist-name-tag">Hamurábi</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">508 a.C.–27 a.C.</div>
+              <div class="hist-event">Democracia Ateniense e República Romana</div>
+              <div class="hist-detail">Clístenes reforma Atenas (508/507 a.C.) e funda a democracia; Roma expulsa seus reis (509 a.C.) e vive como república até Augusto concentrar o poder (27 a.C.).</div>
+              <div class="hist-names"><span class="hist-name-tag">Clístenes</span><span class="hist-name-tag">Senado romano</span><span class="hist-name-tag">Júlio César</span><span class="hist-name-tag">Augusto</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">476–1453</div>
+              <div class="hist-event">Fragmentação Medieval e Primeiras Limitações ao Rei</div>
+              <div class="hist-detail">Com o fim do Império Romano do Ocidente (476), o poder se fragmenta no feudalismo. A Magna Carta (1215) obriga o rei inglês a respeitar a lei, semente do governo limitado.</div>
+              <div class="hist-names"><span class="hist-name-tag">Magna Carta</span><span class="hist-name-tag">Feudalismo</span><span class="hist-name-tag">Parlamento</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1648</div>
+              <div class="hist-event">Paz de Vestfália</div>
+              <div class="hist-detail">Encerra a Guerra dos Trinta Anos e é o marco convencional do sistema de Estados soberanos, em que cada governante manda no próprio território.</div>
+              <div class="hist-names"><span class="hist-name-tag">Soberania</span><span class="hist-name-tag">Guerra dos Trinta Anos</span><span class="hist-name-tag">Estado moderno</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1688–1789</div>
+              <div class="hist-event">Revoluções Atlânticas</div>
+              <div class="hist-detail">Revolução Gloriosa (1688) e Bill of Rights (1689), Independência dos EUA (1776) e Revolução Francesa (1789) substituem o poder absoluto por constituições e direitos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Locke</span><span class="hist-name-tag">Declaração de Independência</span><span class="hist-name-tag">Declaração dos Direitos do Homem</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1815–1871</div>
+              <div class="hist-event">Concerto Europeu e Nacionalismo</div>
+              <div class="hist-detail">O Congresso de Viena restaura o equilíbrio entre as potências, mas o nacionalismo o desafia: Itália (1861) e Alemanha (1871) se unificam.</div>
+              <div class="hist-names"><span class="hist-name-tag">Metternich</span><span class="hist-name-tag">Bismarck</span><span class="hist-name-tag">Cavour</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1914–1945</div>
+              <div class="hist-event">Guerras Mundiais e Totalitarismos</div>
+              <div class="hist-detail">A Primeira Guerra (1914–18) derruba quatro impérios e abre caminho à Revolução Russa (1917). A crise do entreguerras alimenta fascismo e nazismo; a Segunda Guerra (1939–45) termina com a criação da ONU.</div>
+              <div class="hist-names"><span class="hist-name-tag">Lênin</span><span class="hist-name-tag">Mussolini</span><span class="hist-name-tag">Hitler</span><span class="hist-name-tag">ONU</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1991</div>
+              <div class="hist-event">Guerra Fria e Descolonização</div>
+              <div class="hist-detail">EUA e URSS disputam influência sem guerra direta, enquanto Ásia e África conquistam independência (Índia, 1947). O Muro de Berlim cai em 1989 e a URSS se dissolve em 1991.</div>
+              <div class="hist-names"><span class="hist-name-tag">Truman</span><span class="hist-name-tag">Gorbachev</span><span class="hist-name-tag">Queda do Muro</span><span class="hist-name-tag">Gandhi</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1822–1988</div>
+              <div class="hist-event">O Brasil Político</div>
+              <div class="hist-detail">Independência (1822), República (1889), Revolução de 1930, ditadura militar (1964–85) e redemocratização, consolidada pela Constituição de 1988.</div>
+              <div class="hist-names"><span class="hist-name-tag">Pedro I</span><span class="hist-name-tag">Getúlio Vargas</span><span class="hist-name-tag">Diretas Já</span><span class="hist-name-tag">Constituição Cidadã</span></div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-hpol-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-hpol-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este ramo</div>
+          <div class="quote-block">
+            <div class="quote-text">"O Estado é a comunidade humana que, dentro de determinado território, reclama para si, com êxito, o monopólio da violência física legítima."</div>
+            <div class="quote-author">— Max Weber, <em>A Política como Vocação</em>, 1919</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Weber</div>
+              <div class="ref-info">
+                <div class="ref-title">A Política como Vocação</div>
+                <div class="ref-author">Max Weber · 1919 (conferência) · Duncker &amp; Humblot</div>
+                <div class="ref-note">Texto curto e fundamental: define o Estado pelo monopólio da violência legítima e distingue os tipos de dominação (tradicional, carismática, legal). Ponto de partida para pensar o poder.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tilly</div>
+              <div class="ref-info">
+                <div class="ref-title">Coerção, Capital e Estados Europeus (990–1990)</div>
+                <div class="ref-author">Charles Tilly · 1990 · Blackwell</div>
+                <div class="ref-note">Explica a formação dos Estados europeus pela guerra: preparar-se para lutar exigiu impostos, burocracia e exércitos, e foi isso que criou o Estado moderno.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hobsbawm</div>
+              <div class="ref-info">
+                <div class="ref-title">A Era das Revoluções: Europa 1789–1848</div>
+                <div class="ref-author">Eric Hobsbawm · 1962 · Weidenfeld &amp; Nicolson</div>
+                <div class="ref-note">Visão de conjunto da Revolução Francesa e da Revolução Industrial como o duplo marco que inaugura o mundo contemporâneo. Primeiro volume da trilogia do "longo século XIX".</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Anderson</div>
+              <div class="ref-info">
+                <div class="ref-title">Comunidades Imaginadas</div>
+                <div class="ref-author">Benedict Anderson · 1983 · Verso</div>
+                <div class="ref-note">Defende que a nação é uma comunidade política imaginada, tornada possível pela imprensa e pela língua impressa. Leitura central para entender o nacionalismo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Arendt</div>
+              <div class="ref-info">
+                <div class="ref-title">As Origens do Totalitarismo</div>
+                <div class="ref-author">Hannah Arendt · 1951 · Harcourt Brace</div>
+                <div class="ref-note">Analisa antissemitismo, imperialismo e os regimes nazista e stalinista, mostrando como o totalitarismo domina pela ideologia e pelo terror.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Carvalho</div>
+              <div class="ref-info">
+                <div class="ref-title">Cidadania no Brasil: o Longo Caminho</div>
+                <div class="ref-author">José Murilo de Carvalho · 2001 · Civilização Brasileira</div>
+                <div class="ref-note">Síntese da história política brasileira pelo prisma dos direitos civis, políticos e sociais: do Império à Constituição de 1988.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-hpol-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-hpol-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por tópico — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="hpol-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Personagem</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="hpol-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="O Estado e suas Origens">O Estado e suas Origens</option>
+                <option value="Monarquia e Absolutismo">Monarquia e Absolutismo</option>
+                <option value="Repúblicas e Democracia">Repúblicas e Democracia</option>
+                <option value="Revoluções">Revoluções</option>
+                <option value="Guerra e Diplomacia">Guerra e Diplomacia</option>
+                <option value="Nacionalismo e Impérios">Nacionalismo e Impérios</option>
+                <option value="O Século XX">O Século XX</option>
+                <option value="A Política dos Países">A Política dos Países</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="hpol-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteHPol()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="hpol-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesHPol('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHPol('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesHPol('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHPol('personagem', this)">Personagens</button>
+            <button class="notes-filter-btn" onclick="filterNotesHPol('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHPol('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="hpol-notes-list"></div>
+        </div>
+        <!-- /panel-hpol-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-hpol-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-paises--minijogos">🏛️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de História Política serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Linha do Tempo Política</span>
+              <span class="game-coming-tag">Qual o Regime?</span>
+              <span class="game-coming-tag">Revolução ou Reforma?</span>
+              <span class="game-coming-tag">Tratado Certo</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-hpol-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-hist-politica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('hist-politica', 'História Política'); });</script>
+  </body>
+</html>

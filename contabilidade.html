@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contabilidade — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="contabilidade">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: CONTABILIDADE ════ -->
+    <div class="view" id="view-contabilidade">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Aplicadas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Computatio</em><br />— a memória financeira da civilização.</h1>
+            <p class="mat-hero-desc">Do latim <em>computare</em>, "calcular, contar". A ciência e arte de registrar, classificar, resumir e interpretar as transações econômicas das entidades — produzindo informação confiável para decisões de gestores, investidores, credores e governos. A mais antiga das ciências sociais aplicadas.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~600</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="cont-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabCont('cont-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabCont('cont-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabCont('cont-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabCont('cont-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabCont('cont-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-cont-ramos">
+          <div class="sec-title">Ramos da Contabilidade</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de registro e análise</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-geral-e-financeira" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-geral-e-financeira">📒</span>
+                <div>
+                  <div class="branch-name">Contabilidade Geral e Financeira</div>
+                  <div class="branch-latin">ratio · o registro fiel da realidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">O núcleo da contabilidade — registra todas as transações econômicas de uma entidade e produz as demonstrações financeiras padronizadas para usuários externos. O método das partidas dobradas (Pacioli, 1494) é seu fundamento: para cada débito há um crédito de igual valor. As quatro demonstrações essenciais — Balanço Patrimonial, DRE (Demonstração do Resultado), DFC (Fluxo de Caixa) e DMPL — formam o retrato financeiro completo de qualquer organização.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Partidas dobradas</span><span class="branch-topic-tag">Balanço Patrimonial</span><span class="branch-topic-tag">DRE</span><span class="branch-topic-tag">Fluxo de Caixa</span><span class="branch-topic-tag">Regime de competência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-de-custos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-de-custos">🏭</span>
+                <div>
+                  <div class="branch-name">Contabilidade de Custos</div>
+                  <div class="branch-latin">costus · o preço do que produzimos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Apura, registra e analisa os custos de produção de bens e serviços. Classifica custos em diretos e indiretos, fixos e variáveis. Os principais sistemas: custeio por absorção (todos os custos de produção são alocados ao produto — obrigatório no Brasil para fins fiscais), custeio variável (só custos variáveis) e custeio ABC (Activity-Based Costing — aloca custos por atividade). A margem de contribuição e o ponto de equilíbrio são seus indicadores centrais para decisão gerencial.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Custeio por absorção</span><span class="branch-topic-tag">Custeio variável</span><span class="branch-topic-tag">ABC</span><span class="branch-topic-tag">Margem de contribuição</span><span class="branch-topic-tag">Ponto de equilíbrio</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-gerencial" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-gerencial">📊</span>
+                <div>
+                  <div class="branch-name">Contabilidade Gerencial</div>
+                  <div class="branch-latin">gestio · informação para decidir</div>
+                </div>
+              </div>
+              <div class="branch-desc">Produz informações financeiras e não-financeiras para apoiar decisões internas dos gestores — sem as restrições de padronização da contabilidade financeira. Orçamento empresarial, análise de variâncias (previsto vs. realizado), indicadores de desempenho (KPIs), Balanced Scorecard, análise de rentabilidade por segmento e decisões de precificação são suas ferramentas. Orientada ao futuro e à ação, em contraste com a contabilidade financeira, orientada ao passado e à prestação de contas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Orçamento</span><span class="branch-topic-tag">KPIs</span><span class="branch-topic-tag">Balanced Scorecard</span><span class="branch-topic-tag">Análise de variâncias</span><span class="branch-topic-tag">Precificação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-publica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-publica">🏛️</span>
+                <div>
+                  <div class="branch-name">Contabilidade Pública</div>
+                  <div class="branch-latin">res publica · o dinheiro do Estado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Registra e controla os recursos financeiros do setor público — municípios, estados, União e entidades públicas. Obedece a normas específicas (NBC TSP no Brasil, IPSAS internacionalmente) distintas das empresariais. Orçamento público, receitas e despesas, dívida pública, controle interno e externo (TCU, TCEs), transparência fiscal (Lei de Responsabilidade Fiscal) e prestação de contas democrática são seus temas. A Lei de Acesso à Informação e portais de transparência transformaram este campo no séc. XXI.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Orçamento público</span><span class="branch-topic-tag">NBC TSP</span><span class="branch-topic-tag">LRF</span><span class="branch-topic-tag">TCU</span><span class="branch-topic-tag">Transparência fiscal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--auditoria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--auditoria">🔎</span>
+                <div>
+                  <div class="branch-name">Auditoria</div>
+                  <div class="branch-latin">audire · ouvir, examinar e opinar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Examina de forma independente as demonstrações financeiras e controles internos para emitir opinião sobre sua fidedignidade. Auditoria externa (independente) opina sobre se as demonstrações representam adequadamente a posição financeira. Auditoria interna avalia riscos e controles internos continuamente. Auditoria de conformidade verifica o cumprimento de normas e leis. Os escândalos Enron/Arthur Andersen (2001) e WorldCom transformaram a regulação global — Sarbanes-Oxley (2002) e criação do PCAOB nos EUA.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Auditoria externa</span><span class="branch-topic-tag">Controles internos</span><span class="branch-topic-tag">Parecer do auditor</span><span class="branch-topic-tag">SOX</span><span class="branch-topic-tag">Risco de auditoria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--normas-contabeis-cpc-ifrs-e-us-gaap" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--normas-contabeis-cpc-ifrs-e-us-gaap">📋</span>
+                <div>
+                  <div class="branch-name">Normas Contábeis — CPC, IFRS e US GAAP</div>
+                  <div class="branch-latin">norma · as regras do jogo contábil</div>
+                </div>
+              </div>
+              <div class="branch-desc">As normas que padronizam como transações são reconhecidas, mensuradas e divulgadas. As IFRS (International Financial Reporting Standards), emitidas pelo IASB, são adotadas em mais de 140 países e no Brasil (via CPCs — Comitê de Pronunciamentos Contábeis desde 2007). O US GAAP (Generally Accepted Accounting Principles) rege as empresas americanas. Diferenças entre sistemas criam desafios para comparabilidade global. Normas-chave: IFRS 9 (instrumentos financeiros), IFRS 15 (receitas), IFRS 16 (arrendamentos).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">IFRS</span><span class="branch-topic-tag">CPC</span><span class="branch-topic-tag">US GAAP</span><span class="branch-topic-tag">IASB</span><span class="branch-topic-tag">Convergência contábil</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--analise-das-demonstracoes-financeiras" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--analise-das-demonstracoes-financeiras">📈</span>
+                <div>
+                  <div class="branch-name">Análise das Demonstrações Financeiras</div>
+                  <div class="branch-latin">analysis · ler os números além dos números</div>
+                </div>
+              </div>
+              <div class="branch-desc">Interpreta as demonstrações financeiras para avaliar saúde financeira, desempenho e perspectivas de empresas. Índices de liquidez (corrente, seca, imediata), de endividamento (grau de alavancagem, cobertura de juros), de rentabilidade (ROE, ROA, EBITDA, margens) e de eficiência operacional (giro de estoques, prazo médio de recebimento). A análise DuPont decompõe o ROE em margem líquida × giro do ativo × multiplicador financeiro — revelando as alavancas do retorno.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Índices de liquidez</span><span class="branch-topic-tag">ROE · ROA</span><span class="branch-topic-tag">EBITDA</span><span class="branch-topic-tag">Análise DuPont</span><span class="branch-topic-tag">Alavancagem</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-tributaria-e-planejamento-fiscal" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-tributaria-e-planejamento-fiscal">⚖️</span>
+                <div>
+                  <div class="branch-name">Contabilidade Tributária e Planejamento Fiscal</div>
+                  <div class="branch-latin">tributum · registrar e pagar ao Estado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Determina, registra e gerencia as obrigações tributárias das empresas. No Brasil, a complexidade é extrema — sistema tributário com dezenas de tributos (IRPJ, CSLL, PIS, COFINS, ISS, ICMS, IPI). A conciliação entre lucro contábil e lucro fiscal (LALUR — Livro de Apuração do Lucro Real) é operação técnica essencial. Planejamento tributário (elisão fiscal lícita) vs. sonegação fiscal (ilícita) é distinção central. A reforma tributária brasileira (PEC 45/2019, aprovada em 2023) remodela completamente o campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">IRPJ · CSLL</span><span class="branch-topic-tag">Lucro Real · Presumido</span><span class="branch-topic-tag">LALUR</span><span class="branch-topic-tag">Elisão fiscal</span><span class="branch-topic-tag">Reforma tributária</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-ambiental-e-social-esg" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-ambiental-e-social-esg">🌿</span>
+                <div>
+                  <div class="branch-name">Contabilidade Ambiental e Social (ESG)</div>
+                  <div class="branch-latin">natura et societas · além do lucro</div>
+                </div>
+              </div>
+              <div class="branch-desc">Mensura e divulga os impactos ambientais e sociais das organizações — além dos financeiros. Relatórios de sustentabilidade (GRI — Global Reporting Initiative), contabilidade de carbono (precificação de emissões de CO₂), capital natural e capital humano como ativos intangíveis. O movimento ESG (Environmental, Social, Governance) transformou expectativas de investidores. A ISSB (International Sustainability Standards Board, criada em 2021) desenvolve normas globais de divulgação de sustentabilidade.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">GRI</span><span class="branch-topic-tag">ISSB</span><span class="branch-topic-tag">Carbono</span><span class="branch-topic-tag">Relatório integrado</span><span class="branch-topic-tag">ESG</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="contabilidade--contabilidade-digital-e-automacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="contabilidade--contabilidade-digital-e-automacao">🤖</span>
+                <div>
+                  <div class="branch-name">Contabilidade Digital e Automação</div>
+                  <div class="branch-latin">digitalis · o futuro do registro</div>
+                </div>
+              </div>
+              <div class="branch-desc">A transformação digital da contabilidade — sistemas ERP (SAP, Oracle, TOTVS), escrituração digital (SPED — Sistema Público de Escrituração Digital no Brasil), nota fiscal eletrônica, blockchain para registros imutáveis, IA para classificação automática de lançamentos e automação de processos repetitivos (RPA). O contador do futuro é analista e estrategista — as tarefas de escrituração rotineiras serão progressivamente automatizadas. Cloud accounting (QuickBooks, Xero, Conta Azul) democratiza acesso a pequenas empresas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">SPED · NF-e</span><span class="branch-topic-tag">ERP</span><span class="branch-topic-tag">Blockchain contábil</span><span class="branch-topic-tag">RPA</span><span class="branch-topic-tag">Cloud accounting</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Geral · Financeira</span><span class="conn-arrow">→</span><span class="conn-node root">Análise DFs</span><span class="conn-arrow">↔</span><span class="conn-node">Custos</span><span class="conn-arrow">→</span><span class="conn-node">Gerencial</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Normas IFRS</span><span class="conn-arrow">↔</span><span class="conn-node">Auditoria</span><span class="conn-arrow">·</span><span class="conn-node root">Tributária</span><span class="conn-arrow">↔</span><span class="conn-node">Pública</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">ESG · Ambiental</span><span class="conn-arrow">↔</span><span class="conn-node">Digital</span><span class="conn-arrow">·</span><span class="conn-node">Auditoria</span><span class="conn-arrow">↔</span><span class="conn-node">Normas</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-cont-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-cont-cronologia">
+          <div class="sec-title">Cronologia da Contabilidade</div>
+          <div class="sec-subtitle">Das tabuletas de argila à contabilidade digital e ao ESG</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A contabilidade é a linguagem dos negócios."</div>
+            <div class="quote-author">— Warren Buffett</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 5000 a.C. – séc. XIV</div>
+              <div class="hist-event">Tabuletas de Argila, Roma e a Contabilidade Medieval</div>
+              <div class="hist-detail">Os primeiros registros contábeis conhecidos são tabuletas de argila sumérias (~3300 a.C.) — controles de grãos, gado e trabalho. Os egípcios mantinham registros detalhados de estoques e tributos. Roma desenvolveu o <em>codex accepti et expensi</em> — registro de receitas e despesas. Na Idade Média, comerciantes italianos (Florença, Veneza, Génova) desenvolveram sistemas de escrituração cada vez mais sofisticados para controlar transações comerciais de longa distância. A família Médici usava contabilidade avançada para gerir seu banco multinacional.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tabuletas sumérias</span><span class="hist-name-tag">Roma</span><span class="hist-name-tag">Médici</span><span class="hist-name-tag">Comerciantes italianos</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1494</div>
+              <div class="hist-event">Pacioli e as Partidas Dobradas — O Marco Fundador</div>
+              <div class="hist-detail">Fra Luca Pacioli, frade franciscano e matemático, publica a <em>Summa de Arithmetica, Geometria, Proportioni et Proportionalità</em> (Veneza, 1494) — uma seção descreve sistematicamente o método veneziano de partidas dobradas. Embora não seja o inventor (o método já era usado pelos comerciantes venezianos há décadas), Pacioli é o primeiro a formalizá-lo em impressão. O princípio permanece inalterado 530 anos depois: cada transação afeta pelo menos duas contas, com débitos iguais a créditos. Pacioli também foi mentor de Leonardo da Vinci.</div>
+              <div class="hist-names"><span class="hist-name-tag">Luca Pacioli</span><span class="hist-name-tag">Partidas dobradas</span><span class="hist-name-tag">Veneza</span><span class="hist-name-tag">Summa de Arithmetica</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVI–XIX</div>
+              <div class="hist-event">Revolução Industrial, Sociedades Anônimas e a Contabilidade Moderna</div>
+              <div class="hist-detail">A Revolução Industrial cria empresas de escala e complexidade sem precedente — máquinas, estoques, depreciação e custos de produção tornam a contabilidade essencial para gestão. As sociedades anônimas (joint-stock companies) separaram a propriedade do controle — e criaram a necessidade de relatórios financeiros para acionistas externos. Na Inglaterra, o Companies Act de 1844 exige auditorias independentes. As primeiras firmas de auditoria surgem em meados do séc. XIX. A profissão de contador (Chartered Accountant) é regulada na Grã-Bretanha em 1854.</div>
+              <div class="hist-names"><span class="hist-name-tag">Revolução Industrial</span><span class="hist-name-tag">Sociedades anônimas</span><span class="hist-name-tag">Companies Act 1844</span><span class="hist-name-tag">Chartered Accountant</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1940</div>
+              <div class="hist-event">A Crise de 1929, SEC e o Nascimento dos GAAP</div>
+              <div class="hist-detail">A crise de 1929 e os escândalos de manipulação de demonstrações financeiras expõem a falta de padronização contábil nos EUA. A SEC (Securities and Exchange Commission) é criada em 1934 e recebe poderes para regular a contabilidade das empresas abertas. O AICPA (Instituto Americano de Contadores Públicos) e depois o FASB (Financial Accounting Standards Board, fundado em 1973) desenvolvem os US GAAP. No Brasil, a contabilidade é regulada pelo CFC (Conselho Federal de Contabilidade) a partir de 1946.</div>
+              <div class="hist-names"><span class="hist-name-tag">SEC</span><span class="hist-name-tag">GAAP</span><span class="hist-name-tag">FASB</span><span class="hist-name-tag">AICPA</span><span class="hist-name-tag">CFC Brasil</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1973–2001</div>
+              <div class="hist-event">IASB, Globalização e as Primeiras IFRS</div>
+              <div class="hist-detail">O IASC (International Accounting Standards Committee) é fundado em 1973 para desenvolver normas contábeis internacionais. Em 2001 é reestruturado como IASB (International Accounting Standards Board) com missão de criar as IFRS. A globalização dos mercados de capitais torna urgente a comparabilidade das demonstrações financeiras entre países. A UE adota obrigatoriamente as IFRS para empresas abertas em 2005. O Brasil inicia a convergência às IFRS em 2007 via CPCs. Hoje, mais de 140 países adotam IFRS integralmente ou parcialmente.</div>
+              <div class="hist-names"><span class="hist-name-tag">IASB</span><span class="hist-name-tag">IFRS</span><span class="hist-name-tag">CPC Brasil</span><span class="hist-name-tag">Convergência contábil</span><span class="hist-name-tag">2005 UE</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2001–2010</div>
+              <div class="hist-event">Enron, Sarbanes-Oxley e a Crise de Confiança</div>
+              <div class="hist-detail">O colapso da Enron (2001) — empresa de energia americana que ocultou dívidas e inflou lucros com contabilidade criativa aprovada pela Arthur Andersen — é o maior escândalo contábil da história, destruindo a sétima maior empresa americana e a maior firma de auditoria do mundo. A Sarbanes-Oxley Act (2002) transforma a governança corporativa e a auditoria nos EUA — criando o PCAOB (Public Company Accounting Oversight Board) para supervisionar auditores de empresas abertas. O WorldCom, Parmalat e outros escândalos europeus reforçam a necessidade de reforma global.</div>
+              <div class="hist-names"><span class="hist-name-tag">Enron</span><span class="hist-name-tag">Arthur Andersen</span><span class="hist-name-tag">Sarbanes-Oxley</span><span class="hist-name-tag">PCAOB</span><span class="hist-name-tag">WorldCom</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2010 – Presente</div>
+              <div class="hist-event">SPED, ESG, IA e o Futuro da Profissão</div>
+              <div class="hist-detail">O Brasil implanta o SPED (Sistema Público de Escrituração Digital, 2007–2014) — todo o processo contábil e fiscal migra para o ambiente digital, eliminando papel e aumentando o cruzamento de informações pela Receita Federal. A nota fiscal eletrônica (NF-e) transforma a emissão de documentos fiscais. O movimento ESG cria demanda por relatórios integrados e normas de sustentabilidade — ISSB (2021) emite as primeiras normas globais de divulgação climática. IA e automação automatizam escrituração, classificação e reconciliação — deslocando tarefas rotineiras e valorizando análise e interpretação.</div>
+              <div class="hist-names"><span class="hist-name-tag">SPED</span><span class="hist-name-tag">NF-e</span><span class="hist-name-tag">ISSB</span><span class="hist-name-tag">ESG contábil</span><span class="hist-name-tag">IA contábil</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Contabilidade é o processo de comunicar informação financeira sobre entidades de negócios a usuários como acionistas e gerentes."</div>
+            <div class="quote-author">— American Institute of Certified Public Accountants</div>
+          </div>
+        </div>
+        <!-- /panel-cont-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-cont-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Números têm uma história importante a contar. Eles dependem de você para lhes dar uma voz."</div>
+            <div class="quote-author">— Stephen Few</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Iudícibus</div>
+              <div class="ref-info">
+                <div class="ref-title">Teoria da Contabilidade</div>
+                <div class="ref-author">Sérgio de Iudícibus · 11ª ed. 2015 · Atlas</div>
+                <div class="ref-note">A obra de referência mais influente da teoria contábil brasileira. Iudícibus — "pai da contabilidade brasileira" — aborda os postulados, princípios e convenções contábeis com rigor e clareza, situando a contabilidade no contexto epistemológico mais amplo. Indispensável para quem quer entender por que as normas são como são, não apenas como aplicá-las. Base teórica para concursos, pós-graduação e para o CPC.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Marion</div>
+              <div class="ref-info">
+                <div class="ref-title">Contabilidade Básica</div>
+                <div class="ref-author">José Carlos Marion · 12ª ed. 2018 · Atlas</div>
+                <div class="ref-note">O texto introdutório de contabilidade mais adotado nas universidades brasileiras — claro, didático e repleto de exemplos práticos. Cobre o plano de contas, lançamentos contábeis, balanço patrimonial, DRE, fluxo de caixa e análise das demonstrações com progressão pedagógica cuidadosa. Ponto de entrada ideal para qualquer estudante de administração, economia ou ciências contábeis que está iniciando a jornada na contabilidade.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Penman</div>
+              <div class="ref-info">
+                <div class="ref-title">Financial Statement Analysis and Security Valuation</div>
+                <div class="ref-author">Stephen H. Penman · 5ª ed. 2013 · McGraw-Hill</div>
+                <div class="ref-note">A ponte definitiva entre contabilidade e avaliação de empresas (valuation). Penman mostra como ler demonstrações financeiras para estimar o valor intrínseco de ações — separando o que cria valor do que é ruído contábil. Usado em cursos avançados de finanças corporativas e análise de investimentos. Para quem quer usar a contabilidade além do registro — como ferramenta de decisão de investimento — este é o texto mais rigoroso e completo disponível.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Horngren</div>
+              <div class="ref-info">
+                <div class="ref-title">Contabilidade de Custos: Uma Abordagem Gerencial</div>
+                <div class="ref-author">Horngren, Datar &amp; Rajan · 14ª ed. 2011 · Pearson</div>
+                <div class="ref-note">O texto de referência mundial em contabilidade de custos e gerencial. Cobre custeio por absorção, variável, ABC, custo-padrão, orçamento flexível, análise CVL (custo-volume-lucro), decisões de curto prazo e controle de desempenho com profundidade e exemplos concretos. Adotado em cursos de MBA e graduação em contabilidade e administração em todo o mundo. Cada edição atualiza temas como sustentabilidade e análise de dados.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Niyama</div>
+              <div class="ref-info">
+                <div class="ref-title">Contabilidade Internacional</div>
+                <div class="ref-author">Jorge Katsumi Niyama · 3ª ed. 2014 · Atlas</div>
+                <div class="ref-note">O principal texto brasileiro sobre normas internacionais de contabilidade (IFRS) e o processo de convergência. Niyama analisa as diferenças entre US GAAP, IFRS e padrões brasileiros, as razões da harmonização e os desafios de implementação. Indispensável para quem atua em empresas multinacionais, de capital aberto ou que precisam preparar demonstrações financeiras para investidores internacionais. Contextualiza o CPC dentro da agenda global de convergência.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Graham</div>
+              <div class="ref-info">
+                <div class="ref-title">O Investidor Inteligente</div>
+                <div class="ref-author">Benjamin Graham · 1949 (ed. rev. 1973) · Harper &amp; Row</div>
+                <div class="ref-note">O livro que ensina a ler demonstrações financeiras com olhar de investidor — análise fundamentalista em sua forma mais clara. Graham (mentor de Warren Buffett) distingue investimento de especulação, ensina a avaliar ações por seus fundamentos contábeis e apresenta o conceito de "margem de segurança". Embora seja um livro de investimentos, é essencialmente sobre contabilidade aplicada à tomada de decisão — o melhor complemento prático para qualquer estudante de análise contábil.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-cont-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-cont-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="cont-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="lançamento">Lançamento / partida</option>
+                <option value="conceito">Conceito</option>
+                <option value="norma">Norma / CPC</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="cont-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Financeira">Contabilidade Geral e Financeira</option>
+                <option value="Custos">Contabilidade de Custos</option>
+                <option value="Gerencial">Contabilidade Gerencial</option>
+                <option value="Pública">Contabilidade Pública</option>
+                <option value="Auditoria">Auditoria</option>
+                <option value="Normas">Normas IFRS · CPC · GAAP</option>
+                <option value="Análise DFs">Análise das Demonstrações</option>
+                <option value="Tributária">Contabilidade Tributária</option>
+                <option value="ESG">Contabilidade Ambiental e ESG</option>
+                <option value="Digital">Contabilidade Digital</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="cont-note-textarea" placeholder="Escreva seu lançamento, conceito, norma ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteCont()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="cont-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesCont('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesCont('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesCont('lançamento', this)">Lançamentos</button>
+            <button class="notes-filter-btn" onclick="filterNotesCont('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesCont('norma', this)">Normas</button>
+            <button class="notes-filter-btn" onclick="filterNotesCont('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="cont-notes-list"></div>
+        </div>
+        <!-- /panel-cont-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-cont-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="direito--minijogos">🧾</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Contabilidade serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Débito ou Crédito?</span>
+              <span class="game-coming-tag">Leia o Balanço</span>
+              <span class="game-coming-tag">Calcule o Índice</span>
+              <span class="game-coming-tag">IFRS ou GAAP?</span>
+              <span class="game-coming-tag">Classifique a Conta</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-cont-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-contabilidade -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('contabilidade', 'Contabilidade'); });</script>
+  </body>
+</html>

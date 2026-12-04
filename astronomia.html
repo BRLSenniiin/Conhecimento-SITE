@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astronomia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="astronomia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ASTRONOMIA ════ -->
+    <div class="view" id="view-astronomia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Geografia &amp; Terra · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Astronomia</em><br />— a lei dos astros.</h1>
+            <p class="mat-hero-desc">Do grego ἄστρον (ástron), "astro, estrela" + νόμος (nómos), "lei". A mais antiga das ciências — o estudo dos corpos celestes, do cosmos e das leis que regem o universo. Do movimento dos planetas à origem do espaço-tempo, a astronomia situa a humanidade no todo.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~5000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="ast-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabAst('ast-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabAst('ast-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabAst('ast-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabAst('ast-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabAst('ast-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-ast-ramos">
+          <div class="sec-title">Ramos da Astronomia</div>
+          <div class="sec-subtitle">Principais divisões do estudo do cosmo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--cosmologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--cosmologia">🌌</span>
+                <div>
+                  <div class="branch-name">Cosmologia</div>
+                  <div class="branch-latin">kosmos · origem e estrutura do universo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o universo como um todo — sua origem, evolução, estrutura em grande escala e destino final. O modelo padrão da cosmologia é o Big Bang (~13,8 bilhões de anos atrás), confirmado pela radiação cósmica de fundo (Penzias & Wilson, 1965). A expansão acelerada do universo, descoberta em 1998, implica a existência de energia escura — componente desconhecida que compõe ~68% do cosmos. Matéria escura (~27%) completa o quadro misterioso.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Big Bang</span><span class="branch-topic-tag">Expansão do universo</span><span class="branch-topic-tag">Energia escura</span><span class="branch-topic-tag">Matéria escura</span><span class="branch-topic-tag">Radiação cósmica de fundo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--astrofisica-estelar" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--astrofisica-estelar">⭐</span>
+                <div>
+                  <div class="branch-name">Astrofísica Estelar</div>
+                  <div class="branch-latin">astrum · a física das estrelas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a estrutura, formação, evolução e morte das estrelas. As estrelas nascem em nebulosas, passam pela sequência principal fundindo hidrogênio em hélio, e terminam como anãs brancas, estrelas de nêutrons ou buracos negros, dependendo de sua massa. O diagrama de Hertzsprung-Russell classifica as estrelas por luminosidade e temperatura. A nucleossíntese estelar explica a origem de todos os elementos além do hidrogênio e hélio.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sequência principal</span><span class="branch-topic-tag">Gigantes vermelhas</span><span class="branch-topic-tag">Supernovas</span><span class="branch-topic-tag">Diagrama H-R</span><span class="branch-topic-tag">Nucleossíntese</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--buracos-negros-e-relatividade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--buracos-negros-e-relatividade">🕳️</span>
+                <div>
+                  <div class="branch-name">Buracos Negros e Relatividade</div>
+                  <div class="branch-latin">gravitas extrema · onde o espaço-tempo colapsa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Os buracos negros são regiões do espaço-tempo onde a gravidade é tão intensa que nem a luz escapa. Previstos pela Relatividade Geral de Einstein (1915), foram confirmados observacionalmente no séc. XXI — incluindo a primeira imagem direta de um buraco negro (M87*, 2019, Event Horizon Telescope) e a detecção de ondas gravitacionais de fusões de buracos negros (LIGO, 2015). O horizonte de eventos, a singularidade e a radiação de Hawking são seus conceitos centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Horizonte de eventos</span><span class="branch-topic-tag">Relatividade Geral</span><span class="branch-topic-tag">Ondas gravitacionais</span><span class="branch-topic-tag">LIGO</span><span class="branch-topic-tag">Radiação de Hawking</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--astronomia-do-sistema-solar" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--astronomia-do-sistema-solar">🪐</span>
+                <div>
+                  <div class="branch-name">Astronomia do Sistema Solar</div>
+                  <div class="branch-latin">sol et planeta · o nosso quintal cósmico</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o Sol, os oito planetas, luas, asteroides, cometas, planetas anões e o meio interplanetário. A nebulosa solar primordial (~4,6 bilhões de anos) colapsou e formou o Sol e os planetas por acreção. As missões espaciais — Voyager, Cassini, New Horizons, Mars rovers — expandiram enormemente o conhecimento detalhado de cada corpo. A busca por vida em Marte, Europa e Encélado é hoje objetivo central da exploração espacial.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Planetas</span><span class="branch-topic-tag">Sol</span><span class="branch-topic-tag">Asteroides</span><span class="branch-topic-tag">Cometas</span><span class="branch-topic-tag">Exploração espacial</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--galaxias-e-estrutura-em-grande-escala" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--galaxias-e-estrutura-em-grande-escala">🌀</span>
+                <div>
+                  <div class="branch-name">Galáxias e Estrutura em Grande Escala</div>
+                  <div class="branch-latin">galaxias · a Via Láctea e além</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as galáxias — sistemas de bilhões de estrelas ligadas pela gravidade — e a estrutura do universo em suas maiores escalas: aglomerados de galáxias, superaglomerados e filamentos cósmicos separados por vastos vazios. A Via Láctea é uma galáxia espiral barrada com ~200–400 bilhões de estrelas. Hubble classificou as galáxias em espirais, elípticas e irregulares. O mapa 3D do universo (SDSS, Euclid) revela a teia cósmica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Via Láctea</span><span class="branch-topic-tag">Galáxias espirais</span><span class="branch-topic-tag">Aglomerados</span><span class="branch-topic-tag">Teia cósmica</span><span class="branch-topic-tag">Hubble</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--astrobiologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--astrobiologia">🌍</span>
+                <div>
+                  <div class="branch-name">Astrobiologia</div>
+                  <div class="branch-latin">bios astralis · vida além da Terra</div>
+                </div>
+              </div>
+              <div class="branch-desc">Campo interdisciplinar que investiga a origem, evolução e distribuição da vida no universo. Há vida em outros planetas? Sob quais condições a vida pode surgir? Exoplanetas na zona habitável, biossinais em atmosferas alienígenas, extremófilos na Terra e as missões a Marte e às luas geladas do Sistema Solar são seus frentes de pesquisa. A equação de Drake estima o número de civilizações detectáveis na galáxia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Zonas habitáveis</span><span class="branch-topic-tag">Extremófilos</span><span class="branch-topic-tag">Equação de Drake</span><span class="branch-topic-tag">SETI</span><span class="branch-topic-tag">Biossinais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--astronomia-de-exoplanetas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--astronomia-de-exoplanetas">🌠</span>
+                <div>
+                  <div class="branch-name">Astronomia de Exoplanetas</div>
+                  <div class="branch-latin">exo + planeta · mundos além do Sol</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo de planetas que orbitam outras estrelas — um campo que explodiu após a primeira confirmação de exoplanetas em 1992–95. O telescópio Kepler (2009–2018) catalogou mais de 2.600 exoplanetas confirmados; o JWST detecta atmosferas. Métodos de detecção incluem trânsito, velocidade radial e imagem direta. Já são conhecidos mais de 5.500 exoplanetas confirmados — alguns na zona habitável de suas estrelas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Trânsito planetário</span><span class="branch-topic-tag">Kepler</span><span class="branch-topic-tag">JWST</span><span class="branch-topic-tag">Zonas habitáveis</span><span class="branch-topic-tag">Hot Jupiters</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--radioastronomia-e-astronomia-multiemissor" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--radioastronomia-e-astronomia-multiemissor">📡</span>
+                <div>
+                  <div class="branch-name">Radioastronomia e Astronomia Multiemissor</div>
+                  <div class="branch-latin">radio · ouvir o universo invisível</div>
+                </div>
+              </div>
+              <div class="branch-desc">A radioastronomia estuda o universo em ondas de rádio — janela que revelou pulsares, quasares, a radiação cósmica de fundo e a estrutura da galáxia. A astronomia multiemissor combina rádio, infravermelho, ultravioleta, raios-X e raios gama para uma visão completa. O JWST observa no infravermelho; Chandra nos raios-X; o EHT combina radiotelescópios globais para imagens de buracos negros.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Pulsares</span><span class="branch-topic-tag">Quasares</span><span class="branch-topic-tag">Radiotelescópios</span><span class="branch-topic-tag">JWST</span><span class="branch-topic-tag">Espectro eletromagnético</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--astronomia-observacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--astronomia-observacional">🔭</span>
+                <div>
+                  <div class="branch-name">Astronomia Observacional</div>
+                  <div class="branch-latin">observatio · medir o céu com precisão</div>
+                </div>
+              </div>
+              <div class="branch-desc">A base empírica de toda a astronomia — observação sistemática e medição precisa de posições, movimentos, brilhos e espectros de corpos celestes. Inclui astrometria (posições e movimentos), fotometria (medição de brilho) e espectroscopia (composição química via análise da luz). Os grandes surveys modernos — SDSS, Gaia, Vera Rubin Observatory — catalogam bilhões de objetos e revolucionam o campo com big data astronômico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Astrometria</span><span class="branch-topic-tag">Espectroscopia</span><span class="branch-topic-tag">Fotometria</span><span class="branch-topic-tag">Gaia</span><span class="branch-topic-tag">Surveys astronômicos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--astronautica-e-exploracao-espacial" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--astronautica-e-exploracao-espacial">🚀</span>
+                <div>
+                  <div class="branch-name">Astronáutica e Exploração Espacial</div>
+                  <div class="branch-latin">nauta astralis · navegar pelo cosmos</div>
+                </div>
+              </div>
+              <div class="branch-desc">A ciência e engenharia da viagem espacial — propulsão, mecânica orbital, vida em microgravidade e os desafios físicos e psicológicos da exploração humana. Da corrida espacial (Sputnik, 1957; Apollo 11, 1969) às missões robóticas modernas (Curiosity, Perseverance, New Horizons) e aos planos de retorno à Lua (Artemis) e colonização de Marte (SpaceX). O setor privado (SpaceX, Blue Origin) transformou a economia do acesso ao espaço.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mecânica orbital</span><span class="branch-topic-tag">Apollo</span><span class="branch-topic-tag">Sondas robóticas</span><span class="branch-topic-tag">SpaceX</span><span class="branch-topic-tag">Exploração de Marte</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="astronomia--fisica-de-altas-energias-e-astroparticulas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="astronomia--fisica-de-altas-energias-e-astroparticulas">⚛️</span>
+                <div>
+                  <div class="branch-name">Física de Altas Energias e Astropartículas</div>
+                  <div class="branch-latin">energia extrema · o universo como acelerador</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os fenômenos mais energéticos do universo — raios cósmicos, explosões de raios gama (GRBs), neutrinos de alta energia e ondas gravitacionais. O universo funciona como o maior acelerador de partículas — produzindo energias inalcançáveis em laboratório. Conecta física de partículas e astronomia: o modelo padrão das partículas e a cosmologia precisam ser reconciliados numa teoria de tudo ainda inexistente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Raios cósmicos</span><span class="branch-topic-tag">Neutrinos</span><span class="branch-topic-tag">GRBs</span><span class="branch-topic-tag">Ondas gravitacionais</span><span class="branch-topic-tag">Modelo padrão</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Cosmologia</span><span class="conn-arrow">→</span><span class="conn-node root">Galáxias</span><span class="conn-arrow">→</span><span class="conn-node">Astrofísica Estelar</span><span class="conn-arrow">→</span><span class="conn-node">Sistema Solar</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Buracos Negros</span><span class="conn-arrow">↔</span><span class="conn-node">Altas Energias</span><span class="conn-arrow">·</span><span class="conn-node root">Radioastronomia</span><span class="conn-arrow">↔</span><span class="conn-node">Obs. Multiem.</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Exoplanetas</span><span class="conn-arrow">↔</span><span class="conn-node">Astrobiologia</span><span class="conn-arrow">·</span><span class="conn-node">Astronáutica</span><span class="conn-arrow">↔</span><span class="conn-node">Obs. Astronômica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-ast-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-ast-cronologia">
+          <div class="sec-title">Cronologia da Astronomia</div>
+          <div class="sec-subtitle">Das primeiras observações ao telescópio James Webb</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Somos pó de estrelas — átomos forjados no núcleo de sóis mortos há bilhões de anos."</div>
+            <div class="quote-author">— Carl Sagan, <em>Cosmos</em>, 1980</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 3000–500 a.C.</div>
+              <div class="hist-event">Astronomia Antiga — Babilônia, Egito, China e a Medição do Céu</div>
+              <div class="hist-detail">Muito antes da ciência moderna, civilizações estudavam o céu com precisão impressionante. Os babilônios (~700 a.C.) registravam eclipses e calculavam o ciclo saros para prevê-los. Os egípcios alinhavam templos e pirâmides com estrelas. Os chineses registraram supernovas, cometas e manchas solares. Os maias desenvolveram calendários astronômicos sofisticados. Stonehenge (~2500 a.C.) provavelmente marcava solstícios. A astronomia era inseparável da religião, da agricultura e da navegação.</div>
+              <div class="hist-names"><span class="hist-name-tag">Babilônia</span><span class="hist-name-tag">Ciclo saros</span><span class="hist-name-tag">Maias</span><span class="hist-name-tag">Stonehenge</span><span class="hist-name-tag">China antiga</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 600–200 a.C.</div>
+              <div class="hist-event">Grécia — Geometria Celeste e o Modelo Geocêntrico</div>
+              <div class="hist-detail">Os gregos transformaram a astronomia em ciência racional. Tales prevê um eclipse (~585 a.C.). Pitágoras propõe a Terra esférica. Aristarco de Samos (~310–230 a.C.) é o primeiro a propor que a Terra orbita o Sol — modelo heliocêntrico ignorado por quase 1800 anos. Eratóstenes mede a circunferência da Terra com erro inferior a 2%. Hiparco (~190–120 a.C.) compila o primeiro catálogo estelar e descobre a precessão dos equinócios. Ptolomeu (~150 d.C.) sistematiza o geocentrismo no <em>Almagesto</em>.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aristarco</span><span class="hist-name-tag">Eratóstenes</span><span class="hist-name-tag">Hiparco</span><span class="hist-name-tag">Ptolomeu</span><span class="hist-name-tag">Almagesto</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. IX–XIV</div>
+              <div class="hist-event">Astronomia Islâmica — Preservação e Avanço</div>
+              <div class="hist-detail">Enquanto a Europa medieval recuava, os astrônomos islâmicos preservaram e avançaram o conhecimento grego. Al-Battani (~858–929) mede com precisão a inclinação da eclíptica e o ano solar. Al-Biruni (~973–1048) discute a possibilidade do heliocentrismo. Ibn al-Haytham (Alhazen) critica Ptolomeu e funda a óptica física. O observatório de Maragha (séc. XIII) produz novos modelos planetários. Muitas estrelas ainda têm nomes árabes — Aldebaran, Betelgeuse, Algol.</div>
+              <div class="hist-names"><span class="hist-name-tag">Al-Battani</span><span class="hist-name-tag">Al-Biruni</span><span class="hist-name-tag">Ibn al-Haytham</span><span class="hist-name-tag">Observatório de Maragha</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1543–1632</div>
+              <div class="hist-event">Revolução Científica — Copérnico, Tycho, Kepler e Galileu</div>
+              <div class="hist-detail">Copérnico publica <em>De Revolutionibus</em> (1543) — o heliocentrismo revisitado com rigor matemático. Tycho Brahe acumula as observações mais precisas pré-telescópio. Kepler usa os dados de Tycho para derivar as três leis do movimento planetário — órbitas elípticas, não circulares. Galileu aponta o telescópio ao céu (1609–10) e descobre as luas de Júpiter, fases de Vênus e montes na Lua — evidências decisivas contra o geocentrismo. A Inquisição o condena em 1633.</div>
+              <div class="hist-names"><span class="hist-name-tag">Copérnico</span><span class="hist-name-tag">Tycho Brahe</span><span class="hist-name-tag">Kepler</span><span class="hist-name-tag">Galileu</span><span class="hist-name-tag">Leis de Kepler</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1687–1800</div>
+              <div class="hist-event">Newton e a Gravidade Universal</div>
+              <div class="hist-detail">Isaac Newton publica os <em>Principia Mathematica</em> (1687) — a lei da gravitação universal e as leis do movimento unificam a mecânica celeste e terrestre. A mesma força que faz a maçã cair move a Lua e os planetas. Newton inventa o cálculo para resolver os problemas orbitais. Halley aplica Newton para calcular a órbita do cometa de 1682 e prever seu retorno em 1758 (confirmado postumamente). Herschel descobre Urano (1781) — primeiro planeta descoberto com telescópio.</div>
+              <div class="hist-names"><span class="hist-name-tag">Newton</span><span class="hist-name-tag">Principia</span><span class="hist-name-tag">Halley</span><span class="hist-name-tag">Herschel</span><span class="hist-name-tag">Gravitação universal</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1800–1920</div>
+              <div class="hist-event">Espectroscopia, Relatividade e o Universo em Expansão</div>
+              <div class="hist-detail">A espectroscopia (Fraunhofer, Kirchhoff, Bunsen) revela a composição química das estrelas pela análise da luz — revolução que funda a astrofísica. Adams e Le Verrier preveem Netuno matematicamente (1846) — descoberto na posição calculada. Einstein publica a Relatividade Especial (1905) e Geral (1915) — nova teoria da gravidade que prevê a curvatura do espaço-tempo, confirmada por Eddington em 1919 durante um eclipse. Hubble demonstra que as "nebulosas espirais" são galáxias externas (1924) e descobre a expansão do universo (1929).</div>
+              <div class="hist-names"><span class="hist-name-tag">Fraunhofer</span><span class="hist-name-tag">Einstein</span><span class="hist-name-tag">Hubble</span><span class="hist-name-tag">Eddington</span><span class="hist-name-tag">Expansão do universo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1980</div>
+              <div class="hist-event">Era Espacial, Big Bang e os Objetos Exóticos</div>
+              <div class="hist-detail">Sputnik (1957) inaugura a era espacial. Gagarin é o primeiro humano no espaço (1961). Apollo 11 pousa na Lua (1969). Penzias & Wilson detectam a radiação cósmica de fundo (1965) — confirmação definitiva do Big Bang. Pulsares são descobertos (Bell Burnell, 1967). Quasares revelam buracos negros supermassivos em galáxias distantes. A nucleossíntese do Big Bang (Gamow, Alpher) explica a abundância de hidrogênio e hélio no universo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Sputnik</span><span class="hist-name-tag">Apollo 11</span><span class="hist-name-tag">Penzias e Wilson</span><span class="hist-name-tag">Bell Burnell</span><span class="hist-name-tag">Quasares</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2010</div>
+              <div class="hist-event">Hubble Espacial, Exoplanetas e a Energia Escura</div>
+              <div class="hist-detail">O Telescópio Espacial Hubble (1990) transforma a astronomia com imagens sem precedentes — do Campo Ultra Profundo (10.000 galáxias numa mancha de céu vazio) às nebulosas de formação estelar. Os primeiros exoplanetas são confirmados (Wolszczan, 1992; Mayor & Queloz, 1995 — Nobel 2019). A descoberta da expansão acelerada do universo (Perlmutter, Schmidt, Riess, 1998 — Nobel 2011) implica energia escura. O WMAP mapeia a radiação cósmica de fundo com precisão sem precedente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hubble Espacial</span><span class="hist-name-tag">Mayor e Queloz</span><span class="hist-name-tag">Energia escura</span><span class="hist-name-tag">WMAP</span><span class="hist-name-tag">Campo Ultra Profundo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2015 – Presente</div>
+              <div class="hist-event">Ondas Gravitacionais, JWST e a Astronomia Multiemissor</div>
+              <div class="hist-detail">LIGO detecta ondas gravitacionais de fusão de buracos negros (2015 — Nobel 2017) — inaugurando a astronomia gravitacional. O Event Horizon Telescope produz a primeira imagem de um buraco negro (M87*, 2019) e depois do Sagitário A* no centro da Via Láctea (2022). O JWST (James Webb Space Telescope, 2022) observa galáxias a menos de 300 milhões de anos do Big Bang com resolução sem precedente. A astronomia multiemissor — combinando luz, ondas gravitacionais e neutrinos — abre nova era de descobertas.</div>
+              <div class="hist-names"><span class="hist-name-tag">LIGO</span><span class="hist-name-tag">Event Horizon Telescope</span><span class="hist-name-tag">JWST</span><span class="hist-name-tag">Sagitário A*</span><span class="hist-name-tag">Astronomia multiemissor</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Olhar para as estrelas é olhar para o passado — a luz que vemos partiu há milhões de anos."</div>
+            <div class="quote-author">— Stephen Hawking</div>
+          </div>
+        </div>
+        <!-- /panel-ast-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-ast-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"O cosmos é tudo o que é, tudo o que foi e tudo o que jamais será."</div>
+            <div class="quote-author">— Carl Sagan, <em>Cosmos</em>, 1980</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Sagan</div>
+              <div class="ref-info">
+                <div class="ref-title">Cosmos</div>
+                <div class="ref-author">Carl Sagan · 1980 · Random House</div>
+                <div class="ref-note">O livro que apresentou a astronomia e a ciência a uma geração inteira. Sagan percorre a história do universo, da vida e da ciência com eloquência, rigor e humanidade incomparáveis. A série de TV homônima vendeu o livro e permanece uma das produções científicas mais influentes da história. A versão atualizada por Neil deGrasse Tyson e Ann Druyan (<em>Cosmos: Mundos Possíveis</em>) é igualmente essencial.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hawking</div>
+              <div class="ref-info">
+                <div class="ref-title">Uma Breve História do Tempo</div>
+                <div class="ref-author">Stephen Hawking · 1988 · Bantam Books</div>
+                <div class="ref-note">O livro de ciência mais vendido de todos os tempos — mais de 10 milhões de cópias. Hawking explica o Big Bang, buracos negros, a natureza do tempo e a busca por uma teoria de tudo com clareza acessível e profundidade genuína. Escrito para o público geral sem equações, demonstra que física teórica pode ser emocionante. O complemento natural é <em>O Universo numa Casca de Noz</em> (2001), mais visual.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tyson</div>
+              <div class="ref-info">
+                <div class="ref-title">Astrofísica para Pessoas com Pressa</div>
+                <div class="ref-author">Neil deGrasse Tyson · 2017 · W. W. Norton</div>
+                <div class="ref-note">A síntese mais concisa e acessível do conhecimento astronômico atual. Em menos de 200 páginas, Tyson cobre Big Bang, matéria e energia escura, o espectro eletromagnético, o Sistema Solar, exoplanetas e a perspectiva cósmica com o humor e a clareza que o tornaram o mais conhecido comunicador científico do séc. XXI. Ponto de entrada ideal para quem quer entender o universo sem se perder em detalhes.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Greene</div>
+              <div class="ref-info">
+                <div class="ref-title">O Universo Elegante</div>
+                <div class="ref-author">Brian Greene · 1999 · W. W. Norton</div>
+                <div class="ref-note">Introdução à teoria das supercordas e às tentativas de unificar relatividade geral e mecânica quântica. Greene explica as 11 dimensões, os multiversos e a natureza do espaço-tempo com analogias brilhantes. Embora a teoria das cordas permaneça sem confirmação experimental, é a leitura obrigatória sobre a fronteira mais especulativa da física teórica. Complementar: <em>O Tecido do Cosmos</em> (2004).</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Weinberg</div>
+              <div class="ref-info">
+                <div class="ref-title">Os Três Primeiros Minutos</div>
+                <div class="ref-author">Steven Weinberg · 1977 · Basic Books</div>
+                <div class="ref-note">O relato clássico dos primeiros instantes do universo após o Big Bang — do plasma de quarks à formação dos primeiros núcleos atômicos. Weinberg (Nobel de Física 1979) escreve com rigor de físico teórico e clareza de grande comunicador. Ainda hoje é o ponto de partida canônico para compreender a cosmologia do universo primordial e a nucleossíntese do Big Bang.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Wulf</div>
+              <div class="ref-info">
+                <div class="ref-title">A Invenção da Natureza</div>
+                <div class="ref-author">Andrea Wulf · 2015 · Knopf</div>
+                <div class="ref-note">Biografia magistral de Alexander von Humboldt — o cientista que mais influenciou a visão moderna da natureza como sistema interconectado. Wulf mostra como Humboldt antecipou a ecologia, a biogeografia e a preocupação ambiental com dois séculos de antecedência. Vencedora do Royal Society Science Book Prize, é leitura essencial para entender a origem da ciência ambiental e da astronomia moderna.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-ast-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-ast-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="ast-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="objeto">Objeto celeste</option>
+                <option value="descoberta">Descoberta</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="ast-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Cosmologia">Cosmologia</option>
+                <option value="Astrofísica Estelar">Astrofísica Estelar</option>
+                <option value="Buracos Negros">Buracos Negros e Relatividade</option>
+                <option value="Sistema Solar">Sistema Solar</option>
+                <option value="Galáxias">Galáxias e Grande Escala</option>
+                <option value="Astrobiologia">Astrobiologia</option>
+                <option value="Exoplanetas">Exoplanetas</option>
+                <option value="Radioastronomia">Radioastronomia</option>
+                <option value="Obs. Astronômica">Astronomia Observacional</option>
+                <option value="Astronáutica">Astronáutica e Exploração</option>
+                <option value="Altas Energias">Física de Altas Energias</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="ast-note-textarea" placeholder="Escreva sua anotação sobre objeto, descoberta, conceito ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteAst()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="ast-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesAst('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAst('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesAst('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAst('objeto', this)">Objetos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAst('descoberta', this)">Descobertas</button>
+            <button class="notes-filter-btn" onclick="filterNotesAst('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="ast-notes-list"></div>
+        </div>
+        <!-- /panel-ast-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-ast-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="engenharia--minijogos">🔭</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Astronomia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Classifique a Estrela</span>
+              <span class="game-coming-tag">Planeta ou Lua?</span>
+              <span class="game-coming-tag">Ordem do Sistema Solar</span>
+              <span class="game-coming-tag">Quem Descobriu?</span>
+              <span class="game-coming-tag">Distância Cósmica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-ast-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-astronomia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('astronomia', 'Astronomia'); });</script>
+  </body>
+</html>

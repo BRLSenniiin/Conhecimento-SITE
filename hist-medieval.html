@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>História Medieval — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="hist-medieval">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: HISTÓRIA MEDIEVAL (ramo de História) ════ -->
+    <div class="view" id="view-hist-medieval">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">História · Ramo</div>
+            <h1 class="mat-hero-title"><em>Medium Aevum</em><br />— a idade do meio.</h1>
+            <p class="mat-hero-desc">Do latim <em>medium aevum</em>, "idade do meio" — termo cunhado por humanistas renascentistas que viam o período como interregno entre a Antiguidade Clássica e sua própria era. Do colapso do Império Romano do Ocidente (476 d.C.) à queda de Constantinopla (1453), mil anos que moldaram línguas, instituições, religiões e fronteiras que persistem até hoje.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Tópicos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~1000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="medv-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabMedv('medv-topicos', this)">Tópicos</button>
+          <button class="tab-btn" onclick="switchTabMedv('medv-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabMedv('medv-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabMedv('medv-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabMedv('medv-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: TÓPICOS -->
+        <div class="tab-panel active" id="panel-medv-topicos">
+          <div class="sec-title">Tópicos da História Medieval</div>
+          <div class="sec-subtitle">Os grandes temas que definem o período</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--feudalismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--feudalismo">🏰</span>
+                <div>
+                  <div class="branch-name">Feudalismo</div>
+                  <div class="branch-latin">feudum · a terra em troca de fidelidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Sistema de organização social, econômica e política baseado em relações de vassalagem — um senhor concede terra (feudo) a um vassalo em troca de fidelidade e serviço militar. A pirâmide feudal (rei, nobres, cavaleiros, servos) organiza a sociedade europeia após a fragmentação do poder carolíngio. O manorialismo estrutura a economia agrária local, quase autossuficiente, característica dos séculos IX ao XIII.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Vassalagem</span><span class="branch-topic-tag">Suserania</span><span class="branch-topic-tag">Manorialismo</span><span class="branch-topic-tag">Servidão</span><span class="branch-topic-tag">Cavalaria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--a-igreja-catolica-e-o-poder-espiritual" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--a-igreja-catolica-e-o-poder-espiritual">⛪</span>
+                <div>
+                  <div class="branch-name">A Igreja Católica e o Poder Espiritual</div>
+                  <div class="branch-latin">ecclesia · a instituição que atravessa reinos</div>
+                </div>
+              </div>
+              <div class="branch-desc">A Igreja é a instituição mais poderosa e duradoura da Europa medieval — detém terras, arrecada dízimo, educa através dos mosteiros e disputa autoridade com reis e imperadores. A Querela das Investiduras (séc. XI–XII) opõe papado e Sacro Império Romano-Germânico pelo direito de nomear bispos. O monasticismo (beneditinos, cistercienses, depois franciscanos e dominicanos) preserva conhecimento e organiza a vida religiosa e intelectual.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Papado</span><span class="branch-topic-tag">Querela das Investiduras</span><span class="branch-topic-tag">Monasticismo</span><span class="branch-topic-tag">Dízimo</span><span class="branch-topic-tag">Ordens mendicantes</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--o-mundo-islamico-medieval" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--o-mundo-islamico-medieval">☪️</span>
+                <div>
+                  <div class="branch-name">O Mundo Islâmico Medieval</div>
+                  <div class="branch-latin">dar al-islam · a casa do islã</div>
+                </div>
+              </div>
+              <div class="branch-desc">Após a morte de Maomé (632), o Islã expande-se com velocidade extraordinária — em um século alcança da Península Ibérica à Índia. Os califados Omíada e Abássida constroem uma civilização urbana, comercial e intelectualmente sofisticada, com Bagdá como centro de tradução e ciência (Casa da Sabedoria). Córdoba, na Espanha muçulmana (al-Andalus), torna-se um dos maiores centros de conhecimento da Europa medieval, com convivência relativa entre muçulmanos, judeus e cristãos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Califado</span><span class="branch-topic-tag">Casa da Sabedoria</span><span class="branch-topic-tag">Al-Andalus</span><span class="branch-topic-tag">Córdoba</span><span class="branch-topic-tag">Expansão islâmica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--as-cruzadas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--as-cruzadas">⚔️</span>
+                <div>
+                  <div class="branch-name">As Cruzadas</div>
+                  <div class="branch-latin">crux · guerra santa entre fé e conquista</div>
+                </div>
+              </div>
+              <div class="branch-desc">Série de campanhas militares (1096–1291) convocadas pela Igreja para retomar a Terra Santa do controle muçulmano. O Papa Urbano II lança a Primeira Cruzada no Concílio de Clermont (1095); Jerusalém é tomada em 1099 com massacre generalizado da população. As nove cruzadas principais têm resultados militares mistos, mas transformam profundamente o comércio mediterrâneo, a circulação de conhecimento entre Oriente e Ocidente, e as relações — frequentemente hostis — entre cristandade e Islã.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Urbano II</span><span class="branch-topic-tag">Jerusalém 1099</span><span class="branch-topic-tag">Ordens militares</span><span class="branch-topic-tag">Saladino</span><span class="branch-topic-tag">Quarta Cruzada</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--monarquias-e-a-formacao-dos-estados-nacionais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--monarquias-e-a-formacao-dos-estados-nacionais">👑</span>
+                <div>
+                  <div class="branch-name">Monarquias e a Formação dos Estados Nacionais</div>
+                  <div class="branch-latin">regnum · o poder que se centraliza</div>
+                </div>
+              </div>
+              <div class="branch-desc">Do poder fragmentado do feudalismo, emergem gradualmente monarquias mais centralizadas. A Magna Carta (1215), imposta ao Rei João da Inglaterra pelos barões, limita o poder real e é precursora do constitucionalismo. A Guerra dos Cem Anos (1337–1453) entre Inglaterra e França acelera a formação de identidades nacionais distintas e fortalece a autoridade real através da necessidade de financiar guerras prolongadas. A Reconquista ibérica culmina com a unificação de Portugal e da Espanha.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Magna Carta</span><span class="branch-topic-tag">Guerra dos Cem Anos</span><span class="branch-topic-tag">Reconquista</span><span class="branch-topic-tag">Centralização régia</span><span class="branch-topic-tag">Parlamentos medievais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--bizancio-o-imperio-romano-do-oriente" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--bizancio-o-imperio-romano-do-oriente">🏛️</span>
+                <div>
+                  <div class="branch-name">Bizâncio — O Império Romano do Oriente</div>
+                  <div class="branch-latin">basileia rhomaion · Roma que não caiu</div>
+                </div>
+              </div>
+              <div class="branch-desc">Enquanto Roma Ocidental colapsa (476), o Império Bizantino sobrevive por quase mil anos com capital em Constantinopla. Justiniano (527–565) compila o Corpus Iuris Civilis e reconquista brevemente parte do Mediterrâneo ocidental. A Igreja Ortodoxa cisma da Católica no Grande Cisma (1054). Bizâncio preserva o conhecimento clássico grego, atua como escudo contra invasões islâmicas por séculos, e finalmente cai aos otomanos em 1453 — data que muitos historiadores usam para marcar o fim da Idade Média.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Constantinopla</span><span class="branch-topic-tag">Justiniano</span><span class="branch-topic-tag">Grande Cisma 1054</span><span class="branch-topic-tag">Igreja Ortodoxa</span><span class="branch-topic-tag">Queda em 1453</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--a-peste-negra" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--a-peste-negra">☠️</span>
+                <div>
+                  <div class="branch-name">A Peste Negra</div>
+                  <div class="branch-latin">pestis atra · a morte que redesenhou a Europa</div>
+                </div>
+              </div>
+              <div class="branch-desc">A pandemia de peste bubônica (1347–1351), trazida por rotas comerciais desde a Ásia Central, mata entre um terço e metade da população europeia — o evento demográfico mais devastador da história do continente. A escassez brutal de mão de obra que se segue fortalece o poder de negociação dos camponeses sobreviventes, acelera o fim da servidão em muitas regiões e provoca crises sociais, religiosas e econômicas profundas que ajudam a encerrar a ordem feudal clássica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Peste bubônica</span><span class="branch-topic-tag">Rota da Seda</span><span class="branch-topic-tag">Crise demográfica</span><span class="branch-topic-tag">Fim da servidão</span><span class="branch-topic-tag">Crise do séc. XIV</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--escolastica-e-a-vida-intelectual" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--escolastica-e-a-vida-intelectual">📚</span>
+                <div>
+                  <div class="branch-name">Escolástica e a Vida Intelectual</div>
+                  <div class="branch-latin">schola · a razão a serviço da fé</div>
+                </div>
+              </div>
+              <div class="branch-desc">A escolástica é o método filosófico dominante das universidades medievais — busca conciliar fé cristã e razão aristotélica através de debates formais (disputationes). Tomás de Aquino sintetiza Aristóteles e teologia católica na Summa Theologica (séc. XIII). As primeiras universidades europeias (Bolonha, ~1088; Paris, ~1150; Oxford, ~1096) institucionalizam o ensino superior. A tradução de textos árabes e gregos, muitas vezes via al-Andalus, reintroduz na Europa Ocidental conhecimento clássico perdido.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tomás de Aquino</span><span class="branch-topic-tag">Universidades medievais</span><span class="branch-topic-tag">Disputationes</span><span class="branch-topic-tag">Summa Theologica</span><span class="branch-topic-tag">Tradução de textos árabes</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--a-idade-media-fora-da-europa" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--a-idade-media-fora-da-europa">🌏</span>
+                <div>
+                  <div class="branch-name">A Idade Média Fora da Europa</div>
+                  <div class="branch-latin">orbis medius · um mundo, muitas idades médias</div>
+                </div>
+              </div>
+              <div class="branch-desc">O termo "Idade Média" é eurocêntrico — outras civilizações vivem períodos de intensa efervescência no mesmo intervalo cronológico. A China das dinastias Tang e Song lidera o mundo em tecnologia, comércio e urbanização. O Império Mali, na África Ocidental, floresce com o comércio de ouro e sal — Mansa Musa (r. 1312–37) é considerado por alguns historiadores o homem mais rico da história. O Império Mongol de Genghis Khan (séc. XIII) constrói o maior domínio terrestre contíguo já existente, conectando Ásia e Europa através da Pax Mongólica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Dinastia Song</span><span class="branch-topic-tag">Império Mali</span><span class="branch-topic-tag">Mansa Musa</span><span class="branch-topic-tag">Genghis Khan</span><span class="branch-topic-tag">Pax Mongólica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--cultura-arte-e-cotidiano-medievais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--cultura-arte-e-cotidiano-medievais">🎭</span>
+                <div>
+                  <div class="branch-name">Cultura, Arte e Cotidiano Medievais</div>
+                  <div class="branch-latin">vita quotidiana · como se vivia então</div>
+                </div>
+              </div>
+              <div class="branch-desc">Além da política e da guerra, a Idade Média produz uma cultura material e artística rica — catedrais góticas (Notre-Dame, Chartres) que expressam engenharia e fé simultaneamente, iluminuras manuscritas, a lírica trovadoresca e o ciclo arturiano. A vida cotidiana da maioria — camponeses ligados à terra, artesãos urbanos organizados em guildas, mulheres com papéis definidos por lei canônica e costume — revela um mundo tão diverso internamente quanto qualquer outro período histórico, contrariando o estereótipo simplista de "idade das trevas".</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Arquitetura gótica</span><span class="branch-topic-tag">Guildas</span><span class="branch-topic-tag">Trovadorismo</span><span class="branch-topic-tag">Iluminuras</span><span class="branch-topic-tag">Vida camponesa</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('hist-justica', 'Justiça, Suplícios e Instrumentos de Punição')" style="cursor: pointer">
+              <div class="img-slot" data-img="hist-medieval--justica-suplicios-e-instrumentos-de-punicao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--justica-suplicios-e-instrumentos-de-punicao">⛓️</span>
+                <div>
+                  <div class="branch-name">Justiça, Suplícios e Instrumentos de Punição</div>
+                  <div class="branch-latin">tormentum · o corpo como prova e castigo</div>
+                </div>
+              </div>
+              <div class="branch-desc">A justiça medieval combinava direito consuetudinário, direito canônico e, em processos criminais graves, o uso da tortura judicial como método de obtenção de confissão — prática regulamentada (não arbitrária) em muitos sistemas legais europeus a partir do séc. XIII. Do ordálio à inquisição, das regras estritas da tortura judicial à execução pública e às penas do cotidiano — multa, pelourinho, degredo — passando pelo ofício estigmatizado do carrasco, os instrumentos com base documental real (e o mito vitoriano em torno deles) e a mecânica da perseguição a hereges, judeus e leprosos, este ramo desmonta com oito fontes acadêmicas o mito popular da "câmara de horrores medieval".</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ordálio</span><span class="branch-topic-tag">Processo inquisitorial</span><span class="branch-topic-tag">Tortura judicial</span><span class="branch-topic-tag">Execução pública</span><span class="branch-topic-tag">O carrasco</span><span class="branch-topic-tag">Sociedade perseguidora</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="hist-medieval--nomes-curiosos-e-folclore-medieval" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="hist-medieval--nomes-curiosos-e-folclore-medieval">🃏</span>
+                <div>
+                  <div class="branch-name">Nomes Curiosos e Folclore Medieval</div>
+                  <div class="branch-latin">fabulae populares · o lado estranho da época</div>
+                </div>
+              </div>
+              <div class="branch-desc">Nem só de reis e batalhas viveu a Idade Média — o período também deixou personagens populares, lendas urbanas e figuras curiosas que atravessaram séculos na memória coletiva, muitas vezes mais vívidas no imaginário do que qualquer monarca. O Flautista de Hamelin é a mais célebre dessas histórias — lenda alemã (registrada por escrito a partir do séc. XIV, mas com raízes possivelmente ligadas a um evento real não totalmente esclarecido de 1284) sobre um flautista contratado para livrar a cidade de ratos que, não pago, leva embora as crianças da cidade com sua música. Bobos da corte (jesters/fools) eram figuras oficiais em cortes reais europeias — tinham licença rara para zombar até do próprio rei sem punição, function social de válvula de escape política. Triboulet, bobo da corte de Luís XII e depois de Francisco I da França, é um dos mais documentados historicamente e inspirou o personagem Rigoletto de Verdi séculos depois. Lendas urbanas medievais — como histórias de lobisomens, a Dança da Morte (Danse Macabre) como tema artístico onipresente após a Peste Negra, e feiras de vilarejo com "curas milagrosas" vendidas por charlatões — completam o quadro de uma época tão rica em superstição e cultura popular quanto em grandes eventos políticos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Flautista de Hamelin</span><span class="branch-topic-tag">Bobo da corte</span><span class="branch-topic-tag">Triboulet</span><span class="branch-topic-tag">Dança da Morte</span><span class="branch-topic-tag">Lendas urbanas medievais</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+        </div>
+        <!-- /panel-medv-topicos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-medv-cronologia">
+          <div class="sec-title">Cronologia da História Medieval</div>
+          <div class="sec-subtitle">De Roma a Constantinopla — mil anos em marcos</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Idade Média não foi uma idade das trevas — foi uma idade de luzes diferentes, muitas delas ainda não totalmente compreendidas."</div>
+            <div class="quote-author">— Jacques Le Goff (espírito de sua obra)</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">476–800</div>
+              <div class="hist-event">A Queda de Roma e os Reinos Bárbaros</div>
+              <div class="hist-detail">Odoacro deposta o último imperador romano do Ocidente, Rômulo Augusto (476 d.C.) — data convencional do início da Idade Média. Reinos germânicos (ostrogodos, visigodos, francos, anglo-saxões) fragmentam o antigo território romano. Clóvis unifica os francos e converte-se ao catolicismo (~496), estabelecendo aliança duradoura entre a monarquia franca e a Igreja. Muhammad funda o Islã (610–632); seus sucessores conquistam vastos territórios em décadas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Odoacro</span><span class="hist-name-tag">Clóvis</span><span class="hist-name-tag">Reinos germânicos</span><span class="hist-name-tag">Fundação do Islã</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">800–1000</div>
+              <div class="hist-event">Carlos Magno e o Império Carolíngio</div>
+              <div class="hist-detail">Carlos Magno, rei dos francos, é coroado "Imperador dos Romanos" pelo Papa Leão III no Natal de 800 — tentativa de restaurar a autoridade imperial no Ocidente sob proteção da Igreja. Seu império, embora fragmente-se rapidamente após sua morte (814) entre seus netos (Tratado de Verdun, 843), lança as bases territoriais da futura França, Alemanha e Itália. Invasões vikings, magiares e sarracenas assolam a Europa nos séculos IX–X, acelerando a fragmentação feudal.</div>
+              <div class="hist-names"><span class="hist-name-tag">Carlos Magno</span><span class="hist-name-tag">Tratado de Verdun</span><span class="hist-name-tag">Invasões vikings</span><span class="hist-name-tag">Sacro Império</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1000–1200</div>
+              <div class="hist-event">O Apogeu Feudal, o Cisma e as Primeiras Cruzadas</div>
+              <div class="hist-detail">O feudalismo atinge maturidade estrutural completa. O Grande Cisma (1054) separa definitivamente as Igrejas Católica Romana e Ortodoxa Oriental. Guilherme, o Conquistador, invade a Inglaterra (1066), impondo estrutura feudal normanda. A Querela das Investiduras (1075–1122) opõe papado e império pelo controle das nomeações eclesiásticas. O Papa Urbano II convoca a Primeira Cruzada (1095); Jerusalém é conquistada em 1099. As primeiras universidades europeias começam a se formar em Bolonha e Paris.</div>
+              <div class="hist-names"><span class="hist-name-tag">Grande Cisma</span><span class="hist-name-tag">Guilherme o Conquistador</span><span class="hist-name-tag">Querela das Investiduras</span><span class="hist-name-tag">Primeira Cruzada</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1200–1300</div>
+              <div class="hist-event">Magna Carta, Escolástica e o Império Mongol</div>
+              <div class="hist-detail">Os barões ingleses forçam o Rei João a assinar a Magna Carta (1215) — limitando o poder real e estabelecendo precedentes constitucionais duradouros. Tomás de Aquino sintetiza Aristóteles e teologia cristã na Summa Theologica (~1265–74) — auge da escolástica medieval. Genghis Khan unifica as tribos mongóis (1206) e inicia conquistas que criarão o maior império contíguo da história, conectando comércio e ideias entre China e Europa através da Pax Mongólica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Magna Carta</span><span class="hist-name-tag">Tomás de Aquino</span><span class="hist-name-tag">Genghis Khan</span><span class="hist-name-tag">Pax Mongólica</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1300–1400</div>
+              <div class="hist-event">Peste Negra, Guerra dos Cem Anos e a Crise do Séc. XIV</div>
+              <div class="hist-detail">A Peste Negra (1347–51) mata entre um terço e metade da população europeia — colapso demográfico sem precedente que reconfigura relações de trabalho e poder social. A Guerra dos Cem Anos (1337–1453) entre Inglaterra e França atravessa gerações, forjando identidades nacionais e inovações militares (arco longo inglês, depois artilharia). Joana d'Arc lidera a resistência francesa (1429) antes de ser capturada e executada. O Cisma do Ocidente (1378–1417) divide a Igreja com papas rivais, abalando sua autoridade.</div>
+              <div class="hist-names"><span class="hist-name-tag">Peste Negra</span><span class="hist-name-tag">Guerra dos Cem Anos</span><span class="hist-name-tag">Joana d'Arc</span><span class="hist-name-tag">Cisma do Ocidente</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1400–1453</div>
+              <div class="hist-event">O Fim da Idade Média — Constantinopla e o Limiar da Modernidade</div>
+              <div class="hist-detail">A Guerra dos Cem Anos termina com vitória francesa (1453). No mesmo ano, os otomanos sob Mehmed II conquistam Constantinopla — evento que muitos historiadores usam como marco convencional do fim da Idade Média, encerrando mil anos de continuidade romana no Oriente. A Reconquista ibérica avança rumo à conclusão (completada em 1492 com a queda de Granada). A invenção da imprensa de tipos móveis por Gutenberg (~1450) prenuncia transformações que definirão o Renascimento e a Idade Moderna.</div>
+              <div class="hist-names"><span class="hist-name-tag">Queda de Constantinopla</span><span class="hist-name-tag">Mehmed II</span><span class="hist-name-tag">Fim da Guerra dos Cem Anos</span><span class="hist-name-tag">Gutenberg</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Idade Média não terminou de repente — desvaneceu-se gradualmente, como uma paisagem que se transforma enquanto caminhamos por ela."</div>
+            <div class="quote-author">— Johan Huizinga, <em>O Outono da Idade Média</em>, 1919</div>
+          </div>
+        </div>
+        <!-- /panel-medv-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-medv-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este ramo</div>
+          <div class="quote-block">
+            <div class="quote-text">"A Idade Média inventou muito mais do que costumamos reconhecer — universidades, bancos, óculos, relógios mecânicos, o próprio conceito de purgatório."</div>
+            <div class="quote-author">— Jacques Le Goff</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Le Goff</div>
+              <div class="ref-info">
+                <div class="ref-title">A Civilização do Ocidente Medieval</div>
+                <div class="ref-author">Jacques Le Goff · 1964 · Arthaud</div>
+                <div class="ref-note">A obra-síntese do maior medievalista francês do séc. XX — cobre estrutura social, economia, mentalidades e cultura material da Europa medieval com a abordagem da "história das mentalidades" da Escola dos Annales. Le Goff rejeita a visão simplista de "idade das trevas" e revela a riqueza intelectual e institucional do período. Leitura fundamental para qualquer estudo sério da Idade Média europeia.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Huizinga</div>
+              <div class="ref-info">
+                <div class="ref-title">O Outono da Idade Média</div>
+                <div class="ref-author">Johan Huizinga · 1919 · H. D. Tjeenk Willink</div>
+                <div class="ref-note">Um clássico absoluto da historiografia — Huizinga retrata os séculos XIV e XV na França e nos Países Baixos borgonheses como um "outono" cultural: violência ritualizada, formalismo cavaleiresco decadente e uma sensibilidade obcecada pela morte que prenuncia o Renascimento. Obra literária e histórica ao mesmo tempo, profundamente influente sobre como entendemos o fim da Idade Média.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Pirenne</div>
+              <div class="ref-info">
+                <div class="ref-title">Maomé e Carlos Magno</div>
+                <div class="ref-author">Henri Pirenne · 1937 (póstumo) · Presses Universitaires de France</div>
+                <div class="ref-note">A tese mais provocadora sobre a transição da Antiguidade para a Idade Média — Pirenne argumenta que não foi a queda de Roma (476), mas a expansão islâmica no Mediterrâneo (séc. VII) que verdadeiramente rompeu a continuidade do mundo antigo, forçando a Europa ocidental a se voltar para o interior e criando as condições para o feudalismo carolíngio. Tese debatida mas ainda hoje ponto de partida obrigatório para o debate historiográfico sobre periodização.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tuchman</div>
+              <div class="ref-info">
+                <div class="ref-title">Um Espelho Distante: O Terrível Século XIV</div>
+                <div class="ref-author">Barbara W. Tuchman · 1978 · Alfred A. Knopf</div>
+                <div class="ref-note">Narrativa histórica vencedora de prêmios que reconstrói o século XIV — Peste Negra, Guerra dos Cem Anos, Cisma do Ocidente — através da biografia de um nobre francês, Enguerrand de Coucy VII. Tuchman combina rigor histórico com prosa envolvente, tornando acessível a um público amplo um dos períodos mais dramáticos e transformadores da Idade Média europeia.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hourani</div>
+              <div class="ref-info">
+                <div class="ref-title">Uma História dos Povos Árabes</div>
+                <div class="ref-author">Albert Hourani · 1991 · Belknap Press</div>
+                <div class="ref-note">A obra de referência mais equilibrada sobre a história do mundo árabe-islâmico, incluindo seus séculos de apogeu medieval — os califados, al-Andalus, a Casa da Sabedoria em Bagdá. Hourani contextualiza a civilização islâmica medieval não como nota de rodapé da história europeia, mas como centro de gravidade intelectual e comercial próprio, essencial para compreender a Idade Média em escala verdadeiramente global.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Duby</div>
+              <div class="ref-info">
+                <div class="ref-title">As Três Ordens: O Imaginário do Feudalismo</div>
+                <div class="ref-author">Georges Duby · 1978 · Gallimard</div>
+                <div class="ref-note">Análise clássica de como a sociedade medieval concebia a si mesma através do esquema tripartite — "os que rezam, os que lutam, os que trabalham" (oratores, bellatores, laboratores). Duby, outro grande nome da Escola dos Annales, demonstra como essa representação ideológica moldou e justificou a hierarquia feudal, revelando o feudalismo não apenas como estrutura econômica, mas como sistema de significados compartilhados.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Dean</div>
+              <div class="ref-info">
+                <div class="ref-title">Crime in Medieval Europe, 1200–1550</div>
+                <div class="ref-author">Trevor Dean · 2016 · Routledge (The Medieval World)</div>
+                <div class="ref-note">O texto de referência mais equilibrado e atualizado sobre crime, processo e punição na Baixa Idade Média europeia. Dean desmonta com rigor documental os mitos populares sobre tortura arbitrária e "câmaras de horror" medievais, mostrando com dados reais de Florença, Ferrara, Arras e Paris que multas e degredo — não tortura e execução — eram as penas dominantes, e que a tortura judicial, onde praticada, seguia regras estritas de autorização e ratificação. Base histórica direta para o tópico de justiça e punição deste ramo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Foucault</div>
+              <div class="ref-info">
+                <div class="ref-title">Vigiar e Punir: Nascimento da Prisão</div>
+                <div class="ref-author">Michel Foucault · 1975 · Gallimard</div>
+                <div class="ref-note">Obra que abre com o relato documental da execução de Damiens (Paris, 1757) para investigar como o poder de punir migrou do espetáculo do corpo supliciado ao controle disciplinar da alma — o nascimento da prisão moderna. Embora seu caso central seja do séc. XVIII, não medieval, Foucault fornece o arcabouço teórico mais influente sobre a lógica do suplício público como linguagem de poder — leitura indispensável para contextualizar teoricamente as execuções e punições medievais tratadas neste ramo.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-medv-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-medv-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por tópico — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="medv-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Personagem</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="medv-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Feudalismo">Feudalismo</option>
+                <option value="Igreja">A Igreja Católica</option>
+                <option value="Mundo Islâmico">O Mundo Islâmico Medieval</option>
+                <option value="Cruzadas">As Cruzadas</option>
+                <option value="Monarquias">Monarquias e Estados Nacionais</option>
+                <option value="Bizâncio">Bizâncio</option>
+                <option value="Peste Negra">A Peste Negra</option>
+                <option value="Escolástica">Escolástica e Vida Intelectual</option>
+                <option value="Fora da Europa">A Idade Média Fora da Europa</option>
+                <option value="Cultura">Cultura e Cotidiano Medievais</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="medv-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteMedv()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="medv-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesMedv('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesMedv('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesMedv('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesMedv('personagem', this)">Personagens</button>
+            <button class="notes-filter-btn" onclick="filterNotesMedv('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesMedv('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="medv-notes-list"></div>
+        </div>
+        <!-- /panel-medv-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-medv-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-paises--minijogos">⚔️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de História Medieval serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Linha do Tempo Medieval</span>
+              <span class="game-coming-tag">Qual o Reino?</span>
+              <span class="game-coming-tag">Rei ou Papa?</span>
+              <span class="game-coming-tag">Cruzada Certa</span>
+              <span class="game-coming-tag">Feudo ou Califado?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-medv-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-hist-medieval -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('hist-medieval', 'História Medieval'); });</script>
+  </body>
+</html>

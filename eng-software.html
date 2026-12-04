@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Engenharia de Software — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="eng-software">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ENGENHARIA DE SOFTWARE ════ -->
+    <div class="view" id="view-eng-software">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciência da Computação · Ramo</div>
+            <h1 class="mat-hero-title"><em>Fabrica Programmatum</em><br />— a construção disciplinada.</h1>
+            <p class="mat-hero-desc">A aplicação de princípios de engenharia ao desenvolvimento de software — requisitos, design, implementação, testes e manutenção. Aqui ficam os estudos da área, organizados em tópicos.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">9</span><span class="mat-stat-label">Tópicos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">8</span><span class="mat-stat-label">Marcos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="engsoft-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabEngSoft('engsoft-topicos', this)">Tópicos</button>
+          <button class="tab-btn" onclick="switchTabEngSoft('engsoft-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabEngSoft('engsoft-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabEngSoft('engsoft-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabEngSoft('engsoft-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: TÓPICOS -->
+        <div class="tab-panel active" id="panel-engsoft-topicos">
+          <div class="sec-title">Tópicos de Engenharia de Software</div>
+          <div class="sec-subtitle">Os estudos desta área — da ideia ao software em produção</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--requisitos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--requisitos">📋</span>
+                <div>
+                  <div class="branch-name">Requisitos e Análise</div>
+                  <div class="branch-latin">o que construir antes de como construir</div>
+                </div>
+              </div>
+              <div class="branch-desc">Define o que o sistema precisa fazer antes de decidir como fazê-lo. Separa requisitos funcionais (o que o sistema faz) de requisitos não funcionais (desempenho, segurança, usabilidade) e os registra como histórias de usuário, casos de uso ou especificações, sempre com critérios de aceitação verificáveis. Erros descobertos nesta fase custam muito menos que os descobertos depois da entrega — por isso ouvir o usuário, validar e manter a rastreabilidade entre requisito e código é o centro da disciplina.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Requisitos funcionais</span><span class="branch-topic-tag">Não funcionais</span><span class="branch-topic-tag">Histórias de usuário</span><span class="branch-topic-tag">Casos de uso</span><span class="branch-topic-tag">Critérios de aceitação</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--arquitetura-design" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--arquitetura-design">🏛️</span>
+                <div>
+                  <div class="branch-name">Arquitetura e Design de Software</div>
+                  <div class="branch-latin">dividir o sistema em partes com responsabilidades claras</div>
+                </div>
+              </div>
+              <div class="branch-desc">Organiza o sistema em partes com responsabilidades claras. A ideia de decompor em módulos que escondem decisões de projeto vem do artigo de David Parnas (1972). Coesão alta e acoplamento baixo são os critérios de um bom desenho; camadas, MVC, monolito modular e microsserviços são formas de aplicá-los. Os princípios SOLID, difundidos por Robert C. Martin, orientam o design orientado a objetos: responsabilidade única, aberto/fechado, substituição de Liskov, segregação de interfaces e inversão de dependência.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Módulos</span><span class="branch-topic-tag">Acoplamento e coesão</span><span class="branch-topic-tag">SOLID</span><span class="branch-topic-tag">Camadas</span><span class="branch-topic-tag">MVC</span><span class="branch-topic-tag">Microsserviços</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--padroes-de-projeto" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--padroes-de-projeto">🧩</span>
+                <div>
+                  <div class="branch-name">Padrões de Projeto</div>
+                  <div class="branch-latin">soluções reutilizáveis para problemas recorrentes</div>
+                </div>
+              </div>
+              <div class="branch-desc">Soluções reutilizáveis para problemas de design que se repetem. A ideia vem dos padrões de arquitetura de Christopher Alexander e chegou ao software com o livro de Gamma, Helm, Johnson e Vlissides (1994), conhecido como Gang of Four (GoF), que cataloga 23 padrões em três famílias: criacionais (Factory Method, Singleton), estruturais (Adapter, Decorator) e comportamentais (Observer, Strategy). Um padrão é um vocabulário comum entre desenvolvedores, não um trecho de código para copiar.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">GoF</span><span class="branch-topic-tag">Criacionais</span><span class="branch-topic-tag">Estruturais</span><span class="branch-topic-tag">Comportamentais</span><span class="branch-topic-tag">Observer</span><span class="branch-topic-tag">Strategy</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--metodologias" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--metodologias">🔄</span>
+                <div>
+                  <div class="branch-name">Metodologias de Desenvolvimento</div>
+                  <div class="branch-latin">como o trabalho se organiza no tempo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Definem como o trabalho é organizado ao longo do tempo. O modelo em cascata, associado ao artigo de Winston Royce (1970), sequencia requisitos, design, implementação, testes e manutenção — embora o próprio Royce já apontasse os riscos de um fluxo estritamente linear. O Manifesto Ágil (2001) propôs valorizar indivíduos e interações, software funcionando, colaboração com o cliente e resposta a mudanças. Scrum, Extreme Programming (XP) e Kanban são as formas mais conhecidas de aplicá-lo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cascata</span><span class="branch-topic-tag">Manifesto Ágil</span><span class="branch-topic-tag">Scrum</span><span class="branch-topic-tag">XP</span><span class="branch-topic-tag">Kanban</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--testes-qualidade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--testes-qualidade">✅</span>
+                <div>
+                  <div class="branch-name">Testes e Qualidade</div>
+                  <div class="branch-latin">verificar se o software faz o que deveria</div>
+                </div>
+              </div>
+              <div class="branch-desc">Verifica se o software faz o que deveria. Testes unitários validam peças isoladas, os de integração validam a conversa entre elas, e os de sistema e de aceitação validam o produto inteiro contra os requisitos. No TDD (desenvolvimento orientado a testes), popularizado por Kent Beck, o teste é escrito antes do código. Testes não provam a ausência de defeitos — apenas mostram a sua presença, observação de Edsger Dijkstra — por isso qualidade combina testes, revisão de código e análise estática.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Teste unitário</span><span class="branch-topic-tag">Integração</span><span class="branch-topic-tag">Aceitação</span><span class="branch-topic-tag">TDD</span><span class="branch-topic-tag">Revisão de código</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--controle-de-versao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--controle-de-versao">🌿</span>
+                <div>
+                  <div class="branch-name">Controle de Versão</div>
+                  <div class="branch-latin">a história do código e o trabalho em equipe</div>
+                </div>
+              </div>
+              <div class="branch-desc">Registra a história do código e permite que várias pessoas trabalhem no mesmo projeto sem se atropelar. Sistemas centralizados como CVS e Subversion perderam espaço para os distribuídos: o Git, criado por Linus Torvalds em 2005 para o kernel Linux, guarda o histórico completo em cada cópia do repositório. Commits, branches, merges e pull requests são o vocabulário do trabalho em equipe, e mensagens de commit claras funcionam como documentação viva do projeto.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Git</span><span class="branch-topic-tag">Commits</span><span class="branch-topic-tag">Branches</span><span class="branch-topic-tag">Merge</span><span class="branch-topic-tag">Pull request</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--integracao-devops" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--integracao-devops">🚀</span>
+                <div>
+                  <div class="branch-name">Integração Contínua e DevOps</div>
+                  <div class="branch-latin">entregar software com frequência e segurança</div>
+                </div>
+              </div>
+              <div class="branch-desc">Une desenvolvimento e operação para entregar software com frequência e segurança. A integração contínua faz cada mudança ser compilada e testada automaticamente; a entrega contínua (Humble e Farley, 2010) mantém o software sempre pronto para ir ao ar. O termo DevOps ganhou força a partir de 2009, e a pesquisa do grupo DORA, resumida em Accelerate (2018), mediu o desempenho das equipes por quatro indicadores: frequência de deploy, tempo de entrega de mudanças, taxa de falha e tempo de recuperação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CI/CD</span><span class="branch-topic-tag">Infraestrutura como código</span><span class="branch-topic-tag">Monitoramento</span><span class="branch-topic-tag">DORA</span></div>
+            </div>
+            <div class="branch-card">
+              <div class="img-slot" data-img="eng-software--manutencao-refatoracao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--manutencao-refatoracao">🔧</span>
+                <div>
+                  <div class="branch-name">Manutenção e Refatoração</div>
+                  <div class="branch-latin">cuidar do código depois do lançamento</div>
+                </div>
+              </div>
+              <div class="branch-desc">Grande parte da vida de um sistema acontece depois do primeiro lançamento: corrigir defeitos, adaptar a novos ambientes e acrescentar recursos. Refatoração é melhorar a estrutura interna do código sem mudar seu comportamento externo, tema do livro de Martin Fowler (1999). A metáfora da dívida técnica, de Ward Cunningham, descreve o custo futuro de atalhos tomados hoje — e os code smells são sinais de que o código pede cuidado.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Refatoração</span><span class="branch-topic-tag">Dívida técnica</span><span class="branch-topic-tag">Code smells</span><span class="branch-topic-tag">Código legado</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('dev-web', 'Desenvolvimento Web')" style="cursor: pointer">
+              <div class="img-slot" data-img="eng-software--desenvolvimento-web" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="eng-software--desenvolvimento-web">🌐</span>
+                <div>
+                  <div class="branch-name">Desenvolvimento Web</div>
+                  <div class="branch-latin">o site e o sistema que rodam no navegador</div>
+                </div>
+              </div>
+              <div class="branch-desc">A criação de sites e sistemas que rodam no navegador: a estrutura (HTML), a aparência (CSS) e o comportamento (JavaScript) — do site estático à aplicação com dados.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">HTML</span><span class="branch-topic-tag">CSS</span><span class="branch-topic-tag">JavaScript</span><span class="branch-topic-tag">Criar sites</span><span class="branch-topic-tag">Sistemas</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+        </div>
+        <!-- /panel-engsoft-topicos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-engsoft-cronologia">
+          <div class="sec-title">Cronologia da Engenharia de Software</div>
+          <div class="sec-subtitle">De 1968 à entrega contínua — os marcos da disciplina</div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1968</div>
+              <div class="hist-event">A conferência da OTAN e o nome da disciplina</div>
+              <div class="hist-detail">Em outubro de 1968, a conferência da OTAN em Garmisch (Alemanha) reuniu pesquisadores e profissionais para discutir a chamada crise do software — projetos atrasados, caros e pouco confiáveis — e consagrou o termo engenharia de software. O relatório foi editado por Peter Naur e Brian Randell. No mesmo ano, Edsger Dijkstra publicou a carta sobre o comando goto, marco da programação estruturada.</div>
+              <div class="hist-names"><span class="hist-name-tag">OTAN</span><span class="hist-name-tag">Garmisch</span><span class="hist-name-tag">Naur</span><span class="hist-name-tag">Randell</span><span class="hist-name-tag">Dijkstra</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1970–1975</div>
+              <div class="hist-event">Cascata, módulos e o homem-mês</div>
+              <div class="hist-detail">Winston Royce descreve em 1970 um fluxo sequencial de desenvolvimento (depois chamado de cascata) e já aponta seus riscos. Em 1972, David Parnas propõe decompor sistemas em módulos que escondem decisões de projeto. Em 1975, Fred Brooks publica The Mythical Man-Month, com a lei de Brooks: acrescentar pessoas a um projeto atrasado tende a atrasá-lo ainda mais.</div>
+              <div class="hist-names"><span class="hist-name-tag">Royce</span><span class="hist-name-tag">Parnas</span><span class="hist-name-tag">Brooks</span><span class="hist-name-tag">Lei de Brooks</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1994</div>
+              <div class="hist-event">Design Patterns — a Gangue dos Quatro</div>
+              <div class="hist-detail">Erich Gamma, Richard Helm, Ralph Johnson e John Vlissides publicam Design Patterns: Elements of Reusable Object-Oriented Software, que cataloga 23 padrões de projeto e dá aos desenvolvedores um vocabulário comum para falar de design.</div>
+              <div class="hist-names"><span class="hist-name-tag">GoF</span><span class="hist-name-tag">23 padrões</span><span class="hist-name-tag">Orientação a objetos</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1995–1999</div>
+              <div class="hist-event">Scrum e Extreme Programming</div>
+              <div class="hist-detail">Ken Schwaber e Jeff Sutherland apresentam o Scrum no OOPSLA de 1995. Kent Beck publica Extreme Programming Explained em 1999, reunindo práticas como programação em par, testes automatizados e integração frequente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Scrum</span><span class="hist-name-tag">Schwaber</span><span class="hist-name-tag">Sutherland</span><span class="hist-name-tag">Kent Beck</span><span class="hist-name-tag">XP</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2001</div>
+              <div class="hist-event">O Manifesto Ágil</div>
+              <div class="hist-detail">Em fevereiro de 2001, dezessete desenvolvedores reunidos em Snowbird (Utah) assinam o Manifesto para o Desenvolvimento Ágil de Software, com quatro valores e doze princípios que reposicionam o foco em pessoas, software funcionando, colaboração e adaptação.</div>
+              <div class="hist-names"><span class="hist-name-tag">Snowbird</span><span class="hist-name-tag">17 signatários</span><span class="hist-name-tag">Agilidade</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2005–2008</div>
+              <div class="hist-event">Git e o código social</div>
+              <div class="hist-detail">Linus Torvalds cria o Git em 2005 para gerenciar o desenvolvimento do kernel Linux. Em 2008, o GitHub é lançado e transforma o repositório em espaço de colaboração aberta, com forks e pull requests.</div>
+              <div class="hist-names"><span class="hist-name-tag">Git</span><span class="hist-name-tag">Linus Torvalds</span><span class="hist-name-tag">GitHub</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2009–2010</div>
+              <div class="hist-event">DevOps e entrega contínua</div>
+              <div class="hist-detail">Em 2009, a primeira DevOpsDays, organizada por Patrick Debois em Gante (Bélgica), dá nome ao movimento DevOps. Em 2010, Jez Humble e David Farley publicam Continuous Delivery, que sistematiza a automação de build, teste e implantação.</div>
+              <div class="hist-names"><span class="hist-name-tag">Patrick Debois</span><span class="hist-name-tag">DevOpsDays</span><span class="hist-name-tag">Humble</span><span class="hist-name-tag">Farley</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2018</div>
+              <div class="hist-event">Accelerate e as métricas DORA</div>
+              <div class="hist-detail">Nicole Forsgren, Jez Humble e Gene Kim publicam Accelerate, baseado na pesquisa State of DevOps, que relaciona práticas técnicas e de gestão ao desempenho de entrega das equipes.</div>
+              <div class="hist-names"><span class="hist-name-tag">Forsgren</span><span class="hist-name-tag">DORA</span><span class="hist-name-tag">Accelerate</span></div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-engsoft-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-engsoft-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este ramo</div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Pressman</div>
+              <div class="ref-info">
+                <div class="ref-title">Engenharia de Software: Uma Abordagem Profissional</div>
+                <div class="ref-author">Roger S. Pressman · Bruce R. Maxim · AMGH</div>
+                <div class="ref-note">Livro-texto clássico dos cursos de computação — cobre processo, requisitos, design, testes e gestão de projetos num único volume.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Sommerville</div>
+              <div class="ref-info">
+                <div class="ref-title">Engenharia de Software</div>
+                <div class="ref-author">Ian Sommerville · Pearson</div>
+                <div class="ref-note">Outro texto-base da área, com foco em processos, sistemas críticos e engenharia de requisitos.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Brooks</div>
+              <div class="ref-info">
+                <div class="ref-title">The Mythical Man-Month</div>
+                <div class="ref-author">Frederick P. Brooks Jr. · 1975 · Addison-Wesley</div>
+                <div class="ref-note">Ensaios sobre a gestão de grandes projetos de software, do qual saiu a lei de Brooks. Publicado no Brasil como O Mítico Homem-Mês.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">GoF</div>
+              <div class="ref-info">
+                <div class="ref-title">Design Patterns</div>
+                <div class="ref-author">Gamma · Helm · Johnson · Vlissides · 1994 · Addison-Wesley</div>
+                <div class="ref-note">O catálogo de 23 padrões de projeto que deu nome ao assunto. Publicado no Brasil como Padrões de Projeto.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">McConnell</div>
+              <div class="ref-info">
+                <div class="ref-title">Code Complete</div>
+                <div class="ref-author">Steve McConnell · 1993 (2ª ed. 2004) · Microsoft Press</div>
+                <div class="ref-note">Guia prático de construção de software: nomes, funções, estrutura de código, depuração e qualidade.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Martin</div>
+              <div class="ref-info">
+                <div class="ref-title">Clean Code</div>
+                <div class="ref-author">Robert C. Martin · 2008 · Prentice Hall</div>
+                <div class="ref-note">Defende código legível como requisito profissional, com exemplos de limpeza e refatoração. Publicado no Brasil como Código Limpo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Fowler</div>
+              <div class="ref-info">
+                <div class="ref-title">Refactoring</div>
+                <div class="ref-author">Martin Fowler · 1999 (2ª ed. 2018) · Addison-Wesley</div>
+                <div class="ref-note">Catálogo de refatorações — passos pequenos e seguros para melhorar o código sem mudar seu comportamento.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Forsgren</div>
+              <div class="ref-info">
+                <div class="ref-title">Accelerate</div>
+                <div class="ref-author">Nicole Forsgren · Jez Humble · Gene Kim · 2018 · IT Revolution</div>
+                <div class="ref-note">Apresenta os resultados da pesquisa DORA e as práticas ligadas a equipes de alto desempenho em entrega de software.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-engsoft-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-engsoft-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por tópico — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="engsoft-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Personagem</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="engsoft-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Requisitos">Requisitos</option>
+                <option value="Arquitetura e Design">Arquitetura e Design</option>
+                <option value="Padrões de Projeto">Padrões de Projeto</option>
+                <option value="Metodologias">Metodologias</option>
+                <option value="Testes e Qualidade">Testes e Qualidade</option>
+                <option value="Controle de Versão">Controle de Versão</option>
+                <option value="CI e DevOps">CI e DevOps</option>
+                <option value="Manutenção">Manutenção</option>
+                <option value="Desenvolvimento Web">Desenvolvimento Web</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="engsoft-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteEngSoft()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="engsoft-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesEngSoft('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesEngSoft('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesEngSoft('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesEngSoft('personagem', this)">Personagens</button>
+            <button class="notes-filter-btn" onclick="filterNotesEngSoft('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesEngSoft('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="engsoft-notes-list"></div>
+        </div>
+        <!-- /panel-engsoft-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-engsoft-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon">🧩</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Engenharia de Software serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante da página.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Qual Padrão de Projeto?</span>
+              <span class="game-coming-tag">Requisito ou Detalhe?</span>
+              <span class="game-coming-tag">Linha do Tempo do Software</span>
+              <span class="game-coming-tag">Git: Certo ou Errado?</span>
+              <span class="game-coming-tag">Bug ou Funcionalidade?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-engsoft-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-eng-software -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('eng-software', 'Engenharia de Software'); });</script>
+  </body>
+</html>

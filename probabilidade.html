@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Probabilidade — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="probabilidade">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: PROBABILIDADE ════ -->
+    <div class="view" id="view-probabilidade">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Probabilitas</em><br />— a medida do incerto.</h1>
+            <p class="mat-hero-desc">Do latim <em>probabilitas</em>, "qualidade do que pode ser provado, credibilidade". A ciência que quantifica a incerteza — atribuindo números à chance de eventos ocorrerem. Fundamento da estatística, da física quântica, da inteligência artificial e de qualquer raciocínio rigoroso sob incerteza.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~400</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="prob-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabProb('prob-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabProb('prob-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabProb('prob-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabProb('prob-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabProb('prob-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-prob-ramos">
+          <div class="sec-title">Ramos da Probabilidade</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--probabilidade-classica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--probabilidade-classica">🎲</span>
+                <div>
+                  <div class="branch-name">Probabilidade Clássica</div>
+                  <div class="branch-latin">aequalis eventus · casos igualmente prováveis</div>
+                </div>
+              </div>
+              <div class="branch-desc">O modelo fundador, formalizado por Laplace: a probabilidade de um evento é a razão entre casos favoráveis e casos totais igualmente prováveis. Espaços amostrais finitos, eventos, operações com conjuntos (união, interseção, complemento) e as primeiras regras de contagem (permutações, combinações) constituem sua base. É o ponto de partida de todo estudo de probabilidade — jogos de azar, urnas e dados são seus laboratórios clássicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Espaço amostral</span><span class="branch-topic-tag">Eventos</span><span class="branch-topic-tag">Regra de Laplace</span><span class="branch-topic-tag">Combinatória</span><span class="branch-topic-tag">Complementar</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--teoria-axiomatica-da-probabilidade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--teoria-axiomatica-da-probabilidade">📐</span>
+                <div>
+                  <div class="branch-name">Teoria Axiomática da Probabilidade</div>
+                  <div class="branch-latin">axioma · fundamentos rigorosos</div>
+                </div>
+              </div>
+              <div class="branch-desc">A formalização rigorosa da probabilidade por Kolmogorov (1933) — três axiomas simples sobre os quais toda a teoria é construída: não-negatividade, normalização (P(Ω) = 1) e aditividade contável. Espaços de probabilidade, σ-álgebras e medidas de probabilidade são seus objetos matemáticos. Permite estender a probabilidade a espaços contínuos e infinitos com rigor analítico completo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Axiomas de Kolmogorov</span><span class="branch-topic-tag">σ-álgebra</span><span class="branch-topic-tag">Medida de probabilidade</span><span class="branch-topic-tag">Espaço mensurável</span><span class="branch-topic-tag">Aditividade contável</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--probabilidade-condicional-e-independencia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--probabilidade-condicional-e-independencia">🔗</span>
+                <div>
+                  <div class="branch-name">Probabilidade Condicional e Independência</div>
+                  <div class="branch-latin">conditio · a probabilidade que depende</div>
+                </div>
+              </div>
+              <div class="branch-desc">A probabilidade condicional P(A|B) — "a probabilidade de A dado que B ocorreu" — é um dos conceitos mais fundamentais e contraintuitivos da probabilidade. O Teorema de Bayes (P(A|B) = P(B|A)·P(A) / P(B)) conecta probabilidade direta e inversa e é a base do raciocínio bayesiano. Independência estocástica (P(A∩B) = P(A)·P(B)) simplifica cálculos e fundamenta modelos estatísticos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Probabilidade condicional</span><span class="branch-topic-tag">Teorema de Bayes</span><span class="branch-topic-tag">Independência</span><span class="branch-topic-tag">Lei da probabilidade total</span><span class="branch-topic-tag">Paradoxo de Monty Hall</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--variaveis-aleatorias-e-distribuicoes" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--variaveis-aleatorias-e-distribuicoes">📊</span>
+                <div>
+                  <div class="branch-name">Variáveis Aleatórias e Distribuições</div>
+                  <div class="branch-latin">variabilis aleatoria · quantificar o acaso</div>
+                </div>
+              </div>
+              <div class="branch-desc">Uma variável aleatória mapeia resultados do espaço amostral em números reais. Distribuições discretas clássicas: Bernoulli, Binomial, Geométrica, Poisson. Distribuições contínuas: Uniforme, Normal (Gaussiana), Exponencial, Gamma, Beta. A função de distribuição acumulada (FDA), a função de densidade de probabilidade (FDP) e os momentos (esperança, variância) caracterizam completamente uma distribuição.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Distribuição Normal</span><span class="branch-topic-tag">Binomial</span><span class="branch-topic-tag">Poisson</span><span class="branch-topic-tag">Esperança</span><span class="branch-topic-tag">Variância</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--teoremas-limites" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--teoremas-limites">∞</span>
+                <div>
+                  <div class="branch-name">Teoremas Limites</div>
+                  <div class="branch-latin">convergentia · o comportamento no infinito</div>
+                </div>
+              </div>
+              <div class="branch-desc">Os grandes teoremas que descrevem o comportamento de sequências de variáveis aleatórias. A Lei dos Grandes Números (LGN) garante que a média amostral converge para a esperança com amostras grandes — fundamento da estatística frequentista. O Teorema Central do Limite (TCL) afirma que a soma de variáveis aleatórias independentes converge para a distribuição Normal — explicando por que a Normal aparece em toda a natureza e na ciência.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Lei dos Grandes Números</span><span class="branch-topic-tag">Teorema Central do Limite</span><span class="branch-topic-tag">Convergência em probabilidade</span><span class="branch-topic-tag">Convergência em distribuição</span><span class="branch-topic-tag">Distribuição Normal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--processos-estocasticos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--processos-estocasticos">🔄</span>
+                <div>
+                  <div class="branch-name">Processos Estocásticos</div>
+                  <div class="branch-latin">stochastikos · o aleatório no tempo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estudam coleções de variáveis aleatórias indexadas pelo tempo — a evolução do acaso. Cadeias de Markov (processos sem memória — o futuro depende só do presente) são o modelo mais fundamental. Movimento Browniano (Wiener) modela flutuações contínuas — base das finanças quantitativas (opções, Black-Scholes) e da física estatística. Processos de Poisson, filas e martingales completam o arsenal fundamental.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cadeias de Markov</span><span class="branch-topic-tag">Movimento Browniano</span><span class="branch-topic-tag">Processo de Poisson</span><span class="branch-topic-tag">Martingale</span><span class="branch-topic-tag">Filas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--probabilidade-bayesiana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--probabilidade-bayesiana">🧠</span>
+                <div>
+                  <div class="branch-name">Probabilidade Bayesiana</div>
+                  <div class="branch-latin">prior et posterior · atualizar crenças com evidência</div>
+                </div>
+              </div>
+              <div class="branch-desc">A interpretação bayesiana trata probabilidade como grau de crença racional — não como frequência de longo prazo. O Teorema de Bayes é o mecanismo de atualização: prior (crença antes da evidência) × verossimilhança = posterior (crença após a evidência). Fundamento da inferência bayesiana, das redes bayesianas, do aprendizado de máquina probabilístico e do raciocínio científico rigoroso sob incerteza.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Prior e posterior</span><span class="branch-topic-tag">Verossimilhança</span><span class="branch-topic-tag">Inferência bayesiana</span><span class="branch-topic-tag">Redes bayesianas</span><span class="branch-topic-tag">MCMC</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--teoria-dos-jogos-estocasticos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--teoria-dos-jogos-estocasticos">🎮</span>
+                <div>
+                  <div class="branch-name">Teoria dos Jogos Estocásticos</div>
+                  <div class="branch-latin">ludus stochasticus · estratégia sob incerteza</div>
+                </div>
+              </div>
+              <div class="branch-desc">Combina teoria dos jogos e probabilidade para analisar decisões estratégicas sob incerteza — jogos onde os resultados são aleatórios e os agentes escolhem estratégias mistas (distribuições de probabilidade sobre ações puras). Estratégias de Nash em jogos mistos, jogos de matriz, o dilema do prisioneiro estocástico e aplicações em economia, biologia evolutiva e ciência da computação (algoritmos de busca aleatória).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Estratégias mistas</span><span class="branch-topic-tag">Equilíbrio de Nash</span><span class="branch-topic-tag">Jogos de matriz</span><span class="branch-topic-tag">Biologia evolutiva</span><span class="branch-topic-tag">Decisão sob risco</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--probabilidade-em-fisica-e-mecanica-quantica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--probabilidade-em-fisica-e-mecanica-quantica">⚛️</span>
+                <div>
+                  <div class="branch-name">Probabilidade em Física e Mecânica Quântica</div>
+                  <div class="branch-latin">quanta · o acaso fundamental da natureza</div>
+                </div>
+              </div>
+              <div class="branch-desc">Na mecânica quântica, a probabilidade não é uma limitação do conhecimento humano — é uma propriedade fundamental da natureza. A função de onda |ψ⟩ é uma amplitude de probabilidade; a regra de Born dá a probabilidade de medir um valor. A física estatística (Boltzmann, Maxwell) usa probabilidade para derivar a termodinâmica de sistemas com 10²³ partículas. Einstein protestou que "Deus não joga dados" — Bohr e o experimento refutaram-no.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Função de onda</span><span class="branch-topic-tag">Regra de Born</span><span class="branch-topic-tag">Física estatística</span><span class="branch-topic-tag">Maxwell-Boltzmann</span><span class="branch-topic-tag">Princípio da incerteza</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="probabilidade--probabilidade-computacional-e-simulacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="probabilidade--probabilidade-computacional-e-simulacao">🤖</span>
+                <div>
+                  <div class="branch-name">Probabilidade Computacional e Simulação</div>
+                  <div class="branch-latin">computatio aleatoria · simular o acaso</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica probabilidade a algoritmos e computação — números pseudoaleatórios, simulações de Monte Carlo, algoritmos aleatorizados e aprendizado de máquina probabilístico. Monte Carlo (von Neumann, Ulam, 1940s) usa amostragem aleatória para aproximar integrais e soluções de problemas intratáveis analiticamente. Modelos probabilísticos gráficos (redes bayesianas, campos de Markov) são a espinha dorsal da IA moderna.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Monte Carlo</span><span class="branch-topic-tag">Números pseudoaleatórios</span><span class="branch-topic-tag">Algoritmos aleatorizados</span><span class="branch-topic-tag">Modelos gráficos</span><span class="branch-topic-tag">MCMC</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Clássica</span><span class="conn-arrow">→</span><span class="conn-node root">Axiomática</span><span class="conn-arrow">→</span><span class="conn-node">Var. Aleatórias</span><span class="conn-arrow">→</span><span class="conn-node">Teoremas Limites</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Condicional · Bayes</span><span class="conn-arrow">→</span><span class="conn-node root">Bayesiana</span><span class="conn-arrow">↔</span><span class="conn-node">Comp. Estocástica</span><span class="conn-arrow">↔</span><span class="conn-node">Monte Carlo</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Processos Estocásticos</span><span class="conn-arrow">↔</span><span class="conn-node">Física Quântica</span><span class="conn-arrow">·</span><span class="conn-node">Jogos Estocásticos</span><span class="conn-arrow">↔</span><span class="conn-node">Estatística</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-prob-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-prob-cronologia">
+          <div class="sec-title">Cronologia da Probabilidade</div>
+          <div class="sec-subtitle">Dos jogos de azar à mecânica quântica</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A teoria das probabilidades é, no fundo, apenas bom senso reduzido a cálculo."</div>
+            <div class="quote-author">— Pierre-Simon Laplace, <em>Théorie Analytique des Probabilités</em>, 1812</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XVI</div>
+              <div class="hist-event">Pré-história da Probabilidade — Jogos, Sorte e Adivinhação</div>
+              <div class="hist-detail">Milênios antes do cálculo formal, humanos jogavam dados e apostavam. Astrágalos (ossos de tornozelo de ovelha) usados como dados encontrados em sítios arqueológicos com mais de 5000 anos. Os gregos e romanos apostavam extensivamente mas nunca desenvolveram uma teoria matemática do acaso — talvez por rejeição filosófica ao aleatório ou por desinteresse em prever o que os deuses controlavam. Cardano (~1560) é o primeiro a tentar um tratamento matemático em <em>Liber de Ludo Aleae</em> (publicado postumamente em 1663) — calcula probabilidades de dados com erros mas inova na abordagem.</div>
+              <div class="hist-names"><span class="hist-name-tag">Astrágalos</span><span class="hist-name-tag">Cardano</span><span class="hist-name-tag">Dados romanos</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1654</div>
+              <div class="hist-event">Pascal e Fermat — O Nascimento da Probabilidade Moderna</div>
+              <div class="hist-detail">O cavaleiro de Méré, jogador compulsivo, apresenta a Pascal dois problemas sobre jogos de azar. Pascal troca cartas com Fermat no verão de 1654 — correspondência considerada o momento fundador da teoria das probabilidades. O "problema da partilha" (como dividir o prêmio de um jogo interrompido?) leva à descoberta do triângulo de Pascal e das combinações. Pascal desenvolve o "argumento das apostas" — a primeira aplicação de esperança matemática a uma decisão filosófica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Pascal</span><span class="hist-name-tag">Fermat</span><span class="hist-name-tag">Problema da partilha</span><span class="hist-name-tag">Esperança matemática</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1657–1713</div>
+              <div class="hist-event">Huygens, Bernoulli e as Primeiras Obras Sistemáticas</div>
+              <div class="hist-detail">Huygens publica <em>De Ratiociniis in Ludo Aleae</em> (1657) — o primeiro tratado publicado de probabilidade, introduzindo o conceito de valor esperado. Jacob Bernoulli trabalha durante décadas em <em>Ars Conjectandi</em> (publicado póstumo em 1713) — a primeira grande obra sistemática de probabilidade. Bernoulli demonstra a Lei dos Grandes Números (LGN) e estende a probabilidade a problemas civis, morais e econômicos. Introduz a distribuição binomial e os números de Bernoulli.</div>
+              <div class="hist-names"><span class="hist-name-tag">Huygens</span><span class="hist-name-tag">Jacob Bernoulli</span><span class="hist-name-tag">Ars Conjectandi</span><span class="hist-name-tag">Lei dos Grandes Números</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1718–1812</div>
+              <div class="hist-event">De Moivre, Bayes e Laplace — A Era Clássica</div>
+              <div class="hist-detail">De Moivre publica <em>The Doctrine of Chances</em> (1718) e descobre o precursor do Teorema Central do Limite — a distribuição Normal como limite da Binomial. O Reverendo Thomas Bayes formula o teorema que leva seu nome (~1763, publicado postumamente por Price) — como atualizar probabilidades com novas evidências. Laplace sistematiza e generaliza tudo em <em>Théorie Analytique des Probabilités</em> (1812), formaliza a regra clássica e aplica probabilidade à astronomia, à demografia e à justiça.</div>
+              <div class="hist-names"><span class="hist-name-tag">De Moivre</span><span class="hist-name-tag">Thomas Bayes</span><span class="hist-name-tag">Laplace</span><span class="hist-name-tag">Teorema de Bayes</span><span class="hist-name-tag">Distribuição Normal</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1820–1900</div>
+              <div class="hist-event">Gauss, Galton e a Probabilidade na Ciência</div>
+              <div class="hist-detail">Gauss usa a distribuição Normal para análise de erros em medições astronômicas — método dos mínimos quadrados. Quetelet aplica probabilidade à "física social" — o homem médio como ideal estatístico. Galton descobre a regressão à média e inventa a correlação. Chebyshev prova versões mais gerais da LGN e forma Markov como aluno. Maxwell e Boltzmann desenvolvem a física estatística — probabilidade como fundamento da termodinâmica, derivando pressão, temperatura e entropia de movimentos moleculares aleatórios.</div>
+              <div class="hist-names"><span class="hist-name-tag">Gauss</span><span class="hist-name-tag">Galton</span><span class="hist-name-tag">Chebyshev</span><span class="hist-name-tag">Maxwell</span><span class="hist-name-tag">Boltzmann</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1933</div>
+              <div class="hist-event">Markov, Einstein e a Caminhada Aleatória</div>
+              <div class="hist-detail">Markov formaliza as cadeias de Markov (~1906) — processos sem memória com aplicações imensas em linguística, biologia e computação. Einstein explica o movimento Browniano (1905) usando probabilidade — confirmação experimental da existência dos átomos e fundação dos processos estocásticos contínuos. Wiener matematiza o movimento Browniano rigorosamente (~1923). Borel e Cantelli provam lemas fundamentais de convergência. A mecânica quântica (Heisenberg, Schrödinger, Born, 1925–27) torna a probabilidade a linguagem da física fundamental.</div>
+              <div class="hist-names"><span class="hist-name-tag">Markov</span><span class="hist-name-tag">Einstein</span><span class="hist-name-tag">Wiener</span><span class="hist-name-tag">Heisenberg</span><span class="hist-name-tag">Born</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1933–1960</div>
+              <div class="hist-event">Kolmogorov e a Axiomatização Rigorosa</div>
+              <div class="hist-detail">Andrei Kolmogorov publica <em>Grundbegriffe der Wahrscheinlichkeitsrechnung</em> (1933) — os três axiomas que fundam a probabilidade na teoria da medida e encerram décadas de debate sobre seus fundamentos. A probabilidade torna-se um ramo rigoroso da matemática. Von Neumann e Ulam inventam o Método de Monte Carlo no Projeto Manhattan (~1944–46) para simular difusão de nêutrons — algoritmo que hoje pervade ciência, finanças e IA. Shannon publica a teoria da informação (1948) — entropia como medida de incerteza.</div>
+              <div class="hist-names"><span class="hist-name-tag">Kolmogorov</span><span class="hist-name-tag">Von Neumann</span><span class="hist-name-tag">Ulam</span><span class="hist-name-tag">Shannon</span><span class="hist-name-tag">Monte Carlo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1960 – Presente</div>
+              <div class="hist-event">Finanças Quânticas, IA Probabilística e a Era Bayesiana</div>
+              <div class="hist-detail">Black, Scholes e Merton (1973) aplicam o movimento Browniano à precificação de opções financeiras — Nobel de Economia 1997. Kahneman e Tversky (1974–1979) demonstram que humanos são maus intuitores de probabilidade — vieses sistemáticos como heurística da disponibilidade e ancoragem. A revolução bayesiana invade estatística, machine learning e IA nos anos 1990–2000. Modelos de linguagem (GPT) e redes neurais profundas são máquinas probabilísticas. A computação quântica usa amplitude de probabilidade como recurso computacional.</div>
+              <div class="hist-names"><span class="hist-name-tag">Black-Scholes</span><span class="hist-name-tag">Kahneman · Tversky</span><span class="hist-name-tag">Inferência bayesiana</span><span class="hist-name-tag">Redes neurais</span><span class="hist-name-tag">Computação quântica</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Deus não joga dados com o universo." — Einstein. "Pare de dizer a Deus o que fazer." — Bohr.</div>
+            <div class="quote-author">— Debate entre Einstein e Bohr sobre mecânica quântica, séc. XX</div>
+          </div>
+        </div>
+        <!-- /panel-prob-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-prob-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A probabilidade não existe." (A probabilidade objetiva não existe — só há graus de crença.)</div>
+            <div class="quote-author">— Bruno de Finetti, <em>Theory of Probability</em>, 1970</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Kolmogorov</div>
+              <div class="ref-info">
+                <div class="ref-title">Foundations of the Theory of Probability</div>
+                <div class="ref-author">Andrei N. Kolmogorov · 1933 (trad. inglesa 1950) · Chelsea Publishing</div>
+                <div class="ref-note">O livro mais importante da história da probabilidade — 70 páginas que fundam toda a teoria moderna. Kolmogorov usa a teoria da medida para axiomatizar a probabilidade de forma rigorosa e definitiva. Leitura técnica mas acessível para quem tem análise real. A tradução inglesa de 1950 está disponível e ainda é a referência primária — qualquer curso sério de probabilidade repousa sobre estas páginas.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Feller</div>
+              <div class="ref-info">
+                <div class="ref-title">An Introduction to Probability Theory and Its Applications (Vol. I e II)</div>
+                <div class="ref-author">William Feller · 1950 · Wiley</div>
+                <div class="ref-note">O tratado mais influente e elegante de probabilidade do séc. XX. Feller combina rigor matemático com intuição física e uma prosa extraordinária — raríssimo em textos de matemática. O Volume I cobre probabilidade discreta; o Volume II, processos estocásticos e análise. Leitura obrigatória para qualquer matematicamente sério interessado em probabilidade — Feller ensina tanto o "como" quanto o "por quê".</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Ross</div>
+              <div class="ref-info">
+                <div class="ref-title">A First Course in Probability</div>
+                <div class="ref-author">Sheldon M. Ross · 10ª ed. 2019 · Pearson</div>
+                <div class="ref-note">O livro-texto introdutório de probabilidade mais adotado em universidades americanas e brasileiras. Cobre combinatória, axiomas, variáveis aleatórias, distribuições, esperança, variância, geração de momentos, distribuições conjuntas e teoremas limites com clareza, exemplos ricos e exercícios graduados. Ponto de entrada ideal para quem tem cálculo e quer uma base sólida em probabilidade.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Jaynes</div>
+              <div class="ref-info">
+                <div class="ref-title">Probability Theory: The Logic of Science</div>
+                <div class="ref-author">E. T. Jaynes · 2003 (póstumo) · Cambridge University Press</div>
+                <div class="ref-note">A defesa mais apaixonada e rigorosa da interpretação bayesiana da probabilidade. Jaynes trata probabilidade como extensão da lógica — grau de crença racional, não frequência objetiva. Influenciou profundamente o aprendizado de máquina, a física e a estatística. Polêmico e brilhante — leitura transformadora para quem questiona a interpretação frequentista padrão. Disponível gratuitamente online.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Morin</div>
+              <div class="ref-info">
+                <div class="ref-title">Probability: For the Enthusiastic Beginner</div>
+                <div class="ref-author">David J. Morin · 2016 · Createspace</div>
+                <div class="ref-note">A introdução mais acessível e divertida à probabilidade escrita por um físico de Harvard. Cobre probabilidade discreta, distribuições, variáveis aleatórias e processos com clareza e humor — sem sacrificar o rigor. Ideal para quem quer mais que um curso universitário padrão mas menos que Feller. Repleto de paradoxos, problemas contraintuitivos e conexões com a física — incluindo mecânica quântica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Durrett</div>
+              <div class="ref-info">
+                <div class="ref-title">Probability: Theory and Examples</div>
+                <div class="ref-author">Rick Durrett · 5ª ed. 2019 · Cambridge University Press</div>
+                <div class="ref-note">O texto padrão de probabilidade em nível de pós-graduação nas melhores universidades americanas. Cobre teoria da medida, convergência, martingales, cadeias de Markov, processos estocásticos e teoremas limites com rigor pleno. A 5ª edição está disponível gratuitamente no site do autor. Para quem quer dominar probabilidade de forma matemática completa — após Cálculo, Análise Real e talvez Ross.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-prob-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-prob-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="prob-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="teorema">Teorema</option>
+                <option value="exemplo">Exemplo</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="prob-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Clássica">Probabilidade Clássica</option>
+                <option value="Axiomática">Teoria Axiomática</option>
+                <option value="Condicional">Probabilidade Condicional e Independência</option>
+                <option value="Variáveis Aleatórias">Variáveis Aleatórias e Distribuições</option>
+                <option value="Teoremas Limites">Teoremas Limites</option>
+                <option value="Processos Estocásticos">Processos Estocásticos</option>
+                <option value="Bayesiana">Probabilidade Bayesiana</option>
+                <option value="Jogos Estocásticos">Teoria dos Jogos Estocásticos</option>
+                <option value="Física Quântica">Probabilidade em Física Quântica</option>
+                <option value="Computacional">Probabilidade Computacional</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="prob-note-textarea" placeholder="Escreva sua definição, teorema, exemplo ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteProb()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="prob-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesProb('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesProb('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesProb('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotesProb('teorema', this)">Teoremas</button>
+            <button class="notes-filter-btn" onclick="filterNotesProb('exemplo', this)">Exemplos</button>
+            <button class="notes-filter-btn" onclick="filterNotesProb('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="prob-notes-list"></div>
+        </div>
+        <!-- /panel-prob-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-prob-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="zoologia--minijogos">🎲</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Probabilidade serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Qual a Probabilidade?</span>
+              <span class="game-coming-tag">Monty Hall</span>
+              <span class="game-coming-tag">Distribuição Misteriosa</span>
+              <span class="game-coming-tag">Aplique Bayes</span>
+              <span class="game-coming-tag">Paradoxo ou Não?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-prob-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-probabilidade -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('probabilidade', 'Probabilidade'); });</script>
+  </body>
+</html>

@@ -1,0 +1,1655 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Álgebra — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="algebra">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ══════════════════════════════════════════════════════════
+     VIEW — ÁLGEBRA
+══════════════════════════════════════════════════════════ -->
+    <div class="view" id="view-algebra">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Al-jabr</div>
+            <h1 class="mat-hero-title"><em>Algebra</em><br />— a restauração do desconhecido.</h1>
+            <p class="mat-hero-desc">Do árabe <em>al-jabr</em>, "a restauração". O estudo de símbolos e das regras para manipulá-los — generaliza a Aritmética, tornando possível afirmar verdades sobre todos os números ao mesmo tempo.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">23</span><span class="mat-stat-label">Seções</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="alg-done-count">0</span><span class="mat-stat-label">Concluídas</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="alg-topics-count">0</span><span class="mat-stat-label">Tópicos</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="arit-tabs-bar">
+        <div class="arit-tabs-inner">
+          <button class="arit-page-tab active" onclick="switchAlgTab('secoes', this)">Seções</button>
+          <button class="arit-page-tab" onclick="switchAlgTab('algebristas', this)">Grandes Algebristas</button>
+          <button class="arit-page-tab" onclick="switchAlgTab('referencias', this)">Referências</button>
+          <button class="arit-page-tab" onclick="switchAlgTab('mentes', this)">Mentes Brilhantes</button>
+          <button class="arit-page-tab" onclick="switchAlgTab('contos', this)">Contos da Álgebra</button>
+          <button class="arit-page-tab" onclick="switchAlgTab('minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <!-- PAINEL SEÇÕES -->
+      <div class="arit-view-panel active" id="alg-panel-secoes">
+        <div class="arit-layout">
+          <aside class="arit-sidebar">
+            <div class="arit-sidebar-title">Álgebra</div>
+            <nav id="alg-nav"></nav>
+            <div style="margin-top: 18px; border-top: 1px solid var(--border); padding-top: 12px">
+              <div style="display: flex; justify-content: space-between; font-family: 'Courier Prime', monospace; font-size: 9px; color: var(--ink4); text-transform: uppercase; letter-spacing: 1px; padding: 4px 0"><span>Concluídas</span><span id="alg-done-sidebar">0</span></div>
+              <div style="display: flex; justify-content: space-between; font-family: 'Courier Prime', monospace; font-size: 9px; color: var(--ink4); text-transform: uppercase; letter-spacing: 1px; padding: 4px 0"><span>Tópicos</span><span id="alg-topics-sidebar">0</span></div>
+            </div>
+          </aside>
+          <main class="arit-content" id="alg-content">
+            <!-- SEC 1 -->
+            <div class="arit-section active" id="alg-sec-0">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 1</div>
+                <div class="arit-sec-title">O que é Álgebra?</div>
+                <div class="arit-sec-intro">Gelfand: "Álgebra é o estudo de padrões numéricos — equações e identidades são afirmações sobre todos os números de uma vez." Hall: "A Álgebra estende a Aritmética substituindo números por letras, tornando possível enunciar verdades gerais." A palavra vem de <em>al-jabr</em> — a restauração de um membro quebrado de uma equação.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-0">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-0" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-0">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 0);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Da Aritmética à Álgebra — a passagem para o geral</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Álgebra nasce quando letras substituem números específicos, permitindo enunciar leis válidas para todos os números ao mesmo tempo. A identidade (a+b)² = a²+2ab+b² não afirma um cálculo — afirma uma estrutura universal.</div>
+                    <div class="topic-section-label">Gelfand &amp; Shen — Algebra (1993)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Na Aritmética, 3+5=8 é um fato. Na Álgebra, a+b=b+a é uma lei — válida para qualquer a e b. A passagem é de instâncias para padrões.</div>
+                      <div class="topic-example">Gelfand: "Álgebra permite dizer 'para todo x, x²≥0' — afirmação impossível de verificar caso a caso, mas demonstrável algebricamente de uma só vez."</div>
+                      <div class="topic-example">A letra não é uma variável misteriosa — é um representante genérico. Herstein: "a abstração algébrica não é complicação, é simplificação: uma prova em vez de infinitas verificações."</div>
+                    </div>
+                    <div class="topic-section-label">Hall — Elementary Algebra for Schools (1887)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Hall distingue três usos da letra: (i) abreviação — m = metros; (ii) incógnita — encontre x tal que 2x=6; (iii) variável — a+b=b+a para todo a,b.</div>
+                      <div class="topic-example">A distinção entre incógnita e variável é crucial: em 2x=6, x tem valor único. Em (a+b)²=a²+2ab+b², a e b representam quaisquer números.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Aritmética (generalização)</span>
+                      <span class="topic-conn-tag mat">Lógica (quantificadores ∀, ∃)</span>
+                      <span class="topic-conn-tag real">Programação (variáveis)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 0);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Linguagem Algébrica — da frase ao símbolo</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">A linguagem algébrica comprime enunciados verbais em fórmulas manipuláveis. Traduzir entre língua natural e símbolo é a competência fundamental da Álgebra.</div>
+                    <div class="topic-section-label">Jacobs — Elementary Algebra (1979)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">"O dobro de um número aumentado de 5" → 2x+5. "Três vezes a diferença entre x e 4" → 3(x−4). Parênteses codificam prioridade.</div>
+                      <div class="topic-example">Jacobs: "O sinal de igualdade é uma balança — o que está à esquerda tem o mesmo valor que o que está à direita. Toda operação que mantém o equilíbrio é legítima."</div>
+                      <div class="topic-example">Erro clássico: "um número menos três vezes y" ≠ 3y−x, mas x−3y. A ordem das palavras importa tanto na língua quanto na fórmula.</div>
+                    </div>
+                    <div class="topic-section-label">Sullivan — Algebra and Trigonometry (2015)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Sullivan organiza expressões em: termos (3x², −2x, 5), coeficientes (3, −2), grau (maior expoente) e termos semelhantes (podem ser somados).</div>
+                      <div class="topic-example">Convenção PEMDAS: Parênteses → Expoentes → Multiplicação/Divisão → Adição/Subtração. Elimina ambiguidade e torna a notação universal.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Aritmética (operações)</span>
+                      <span class="topic-conn-tag real">Física (equações de movimento)</span>
+                      <span class="topic-conn-tag real">Economia (modelagem)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 0);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Al-Khwarizmi e a origem histórica</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">O <em>Kitāb al-mukhtaṣar fī ḥisāb al-jabr waʾl-muqābala</em> (c.820 d.C.) é o tratado fundador da Álgebra como disciplina. <em>Al-jabr</em> (restaurar) e <em>al-muqābala</em> (equilibrar) nomearam os dois movimentos fundamentais de manipulação de equações.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example"><em>Al-jabr</em>: transpor um termo subtraído para o outro lado como positivo. x−3=7 → x=7+3. "Restaurar" o membro quebrado.</div>
+                      <div class="topic-example"><em>Al-muqābala</em>: combinar termos semelhantes. 3x+6=x+2 → 2x=−4. Al-Khwarizmi classificou todas as equações de 1º e 2º grau em seis tipos.</div>
+                      <div class="topic-example">Deu algoritmos de solução para cada tipo — sem símbolos, com prosa geométrica rigorosa que seria traduzida para o latim e formaria a Álgebra europeia.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Geometria (justificativas visuais)</span>
+                      <span class="topic-conn-tag real">História da Matemática</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <span class="arit-progress-indicator">1 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(1)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 2 -->
+            <div class="arit-section" id="alg-sec-1">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 2</div>
+                <div class="arit-sec-title">Expressões Algébricas</div>
+                <div class="arit-sec-intro">Gelfand: "Uma expressão algébrica é uma receita de cálculo — especifica o que fazer com os números sem dizer quais são eles." Sullivan: dominar a simplificação de expressões é dominar a gramática da Álgebra.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-1">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-1" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-1">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 1);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Monômios, Binômios e Polinômios</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Monômio: um único termo (3x², −5y, 7). Binômio: dois termos (x+3, a²−b²). Polinômio: soma de monômios. Grau: maior expoente presente.</div>
+                    <div class="topic-section-label">Sullivan — Algebra and Trigonometry (2015)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">P(x) = 4x³−2x²+x−7 é polinômio de grau 3. Coeficiente líder = 4, termo constante = −7.</div>
+                      <div class="topic-example">Termos semelhantes: 3x² e −5x² somam → −2x². Já 3x² e 3x são distintos — não se somam.</div>
+                      <div class="topic-example">Hall: "A Álgebra possui a liberdade que a Aritmética não tem — podemos escrever a−b mesmo quando a &lt; b, deixando o resultado negativo para ser interpretado depois."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Funções (polinômios como funções)</span>
+                      <span class="topic-conn-tag real">Física (trajetórias polinomiais)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 1);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Operações com Expressões</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Soma e subtração: combinar termos semelhantes. Multiplicação: aplicar a distributiva sistematicamente (FOIL para binômios).</div>
+                    <div class="topic-section-label">Gelfand — Algebra (1993)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Adição: (3x²+2x−1)+(x²−5x+4) = 4x²−3x+3.</div>
+                      <div class="topic-example">FOIL: (x+3)(x−2) = x²−2x+3x−6 = x²+x−6.</div>
+                      <div class="topic-example">Gelfand: "A identidade (a+b)(a−b)=a²−b² revela que dois cálculos aparentemente diferentes produzem o mesmo resultado — esse é o poder da Álgebra."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Fatoração (operação inversa)</span>
+                      <span class="topic-conn-tag mat">Identidades Notáveis</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 1);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Identidades Notáveis</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Identidades são equações verdadeiras para todos os valores das variáveis — atalhos de cálculo e fundamentos de demonstração.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example"><strong>(a+b)² = a²+2ab+b²</strong> — quadrado da soma. Visualização: quadrado de lado (a+b) dividido em 4 regiões: a², ab, ab, b².</div>
+                      <div class="topic-example"><strong>(a−b)² = a²−2ab+b²</strong> — quadrado da diferença.</div>
+                      <div class="topic-example"><strong>(a+b)(a−b) = a²−b²</strong> — produto da soma pela diferença. Hall: "A mais elegante das identidades — revela que a diferença de quadrados sempre fatoriza."</div>
+                      <div class="topic-example"><strong>(a+b)³ = a³+3a²b+3ab²+b³</strong> — cubo da soma. Coeficientes 1,3,3,1 são a terceira linha do Triângulo de Pascal.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Fatoração (reverso das identidades)</span>
+                      <span class="topic-conn-tag mat">Combinatória (Triângulo de Pascal)</span>
+                      <span class="topic-conn-tag real">Geometria (visualização de áreas)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(0)">← Anterior</button>
+                <span class="arit-progress-indicator">2 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(2)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 3 -->
+            <div class="arit-section" id="alg-sec-2">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 3</div>
+                <div class="arit-sec-title">Equações do 1º Grau</div>
+                <div class="arit-sec-intro">Jacobs: "Uma equação é uma afirmação de igualdade entre duas expressões — resolver é encontrar o valor que a torna verdadeira." A equação linear é o instrumento central de modelagem desde a Antiguidade.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-2">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-2" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-2">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 2);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Propriedades da Igualdade e Resolução</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Equação linear: ax+b=c com a≠0. Propriedades: somar o mesmo a ambos os lados e multiplicar por valor não-nulo preservam a igualdade.</div>
+                    <div class="topic-section-label">Jacobs — Elementary Algebra (1979)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Resolver 3x−7=11: somar 7 → 3x=18; dividir por 3 → x=6. Verificar: 3(6)−7=11 ✓</div>
+                      <div class="topic-example">Jacobs: "A balança — o que você faz de um lado, faz do outro, e o equilíbrio permanece."</div>
+                      <div class="topic-example">Variável em ambos os lados: 5x+3=2x+12 → subtrair 2x → 3x+3=12 → x=3.</div>
+                    </div>
+                    <div class="topic-section-label">Hall — Elementary Algebra for Schools (1887)</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Hall distingue: identidade (2(x+1)=2x+2, verdadeira para todo x) vs. equação condicional (2x=6, verdadeira só para x=3).</div>
+                      <div class="topic-example">Transposição: mudar um termo de lado inverte seu sinal. Hall: "transposição é a propriedade aditiva escrita de modo mais rápido."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Inequações (propriedades análogas)</span>
+                      <span class="topic-conn-tag real">Física (F=ma, cinemática)</span>
+                      <span class="topic-conn-tag real">Economia (equilíbrio de mercado)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 2);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Problemas com Enunciado — modelagem algébrica</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Modelar exige: (1) identificar a incógnita, (2) traduzir relações, (3) construir a equação, (4) resolver e interpretar.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Araujo (2004) — jogo "O Teu e o Meu": "Se eu te der 25, ficaremos com a mesma quantidade" → x−25=y+25 → x=y+50. Testado com 24 professores em Jundiaí, SP.</div>
+                      <div class="topic-example">Dois consecutivos somam 47: n+(n+1)=47 → n=23. Números: 23 e 24.</div>
+                      <div class="topic-example">Mistura: 0,3x+0,5(200)=0,4(x+200) → x=200 ml a 30%.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Sistemas (dois desconhecidos)</span>
+                      <span class="topic-conn-tag real">Química (concentração)</span>
+                      <span class="topic-conn-tag real">Física (cinemática)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(1)">← Anterior</button>
+                <span class="arit-progress-indicator">3 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(3)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 4 -->
+            <div class="arit-section" id="alg-sec-3">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 4</div>
+                <div class="arit-sec-title">Inequações</div>
+                <div class="arit-sec-intro">Sullivan: "Uma inequação não pergunta 'quais valores tornam isso igual?' mas 'quais valores tornam isso verdadeiro?' O conjunto solução é, em geral, um intervalo — infinitamente muitas soluções."</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-3">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-3" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-3">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 3);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Propriedades e Resolução Linear</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Regra crítica: multiplicar ou dividir por número negativo inverte o sentido da desigualdade.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">2x−3 &gt; 5 → 2x &gt; 8 → x &gt; 4. Solução: (4, +∞).</div>
+                      <div class="topic-example">−3x &lt; 9 → ÷(−3), inverter → x &gt; −3. Sullivan: "Multiplicar por negativo reflete a reta numérica — a ordem se inverte."</div>
+                      <div class="topic-example">Dupla: −2 ≤ 3x+1 &lt; 7 → −3 ≤ 3x &lt; 6 → −1 ≤ x &lt; 2. Solução: [−1, 2).</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Funções (domínio de definição)</span>
+                      <span class="topic-conn-tag real">Economia (restrições orçamentárias)</span>
+                      <span class="topic-conn-tag real">Engenharia (tolerâncias)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 3);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Inequações com Valor Absoluto</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">|x| mede distância à origem. Inequações com valor absoluto geram intervalo ou união de intervalos.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">|x| &lt; 3 → −3 &lt; x &lt; 3. Intervalo aberto (−3, 3).</div>
+                      <div class="topic-example">|x| &gt; 3 → x &lt; −3 ou x &gt; 3. União: (−∞,−3) ∪ (3,+∞).</div>
+                      <div class="topic-example">Gelfand: "Ver geometricamente é sempre mais rápido — valor absoluto mede distância, e isso tem sentido imediato na reta numérica."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Geometria Analítica (distância)</span>
+                      <span class="topic-conn-tag mat">Análise (definição ε-δ de limite)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(2)">← Anterior</button>
+                <span class="arit-progress-indicator">4 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(4)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 5 -->
+            <div class="arit-section" id="alg-sec-4">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 5</div>
+                <div class="arit-sec-title">Fatoração</div>
+                <div class="arit-sec-intro">Gelfand: "Fatorar é reverter a multiplicação — e é o processo que torna equações complexas solúveis." Hall: fatoração é a habilidade algébrica mais exigida, pois atravessa equações, frações e simplificações.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-4">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-4" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-4">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 4);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Fator Comum e Agrupamento</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Primeiro passo: extrair o Máximo Fator Comum (MFC). Depois verificar se o resultado fatoriza adicionalmente.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">6x³−9x²+3x = 3x(2x²−3x+1). MFC=3x ✓</div>
+                      <div class="topic-example">Agrupamento: x³+2x²+3x+6 = x²(x+2)+3(x+2) = (x²+3)(x+2).</div>
+                      <div class="topic-example">Sullivan: "Nunca pule o fator comum. Um polinômio aparentemente complexo frequentemente colapsa ao retirar o MFC."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Aritmética (MDC como MFC numérico)</span>
+                      <span class="topic-conn-tag mat">Frações algébricas (simplificação)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 4);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Diferença de Quadrados e Quadrado Perfeito</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Reversos das identidades notáveis. Reconhecer o padrão visual é mais rápido que qualquer algoritmo.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">a²−b² = (a+b)(a−b). Ex: x²−9 = (x+3)(x−3) ✓</div>
+                      <div class="topic-example">Quadrado perfeito: x²+6x+9 = (x+3)². Checar: a=x, b=3, 2ab=6x ✓</div>
+                      <div class="topic-example">Gelfand: "Cubos: a³−b³=(a−b)(a²+ab+b²) — não tem análogo geométrico simples. É pura Álgebra, além da intuição visual."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Equações do 2º grau</span>
+                      <span class="topic-conn-tag mat">Frações algébricas</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 4);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Fatoração de Trinômios</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Para x²+bx+c: dois números cuja soma seja b e produto seja c. Transforma fatoração em busca aritmética.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">x²+5x+6: soma=5, produto=6 → 2 e 3 → (x+2)(x+3) ✓</div>
+                      <div class="topic-example">x²−x−12: soma=−1, produto=−12 → 3 e −4 → (x+3)(x−4) ✓</div>
+                      <div class="topic-example">Jacobs: "Se nenhum par de inteiros funciona, o trinômio pode ser irredutível sobre os inteiros — mas redutível sobre os reais via fórmula quadrática."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Equações do 2º grau</span>
+                      <span class="topic-conn-tag mat">Funções quadráticas (zeros)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(3)">← Anterior</button>
+                <span class="arit-progress-indicator">5 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(5)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 6 -->
+            <div class="arit-section" id="alg-sec-5">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 6</div>
+                <div class="arit-sec-title">Equações do 2º Grau</div>
+                <div class="arit-sec-intro">Hall: "A equação quadrática é o problema central da Álgebra elementar." Gelfand: "A fórmula de Bhaskara não é para memorizar mecanicamente — é para entender como completar o quadrado revela a estrutura da equação."</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-5">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-5" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-5">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 5);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Completar o Quadrado e Fórmula Geral</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Toda equação ax²+bx+c=0 (a≠0) resolve-se completando o quadrado. Resultado: x = (−b ± √(b²−4ac)) / 2a.</div>
+                    <div class="topic-section-label">Derivação por Completamento do Quadrado</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">÷a → x²+(b/a)x = −c/a → somar (b/2a)² → (x+b/2a)² = (b²−4ac)/4a² → x=(−b±√Δ)/2a.</div>
+                      <div class="topic-example">Discriminante Δ=b²−4ac: Δ&gt;0 → dois reais distintos; Δ=0 → raiz dupla; Δ&lt;0 → complexas.</div>
+                      <div class="topic-example">Gelfand: "Al-Khwarizmi fez isso com figuras geométricas 1200 anos antes da notação moderna."</div>
+                    </div>
+                    <div class="topic-section-label">Relações de Viète</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">x₁+x₂=−b/a e x₁·x₂=c/a. Permitem verificar raízes sem substituir.</div>
+                      <div class="topic-example">x²−5x+6=0: raízes somam 5 e multiplicam 6 → x=2 e x=3 ✓</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Números Complexos (Δ&lt;0)</span>
+                      <span class="topic-conn-tag mat">Funções Quadráticas (vértice)</span>
+                      <span class="topic-conn-tag real">Física (trajetória parabólica)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 5);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Três Métodos de Solução</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Fatoração, completamento e fórmula geral — cada um eficiente em certas situações.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example"><strong>Fatoração:</strong> x²−5x+6=0 → (x−2)(x−3)=0 → x=2 ou x=3.</div>
+                      <div class="topic-example"><strong>Completamento:</strong> x²+6x+2=0 → (x+3)²=7 → x=−3±√7.</div>
+                      <div class="topic-example"><strong>Fórmula:</strong> 2x²−3x−2=0 → Δ=25 → x=(3±5)/4 → x=2 ou x=−½.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Fatoração (quando o trinômio é visível)</span>
+                      <span class="topic-conn-tag mat">Funções (zeros da parábola)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(4)">← Anterior</button>
+                <span class="arit-progress-indicator">6 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(6)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 7 -->
+            <div class="arit-section" id="alg-sec-6">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 7</div>
+                <div class="arit-sec-title">Sistemas de Equações</div>
+                <div class="arit-sec-intro">Jacobs: "Dois desconhecidos exigem duas equações — o sistema captura duas restrições simultâneas sobre a mesma realidade." Geometricamente: interseção de retas no plano.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-6">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-6" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-6">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 6);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Substituição e Eliminação</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Substituição: isolar uma variável, substituir na outra equação. Eliminação: somar múltiplos para cancelar uma variável.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example"><strong>Substituição:</strong> { x+y=5, 2x−y=1 } → x=5−y → 2(5−y)−y=1 → y=3, x=2.</div>
+                      <div class="topic-example"><strong>Eliminação:</strong> { 3x+2y=12, x−2y=4 } → somar: 4x=16 → x=4, y=0.</div>
+                      <div class="topic-example">Sullivan: "Solução única → retas se cruzam. Sem solução → paralelas. Infinitas → mesma reta."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Matrizes (Gauss é extensão deste método)</span>
+                      <span class="topic-conn-tag real">Física (Leis de Kirchhoff)</span>
+                      <span class="topic-conn-tag real">Economia (oferta-demanda)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 6);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Classificação — possível, impossível, indeterminado</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Um sistema pode ter exatamente uma solução, nenhuma ou infinitas.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Impossível: { x+y=3, x+y=5 } — retas paralelas distintas.</div>
+                      <div class="topic-example">Indeterminado: { x+y=3, 2x+2y=6 } — mesma reta. Infinitas soluções: y=3−x.</div>
+                      <div class="topic-example">Herstein: "A teoria dos sistemas é o embrião da Álgebra Linear — generalizou esses três casos para n dimensões."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Álgebra Linear (posto de matrizes)</span>
+                      <span class="topic-conn-tag mat">Geometria Analítica (posição de retas)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(5)">← Anterior</button>
+                <span class="arit-progress-indicator">7 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(7)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 8 -->
+            <div class="arit-section" id="alg-sec-7">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 8</div>
+                <div class="arit-sec-title">Funções</div>
+                <div class="arit-sec-intro">Sullivan: "Uma função é uma regra que associa cada entrada a exatamente uma saída — a ideia mais fundamental da Matemática moderna." Cada equação estudada até aqui é, no fundo, uma função esperando ser reconhecida.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-7">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-7" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-7">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 7);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Domínio, Contradomínio e Imagem</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">f: D→C associa cada x do domínio a um único f(x). Imagem: valores efetivamente assumidos.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">f(x)=√x: domínio=[0,+∞), imagem=[0,+∞).</div>
+                      <div class="topic-example">f(x)=1/x: domínio=ℝ\{0}, imagem=ℝ\{0}.</div>
+                      <div class="topic-example">Sullivan: "Calcular o domínio é encontrar as restrições naturais — denominadores não nulos, radicandos não negativos, logaritmos de positivos."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Inequações (para calcular domínio)</span>
+                      <span class="topic-conn-tag mat">Cálculo (continuidade, derivada)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 7);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Funções Lineares e Quadráticas</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Linear f(x)=ax+b: reta. Quadrática f(x)=ax²+bx+c: parábola.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">f(x)=2x+3: inclinação=2, intercepto=3. Zero: x=−3/2.</div>
+                      <div class="topic-example">g(x)=x²−4x+3=(x−1)(x−3): zeros x=1 e x=3, vértice x=2, g(2)=−1.</div>
+                      <div class="topic-example">Vértice: x_v=−b/2a, y_v=f(x_v). Mínimo (a&gt;0) ou máximo (a&lt;0).</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Equações do 2º grau (zeros)</span>
+                      <span class="topic-conn-tag real">Física (projéteis)</span>
+                      <span class="topic-conn-tag real">Economia (custo quadrático)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(6)">← Anterior</button>
+                <span class="arit-progress-indicator">8 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(8)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 9 -->
+            <div class="arit-section" id="alg-sec-8">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 9</div>
+                <div class="arit-sec-title">Frações Algébricas</div>
+                <div class="arit-sec-intro">Hall: "Frações algébricas obedecem as mesmas regras das frações numéricas." Gelfand: a maioria dos erros vem de cancelar termos em vez de fatores.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-8">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-8" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-8">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 8);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Simplificação e Operações</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">P(x)/Q(x) simplificada quando P e Q não têm fatores comuns. Cancelar é válido para fatores, nunca para termos.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">(x²−4)/(x+2) = (x+2)(x−2)/(x+2) = x−2 (x≠−2). Fator cancela — não o termo +2.</div>
+                      <div class="topic-example">Erro clássico: (x+3)/(x+5) ≠ 3/5. Sem fator comum.</div>
+                      <div class="topic-example">Adição: 1/(x+1)+1/(x−1) = 2x/(x²−1). MMC=(x+1)(x−1).</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Fatoração (pré-requisito)</span>
+                      <span class="topic-conn-tag mat">Cálculo (frações parciais)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(7)">← Anterior</button>
+                <span class="arit-progress-indicator">9 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(9)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 10 -->
+            <div class="arit-section" id="alg-sec-9">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 10</div>
+                <div class="arit-sec-title">Potências e Radicais</div>
+                <div class="arit-sec-intro">Sullivan: "As leis dos expoentes são as leis da multiplicação em disfarce." Gelfand: radicais são expoentes fracionários — entender isso unifica toda a aritmética de potências.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-9">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-9" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-9">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 9);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Leis dos Expoentes</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Sete leis derivadas de aᵐ=a×a×…×a (m vezes).</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">aᵐ·aⁿ=aᵐ⁺ⁿ: x³·x⁴=x⁷. &nbsp; aᵐ/aⁿ=aᵐ⁻ⁿ: x⁵/x²=x³. &nbsp; a⁰=1.</div>
+                      <div class="topic-example">(aᵐ)ⁿ=aᵐⁿ: (x²)³=x⁶. &nbsp; a⁻ⁿ=1/aⁿ.</div>
+                      <div class="topic-example">a^(1/n)=ⁿ√a: √x=x^½, ∛x=x^⅓. Gelfand: "Isso elimina toda a mística dos radicais."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Logaritmos (inverso)</span>
+                      <span class="topic-conn-tag real">Física (notação científica)</span>
+                      <span class="topic-conn-tag real">Computação (complexidade)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 9);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Simplificação de Radicais</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">√(ab)=√a·√b (a,b≥0). Simplificar: extrair fatores quadrados perfeitos do radicando.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">√72=√(36·2)=6√2.</div>
+                      <div class="topic-example">Racionalização: 3/√2=3√2/2. Sullivan: "Denominadores racionais simplificam comparações."</div>
+                      <div class="topic-example">Somar radicais: 3√5+2√5=5√5. Como termos semelhantes.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Equações do 2º grau (fórmula)</span>
+                      <span class="topic-conn-tag mat">Trigonometria (valores exatos)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(8)">← Anterior</button>
+                <span class="arit-progress-indicator">10 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(10)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 11 -->
+            <div class="arit-section" id="alg-sec-10">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 11</div>
+                <div class="arit-sec-title">Logaritmos</div>
+                <div class="arit-sec-intro">Sullivan: "O logaritmo é a pergunta: a que potência elevar a base para obter este número?" Napier (1614) introduziu logaritmos para converter multiplicações em adições — o instrumento de cálculo mais importante por três séculos.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-10">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-10" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-10">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 10);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Definição e Propriedades</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">log_a(x)=y ⟺ aʸ=x. Restrições: a&gt;0, a≠1, x&gt;0.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">log₂(8)=3 pois 2³=8. &nbsp; log₃(1/9)=−2 pois 3⁻²=1/9.</div>
+                      <div class="topic-example">Propriedades: log(ab)=log(a)+log(b); log(a/b)=log(a)−log(b); log(aⁿ)=n·log(a).</div>
+                      <div class="topic-example">Mudança de base: log_a(x)=ln(x)/ln(a). Qualquer base calculável com ln ou log₁₀.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Potências (inverso)</span>
+                      <span class="topic-conn-tag real">Música (escala temperada)</span>
+                      <span class="topic-conn-tag real">Biologia (crescimento exponencial)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(9)">← Anterior</button>
+                <span class="arit-progress-indicator">11 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(11)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 12 -->
+            <div class="arit-section" id="alg-sec-11">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 12</div>
+                <div class="arit-sec-title">Progressões — PA e PG</div>
+                <div class="arit-sec-intro">Sullivan: "Progressões são sequências com padrão aritmético ou geométrico." Gauss somou 1 a 100 aos 10 anos usando progressão aritmética. As PG governam juros compostos, decaimento radioativo e probabilidade.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-11">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-11" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-11">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 11);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Progressão Aritmética</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Diferença constante r. aₙ=a₁+(n−1)r. Soma: Sₙ=n(a₁+aₙ)/2.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">PA (3,7,11,15,…): r=4. a₁₀=39. S₁₀=10(3+39)/2=210.</div>
+                      <div class="topic-example">Gauss: 1+2+…+100=5050. Emparelhar 1 com 100, 2 com 99 — 50 pares de soma 101.</div>
+                      <div class="topic-example">PA como função linear: aₙ=rn+(a₁−r). Reta de inclinação r nos índices.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Funções Lineares</span>
+                      <span class="topic-conn-tag real">Música (escalas lineares)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 11);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Progressão Geométrica</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Razão constante q. aₙ=a₁·qⁿ⁻¹. Sₙ=a₁(qⁿ−1)/(q−1). Soma infinita |q|&lt;1: S=a₁/(1−q).</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">PG (2,6,18,54,…): q=3. a₈=2·3⁷=4374. S₈=6560.</div>
+                      <div class="topic-example">Juros compostos: C·(1+r)ⁿ — PG com q=(1+r).</div>
+                      <div class="topic-example">Soma infinita: 1+½+¼+…=1/(1−½)=2. Zenão resolvido pela Álgebra.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Funções Exponenciais</span>
+                      <span class="topic-conn-tag real">Finanças (juros compostos)</span>
+                      <span class="topic-conn-tag real">Física (decaimento radioativo)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(10)">← Anterior</button>
+                <span class="arit-progress-indicator">12 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(12)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 13 -->
+            <div class="arit-section" id="alg-sec-12">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 13</div>
+                <div class="arit-sec-title">Binômio de Newton</div>
+                <div class="arit-sec-intro">Gelfand: "O binômio de Newton generaliza as identidades notáveis para qualquer potência — e os coeficientes binomiais contam combinações." O Triângulo de Pascal organizou esses coeficientes séculos antes de Newton dar a fórmula geral.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-12">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-12" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-12">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 12);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Coeficientes Binomiais e Triângulo de Pascal</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">(a+b)ⁿ = Σ C(n,k)·aⁿ⁻ᵏ·bᵏ, onde C(n,k)=n!/(k!(n−k)!).</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">(a+b)⁴=a⁴+4a³b+6a²b²+4ab³+b⁴. Coeficientes 1,4,6,4,1 — quarta linha de Pascal.</div>
+                      <div class="topic-example">C(5,2)=10 — formas de escolher 2 de 5. Mesma fórmula conta combinações.</div>
+                      <div class="topic-example">Gelfand: "O Triângulo esconde riqueza inesgotável: potências de 2 (somas das linhas), Fibonacci (diagonais), probabilidades — tudo no mesmo arranjo."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Combinatória</span>
+                      <span class="topic-conn-tag mat">Probabilidade (dist. binomial)</span>
+                      <span class="topic-conn-tag real">Genética (combinações alélicas)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(11)">← Anterior</button>
+                <span class="arit-progress-indicator">13 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(13)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 14 -->
+            <div class="arit-section" id="alg-sec-13">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 14</div>
+                <div class="arit-sec-title">Álgebra Abstrata — uma janela</div>
+                <div class="arit-sec-intro">Herstein: "A Álgebra Abstrata estuda estruturas — grupos, anéis, corpos — e as propriedades que emergem das relações entre elementos, independentemente de sua natureza." É a Álgebra elevada ao estudo de padrões de padrões.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-13">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-13" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-13">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 13);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Grupos — a estrutura mais fundamental</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Grupo (G,·): fechamento, associatividade, elemento neutro, inversos. Os inteiros sob adição formam um grupo.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Herstein: "A noção de grupo aparece em toda a Matemática — e em Física (simetria de partículas), Química (simetria molecular) e Música (transposição)."</div>
+                      <div class="topic-example">{1,−1} sob ×: ordem 2. (−1)(−1)=1 ✓ Neutro=1. Inversos: 1⁻¹=1, (−1)⁻¹=−1 ✓</div>
+                      <div class="topic-example">Teorema de Lagrange: ordem de subgrupo divide ordem do grupo. Combinatória e Álgebra Abstrata entrelaçadas.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Teoria dos Números (congruência)</span>
+                      <span class="topic-conn-tag real">Física de Partículas (Modelo Padrão)</span>
+                      <span class="topic-conn-tag real">Criptografia (RSA)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(12)">← Anterior</button>
+                <span class="arit-progress-indicator">14 / 15</span>
+                <button class="arit-btn primary" onclick="goAlgSec(14)">Próxima →</button>
+              </div>
+            </div>
+
+            <!-- SEC 15 -->
+            <div class="arit-section" id="alg-sec-14">
+              <div class="arit-sec-header">
+                <div class="arit-sec-num">Seção 15</div>
+                <div class="arit-sec-title">Aplicações da Álgebra</div>
+                <div class="arit-sec-intro">Jacobs: "A Álgebra é a linguagem universal da ciência quantitativa — toda lei física, econômica ou biológica expressa em fórmula é Álgebra." Sullivan: as aplicações mais poderosas não são os problemas dos livros — são os modelos que governam o mundo real.</div>
+              </div>
+              <div class="arit-prog-wrap">
+                <div class="arit-prog-label"><span>Progresso</span><span id="alg-prog-14">0%</span></div>
+                <div class="arit-prog-bar"><div class="arit-prog-fill" id="alg-fill-14" style="width: 0%"></div></div>
+              </div>
+              <div class="arit-topics" id="alg-topics-14">
+                <div class="arit-topics-label">Tópicos — clique para expandir · marque o checkbox ao dominar</div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 14);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Álgebra na Física e na Engenharia</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">As leis da Física são equações algébricas — resolver problemas físicos é resolver equações.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">F=ma → a=F/m. v=v₀+at → t=(v−v₀)/a. Cinemática inteira é Álgebra linear.</div>
+                      <div class="topic-example">E=mc²: Sullivan: "A mais famosa equação algébrica da história — encapsula a equivalência massa-energia."</div>
+                      <div class="topic-example">Kirchhoff em circuitos gera sistemas lineares — resolvidos pelos métodos da Seção 7.</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Sistemas de equações</span>
+                      <span class="topic-conn-tag real">Física (cinemática, eletromagnetismo)</span>
+                      <span class="topic-conn-tag real">Engenharia (estruturas)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 14);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Álgebra na Economia</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Modelos econômicos são sistemas de equações. A Álgebra tornou a Economia uma ciência quantitativa.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Equilíbrio: Qₛ=2P−4, Qₐ=10−P → 2P−4=10−P → P=4,67, Q=5,33.</div>
+                      <div class="topic-example">Amortização: M=P·i(1+i)ⁿ/[(1+i)ⁿ−1]. PG disfarçada de fórmula financeira.</div>
+                      <div class="topic-example">Jacobs: "Qualquer profissional que pensa quantitativamente usa Álgebra."</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Progressões geométricas (juros)</span>
+                      <span class="topic-conn-tag real">Economia (modelagem)</span>
+                      <span class="topic-conn-tag real">Finanças (amortização)</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arit-topic-item">
+                  <div class="arit-topic-head" onclick="toggleTopicOpen(this)">
+                    <div
+                      class="arit-topic-cb"
+                      onclick="
+                        event.stopPropagation();
+                        toggleAlgTopic(this, 14);
+                      "
+                    ></div>
+                    <div class="arit-topic-title">Pensamento Algébrico além das equações</div>
+                    <div class="arit-topic-arrow">&#9660;</div>
+                  </div>
+                  <div class="arit-topic-body">
+                    <div class="topic-def">Pensar algebricamente é reconhecer padrões, generalizar relações, traduzir situações em símbolos e operar com eles para descobrir o desconhecido.</div>
+                    <div class="topic-examples">
+                      <div class="topic-example">Araujo (2004): o jogo "O Teu e o Meu" faz o aluno precisar da Álgebra — não ensina a ferramenta, cria a necessidade da ferramenta.</div>
+                      <div class="topic-example">Gelfand: "O produto do estudo da Álgebra não é a habilidade de resolver equações — é a capacidade de pensar em termos de relações e estruturas."</div>
+                      <div class="topic-example">Herstein: "Álgebra Abstrata não é mais difícil — é mais honesta. Não pergunta 'qual é x?' mas 'quais estruturas tornam x possível?'"</div>
+                    </div>
+                    <div class="topic-connections">
+                      <span class="topic-conn-tag mat">Toda a Matemática</span>
+                      <span class="topic-conn-tag real">Programação (variáveis, funções)</span>
+                      <span class="topic-conn-tag real">Lógica (estruturas formais)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="arit-links">
+                <div class="arit-links-title">Conexões Interdisciplinares</div>
+                <div class="arit-link-row"><span class="arit-link-bullet">▸</span><strong>→ Geometria Analítica:</strong> Descartes unificou Álgebra e Geometria ao introduzir coordenadas — cada curva geométrica tornou-se uma equação algébrica. Sullivan: "O plano cartesiano é o dicionário entre Álgebra e Geometria."</div>
+                <div class="arit-link-row"><span class="arit-link-bullet">▸</span><strong>→ Trigonometria:</strong> identidades (sen²+cos²=1) e equações trigonométricas resolvem-se com fatoração, substituição e sistemas — as mesmas ferramentas das seções anteriores.</div>
+                <div class="arit-link-row"><span class="arit-link-bullet">▸</span><strong>→ Cálculo:</strong> derivadas e integrais operam sobre funções algébricas. Sem Álgebra sólida, o Cálculo é impenetrável — ele é Álgebra em movimento.</div>
+                <div class="arit-link-row"><span class="arit-link-bullet">▸</span><strong>→ Criptografia:</strong> RSA baseia-se em Álgebra modular e teoria de grupos. Herstein: "A teoria de grupos mais abstrata encontrou aplicação no problema mais concreto da era digital."</div>
+                <div class="arit-link-row"><span class="arit-link-bullet">▸</span><strong>→ Programação:</strong> Álgebra Booleana (AND, OR, NOT) governa cada circuito lógico — concebida por George Boole como Álgebra das proposições lógicas em 1854.</div>
+              </div>
+
+              <div class="arit-nav-btns">
+                <button class="arit-btn" onclick="goAlgSec(13)">← Anterior</button>
+                <span class="arit-progress-indicator">15 / 15</span>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+      <!-- /alg-panel-secoes -->
+
+      <!-- PAINEL: GRANDES ALGEBRISTAS -->
+      <div class="arit-view-panel" id="alg-panel-algebristas">
+        <div style="max-width: 900px; margin: 0 auto; padding: 32px 24px">
+          <div class="pessoas-era-title">Antiguidade e Mundo Islâmico</div>
+          <div class="pessoas-grid">
+            <div class="pessoa-card gold">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">📐</span>
+                <div>
+                  <div class="pessoa-name">Diofanto de Alexandria</div>
+                  <div class="pessoa-period">c. 200–284 d.C. · Alexandria</div>
+                </div>
+              </div>
+              <span class="pessoa-role dourado">Pai da Álgebra Simbólica</span>
+              <div class="pessoa-desc"><em>Arithmetica</em> sistematizou a resolução de equações com notação proto-simbólica — séculos antes de Al-Khwarizmi. Introduziu abreviações para potências e a ideia de incógnita como objeto manipulável. Fermat leu Diofanto e escreveu sua famosa margem numa cópia da <em>Arithmetica</em>.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Arithmetica</span><span class="pessoa-contrib-tag">Equações diofantinas</span><span class="pessoa-contrib-tag">Notação proto-simbólica</span></div>
+            </div>
+            <div class="pessoa-card gold">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">🌙</span>
+                <div>
+                  <div class="pessoa-name">Muhammad al-Khwarizmi</div>
+                  <div class="pessoa-period">c. 780–850 · Bagdá</div>
+                </div>
+              </div>
+              <span class="pessoa-role dourado">Fundador da Álgebra</span>
+              <div class="pessoa-desc"><em>Kitāb al-jabr</em> (c.820) criou a Álgebra como disciplina. Classificou equações de 1º e 2º grau em seis tipos com algoritmos de solução. "Algoritmo" vem de seu nome latinizado; "álgebra" vem do título do livro.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Kitāb al-jabr</span><span class="pessoa-contrib-tag">Classificação de equações</span><span class="pessoa-contrib-tag">Origem de "álgebra"</span><span class="pessoa-contrib-tag">Origem de "algoritmo"</span></div>
+              <div class="pessoa-quote"><div class="pessoa-quote-text">"O que é fácil para o entendido é difícil para o iniciante. Aqui está o caminho simplificado."</div></div>
+            </div>
+            <div class="pessoa-card">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">🔭</span>
+                <div>
+                  <div class="pessoa-name">Omar Khayyam</div>
+                  <div class="pessoa-period">1048–1131 · Níshápūr, Pérsia</div>
+                </div>
+              </div>
+              <span class="pessoa-role destaque">Algebrista Geométrico</span>
+              <div class="pessoa-desc">Primeiro a classificar e resolver sistematicamente cúbicas usando seções cônicas. Antecipou em quatro séculos Cardano — usando geometria onde a Álgebra simbólica ainda não existia. Também reformou o calendário persa com precisão astronômica.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Equações cúbicas</span><span class="pessoa-contrib-tag">Seções cônicas</span><span class="pessoa-contrib-tag">Calendário persa</span></div>
+            </div>
+          </div>
+
+          <div class="pessoas-era-title">Renascimento Europeu</div>
+          <div class="pessoas-grid">
+            <div class="pessoa-card gold">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">🎲</span>
+                <div>
+                  <div class="pessoa-name">Gerolamo Cardano</div>
+                  <div class="pessoa-period">1501–1576 · Pavia, Itália</div>
+                </div>
+              </div>
+              <span class="pessoa-role dourado">Solucionador das Cúbicas</span>
+              <div class="pessoa-desc"><em>Ars Magna</em> (1545) publicou a solução das cúbicas e quárticas — maior avanço da Álgebra em mil anos. Primeiro a trabalhar com √−1, semeando os números complexos. A polêmica com Tartaglia foi o escândalo matemático do Renascimento.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Ars Magna (1545)</span><span class="pessoa-contrib-tag">Fórmula de Cardano</span><span class="pessoa-contrib-tag">Números complexos (semente)</span></div>
+            </div>
+            <div class="pessoa-card gold">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">✒️</span>
+                <div>
+                  <div class="pessoa-name">François Viète</div>
+                  <div class="pessoa-period">1540–1603 · França</div>
+                </div>
+              </div>
+              <span class="pessoa-role dourado">Inventor da Notação Simbólica</span>
+              <div class="pessoa-desc">Introduziu o uso sistemático de letras para quantidades conhecidas e desconhecidas (1591). Esta inovação transformou a Álgebra de uma coleção de receitas em linguagem simbólica universal. As Relações de Viète ligam coeficientes às raízes de qualquer equação polinomial.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Notação literal</span><span class="pessoa-contrib-tag">Relações de Viète</span><span class="pessoa-contrib-tag">Álgebra como linguagem</span></div>
+            </div>
+            <div class="pessoa-card">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">🔬</span>
+                <div>
+                  <div class="pessoa-name">René Descartes</div>
+                  <div class="pessoa-period">1596–1650 · França</div>
+                </div>
+              </div>
+              <span class="pessoa-role destaque">Unificador de Álgebra e Geometria</span>
+              <div class="pessoa-desc"><em>Géométrie</em> (1637) criou a Geometria Analítica — o sistema de coordenadas que traduz figuras em equações. Descartes criou a convenção x,y,z para incógnitas e a,b,c para constantes que usamos até hoje.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Geometria Analítica</span><span class="pessoa-contrib-tag">Coordenadas cartesianas</span><span class="pessoa-contrib-tag">Notação x, y, z</span></div>
+            </div>
+          </div>
+
+          <div class="pessoas-era-title">Era Moderna</div>
+          <div class="pessoas-grid">
+            <div class="pessoa-card gold">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">⚡</span>
+                <div>
+                  <div class="pessoa-name">Évariste Galois</div>
+                  <div class="pessoa-period">1811–1832 · França</div>
+                </div>
+              </div>
+              <span class="pessoa-role dourado">Fundador da Teoria dos Grupos</span>
+              <div class="pessoa-desc">Morto em duelo aos 20 anos, provou que equações de grau ≥5 não têm solução geral por radicais — usando a teoria de grupos que inventou. Herstein: "Galois é o Mozart da Matemática." Sua obra, ignorada em vida, fundou a Álgebra Abstrata.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Teoria de Galois</span><span class="pessoa-contrib-tag">Teoria dos Grupos</span><span class="pessoa-contrib-tag">Insolubilidade do grau 5</span></div>
+              <div class="pessoa-quote"><div class="pessoa-quote-text">"Não tenho tempo. Não tenho tempo." — última carta, noite antes do duelo.</div></div>
+            </div>
+            <div class="pessoa-card">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">🌸</span>
+                <div>
+                  <div class="pessoa-name">Emmy Noether</div>
+                  <div class="pessoa-period">1882–1935 · Erlangen, Alemanha</div>
+                </div>
+              </div>
+              <span class="pessoa-role destaque">Mestra dos Anéis</span>
+              <div class="pessoa-desc">Maior algebrista do século XX. Fundou a teoria moderna dos anéis e módulos. Seu Teorema (1915): cada simetria de um sistema físico corresponde a uma lei de conservação. Einstein: "o mais significativo gênio matemático criativo" da era moderna.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Teoria de Anéis</span><span class="pessoa-contrib-tag">Teorema de Noether</span><span class="pessoa-contrib-tag">Álgebra Abstrata moderna</span></div>
+            </div>
+            <div class="pessoa-card">
+              <div class="pessoa-header">
+                <span class="pessoa-icon">📚</span>
+                <div>
+                  <div class="pessoa-name">Israel Herstein</div>
+                  <div class="pessoa-period">1923–1988 · Polônia → Chicago</div>
+                </div>
+              </div>
+              <span class="pessoa-role destaque">Pedagogo da Abstração</span>
+              <div class="pessoa-desc"><em>Topics in Algebra</em> (1975) e <em>Abstract Algebra</em> (1986) formaram gerações de matemáticos. Herstein: Álgebra Abstrata deve começar por exemplos concretos — e sua beleza é acessível a qualquer estudante disposto a pensar.</div>
+              <div class="pessoa-contrib-title">Contribuições</div>
+              <div class="pessoa-contribs"><span class="pessoa-contrib-tag">Topics in Algebra</span><span class="pessoa-contrib-tag">Abstract Algebra</span><span class="pessoa-contrib-tag">Pedagogia matemática</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /alg-panel-algebristas -->
+
+      <!-- PAINEL: REFERÊNCIAS -->
+      <div class="arit-view-panel" id="alg-panel-referencias">
+        <div class="pessoas-main" style="max-width: 900px; margin: 0 auto; padding: 32px 24px">
+          <p class="pessoas-intro">Os livros que fundamentam o conteúdo desta página — de clássicos históricos a tratados modernos. Cada obra contribuiu com perspectivas, problemas ou linguagem que aparecem nas seções e nos minijogos.</p>
+          <div class="refs-grid">
+            <div class="ref-card">
+              <div class="ref-spine">Gelfand</div>
+              <div class="ref-info">
+                <div class="ref-title">Algebra</div>
+                <div class="ref-author">Israel M. Gelfand &amp; Alexander Shen · 1993 · Birkhäuser</div>
+                <div class="ref-note">Obra concisa e profunda que ensina Álgebra através de problemas e perguntas — não de fórmulas prontas. Gelfand insiste na compreensão estrutural: por que as regras funcionam, não como aplicá-las. Base das seções 1–5.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Jacobs</div>
+              <div class="ref-info">
+                <div class="ref-title">Elementary Algebra</div>
+                <div class="ref-author">Harold R. Jacobs · 1979 · W. H. Freeman</div>
+                <div class="ref-note">O manual mais elegante de Álgebra elementar do século XX. Jacobs ensina via narrativas históricas e problemas reais — cada capítulo começa com uma situação que torna o conceito necessário antes de apresentá-lo. Referência central para equações e sistemas.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Hall</div>
+              <div class="ref-info">
+                <div class="ref-title">Elementary Algebra for Schools</div>
+                <div class="ref-author">Henry Sinclair Hall · 1887 · Macmillan</div>
+                <div class="ref-note">Texto vitoriano rigoroso que formou gerações britânicas. Hall distingue precisamente identidade de equação condicional, explora a linguagem algébrica com exatidão e traz problemas que desenvolvem intuição genuína.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Sullivan</div>
+              <div class="ref-info">
+                <div class="ref-title">Algebra and Trigonometry</div>
+                <div class="ref-author">Michael Sullivan · 10ª ed., 2015 · Pearson</div>
+                <div class="ref-note">Manual universitário abrangente com ênfase em aplicações reais e visualização gráfica. Sullivan conecta Álgebra com Trigonometria e Funções, preparando para o Cálculo. Referência central para funções, progressões e logaritmos.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Herstein</div>
+              <div class="ref-info">
+                <div class="ref-title">Abstract Algebra</div>
+                <div class="ref-author">Israel N. Herstein · 2ª ed., 1990 · Macmillan</div>
+                <div class="ref-note">Define o padrão de rigor e clareza para Álgebra Abstrata. Herstein parte de exemplos concretos e constrói grupos, anéis e corpos com elegância que faz a abstração parecer inevitável. Referência para a Seção 14.</div>
+              </div>
+            </div>
+            <div class="ref-card">
+              <div class="ref-spine">Araujo</div>
+              <div class="ref-info">
+                <div class="ref-title">O Jogo "O Teu e o Meu"</div>
+                <div class="ref-author">Elizabeth Adorno de Araujo · PUC-Campinas · VIII ENEM, 2004</div>
+                <div class="ref-note">Documenta a aplicação do jogo de cartas algébrico com 24 professores do Ensino Fundamental de Jundiaí, SP. Demonstra como pensamento algébrico se desenvolve via situações lúdicas antes da notação formal — base pedagógica desta página.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /alg-panel-referencias -->
+
+      <!-- PAINEL: MENTES BRILHANTES -->
+      <div class="arit-view-panel" id="alg-panel-mentes">
+        <div style="max-width: 860px; margin: 0 auto; padding: 32px 24px">
+          <div style="font-family: 'IM Fell English', serif; font-size: 22px; color: var(--ink1); margin-bottom: 6px">Mentes Brilhantes da Álgebra</div>
+          <div style="font-family: 'Courier Prime', monospace; font-size: 10px; letter-spacing: 2px; color: var(--ink4); text-transform: uppercase; margin-bottom: 32px">Episódios que marcaram a história</div>
+          <div class="pessoa-card" style="margin-bottom: 20px">
+            <div class="pessoa-header">
+              <span class="pessoa-icon">⚔️</span>
+              <div>
+                <div class="pessoa-name">O Duelo de Tartaglia e Cardano</div>
+                <div class="pessoa-period">Itália, século XVI</div>
+              </div>
+            </div>
+            <div class="pessoa-desc">Tartaglia descobriu a fórmula para cúbicas em 1535, revelou-a em segredo a Cardano sob juramento, e viu Cardano publicá-la na <em>Ars Magna</em>. A polêmica foi o escândalo matemático do Renascimento. Cardano argumentou que Scipione del Ferro chegara à mesma fórmula independentemente — tornando o juramento inválido. A Matemática ficou com a fórmula. A polêmica ficou com os historiadores.</div>
+          </div>
+          <div class="pessoa-card" style="margin-bottom: 20px">
+            <div class="pessoa-header">
+              <span class="pessoa-icon">📬</span>
+              <div>
+                <div class="pessoa-name">Fermat e a Margem Famosa</div>
+                <div class="pessoa-period">França, 1637</div>
+              </div>
+            </div>
+            <div class="pessoa-desc">Fermat escreveu na margem da <em>Arithmetica</em>: "Tenho uma demonstração maravilhosa, mas esta margem é pequena demais." O enunciado — xⁿ+yⁿ=zⁿ sem solução inteira para n≥3 — resistiu por 358 anos até Andrew Wiles prová-lo em 1994, usando ferramentas de Álgebra Abstrata que Fermat jamais poderia ter imaginado.</div>
+          </div>
+          <div class="pessoa-card" style="margin-bottom: 20px">
+            <div class="pessoa-header">
+              <span class="pessoa-icon">🔥</span>
+              <div>
+                <div class="pessoa-name">A Última Noite de Galois</div>
+                <div class="pessoa-period">Paris, maio de 1832</div>
+              </div>
+            </div>
+            <div class="pessoa-desc">Na noite antes do duelo fatal, Galois escreveu frenéticamente para um amigo: equações, grupos, simetrias, a prova da insolubilidade das equações de grau ≥5. Nas margens: "Não tenho tempo. Não tenho tempo." Ao amanhecer morreu. Dez anos depois, Liouville leu os manuscritos e entendeu sua grandeza — e o publicou. O que aquela noite gerou mudou a Álgebra para sempre.</div>
+          </div>
+          <div class="pessoa-card" style="margin-bottom: 20px">
+            <div class="pessoa-header">
+              <span class="pessoa-icon">🌸</span>
+              <div>
+                <div class="pessoa-name">Emmy e a Universidade</div>
+                <div class="pessoa-period">Göttingen, 1915</div>
+              </div>
+            </div>
+            <div class="pessoa-desc">Noether quis ensinar em Göttingen. Professores protestaram: "O que dirão os soldados?" Hilbert respondeu: "Isto é uma universidade, não um banheiro público." Ela ensinou sob o nome de Hilbert. Seu Teorema — cada simetria corresponde a uma lei de conservação — transformou a Física. Tudo isso por uma mulher que não podia assinar seu próprio curso.</div>
+          </div>
+          <div class="pessoa-card" style="margin-bottom: 20px">
+            <div class="pessoa-header">
+              <span class="pessoa-icon">🐝</span>
+              <div>
+                <div class="pessoa-name">Descartes e a Mosca</div>
+                <div class="pessoa-period">França, c. 1637</div>
+              </div>
+            </div>
+            <div class="pessoa-desc">A lenda conta que Descartes, doente, viu uma mosca no teto e percebeu que poderia descrever sua posição com dois números — a distância de cada parede. Uma equação entre esses pares: uma curva. Naquele momento, Álgebra e Geometria — separadas por dois mil anos — uniram-se. A mosca não sabia que havia mudado a Matemática.</div>
+          </div>
+        </div>
+      </div>
+      <!-- /alg-panel-mentes -->
+
+      <!-- PAINEL: CONTOS -->
+      <div class="arit-view-panel" id="alg-panel-contos">
+        <div style="max-width: 720px; margin: 0 auto; padding: 32px 24px">
+          <div style="font-family: 'IM Fell English', serif; font-size: 24px; color: var(--ink1); margin-bottom: 4px">Contos da Álgebra</div>
+          <div style="font-family: 'Courier Prime', monospace; font-size: 10px; letter-spacing: 2px; color: var(--ink4); text-transform: uppercase; margin-bottom: 32px">Dez narrativas do pensamento algébrico</div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">I</div>
+              <div class="conto-header-text"><div class="conto-title">A Carta de Bagdá</div></div>
+            </div>
+            <div class="conto-body">
+              Era 820 d.C. no Bayt al-Hikma. Al-Khwarizmi tinha um problema: um homem herdou uma fortuna, mas os testamentos contradiziam-se. Ele não usou números concretos — usou letras, representando a herança como quantidade abstrata. Quando terminou, tinha uma equação. Quando a resolveu, tinha o montante de cada herdeiro. Nenhum dos juristas havia visto raciocinar assim. "Como você faz?" "Eu restauro," disse Al-Khwarizmi. "<em>Al-jabr</em> — a restauração do que está quebrado." Aquela tarde,
+              em Bagdá, nasceu a Álgebra.
+            </div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">II</div>
+              <div class="conto-header-text"><div class="conto-title">O Segredo de Tartaglia</div></div>
+            </div>
+            <div class="conto-body">
+              Tartaglia tinha um segredo: a fórmula para equações cúbicas. Em 1535 venceu um torneio com ela sem revelar o método. Cardano implorou por meses. Por fim, Tartaglia revelou em código — 25 versos crípticos. O juramento era de dez anos. Mas quando Cardano descobriu que Scipione del Ferro chegara à mesma fórmula independentemente, concluiu que o juramento não o obrigava a silenciar uma descoberta que não era exclusiva. Publicou na <em>Ars Magna</em>. Traição ou justiça? A Matemática
+              ficou com a fórmula.
+            </div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">III</div>
+              <div class="conto-header-text"><div class="conto-title">A Mosca de Descartes</div></div>
+            </div>
+            <div class="conto-body">A lenda conta que Descartes, deitado doente, observou uma mosca no teto. Percebeu que poderia descrever sua posição com dois números. Uma sequência de pares para uma trajetória. Uma equação entre pares para uma curva. Estava inventando as coordenadas. Naquele momento, Álgebra e Geometria — separadas por dois mil anos — uniram-se. A mosca não sabia que havia mudado a Matemática para sempre.</div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">IV</div>
+              <div class="conto-header-text"><div class="conto-title">A Última Noite</div></div>
+            </div>
+            <div class="conto-body">Paris, 29 de maio de 1832. Galois, 20 anos, sabe que vai morrer ao amanhecer. Escreve frenéticamente: equações, grupos, simetrias, a prova de que equações de grau 5 não têm solução geral por radicais. Nas margens: "Não tenho tempo. Não tenho tempo." Ao amanhecer é ferido mortalmente. Dez anos depois, Liouville entendeu a grandeza daquelas páginas e as publicou. O que aquela noite gerou mudou a Álgebra para sempre.</div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">V</div>
+              <div class="conto-header-text"><div class="conto-title">O Teu e o Meu</div></div>
+            </div>
+            <div class="conto-body">
+              Jundiaí, 2003. Vinte e quatro professores jogam cartas. A carta diz: "Se eu te der 25, ficaremos com a mesma quantidade." Um professor joga o dado — obteve 7. Quanto tem o outro? Alguns tentam por intuição. Outros montam: x−25=7+25, portanto x=57. Outros travam — não por falta de inteligência, mas porque nunca ninguém havia explicado a equação como uma balança que se desequilibra e se reequilibra. Elizabeth Araujo anota. O jogo não ensinava Álgebra. Fazia os professores precisarem
+              dela. É a diferença.
+            </div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">VI</div>
+              <div class="conto-header-text"><div class="conto-title">Gelfand e o Problema Simples</div></div>
+            </div>
+            <div class="conto-body">Gelfand era um dos maiores matemáticos do século XX. Mas quando escreveu um livro de Álgebra elementar, escolheu começar com (a+b)². Não porque fosse trivial — porque revelava a estrutura. "Um estudante que entende por que (a+b)²=a²+2ab+b² — que vê o quadrado dividido em quatro regiões — entende o que é Álgebra." A profundidade está nos começos, não nas cúspides.</div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">VII</div>
+              <div class="conto-header-text"><div class="conto-title">Emmy e a Universidade</div></div>
+            </div>
+            <div class="conto-body">Emmy Noether quis ensinar em Göttingen em 1915. Professores protestaram. Hilbert respondeu: "Isto é uma universidade, não um banheiro público." Noether ensinou sob o nome de Hilbert. Seu Teorema mostrou que cada simetria corresponde a uma lei de conservação — a energia se conserva porque as leis físicas são simétricas no tempo. A Física foi transformada pela Álgebra de uma mulher que não podia assinar seu próprio curso.</div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">VIII</div>
+              <div class="conto-header-text"><div class="conto-title">Fermat e a Margem</div></div>
+            </div>
+            <div class="conto-body">Fermat era juiz — a Matemática era seu hobby. Em 1637, lendo Diofanto, escreveu na margem: "Tenho uma demonstração maravilhosa, mas esta margem é pequena demais." Ninguém encontrou a prova que afirmava ter. Por 358 anos, o Último Teorema foi o problema mais famoso da Matemática — até Wiles prová-lo em 1994, usando ferramentas que Fermat jamais imaginou.</div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">IX</div>
+              <div class="conto-header-text"><div class="conto-title">Al-Jabr e o Osso Quebrado</div></div>
+            </div>
+            <div class="conto-body"><em>Al-jabr</em> não era originalmente matemático — era um termo médico: a restauração de um osso quebrado. Os <em>bone-setters</em> árabes reuniam fragmentos e os realinhavam. Al-Khwarizmi emprestou a metáfora: numa equação, quando um termo é subtraído, "restaurá-lo" é adicioná-lo ao outro lado. A equação quebrada é reunificada. Matemática como medicina — a Álgebra carregou por doze séculos essa metáfora do tornar-inteiro.</div>
+          </div>
+
+          <div class="conto-card">
+            <div class="conto-header">
+              <div class="conto-num">X</div>
+              <div class="conto-header-text"><div class="conto-title">A Variável e o Estudante</div></div>
+            </div>
+            <div class="conto-body">Um estudante olhava para 2x+1=5 com desconforto. Não era o cálculo — era a letra. "O que é x?" A professora: "x é uma caixa vazia. A equação descreve o que está dentro dela. Se você dobrar o conteúdo e somar 1, obtém 5. Qual é o conteúdo?" O estudante pensou. "2." "Então x=2." Anos depois, esse estudante diria que aquele foi o único momento em que a Álgebra pareceu real. Não pelo problema — porque a letra finalmente tinha significado.</div>
+          </div>
+        </div>
+      </div>
+      <!-- /alg-panel-contos -->
+
+      <!-- PAINEL: MINIJOGOS -->
+      <div class="arit-view-panel" id="alg-panel-minijogos">
+        <div style="max-width: 860px; margin: 0 auto; padding: 32px 24px">
+          <div style="font-family: 'IM Fell English', serif; font-size: 22px; color: var(--ink1); margin-bottom: 6px">Minijogos de Álgebra</div>
+          <div style="font-family: 'Courier Prime', monospace; font-size: 10px; letter-spacing: 2px; color: var(--ink4); text-transform: uppercase; margin-bottom: 28px">Prática ativa — aprenda resolvendo</div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; margin-bottom: 36px">
+            <!-- JOGO 1: Balança Algébrica -->
+            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 24px; cursor: pointer" onclick="algGame1Start()">
+              <div style="font-size: 28px; margin-bottom: 8px">⚖️</div>
+              <div style="font-family: 'IM Fell English', serif; font-size: 16px; color: var(--ink1); margin-bottom: 6px">A Balança de Jacobs</div>
+              <div style="font-family: 'Libre Baskerville', serif; font-size: 12px; color: var(--ink3); line-height: 1.6">Resolva equações de 1º grau. Cada operação deve manter o equilíbrio da balança. Inspirado na metáfora central de Jacobs.</div>
+              <div style="margin-top: 14px; font-family: 'Courier Prime', monospace; font-size: 10px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px">Equações lineares · 10 rodadas</div>
+            </div>
+
+            <!-- JOGO 2: Fatoração Rápida -->
+            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 24px; cursor: pointer" onclick="algGame2Start()">
+              <div style="font-size: 28px; margin-bottom: 8px">🧩</div>
+              <div style="font-family: 'IM Fell English', serif; font-size: 16px; color: var(--ink1); margin-bottom: 6px">Quebra-Cabeça de Fatoração</div>
+              <div style="font-family: 'Libre Baskerville', serif; font-size: 12px; color: var(--ink3); line-height: 1.6">Complete a fatoração de trinômios. Encontre o par de inteiros cuja soma e produto batem com os coeficientes.</div>
+              <div style="margin-top: 14px; font-family: 'Courier Prime', monospace; font-size: 10px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px">Fatoração · Gelfand style</div>
+            </div>
+
+            <!-- JOGO 3: O Teu e o Meu -->
+            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 24px; cursor: pointer" onclick="algGame3Start()">
+              <div style="font-size: 28px; margin-bottom: 8px">🃏</div>
+              <div style="font-family: 'IM Fell English', serif; font-size: 16px; color: var(--ink1); margin-bottom: 6px">O Teu e o Meu</div>
+              <div style="font-family: 'Libre Baskerville', serif; font-size: 12px; color: var(--ink3); line-height: 1.6">Baseado no jogo de Araujo (2004). Uma quantidade é revelada — descubra a outra traduzindo o enunciado em equação e resolvendo.</div>
+              <div style="margin-top: 14px; font-family: 'Courier Prime', monospace; font-size: 10px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px">Pensamento algébrico · Araujo 2004</div>
+            </div>
+
+            <!-- JOGO 4: Identidades -->
+            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 24px; cursor: pointer" onclick="algGame4Start()">
+              <div style="font-size: 28px; margin-bottom: 8px">🔍</div>
+              <div style="font-family: 'IM Fell English', serif; font-size: 16px; color: var(--ink1); margin-bottom: 6px">Detetive das Identidades</div>
+              <div style="font-family: 'Libre Baskerville', serif; font-size: 12px; color: var(--ink3); line-height: 1.6">Uma expressão expandida é apresentada — identifique qual identidade notável ela representa. Hall: "reconhecer é mais rápido que derivar."</div>
+              <div style="margin-top: 14px; font-family: 'Courier Prime', monospace; font-size: 10px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px">Identidades notáveis · Hall style</div>
+            </div>
+
+            <!-- JOGO 5: Discriminante -->
+            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 24px; cursor: pointer" onclick="algGame5Start()">
+              <div style="font-size: 28px; margin-bottom: 8px">Δ</div>
+              <div style="font-family: 'IM Fell English', serif; font-size: 16px; color: var(--ink1); margin-bottom: 6px">O Oráculo do Discriminante</div>
+              <div style="font-family: 'Libre Baskerville', serif; font-size: 12px; color: var(--ink3); line-height: 1.6">Dada uma equação quadrática, calcule Δ e determine: dois reais, raiz dupla ou complexas — antes de resolver.</div>
+              <div style="margin-top: 14px; font-family: 'Courier Prime', monospace; font-size: 10px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px">Equações do 2º grau · Sullivan</div>
+            </div>
+          </div>
+
+          <!-- ÁREA DE JOGO ATIVA -->
+          <div id="alg-game-area" style="display: none; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 28px; margin-top: 8px">
+            <div id="alg-game-content"></div>
+          </div>
+        </div>
+      </div>
+      <!-- /alg-panel-minijogos -->
+    </div>
+    <!-- /view-algebra -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('algebra', 'Álgebra'); });</script>
+  </body>
+</html>

@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Economia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="economia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ECONOMIA ════ -->
+    <div class="view" id="view-economia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Aplicadas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Oikonomia</em><br />— a lei da casa.</h1>
+            <p class="mat-hero-desc">Do grego οἶκος (oîkos), "casa, lar" + νόμος (nómos), "lei, norma". A ciência que estuda como indivíduos, empresas e sociedades alocam recursos escassos para satisfazer necessidades ilimitadas — e as consequências dessas escolhas para o bem-estar humano.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~300</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="eco-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabEco('eco-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabEco('eco-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabEco('eco-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabEco('eco-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabEco('eco-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-eco-ramos">
+          <div class="sec-title">Ramos da Economia</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de análise</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--microeconomia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--microeconomia">🔬</span>
+                <div>
+                  <div class="branch-name">Microeconomia</div>
+                  <div class="branch-latin">mikros · o comportamento das partes</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o comportamento de agentes econômicos individuais — consumidores, firmas e mercados. Teoria do consumidor (utilidade, curvas de indiferença), teoria da firma (custos, lucro, estruturas de mercado), equilíbrio de mercado e formação de preços são seus temas centrais. A teoria dos jogos (Nash) tornou-se ferramenta essencial para analisar situações de interdependência estratégica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Oferta e demanda</span><span class="branch-topic-tag">Teoria da firma</span><span class="branch-topic-tag">Estruturas de mercado</span><span class="branch-topic-tag">Teoria dos jogos</span><span class="branch-topic-tag">Externalidades</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--macroeconomia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--macroeconomia">🌍</span>
+                <div>
+                  <div class="branch-name">Macroeconomia</div>
+                  <div class="branch-latin">makros · a economia como totalidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa a economia em seu conjunto — produto nacional (PIB), inflação, desemprego, crescimento, ciclos econômicos e política macroeconômica. Keynes fundou a macroeconomia moderna ao argumentar que mercados podem falhar sistematicamente e que a demanda agregada determina o produto no curto prazo. O modelo IS-LM, as expectativas racionais e a curva de Phillips são ferramentas centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">PIB</span><span class="branch-topic-tag">Inflação</span><span class="branch-topic-tag">Desemprego</span><span class="branch-topic-tag">Política fiscal</span><span class="branch-topic-tag">Política monetária</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--econometria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--econometria">📊</span>
+                <div>
+                  <div class="branch-name">Econometria</div>
+                  <div class="branch-latin">metron oikonomikon · medir a economia</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica métodos estatísticos e matemáticos para estimar relações econômicas e testar hipóteses com dados reais. Regressão linear, mínimos quadrados ordinários (MQO), modelos de painel, variáveis instrumentais e experimentos naturais são suas ferramentas. A "revolução da credibilidade" (Angrist, Card) transformou a econometria ao exigir identificação causal rigorosa — não apenas correlação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Regressão</span><span class="branch-topic-tag">Causalidade</span><span class="branch-topic-tag">Dados em painel</span><span class="branch-topic-tag">Experimentos naturais</span><span class="branch-topic-tag">MQO</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-comportamental" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-comportamental">🧠</span>
+                <div>
+                  <div class="branch-name">Economia Comportamental</div>
+                  <div class="branch-latin">behavioralis · o homo sapiens, não o homo economicus</div>
+                </div>
+              </div>
+              <div class="branch-desc">Integra psicologia e economia para estudar como os seres humanos realmente tomam decisões — com vieses, heurísticas e emoções, não como agentes perfeitamente racionais. Kahneman e Tversky (perspectiva, aversão à perda), Thaler (nudges, contabilidade mental) e Ariely são seus nomes centrais. O "nudge" — arquitetura de escolha — transformou políticas públicas em saúde, poupança e energia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Aversão à perda</span><span class="branch-topic-tag">Heurísticas</span><span class="branch-topic-tag">Nudge</span><span class="branch-topic-tag">Kahneman</span><span class="branch-topic-tag">Racionalidade limitada</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-financeira" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-financeira">🏦</span>
+                <div>
+                  <div class="branch-name">Economia Financeira</div>
+                  <div class="branch-latin">finis · o preço do tempo e do risco</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como recursos são alocados ao longo do tempo sob incerteza — mercados financeiros, precificação de ativos, risco e retorno, estrutura de capital e crises financeiras. A hipótese dos mercados eficientes (Fama), o modelo de precificação de ativos (CAPM), Black-Scholes para opções e a análise de crises (Minsky, Kindleberger) são seus pilares teóricos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mercados eficientes</span><span class="branch-topic-tag">CAPM</span><span class="branch-topic-tag">Black-Scholes</span><span class="branch-topic-tag">Risco e retorno</span><span class="branch-topic-tag">Crises financeiras</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-do-desenvolvimento" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-do-desenvolvimento">🌱</span>
+                <div>
+                  <div class="branch-name">Economia do Desenvolvimento</div>
+                  <div class="branch-latin">progressus · por que nações prosperam ou fracassam</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa as causas e condições do crescimento econômico de longo prazo e da redução da pobreza. Por que alguns países são ricos e outros pobres? Instituições (Acemoglu, Robinson), capital humano (Becker, Schultz), armadilhas de pobreza (Sachs), e experimentos aleatórios controlados (Banerjee, Duflo — Nobel 2019) são as abordagens dominantes. Campo diretamente ligado a políticas de saúde, educação e infraestrutura.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Crescimento econômico</span><span class="branch-topic-tag">Pobreza</span><span class="branch-topic-tag">Instituições</span><span class="branch-topic-tag">Capital humano</span><span class="branch-topic-tag">RCTs</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-internacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-internacional">🌐</span>
+                <div>
+                  <div class="branch-name">Economia Internacional</div>
+                  <div class="branch-latin">inter gentes · comércio e finanças globais</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as relações econômicas entre países — comércio internacional, investimento estrangeiro direto, taxas de câmbio e balanço de pagamentos. A teoria das vantagens comparativas (Ricardo) fundamenta o livre-comércio. O modelo de Heckscher-Ohlin explica padrões de especialização. OMC, FMI e Banco Mundial são as instituições centrais da governança econômica global.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Vantagens comparativas</span><span class="branch-topic-tag">Câmbio</span><span class="branch-topic-tag">Balanço de pagamentos</span><span class="branch-topic-tag">OMC</span><span class="branch-topic-tag">Globalização</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-publica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-publica">🏙️</span>
+                <div>
+                  <div class="branch-name">Economia Pública</div>
+                  <div class="branch-latin">res publica oeconomica · Estado e mercado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa o papel do Estado na economia — bens públicos, externalidades, falhas de mercado, tributação ótima e redistribuição. Pigou fundamentou a intervenção pública via tributação de externalidades negativas. Samuelson definiu bens públicos. Arrow demonstrou a impossibilidade de uma função de bem-estar social perfeitamente consistente. Campo central para avaliar políticas de saúde, educação e previdência.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bens públicos</span><span class="branch-topic-tag">Externalidades</span><span class="branch-topic-tag">Tributação</span><span class="branch-topic-tag">Falhas de mercado</span><span class="branch-topic-tag">Redistribuição</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-ambiental-e-ecologica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-ambiental-e-ecologica">🌿</span>
+                <div>
+                  <div class="branch-name">Economia Ambiental e Ecológica</div>
+                  <div class="branch-latin">oikos et natura · preço do planeta</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a relação entre atividade econômica e meio ambiente. A economia ambiental neoclássica usa instrumentos de mercado (impostos de carbono, mercados de emissões) para corrigir externalidades ambientais. A economia ecológica vai além — questiona se o crescimento ilimitado é compatível com os limites biofísicos do planeta (Daly, Georgescu-Roegen). A crise climática tornou este campo urgente e politicamente central.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Imposto de carbono</span><span class="branch-topic-tag">Mercado de emissões</span><span class="branch-topic-tag">Crescimento sustentável</span><span class="branch-topic-tag">Custo social do carbono</span><span class="branch-topic-tag">Daly</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-do-trabalho" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-do-trabalho">👷</span>
+                <div>
+                  <div class="branch-name">Economia do Trabalho</div>
+                  <div class="branch-latin">labor · o preço do esforço humano</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa o mercado de trabalho — determinantes de salários, emprego e desemprego, capital humano, discriminação, sindicatos e o impacto de tecnologia e globalização sobre os trabalhadores. Card e Krueger (1994) demonstraram com dados reais que aumento do salário mínimo nem sempre reduz emprego — desafiando a teoria padrão. A automação e o futuro do trabalho dominam o debate contemporâneo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Salário mínimo</span><span class="branch-topic-tag">Capital humano</span><span class="branch-topic-tag">Discriminação</span><span class="branch-topic-tag">Automação</span><span class="branch-topic-tag">Mercado de trabalho</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--historia-do-pensamento-economico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--historia-do-pensamento-economico">🏛️</span>
+                <div>
+                  <div class="branch-name">História do Pensamento Econômico</div>
+                  <div class="branch-latin">historia oeconomica · as ideias que moveram riquezas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Rastreia a evolução das ideias econômicas desde os mercantilistas e fisiocratas, passando por Smith e os clássicos, Marx, os marginalistas (Jevons, Menger, Walras), Marshall e os neoclássicos, Keynes e a revolução macroeconômica, até os monetaristas (Friedman), os novos-clássicos e a síntese moderna. Essencial para entender por que economistas discordam e o que está em jogo nos debates de política econômica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Smith</span><span class="branch-topic-tag">Marx</span><span class="branch-topic-tag">Keynes</span><span class="branch-topic-tag">Friedman</span><span class="branch-topic-tag">Marginalismo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="economia--economia-institucional-e-politica-economica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="economia--economia-institucional-e-politica-economica">⚗️</span>
+                <div>
+                  <div class="branch-name">Economia Institucional e Política Econômica</div>
+                  <div class="branch-latin">institutio oeconomica · regras que moldam mercados</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como instituições — direitos de propriedade, contratos, sistemas jurídicos, normas sociais e organizações — moldam o desempenho econômico. North (Nobel 1993) demonstrou que instituições são o principal determinante de diferenças de riqueza entre nações. Ostrom (Nobel 2009) mostrou que comunidades podem gerir recursos comuns sem privatização nem regulação estatal — derrubando a "tragédia dos comuns" de Hardin.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Direitos de propriedade</span><span class="branch-topic-tag">Custos de transação</span><span class="branch-topic-tag">North</span><span class="branch-topic-tag">Ostrom</span><span class="branch-topic-tag">Tragédia dos comuns</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Microeconomia</span><span class="conn-arrow">→</span><span class="conn-node root">Macroeconomia</span><span class="conn-arrow">↔</span><span class="conn-node">Economia Pública</span><span class="conn-arrow">→</span><span class="conn-node">Ec. Desenvolvimento</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Econometria</span><span class="conn-arrow">↔</span><span class="conn-node">Ec. Comportamental</span><span class="conn-arrow">·</span><span class="conn-node root">Ec. Financeira</span><span class="conn-arrow">↔</span><span class="conn-node">Internacional</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Ec. do Trabalho</span><span class="conn-arrow">↔</span><span class="conn-node">Ec. Ambiental</span><span class="conn-arrow">·</span><span class="conn-node">Institucional</span><span class="conn-arrow">→</span><span class="conn-node">H. Pensamento</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-eco-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-eco-cronologia">
+          <div class="sec-title">Cronologia da Economia</div>
+          <div class="sec-subtitle">Das primeiras trocas ao capitalismo digital</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Não é da benevolência do açougueiro, do cervejeiro ou do padeiro que esperamos nosso jantar, mas do cuidado que eles têm com seus próprios interesses."</div>
+            <div class="quote-author">— Adam Smith, <em>A Riqueza das Nações</em>, 1776</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XVII</div>
+              <div class="hist-event">Pré-História do Pensamento Econômico</div>
+              <div class="hist-detail">Antes da economia como ciência, reflexões sobre riqueza, preço justo e trocas aparecem em Aristóteles (<em>Política</em>, <em>Ética a Nicômaco</em>), que distingue uso legítimo de bens e crematística (acumulação pelo dinheiro). Os escolásticos medievais debatem a usura e o preço justo. Os mercantilistas (séc. XVI–XVII) propõem que a riqueza nacional se mede pelo ouro acumulado e defendem superávits comerciais. Os fisiocratas franceses (Quesnay, séc. XVIII) argumentam que só a agricultura gera riqueza real — primeira tentativa de modelo circular da economia.</div>
+              <div class="hist-names"><span class="hist-name-tag">Aristóteles</span><span class="hist-name-tag">Mercantilismo</span><span class="hist-name-tag">Quesnay</span><span class="hist-name-tag">Fisiocracia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1776–1850</div>
+              <div class="hist-event">Adam Smith e a Economia Clássica</div>
+              <div class="hist-detail">Adam Smith publica <em>A Riqueza das Nações</em> (1776) — fundação da economia política clássica. Smith demonstra que a divisão do trabalho e o mercado (a "mão invisível") alocam recursos mais eficientemente que o Estado mercantilista. David Ricardo aprofunda a teoria do valor-trabalho e formula as vantagens comparativas no comércio internacional. Thomas Malthus debate população e subsistência. John Stuart Mill sistematiza e humaniza a economia clássica. A Revolução Industrial fornece o contexto e o laboratório para estas ideias.</div>
+              <div class="hist-names"><span class="hist-name-tag">Adam Smith</span><span class="hist-name-tag">Ricardo</span><span class="hist-name-tag">Malthus</span><span class="hist-name-tag">Mill</span><span class="hist-name-tag">Mão invisível</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1848–1890</div>
+              <div class="hist-event">Marx e a Crítica da Economia Política</div>
+              <div class="hist-detail">Karl Marx publica <em>O Capital</em> (Vol. I, 1867) — a mais influente crítica ao capitalismo. Marx analisa a mercadoria, o valor, a mais-valia e a exploração do trabalho como motor da acumulação capitalista. Prevê que contradições internas levariam ao colapso do capitalismo e à revolução proletária. O <em>Manifesto Comunista</em> (1848, com Engels) traduz a análise em programa político. O marxismo torna-se a principal tradição crítica da economia mainstream e fundamento de movimentos políticos que mudaram o mundo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Marx</span><span class="hist-name-tag">Engels</span><span class="hist-name-tag">Mais-valia</span><span class="hist-name-tag">Capital</span><span class="hist-name-tag">Luta de classes</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1870–1920</div>
+              <div class="hist-event">Revolução Marginalista e a Economia Neoclássica</div>
+              <div class="hist-detail">A "revolução marginalista" (Jevons, Menger, Walras, ~1870) substitui o valor-trabalho pela utilidade marginal — o valor de um bem é determinado pela utilidade do último (marginal) que se consome. Walras formaliza o equilíbrio geral com equações matemáticas. Alfred Marshall sintetiza clássicos e marginalistas nos <em>Princípios de Economia</em> (1890), introduzindo oferta e demanda, elasticidade e análise parcial. A economia torna-se crescentemente matemática e "científica".</div>
+              <div class="hist-names"><span class="hist-name-tag">Jevons</span><span class="hist-name-tag">Menger</span><span class="hist-name-tag">Walras</span><span class="hist-name-tag">Marshall</span><span class="hist-name-tag">Utilidade marginal</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1929–1950</div>
+              <div class="hist-event">Keynes e a Revolução Macroeconômica</div>
+              <div class="hist-detail">A Grande Depressão (1929) destrói a confiança na autocorreção dos mercados. John Maynard Keynes publica <em>A Teoria Geral do Emprego, do Juro e da Moeda</em> (1936) — argumento de que mercados podem ficar presos em equilíbrios com alto desemprego e que a demanda agregada determina o produto. O governo deve intervir com gasto fiscal para estimular a economia. O modelo IS-LM de Hicks formaliza Keynes. O New Deal americano e a reconstrução pós-guerra aplicam as receitas keynesianas com sucesso aparente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Keynes</span><span class="hist-name-tag">Hicks</span><span class="hist-name-tag">Demanda agregada</span><span class="hist-name-tag">Multiplicador fiscal</span><span class="hist-name-tag">New Deal</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1950–1980</div>
+              <div class="hist-event">Síntese Neoclássica, Monetarismo e a Era de Ouro</div>
+              <div class="hist-detail">Os "Trinta Gloriosos" (1945–75) — crescimento alto, pleno emprego, expansão do welfare state — parecem confirmar Keynes. Paul Samuelson sintetiza Keynes e a microeconomia neoclássica. Milton Friedman lidera o monetarismo: a oferta monetária, não o gasto fiscal, determina a inflação no longo prazo; o Banco Central deve seguir regras fixas. Arrow e Debreu provam matematicamente a existência do equilíbrio geral competitivo. A estagflação dos anos 1970 abala o keynesianismo e abre espaço para a contrarrevolução neoliberal.</div>
+              <div class="hist-names"><span class="hist-name-tag">Samuelson</span><span class="hist-name-tag">Friedman</span><span class="hist-name-tag">Arrow</span><span class="hist-name-tag">Debreu</span><span class="hist-name-tag">Monetarismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2000</div>
+              <div class="hist-event">Neoliberalismo, Expectativas Racionais e a Globalização</div>
+              <div class="hist-detail">Hayek e a Escola Austríaca ganham influência política com Thatcher e Reagan — privatizações, desregulação e livre mercado como dogma. Lucas e Sargent desenvolvem os modelos de expectativas racionais e os novos-clássicos: agentes antecipam a política econômica, tornando a política fiscal ineficaz. O Consenso de Washington prescreve austeridade e abertura para os países em desenvolvimento. A globalização financeira avança; crises no México (1994), Ásia (1997), Rússia (1998) e Brasil (1999) revelam seus custos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hayek</span><span class="hist-name-tag">Lucas</span><span class="hist-name-tag">Thatcher</span><span class="hist-name-tag">Reagan</span><span class="hist-name-tag">Consenso de Washington</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Crise de 2008, Desigualdade e a Economia do Séc. XXI</div>
+              <div class="hist-detail">A crise financeira global de 2008 — a pior desde 1929 — abala a fé nos mercados eficientes e na desregulação. Os bancos centrais e governos intervêm massivamente. Piketty publica <em>O Capital no Século XXI</em> (2013) — a desigualdade de riqueza está retornando aos níveis do séc. XIX e crescerá se r &gt; g. A economia comportamental e experimental (Kahneman, Thaler, Banerjee, Duflo) torna-se mainstream. A pandemia de COVID-19 (2020) força os maiores estímulos fiscais da história. Criptomoedas e IA redefinem o debate sobre o futuro do dinheiro e do trabalho.</div>
+              <div class="hist-names"><span class="hist-name-tag">Piketty</span><span class="hist-name-tag">Crise de 2008</span><span class="hist-name-tag">Banerjee · Duflo</span><span class="hist-name-tag">Desigualdade</span><span class="hist-name-tag">COVID-19</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A dificuldade não está nas novas ideias, mas em escapar das velhas."</div>
+            <div class="quote-author">— John Maynard Keynes, <em>A Teoria Geral</em>, 1936</div>
+          </div>
+        </div>
+        <!-- /panel-eco-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-eco-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A economia é um método; o objetivo é mudar o coração e a alma."</div>
+            <div class="quote-author">— Margaret Thatcher</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Smith</div>
+              <div class="ref-info">
+                <div class="ref-title">A Riqueza das Nações</div>
+                <div class="ref-author">Adam Smith · 1776 · W. Strahan &amp; T. Cadell</div>
+                <div class="ref-note">O livro fundador da economia moderna. Smith analisa a divisão do trabalho, a natureza dos mercados, a "mão invisível" e critica o mercantilismo com clareza e profundidade ainda vigentes. Os dois primeiros livros são leitura acessível e obrigatória. Menos lembrado mas igualmente essencial: a <em>Teoria dos Sentimentos Morais</em> (1759), que fundamenta sua visão de mercado em simpatia e ética social.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Keynes</div>
+              <div class="ref-info">
+                <div class="ref-title">A Teoria Geral do Emprego, do Juro e da Moeda</div>
+                <div class="ref-author">John Maynard Keynes · 1936 · Macmillan</div>
+                <div class="ref-note">O livro que criou a macroeconomia moderna e justificou a intervenção estatal anticíclica. Difícil e às vezes ambíguo, mas incontornável. A demanda efetiva, a armadilha da liquidez, o multiplicador e a "eficiência marginal do capital" são conceitos que ainda organizam o debate sobre política econômica. Melhor lido após uma introdução à macroeconomia — Hicks, Galbraith ou Skidelsky ajudam.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Acemoglu</div>
+              <div class="ref-info">
+                <div class="ref-title">Por que as Nações Fracassam</div>
+                <div class="ref-author">Daron Acemoglu &amp; James Robinson · 2012 · Crown</div>
+                <div class="ref-note">A síntese mais acessível e influente da economia institucional aplicada ao desenvolvimento. Acemoglu e Robinson argumentam que instituições políticas e econômicas inclusivas — não geografia, cultura ou recursos naturais — determinam a prosperidade das nações. Baseado em décadas de pesquisa e dezenas de casos históricos. Acemoglu recebeu o Nobel de Economia em 2024 justamente por este programa de pesquisa.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Piketty</div>
+              <div class="ref-info">
+                <div class="ref-title">O Capital no Século XXI</div>
+                <div class="ref-author">Thomas Piketty · 2013 · Seuil</div>
+                <div class="ref-note">O livro de economia mais vendido e debatido do séc. XXI. Piketty apresenta dados de longo prazo sobre riqueza e renda em dezenas de países e argumenta que a desigualdade tende a crescer quando a taxa de retorno do capital (r) supera o crescimento econômico (g). A solução proposta — imposto global sobre a riqueza — é controversa, mas a análise histórica é rigorosa e incontornável.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Kahneman</div>
+              <div class="ref-info">
+                <div class="ref-title">Rápido e Devagar: Duas Formas de Pensar</div>
+                <div class="ref-author">Daniel Kahneman · 2011 · Farrar, Straus and Giroux</div>
+                <div class="ref-note">O manual da economia comportamental — acessível, rigoroso e transformador. Kahneman explica décadas de pesquisa sobre vieses cognitivos, heurísticas e a dualidade Sistema 1/Sistema 2 com exemplos claros e implicações práticas. Transformou como economistas, médicos, juízes e gestores de políticas públicas pensam sobre decisão humana. Nobel de Economia em 2002.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Banerjee</div>
+              <div class="ref-info">
+                <div class="ref-title">A Economia dos Pobres</div>
+                <div class="ref-author">Abhijit Banerjee &amp; Esther Duflo · 2011 · PublicAffairs</div>
+                <div class="ref-note">Síntese acessível de anos de pesquisa experimental sobre pobreza. Banerjee e Duflo (Nobel 2019) abandonam grandes teorias e aplicam experimentos aleatórios controlados para entender como os pobres realmente tomam decisões — sobre saúde, educação, crédito e poupança. Resultado: políticas de desenvolvimento precisam ser avaliadas empiricamente, não apenas prescritas ideologicamente. Fundamental e esperançoso.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-eco-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-eco-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="eco-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="teoria">Teoria</option>
+                <option value="dado">Dado / estatística</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="eco-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Microeconomia">Microeconomia</option>
+                <option value="Macroeconomia">Macroeconomia</option>
+                <option value="Econometria">Econometria</option>
+                <option value="Ec. Comportamental">Economia Comportamental</option>
+                <option value="Ec. Financeira">Economia Financeira</option>
+                <option value="Ec. Desenvolvimento">Economia do Desenvolvimento</option>
+                <option value="Ec. Internacional">Economia Internacional</option>
+                <option value="Ec. Pública">Economia Pública</option>
+                <option value="Ec. Ambiental">Economia Ambiental</option>
+                <option value="Ec. do Trabalho">Economia do Trabalho</option>
+                <option value="H. Pensamento">História do Pensamento Econômico</option>
+                <option value="Ec. Institucional">Economia Institucional</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="eco-note-textarea" placeholder="Escreva sua anotação sobre conceito, teoria, dado ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteEco()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="eco-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesEco('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesEco('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesEco('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesEco('teoria', this)">Teorias</button>
+            <button class="notes-filter-btn" onclick="filterNotesEco('dado', this)">Dados</button>
+            <button class="notes-filter-btn" onclick="filterNotesEco('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="eco-notes-list"></div>
+        </div>
+        <!-- /panel-eco-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-eco-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="geografia--minijogos">📈</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Economia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Oferta &amp; Demanda</span>
+              <span class="game-coming-tag">Escola Econômica</span>
+              <span class="game-coming-tag">Indicador Misterioso</span>
+              <span class="game-coming-tag">Quem é o Economista?</span>
+              <span class="game-coming-tag">Crise ou Boom?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-eco-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-economia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('economia', 'Economia'); });</script>
+  </body>
+</html>

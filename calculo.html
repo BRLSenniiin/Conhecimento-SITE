@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cálculo — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="calculo">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: CÁLCULO ════ -->
+    <div class="view" id="view-calculo">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Calculus</em><br />— a matemática da mudança.</h1>
+            <p class="mat-hero-desc">Do latim <em>calculus</em>, "pedra pequena usada para contar". O ramo da matemática que estuda a variação contínua — derivadas, integrais e limites. Fundamento de toda a física, engenharia, economia e ciências quantitativas modernas. Inventado independentemente por Newton e Leibniz no séc. XVII.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~350</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="cal-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabCal('cal-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabCal('cal-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabCal('cal-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabCal('cal-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabCal('cal-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-cal-ramos">
+          <div class="sec-title">Ramos do Cálculo</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--limites-e-continuidade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--limites-e-continuidade">→</span>
+                <div>
+                  <div class="branch-name">Limites e Continuidade</div>
+                  <div class="branch-latin">limes · a fundação rigorosa do cálculo</div>
+                </div>
+              </div>
+              <div class="branch-desc">O conceito de limite é o alicerce sobre o qual todo o cálculo é construído. lim(x→a) f(x) = L captura a ideia de aproximação arbitrária sem necessariamente atingir o ponto. A definição épsilon-delta (Weierstrass) formaliza essa intuição com rigor matemático. Continuidade — f é contínua em a se o limite existe e coincide com o valor da função — é a propriedade que permite derivar e integrar. Teorema do valor intermediário e teorema do valor extremo são seus resultados centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Definição ε-δ</span><span class="branch-topic-tag">Limites laterais</span><span class="branch-topic-tag">Continuidade</span><span class="branch-topic-tag">Teorema do valor intermediário</span><span class="branch-topic-tag">Descontinuidades</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--calculo-diferencial-uma-variavel" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--calculo-diferencial-uma-variavel">∂</span>
+                <div>
+                  <div class="branch-name">Cálculo Diferencial — Uma Variável</div>
+                  <div class="branch-latin">differentia · a taxa de variação instantânea</div>
+                </div>
+              </div>
+              <div class="branch-desc">A derivada f'(x) mede a taxa de variação instantânea de f em x — a inclinação da tangente à curva. Regras de derivação (produto, quociente, cadeia), derivadas de funções elementares (polinômios, exponenciais, trigonométricas, logarítmicas) e aplicações — otimização (máximos e mínimos), análise de crescimento e decrescimento, concavidade (segunda derivada), regra de L'Hôpital e linearização — constituem o cálculo diferencial de uma variável.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Regra da cadeia</span><span class="branch-topic-tag">Otimização</span><span class="branch-topic-tag">L'Hôpital</span><span class="branch-topic-tag">Derivadas implícitas</span><span class="branch-topic-tag">Concavidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--calculo-integral-uma-variavel" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--calculo-integral-uma-variavel">∫</span>
+                <div>
+                  <div class="branch-name">Cálculo Integral — Uma Variável</div>
+                  <div class="branch-latin">integratio · a acumulação contínua</div>
+                </div>
+              </div>
+              <div class="branch-desc">A integral de f em [a,b] mede a área sob a curva — acumulação de infinitas fatias infinitesimais. O Teorema Fundamental do Cálculo (Newton-Leibniz) conecta integral e derivada: F'(x) = f(x). Técnicas de integração — substituição, por partes, frações parciais, substituições trigonométricas — permitem calcular integrais de funções complexas. Aplicações: área, volume de sólidos de revolução, comprimento de arco, trabalho e centro de massa.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Teorema Fundamental</span><span class="branch-topic-tag">Integração por partes</span><span class="branch-topic-tag">Substituição</span><span class="branch-topic-tag">Integrais impróprias</span><span class="branch-topic-tag">Sólidos de revolução</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--series-e-sequencias" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--series-e-sequencias">∑</span>
+                <div>
+                  <div class="branch-name">Séries e Sequências</div>
+                  <div class="branch-latin">series · a soma infinita que converge</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda sequências de números e suas somas infinitas. Convergência e divergência de séries — critérios de comparação, razão, raiz, integral e alternância. Séries de Taylor e MacLaurin aproximam funções por polinômios — e*x = 1 + x + x²/2! + ... — fundamento de toda computação numérica e física. Séries de potência e seu raio de convergência. Série geométrica, série harmônica (diverge!) e série de Basel (Euler: Σ1/n² = π²/6) são marcos históricos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Série de Taylor</span><span class="branch-topic-tag">Convergência</span><span class="branch-topic-tag">Critério da razão</span><span class="branch-topic-tag">Série de Basel</span><span class="branch-topic-tag">Raio de convergência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--calculo-multivariavel" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--calculo-multivariavel">∇</span>
+                <div>
+                  <div class="branch-name">Cálculo Multivariável</div>
+                  <div class="branch-latin">multum · funções de várias variáveis</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estende o cálculo a funções de duas ou mais variáveis — o mundo real é multidimensional. Derivadas parciais (variação em relação a uma variável mantendo as outras fixas), gradiente ∇f (vetor que aponta na direção de maior crescimento), divergência, rotacional, laplaciano e otimização multivariável (condições de primeira e segunda ordem, multiplicadores de Lagrange). Curvas e superfícies de nível, planos tangentes e aproximação linear em R².</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Derivadas parciais</span><span class="branch-topic-tag">Gradiente</span><span class="branch-topic-tag">Lagrange</span><span class="branch-topic-tag">Hessiana</span><span class="branch-topic-tag">Superfícies de nível</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--calculo-vetorial-e-integrais-multiplas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--calculo-vetorial-e-integrais-multiplas">∯</span>
+                <div>
+                  <div class="branch-name">Cálculo Vetorial e Integrais Múltiplas</div>
+                  <div class="branch-latin">vector · campos e fluxos no espaço</div>
+                </div>
+              </div>
+              <div class="branch-desc">Integra funções de várias variáveis em regiões, superfícies e curvas do espaço. Integrais duplas e triplas (área, volume, massa, momento de inércia), integrais de linha e de superfície, campos vetoriais e os grandes teoremas do cálculo vetorial: Green (relação entre integral de linha e dupla), Stokes (generalização de Green para superfícies), Gauss-Divergência (fluxo e divergência). Fundamento da eletrodinâmica de Maxwell e da mecânica dos fluidos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Integrais duplas e triplas</span><span class="branch-topic-tag">Teorema de Green</span><span class="branch-topic-tag">Teorema de Stokes</span><span class="branch-topic-tag">Teorema de Gauss</span><span class="branch-topic-tag">Campos vetoriais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--equacoes-diferenciais-ordinarias-edos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--equacoes-diferenciais-ordinarias-edos">dy/dx</span>
+                <div>
+                  <div class="branch-name">Equações Diferenciais Ordinárias (EDOs)</div>
+                  <div class="branch-latin">aequatio differens · modelar a dinâmica</div>
+                </div>
+              </div>
+              <div class="branch-desc">Equações que relacionam uma função com suas derivadas — modelam qualquer sistema dinâmico. EDOs de 1ª ordem (separáveis, lineares, exatas, de Bernoulli), de 2ª ordem (com coeficientes constantes — sistemas massa-mola, circuitos RLC), sistemas de EDOs e métodos numéricos (Euler, Runge-Kutta). Aplicações: crescimento exponencial/logístico, decaimento radioativo, dinâmica de populações (Lotka-Volterra), osciladores e circuitos elétricos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Separáveis</span><span class="branch-topic-tag">Lineares de 2ª ordem</span><span class="branch-topic-tag">Runge-Kutta</span><span class="branch-topic-tag">Transformada de Laplace</span><span class="branch-topic-tag">Sistemas dinâmicos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--equacoes-diferenciais-parciais-edps" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--equacoes-diferenciais-parciais-edps">∂²</span>
+                <div>
+                  <div class="branch-name">Equações Diferenciais Parciais (EDPs)</div>
+                  <div class="branch-latin">partialis · a física em equações</div>
+                </div>
+              </div>
+              <div class="branch-desc">Equações que envolvem derivadas parciais de funções de várias variáveis — a linguagem da física matemática. Equação da onda (vibrações, som, luz), equação do calor (difusão), equação de Laplace/Poisson (potencial elétrico, gravitacional). Condições de contorno e iniciais determinam soluções únicas. Método de separação de variáveis, séries de Fourier e transformadas são as técnicas clássicas. EDPs não-lineares (Navier-Stokes para fluidos, equação de Schrödinger) são algumas das questões abertas mais profundas da matemática.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Equação da onda</span><span class="branch-topic-tag">Equação do calor</span><span class="branch-topic-tag">Laplace · Poisson</span><span class="branch-topic-tag">Separação de variáveis</span><span class="branch-topic-tag">Série de Fourier</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--analise-complexa" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--analise-complexa">ℂ</span>
+                <div>
+                  <div class="branch-name">Análise Complexa</div>
+                  <div class="branch-latin">complexus · funções de variável complexa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estende o cálculo a funções de variável complexa z = x + iy. Funções analíticas (holomorfas), equações de Cauchy-Riemann, integral de linha complexa, Teorema de Cauchy, série de Laurent, resíduos e o Teorema dos Resíduos para cálculo de integrais reais. A análise complexa tem uma elegância matemática extraordinária — uma função holomorfa é infinitamente diferenciável e completamente determinada por seus valores numa curva. Fundamental em física (mecânica quântica, hidrodinâmica) e engenharia elétrica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Funções holomorfas</span><span class="branch-topic-tag">Cauchy-Riemann</span><span class="branch-topic-tag">Teorema dos Resíduos</span><span class="branch-topic-tag">Série de Laurent</span><span class="branch-topic-tag">Transformação de Möbius</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="calculo--calculo-numerico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="calculo--calculo-numerico">📐</span>
+                <div>
+                  <div class="branch-name">Cálculo Numérico</div>
+                  <div class="branch-latin">numerus · aproximar o que não tem forma fechada</div>
+                </div>
+              </div>
+              <div class="branch-desc">Desenvolve algoritmos para resolver problemas de cálculo que não têm solução analítica exata — ou cuja solução exata é impraticável. Interpolação (Newton, Lagrange, splines), integração numérica (regras dos trapézios, de Simpson, quadratura de Gauss), solução numérica de EDOs (Euler, Runge-Kutta, Adams-Bashforth), resolução de sistemas lineares (eliminação de Gauss, LU, iterativos) e raízes de equações (bissecção, Newton-Raphson). Análise de erro e estabilidade numérica são essenciais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Newton-Raphson</span><span class="branch-topic-tag">Runge-Kutta</span><span class="branch-topic-tag">Interpolação</span><span class="branch-topic-tag">Quadratura de Gauss</span><span class="branch-topic-tag">Análise de erro</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Limites</span><span class="conn-arrow">→</span><span class="conn-node root">Diferencial</span><span class="conn-arrow">↔</span><span class="conn-node">Integral</span><span class="conn-arrow">→</span><span class="conn-node">Multivariável</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Séries</span><span class="conn-arrow">↔</span><span class="conn-node">Cálculo Vetorial</span><span class="conn-arrow">·</span><span class="conn-node root">EDOs</span><span class="conn-arrow">→</span><span class="conn-node">EDPs</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Análise Complexa</span><span class="conn-arrow">↔</span><span class="conn-node">EDPs</span><span class="conn-arrow">·</span><span class="conn-node">Numérico</span><span class="conn-arrow">↔</span><span class="conn-node">EDOs · EDPs</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-cal-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-cal-cronologia">
+          <div class="sec-title">Cronologia do Cálculo</div>
+          <div class="sec-subtitle">Das tangentes gregas à análise moderna e ao cálculo computacional</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O cálculo é a linguagem que Deus usou para escrever o universo."</div>
+            <div class="quote-author">— Galileu Galilei (adaptado)</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XVI</div>
+              <div class="hist-event">Precursores — Arquimedes, Cavalieri e o Problema da Área</div>
+              <div class="hist-detail">Arquimedes de Siracusa (~287–212 a.C.) usa o "método da exaustão" para calcular áreas de parábolas e volumes de esferas com precisão admirável — essencialmente integrando sem a notação moderna. Apolônio estuda tangentes a cônicas (~200 a.C.). No séc. XVII, Kepler usa métodos infinitesimais para calcular volumes de sólidos de revolução (1615). Cavalieri formaliza o "princípio dos indivisíveis" (1635) — predecessor do integral. Fermat e Descartes desenvolvem métodos para encontrar tangentes a curvas (~1630–40).</div>
+              <div class="hist-names"><span class="hist-name-tag">Arquimedes</span><span class="hist-name-tag">Cavalieri</span><span class="hist-name-tag">Kepler</span><span class="hist-name-tag">Fermat</span><span class="hist-name-tag">Método da exaustão</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1665–1684</div>
+              <div class="hist-event">Newton e Leibniz — A Invenção Independente</div>
+              <div class="hist-detail">Isaac Newton desenvolve o "método das fluxões" (~1665–66, durante o isolamento da Peste) — a derivada como taxa de variação no tempo — e o conecta à quadratura (integração). Gottfried Wilhelm Leibniz desenvolve independentemente o cálculo (~1675–84) com a notação superior que usamos hoje: dy/dx, ∫f(x)dx, o símbolo d e ∑. O Teorema Fundamental do Cálculo emerge de ambos. A prioridade é disputada amargamente por décadas — a maior briga científica do séc. XVII. A notação de Leibniz vence e permanece universal.</div>
+              <div class="hist-names"><span class="hist-name-tag">Newton</span><span class="hist-name-tag">Leibniz</span><span class="hist-name-tag">Fluxões</span><span class="hist-name-tag">Notação dy/dx</span><span class="hist-name-tag">Teorema Fundamental</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1684–1750</div>
+              <div class="hist-event">Os Bernoulli, Taylor e Euler — Expansão e Aplicação</div>
+              <div class="hist-detail">Jakob e Johann Bernoulli expandem o cálculo leibniziano e desenvolvem o cálculo de variações (~1696 — o problema da braquistócrona). L'Hôpital publica o primeiro livro-texto de cálculo (1696) com a regra que leva seu nome. Brook Taylor publica a série de Taylor (1715). Leonhard Euler domina a matemática do séc. XVIII — identidade de Euler (e^(iπ) + 1 = 0), funções exponencial e logarítmica, notação f(x), a constante e e o número i. Euler resolve a série de Basel (Σ1/n² = π²/6) em 1734 — um dos resultados mais belos da matemática.</div>
+              <div class="hist-names"><span class="hist-name-tag">Bernoulli</span><span class="hist-name-tag">L'Hôpital</span><span class="hist-name-tag">Taylor</span><span class="hist-name-tag">Euler</span><span class="hist-name-tag">Identidade de Euler</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1750–1830</div>
+              <div class="hist-event">Lagrange, Fourier e as Equações Diferenciais</div>
+              <div class="hist-detail">Lagrange tenta algebrizar o cálculo sem infinitesimais — a derivada como coeficiente da série de potências (1797) — antecipando a análise rigorosa. Fourier descobre que qualquer função periódica pode ser representada como soma de senos e cossenos (1822) — a série de Fourier, fundamento do processamento de sinais modernos. Cauchy reformula o cálculo com a definição rigorosa de limite (~1821) — a análise real nasce. Laplace e Poisson desenvolvem o potencial e as equações que levam seus nomes.</div>
+              <div class="hist-names"><span class="hist-name-tag">Lagrange</span><span class="hist-name-tag">Fourier</span><span class="hist-name-tag">Cauchy</span><span class="hist-name-tag">Laplace</span><span class="hist-name-tag">Séries de Fourier</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1830–1900</div>
+              <div class="hist-event">Riemann, Weierstrass e o Rigor da Análise</div>
+              <div class="hist-detail">Riemann define a integral como limite de somas de Riemann (1854) — a primeira definição rigorosa de integral. Weierstrass completa a rigorização com a definição épsilon-delta de limite (~1860) e constrói uma função contínua em todo ponto mas diferenciável em nenhum — destruindo a intuição de que continuidade implica derivabilidade. Cantor funda a teoria dos conjuntos (~1874) e a análise passa a ter fundamentos sólidos. Riemann contribui também com a geometria diferencial e a hipótese de Riemann.</div>
+              <div class="hist-names"><span class="hist-name-tag">Riemann</span><span class="hist-name-tag">Weierstrass</span><span class="hist-name-tag">Cantor</span><span class="hist-name-tag">Integral de Riemann</span><span class="hist-name-tag">Definição ε-δ</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1960</div>
+              <div class="hist-event">Lebesgue, Análise Funcional e Aplicações Físicas</div>
+              <div class="hist-detail">Lebesgue propõe a integral de Lebesgue (1902) — mais geral que a de Riemann, integrando funções que Riemann não pode. Hilbert desenvolve os espaços de funções (espaços de Hilbert) — base da mecânica quântica e da análise funcional moderna. A equação de Schrödinger (1926) e as equações de Maxwell usam EDPs — o cálculo como linguagem da física fundamental. Sobolev e Schwartz desenvolvem a teoria das distribuições (~1945–50) — generalizando funções para incluir a "delta de Dirac". Computadores analógicos resolvem EDOs e EDPs em aplicações de engenharia e balística.</div>
+              <div class="hist-names"><span class="hist-name-tag">Lebesgue</span><span class="hist-name-tag">Hilbert</span><span class="hist-name-tag">Schrödinger</span><span class="hist-name-tag">Schwartz</span><span class="hist-name-tag">Delta de Dirac</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1960 – Presente</div>
+              <div class="hist-event">Cálculo Computacional, Elementos Finitos e IA Diferenciável</div>
+              <div class="hist-detail">O método dos elementos finitos (FEM) discretiza EDPs para solução computacional — revoluciona engenharia estrutural, mecânica dos fluidos e eletromagnetismo. Métodos espectrais e de diferenças finitas completam o arsenal numérico. O software matemático (Mathematica, MATLAB, SageMath, NumPy/SciPy) democratiza cálculo simbólico e numérico. A diferenciação automática (autograd, PyTorch, JAX) calcula gradientes de funções computacionais — coração do backpropagation em redes neurais. O cálculo tornou-se o motor invisível de toda a IA moderna.</div>
+              <div class="hist-names"><span class="hist-name-tag">Elementos finitos</span><span class="hist-name-tag">MATLAB</span><span class="hist-name-tag">Diferenciação automática</span><span class="hist-name-tag">Backpropagation</span><span class="hist-name-tag">JAX · PyTorch</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A matemática é a rainha das ciências, e a análise é a rainha da matemática."</div>
+            <div class="quote-author">— Carl Friedrich Gauss</div>
+          </div>
+        </div>
+        <!-- /panel-cal-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-cal-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A beleza do cálculo é que ele nos permite trabalhar com o infinito e o infinitesimal sem contradição."</div>
+            <div class="quote-author">— Ian Stewart</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Stewart</div>
+              <div class="ref-info">
+                <div class="ref-title">Cálculo</div>
+                <div class="ref-author">James Stewart · 8ª ed. 2016 · Cengage Learning</div>
+                <div class="ref-note">O livro-texto de cálculo mais adotado no mundo — clareza pedagógica, progressão cuidadosa, riqueza de exemplos e exercícios graduados. Cobre limites, derivadas, integrais, séries, cálculo multivariável, vetorial e equações diferenciais em volumes separados. Criticado por alguns matemáticos como excessivamente aplicado, mas insubstituível como introdução. A maioria dos estudantes de engenharia e ciências em todo o mundo aprende cálculo com Stewart.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Spivak</div>
+              <div class="ref-info">
+                <div class="ref-title">Calculus</div>
+                <div class="ref-author">Michael Spivak · 4ª ed. 2008 · Publish or Perish</div>
+                <div class="ref-note">O livro de cálculo para quem quer rigor matemático total — a ponte entre o cálculo dos engenheiros e a análise real dos matemáticos. Spivak constrói os reais a partir de axiomas, prova os teoremas com exigência e elegância, e expõe a beleza da teoria com ensaios filosóficos únicos. O capítulo sobre o Teorema Fundamental do Cálculo é considerado um modelo de escrita matemática. Texto de referência em cursos de matemática pura ao redor do mundo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Apostol</div>
+              <div class="ref-info">
+                <div class="ref-title">Calculus (Vol. I e II)</div>
+                <div class="ref-author">Tom M. Apostol · 2ª ed. 1967 · Wiley</div>
+                <div class="ref-note">O texto mais rigoroso de cálculo com ênfase em álgebra linear integrada — começa pela integral antes da derivada, seguindo a abordagem histórica de Cauchy. Apostol combina profundidade matemática com exemplos concretos e exercícios desafiadores. O Vol. II cobre funções de várias variáveis, espaços vetoriais e equações diferenciais. Alternativa ou complemento ao Spivak para quem quer o mais alto rigor matemático possível no nível do cálculo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Rudin</div>
+              <div class="ref-info">
+                <div class="ref-title">Principles of Mathematical Analysis ("Baby Rudin")</div>
+                <div class="ref-author">Walter Rudin · 3ª ed. 1976 · McGraw-Hill</div>
+                <div class="ref-note">O texto que define o padrão de rigor em análise real — a extensão natural do cálculo para a matemática pura. Conciso ao ponto da crueldade e elegante ao ponto da poesia, Rudin cobre completude dos reais, sequências, séries, continuidade, derivação, integração de Riemann-Stieltjes, sequências de funções e análise em espaços métricos. Leitura de graduação avançada em matemática — exige maturidade mas recompensa com beleza e precisão incomparáveis.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Courant</div>
+              <div class="ref-info">
+                <div class="ref-title">Introduction to Calculus and Analysis (Vol. I e II)</div>
+                <div class="ref-author">Richard Courant &amp; Fritz John · 1965 · Wiley</div>
+                <div class="ref-note">A síntese mais equilibrada de rigor e aplicação na literatura de cálculo. Courant (fundador do Instituto Courant de Ciências Matemáticas) combina a precisão da análise clássica com motivações físicas e geométricas ao longo de todo o texto. O Vol. II cobre funções de várias variáveis com elegância que poucos textos modernos igualam. Para quem quer o melhor dos dois mundos — profundidade matemática e relevância aplicada — Courant & John é incomparável.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Strang</div>
+              <div class="ref-info">
+                <div class="ref-title">Cálculo (Calculus)</div>
+                <div class="ref-author">Gilbert Strang · 2ª ed. 2010 · Wellesley-Cambridge Press</div>
+                <div class="ref-note">O texto de cálculo do MIT, disponível gratuitamente online com vídeos das aulas no OpenCourseWare. Strang ensina com clareza, exemplos concretos e conexões com física e engenharia. Menos formal que Spivak mas mais rigoroso que a maioria dos textos introdutórios. Seus vídeos de álgebra linear tornaram-no o professor de matemática mais famoso da Internet — o mesmo espírito pedagógico governa este texto de cálculo.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-cal-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-cal-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="cal-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="teorema">Teorema</option>
+                <option value="técnica">Técnica / método</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="cal-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Limites">Limites e Continuidade</option>
+                <option value="Diferencial">Cálculo Diferencial</option>
+                <option value="Integral">Cálculo Integral</option>
+                <option value="Séries">Séries e Sequências</option>
+                <option value="Multivariável">Cálculo Multivariável</option>
+                <option value="Vetorial">Cálculo Vetorial</option>
+                <option value="EDOs">Equações Diferenciais Ordinárias</option>
+                <option value="EDPs">Equações Diferenciais Parciais</option>
+                <option value="Complexa">Análise Complexa</option>
+                <option value="Numérico">Cálculo Numérico</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="cal-note-textarea" placeholder="Escreva sua definição, teorema, técnica ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteCal()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="cal-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesCal('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesCal('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesCal('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotesCal('teorema', this)">Teoremas</button>
+            <button class="notes-filter-btn" onclick="filterNotesCal('técnica', this)">Técnicas</button>
+            <button class="notes-filter-btn" onclick="filterNotesCal('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="cal-notes-list"></div>
+        </div>
+        <!-- /panel-cal-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-cal-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="contabilidade--minijogos">∫</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Cálculo serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Derive Isso</span>
+              <span class="game-coming-tag">Calcule a Integral</span>
+              <span class="game-coming-tag">Limite Misterioso</span>
+              <span class="game-coming-tag">Série Converge?</span>
+              <span class="game-coming-tag">EDO ou EDP?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-cal-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-calculo -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('calculo', 'Cálculo'); });</script>
+  </body>
+</html>

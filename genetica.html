@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Genética — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="genetica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: GENÉTICA ════ -->
+    <div class="view" id="view-genetica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Biológicas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Genetica</em><br />— a ciência da herança.</h1>
+            <p class="mat-hero-desc">Do grego γενετικός (genetikós), "relativo à origem, geração". A ciência que estuda como características são transmitidas entre gerações, como o DNA codifica a informação da vida e como mutações e recombinações geram a variação sobre a qual a evolução atua.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~160</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="gen-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabGen('gen-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabGen('gen-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabGen('gen-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabGen('gen-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabGen('gen-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-gen-ramos">
+          <div class="sec-title">Ramos da Genética</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genetica-classica-mendeliana" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genetica-classica-mendeliana">🌱</span>
+                <div>
+                  <div class="branch-name">Genética Clássica (Mendeliana)</div>
+                  <div class="branch-latin">hereditas · as leis da herança</div>
+                </div>
+              </div>
+              <div class="branch-desc">Fundada por Gregor Mendel (1865) através de experimentos com ervilhas. A Lei da Segregação afirma que cada característica é controlada por um par de fatores (alelos) que se separam na formação dos gametas. A Lei da Combinação Independente afirma que pares de alelos de genes diferentes segregam-se independentemente. Dominância, recessividade, genótipo, fenótipo, cruzamentos-teste e o quadrado de Punnett são suas ferramentas fundamentais — ainda hoje a porta de entrada de toda a genética.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Lei da Segregação</span><span class="branch-topic-tag">Combinação independente</span><span class="branch-topic-tag">Quadrado de Punnett</span><span class="branch-topic-tag">Dominância</span><span class="branch-topic-tag">Genótipo · fenótipo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genetica-molecular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genetica-molecular">🧬</span>
+                <div>
+                  <div class="branch-name">Genética Molecular</div>
+                  <div class="branch-latin">molecula · o gene como sequência química</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a estrutura química e o funcionamento dos genes a nível molecular. O DNA — dupla hélice de Watson e Crick (1953) — armazena a informação genética em sequências de quatro bases (A, T, C, G). O dogma central (DNA → RNA → proteína) descreve o fluxo de informação. Replicação, transcrição, tradução, splicing, regulação gênica (promotores, operons, fatores de transcrição) e edição de RNA são seus mecanismos centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Dupla hélice</span><span class="branch-topic-tag">Dogma central</span><span class="branch-topic-tag">Transcrição</span><span class="branch-topic-tag">Splicing</span><span class="branch-topic-tag">Regulação gênica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genetica-de-populacoes" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genetica-de-populacoes">👥</span>
+                <div>
+                  <div class="branch-name">Genética de Populações</div>
+                  <div class="branch-latin">populatio · alelos numa população</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como as frequências alélicas e genotípicas mudam em populações ao longo do tempo — o mecanismo matemático da evolução. O equilíbrio de Hardy-Weinberg descreve a condição em que frequências não mudam (população ideal sem evolução). Deriva genética, fluxo gênico, mutação, seleção natural e acasalamento não-aleatório são as forças que desviam populações reais do equilíbrio. Fisher, Haldane e Wright fundaram o campo unindo Mendel e Darwin matematicamente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Hardy-Weinberg</span><span class="branch-topic-tag">Deriva genética</span><span class="branch-topic-tag">Fluxo gênico</span><span class="branch-topic-tag">Frequência alélica</span><span class="branch-topic-tag">Fisher · Wright</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genomica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genomica">🌐</span>
+                <div>
+                  <div class="branch-name">Genômica</div>
+                  <div class="branch-latin">genoma · todo o livro da vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o genoma completo de organismos — sequenciamento, anotação e análise comparativa de genomas inteiros. O Projeto Genoma Humano (2003) sequenciou os ~3 bilhões de pares de bases humanos. O sequenciamento de nova geração (NGS) reduziu o custo de sequenciar um genoma de US$ 3 bilhões (2003) para menos de US$ 200 (2023). Genômica comparada revela relações evolutivas entre espécies; genômica funcional mapeia o que cada região do genoma faz — incluindo o vasto DNA "não-codificante".</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sequenciamento NGS</span><span class="branch-topic-tag">Projeto Genoma Humano</span><span class="branch-topic-tag">DNA não-codificante</span><span class="branch-topic-tag">Genômica comparada</span><span class="branch-topic-tag">Anotação gênica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genetica-medica-e-clinica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genetica-medica-e-clinica">⚕️</span>
+                <div>
+                  <div class="branch-name">Genética Médica e Clínica</div>
+                  <div class="branch-latin">medicina hereditaria · genes e doença</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as bases genéticas das doenças humanas — desde condições monogênicas (fibrose cística, anemia falciforme, hemofilia) até doenças complexas multifatoriais (diabetes, câncer, doenças cardiovasculares). Aconselhamento genético, diagnóstico pré-natal, testes genéticos preditivos e farmacogenômica (como genes afetam resposta a medicamentos) são suas aplicações clínicas. A medicina de precisão — tratamentos personalizados conforme o perfil genético do paciente — é sua fronteira mais transformadora.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Doenças monogênicas</span><span class="branch-topic-tag">Aconselhamento genético</span><span class="branch-topic-tag">Farmacogenômica</span><span class="branch-topic-tag">Medicina de precisão</span><span class="branch-topic-tag">Diagnóstico pré-natal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--engenharia-genetica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--engenharia-genetica">✂️</span>
+                <div>
+                  <div class="branch-name">Engenharia Genética</div>
+                  <div class="branch-latin">ingenium genes · redesenhar o código da vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">Modifica diretamente o material genético de organismos. A tecnologia do DNA recombinante (1972–73) possibilitou inserir genes de um organismo em outro. CRISPR-Cas9 (Doudna e Charpentier, Nobel 2020) revolucionou o campo — um sistema bacteriano de defesa adaptado para cortar e editar DNA com precisão e baixo custo em qualquer organismo. Organismos geneticamente modificados (OGMs), terapia gênica (correção de genes defeituosos em pacientes) e edição de embriões são suas aplicações mais transformadoras e controversas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">CRISPR-Cas9</span><span class="branch-topic-tag">DNA recombinante</span><span class="branch-topic-tag">OGMs</span><span class="branch-topic-tag">Terapia gênica</span><span class="branch-topic-tag">Edição de embriões</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--epigenetica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--epigenetica">🔄</span>
+                <div>
+                  <div class="branch-name">Epigenética</div>
+                  <div class="branch-latin">epi + genetikos · além do gene</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda mudanças na expressão gênica que não alteram a sequência do DNA — mas podem ser herdadas. Metilação do DNA, modificações de histonas e RNAs não-codificantes regulam quais genes são "ligados" ou "desligados" sem mudar o código genético subjacente. Fatores ambientais (dieta, estresse, exposições tóxicas) podem deixar marcas epigenéticas — e algumas evidências sugerem herança transgeracional dessas marcas. Revolucionou a compreensão de como ambiente e genes interagem.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Metilação do DNA</span><span class="branch-topic-tag">Modificação de histonas</span><span class="branch-topic-tag">Herança transgeracional</span><span class="branch-topic-tag">RNA não-codificante</span><span class="branch-topic-tag">Imprinting genômico</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genetica-agraria-e-melhoramento" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genetica-agraria-e-melhoramento">🌾</span>
+                <div>
+                  <div class="branch-name">Genética Agrária e Melhoramento</div>
+                  <div class="branch-latin">agricultura · selecionar e melhorar cultivos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica princípios genéticos ao melhoramento de plantas e animais para agricultura e pecuária. O melhoramento clássico (seleção e cruzamento dirigido) produziu a maioria das variedades agrícolas modernas — milho, trigo e arroz hoje são radicalmente diferentes de seus ancestrais silvestres. A Revolução Verde (Norman Borlaug, anos 1960) usou melhoramento genético para aumentar drasticamente a produtividade agrícola global. Marcadores moleculares e edição genômica aceleram hoje o desenvolvimento de variedades resistentes a pragas, secas e doenças.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Melhoramento genético</span><span class="branch-topic-tag">Revolução Verde</span><span class="branch-topic-tag">Marcadores moleculares</span><span class="branch-topic-tag">Variedades resistentes</span><span class="branch-topic-tag">Domesticação</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--citogenetica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--citogenetica">🔍</span>
+                <div>
+                  <div class="branch-name">Citogenética</div>
+                  <div class="branch-latin">kytos · genes visíveis ao microscópio</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os cromossomos — sua estrutura, número e comportamento durante a divisão celular. Cariótipo (conjunto completo de cromossomos de uma espécie), mitose, meiose e os erros que ocorrem nesses processos (não-disjunção, translocações, deleções, duplicações) são seus temas. Síndromes cromossômicas — Down (trissomia do 21), Turner (X0), Klinefelter (XXY) — resultam de alterações no número ou estrutura cromossômica. Técnicas de bandeamento e FISH (hibridização in situ fluorescente) visualizam cromossomos diretamente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Cariótipo</span><span class="branch-topic-tag">Meiose</span><span class="branch-topic-tag">Não-disjunção</span><span class="branch-topic-tag">Síndrome de Down</span><span class="branch-topic-tag">FISH</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--genetica-do-cancer" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--genetica-do-cancer">🦠</span>
+                <div>
+                  <div class="branch-name">Genética do Câncer</div>
+                  <div class="branch-latin">oncos · genes que se rebelam</div>
+                </div>
+              </div>
+              <div class="branch-desc">O câncer é fundamentalmente uma doença genética — acumulação de mutações em genes que controlam divisão celular, reparo de DNA e morte celular programada (apoptose). Oncogenes (genes que promovem crescimento descontrolado quando mutados, como RAS) e genes supressores de tumor (que normalmente freiam o crescimento, como TP53 e BRCA1/2) são seus protagonistas. A genômica do câncer permite identificar mutações específicas em tumores individuais — base da medicina de precisão oncológica e das terapias-alvo modernas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Oncogenes</span><span class="branch-topic-tag">Genes supressores de tumor</span><span class="branch-topic-tag">TP53</span><span class="branch-topic-tag">BRCA1 · BRCA2</span><span class="branch-topic-tag">Terapias-alvo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="genetica--bioinformatica-genomica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="genetica--bioinformatica-genomica">🧮</span>
+                <div>
+                  <div class="branch-name">Bioinformática Genômica</div>
+                  <div class="branch-latin">informatio bios · computar a vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica computação e estatística para analisar dados genéticos em escala massiva. Alinhamento de sequências, montagem de genomas, identificação de variantes (SNPs), estudos de associação genômica ampla (GWAS) e aprendizado de máquina aplicado a genômica são suas ferramentas. AlphaFold (DeepMind, 2020) usa IA para prever estrutura tridimensional de proteínas a partir da sequência genética — resolvendo um problema de 50 anos. Bancos de dados como GenBank e 1000 Genomes Project democratizam o acesso a dados genômicos globais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">GWAS</span><span class="branch-topic-tag">Alinhamento de sequências</span><span class="branch-topic-tag">AlphaFold</span><span class="branch-topic-tag">SNPs</span><span class="branch-topic-tag">Machine learning genômico</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Mendeliana</span><span class="conn-arrow">→</span><span class="conn-node root">Molecular</span><span class="conn-arrow">→</span><span class="conn-node">Genômica</span><span class="conn-arrow">→</span><span class="conn-node">Bioinformática</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Populações</span><span class="conn-arrow">↔</span><span class="conn-node">Epigenética</span><span class="conn-arrow">·</span><span class="conn-node root">Médica</span><span class="conn-arrow">↔</span><span class="conn-node">Câncer</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Engenharia Genética</span><span class="conn-arrow">↔</span><span class="conn-node">Agrária</span><span class="conn-arrow">·</span><span class="conn-node">Citogenética</span><span class="conn-arrow">↔</span><span class="conn-node">Médica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-gen-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-gen-cronologia">
+          <div class="sec-title">Cronologia da Genética</div>
+          <div class="sec-subtitle">Das ervilhas de Mendel à edição genômica de precisão</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A semente carrega o futuro completo dentro de si — só não sabemos ainda ler todas as suas instruções."</div>
+            <div class="quote-author">— Barbara McClintock (adaptado)</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1856–1865</div>
+              <div class="hist-event">Mendel e o Nascimento (Ignorado) da Genética</div>
+              <div class="hist-detail">Gregor Mendel, monge agostiniano no mosteiro de Brno (atual República Tcheca), conduz experimentos sistemáticos cruzando ervilhas por 8 anos, analisando mais de 28.000 plantas. Apresenta seus resultados em 1865 e publica em 1866 — as Leis da Segregação e da Combinação Independente. O trabalho é praticamente ignorado por 35 anos — Mendel morre em 1884 sem saber que se tornaria o "pai da genética". A matemática rigorosa de seus experimentos era incompatível com o estilo descritivo da biologia vitoriana.</div>
+              <div class="hist-names"><span class="hist-name-tag">Mendel</span><span class="hist-name-tag">Ervilhas</span><span class="hist-name-tag">Lei da Segregação</span><span class="hist-name-tag">Mosteiro de Brno</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1915</div>
+              <div class="hist-event">Redescoberta de Mendel e os Cromossomos</div>
+              <div class="hist-detail">De Vries, Correns e Tschermak redescobrem independentemente as leis de Mendel (1900). Sutton e Boveri propõem a teoria cromossômica da herança (1902–03) — os genes estão localizados nos cromossomos. Thomas Hunt Morgan, trabalhando com a mosca <em>Drosophila melanogaster</em>, demonstra experimentalmente a ligação gênica e o crossing-over (1910–15) — prova definitiva de que genes ocupam posições lineares nos cromossomos. Morgan recebe o Nobel em 1933. Bateson cunha o termo "genética" (1905).</div>
+              <div class="hist-names"><span class="hist-name-tag">De Vries</span><span class="hist-name-tag">Sutton · Boveri</span><span class="hist-name-tag">Morgan</span><span class="hist-name-tag">Drosophila</span><span class="hist-name-tag">Bateson</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1928–1953</div>
+              <div class="hist-event">A Busca pelo Material Genético — Do "Princípio Transformante" ao DNA</div>
+              <div class="hist-detail">Griffith descobre o "princípio transformante" em pneumococos (1928) — algo transfere características hereditárias entre bactérias mortas e vivas. Avery, MacLeod e McCarty identificam o DNA como esse princípio (1944) — descoberta inicialmente recebida com ceticismo, pois acreditava-se que proteínas eram complexas demais para serem informação genética. Chargaff descobre que A=T e C=G nas proporções de bases (1950). Watson e Crick, usando os dados de difração de raios-X de Rosalind Franklin e Maurice Wilkins, propõem a estrutura de dupla hélice (1953) — um dos momentos mais celebrados da ciência do séc. XX.</div>
+              <div class="hist-names"><span class="hist-name-tag">Griffith</span><span class="hist-name-tag">Avery · MacLeod · McCarty</span><span class="hist-name-tag">Chargaff</span><span class="hist-name-tag">Watson · Crick</span><span class="hist-name-tag">Rosalind Franklin</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1953–1977</div>
+              <div class="hist-event">Código Genético, DNA Recombinante e Sequenciamento</div>
+              <div class="hist-detail">Crick formula o dogma central (1958). Nirenberg, Matthaei, Khorana e Holley decifram o código genético completo (1961–66) — os 64 códons que traduzem trincas de nucleotídeos em 20 aminoácidos (Nobel 1968). Berg, Boyer e Cohen desenvolvem a tecnologia do DNA recombinante (1972–73) — primeira manipulação direcionada de genes entre organismos. Sanger desenvolve o método de sequenciamento de DNA (1977) que leva seu nome — tecnologia que dominaria o sequenciamento por 30 anos e renderia a Sanger seu segundo Nobel.</div>
+              <div class="hist-names"><span class="hist-name-tag">Nirenberg</span><span class="hist-name-tag">Código genético</span><span class="hist-name-tag">DNA recombinante</span><span class="hist-name-tag">Sanger</span><span class="hist-name-tag">Berg · Boyer · Cohen</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1983–2003</div>
+              <div class="hist-event">PCR, Projeto Genoma Humano e a Era Genômica</div>
+              <div class="hist-detail">Kary Mullis inventa a PCR (Reação em Cadeia da Polimerase, 1983) — método para amplificar exponencialmente sequências específicas de DNA, revolucionando diagnóstico, forense e pesquisa (Nobel 1993). O Projeto Genoma Humano é lançado oficialmente em 1990 — esforço internacional de US$ 3 bilhões para sequenciar os ~3 bilhões de pares de bases do genoma humano. Completado em 2003 (dois anos antes do previsto), revela apenas ~20.000 genes codificantes — muito menos que os ~100.000 esperados, e que vastas regiões "não-codificantes" têm funções regulatórias cruciais.</div>
+              <div class="hist-names"><span class="hist-name-tag">Mullis · PCR</span><span class="hist-name-tag">Projeto Genoma Humano</span><span class="hist-name-tag">Sequenciamento</span><span class="hist-name-tag">DNA não-codificante</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2003–2012</div>
+              <div class="hist-event">Sequenciamento de Nova Geração e a Epigenética</div>
+              <div class="hist-detail">As tecnologias de sequenciamento de nova geração (NGS — Illumina, 454, Ion Torrent) reduzem drasticamente o custo e o tempo de sequenciar genomas — de US$ 3 bilhões para milhares de dólares em poucos anos. O Projeto ENCODE (2003–2012) mapeia elementos funcionais no genoma humano e revela que a maior parte do DNA "lixo" tem atividade bioquímica regulatória. A epigenética emerge como campo maduro — metilação do DNA e modificações de histonas demonstram que o ambiente pode regular genes sem alterar a sequência de DNA. O Projeto 1000 Genomas mapeia variação genética humana global.</div>
+              <div class="hist-names"><span class="hist-name-tag">NGS · Illumina</span><span class="hist-name-tag">ENCODE</span><span class="hist-name-tag">Epigenética</span><span class="hist-name-tag">1000 Genomas</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2012 – Presente</div>
+              <div class="hist-event">CRISPR, AlphaFold e a Era da Edição de Precisão</div>
+              <div class="hist-detail">Jennifer Doudna e Emmanuelle Charpentier publicam o sistema CRISPR-Cas9 como ferramenta de edição genômica (2012) — adaptação de um sistema imunológico bacteriano que corta DNA com precisão programável e baixo custo, revolucionando completamente a biologia molecular (Nobel 2020). He Jiankui anuncia os primeiros bebês geneticamente editados (2018) — escândalo ético global que resulta em prisão. AlphaFold2 (DeepMind, 2020) resolve computacionalmente o dobramento de proteínas a partir da sequência genética. Terapias gênicas aprovadas (Zolgensma, Luxturna) tratam doenças genéticas raras. A medicina de precisão genômica torna-se realidade clínica.</div>
+              <div class="hist-names"><span class="hist-name-tag">CRISPR-Cas9</span><span class="hist-name-tag">Doudna · Charpentier</span><span class="hist-name-tag">AlphaFold</span><span class="hist-name-tag">Terapia gênica</span><span class="hist-name-tag">Medicina de precisão</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O DNA não é nosso destino, mas é, sem dúvida, nossa história."</div>
+            <div class="quote-author">— Siddhartha Mukherjee, <em>The Gene</em>, 2016</div>
+          </div>
+        </div>
+        <!-- /panel-gen-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-gen-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Os genes não determinam o destino. Eles determinam a probabilidade."</div>
+            <div class="quote-author">— Siddhartha Mukherjee</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Mukherjee</div>
+              <div class="ref-info">
+                <div class="ref-title">O Gene: Uma História Íntima</div>
+                <div class="ref-author">Siddhartha Mukherjee · 2016 · Scribner</div>
+                <div class="ref-note">A narrativa mais elegante e acessível da história da genética — de Mendel ao CRISPR — escrita por um oncologista premiado com o Pulitzer. Mukherjee entrelaça a ciência com a história pessoal de sua própria família afetada por doença mental hereditária, tornando a genética não apenas compreensível mas emocionalmente ressonante. Leitura obrigatória para qualquer pessoa que quer entender genética sem formação técnica prévia.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Pierce</div>
+              <div class="ref-info">
+                <div class="ref-title">Genetics: A Conceptual Approach</div>
+                <div class="ref-author">Benjamin A. Pierce · 7ª ed. 2020 · W. H. Freeman</div>
+                <div class="ref-note">O texto universitário de genética mais adotado no mundo — cobre genética clássica, molecular, de populações, quantitativa e genômica com clareza pedagógica excepcional e problemas resolvidos abundantes. Cada conceito é explicado primeiro intuitivamente, depois formalmente — abordagem que dá nome ao livro. Para estudantes de biologia, medicina e áreas afins que querem domínio completo da disciplina.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Doudna</div>
+              <div class="ref-info">
+                <div class="ref-title">A Crack in Creation</div>
+                <div class="ref-author">Jennifer Doudna &amp; Samuel Sternberg · 2017 · Houghton Mifflin Harcourt</div>
+                <div class="ref-note">Relato em primeira pessoa da descoberta do CRISPR-Cas9 pela própria cientista que recebeu o Nobel por isso. Doudna combina ciência rigorosa com reflexão profunda sobre as implicações éticas de uma tecnologia que pode reescrever o código da vida — incluindo embriões humanos. Leitura essencial para entender tanto a ciência quanto as questões morais levantadas pela revolução da edição genômica de precisão.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Watson</div>
+              <div class="ref-info">
+                <div class="ref-title">A Dupla Hélice</div>
+                <div class="ref-author">James D. Watson · 1968 · Atheneum</div>
+                <div class="ref-note">O relato pessoal e controverso de Watson sobre a descoberta da estrutura do DNA — escrito com franqueza incomum sobre ambição científica, rivalidade e a apropriação inadequada dos dados de Rosalind Franklin sem seu consentimento. Documento histórico importante tanto pela ciência quanto pelo retrato (problemático) da cultura científica da época — leitura que deve ser complementada com relatos sobre a contribuição de Franklin.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Carey</div>
+              <div class="ref-info">
+                <div class="ref-title">The Epigenetics Revolution</div>
+                <div class="ref-author">Nessa Carey · 2011 · Columbia University Press</div>
+                <div class="ref-note">A introdução mais acessível e completa à epigenética — como o ambiente regula a expressão gênica sem alterar o DNA. Carey explica metilação, modificação de histonas, imprinting genômico e herança transgeracional com exemplos vívidos — gêmeos idênticos que se tornam diferentes, ratos cuja dieta afeta a saúde dos netos. Essencial para entender a fronteira mais dinâmica entre genes e ambiente na biologia contemporânea.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Griffiths</div>
+              <div class="ref-info">
+                <div class="ref-title">Introdução à Genética</div>
+                <div class="ref-author">Griffiths, Wessler, Carroll &amp; Doebley · 12ª ed. 2020 · Guanabara Koogan</div>
+                <div class="ref-note">Um dos textos universitários de genética mais completos e tecnicamente rigorosos, com forte ênfase em genômica e biologia molecular moderna. Cobre desde a genética clássica até CRISPR, genômica funcional e evolução molecular. Profundamente integrado com pesquisa atual — cada edição reflete os avanços mais recentes do campo. Para estudantes que querem ir além da introdução e dominar a genética em profundidade técnica.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-gen-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-gen-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="gen-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="lei">Lei / princípio</option>
+                <option value="conceito">Conceito</option>
+                <option value="doença">Doença genética</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="gen-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Mendeliana">Genética Clássica (Mendeliana)</option>
+                <option value="Molecular">Genética Molecular</option>
+                <option value="Populações">Genética de Populações</option>
+                <option value="Genômica">Genômica</option>
+                <option value="Médica">Genética Médica e Clínica</option>
+                <option value="Engenharia Genética">Engenharia Genética</option>
+                <option value="Epigenética">Epigenética</option>
+                <option value="Agrária">Genética Agrária e Melhoramento</option>
+                <option value="Citogenética">Citogenética</option>
+                <option value="Câncer">Genética do Câncer</option>
+                <option value="Bioinformática">Bioinformática Genômica</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="gen-note-textarea" placeholder="Escreva sua lei, conceito, doença genética ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteGen()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="gen-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesGen('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesGen('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesGen('lei', this)">Leis</button>
+            <button class="notes-filter-btn" onclick="filterNotesGen('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesGen('doença', this)">Doenças</button>
+            <button class="notes-filter-btn" onclick="filterNotesGen('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="gen-notes-list"></div>
+        </div>
+        <!-- /panel-gen-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-gen-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="anatomia--minijogos">🧬</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Genética serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Monte o Punnett</span>
+              <span class="game-coming-tag">Dominante ou Recessivo?</span>
+              <span class="game-coming-tag">Qual a Síndrome?</span>
+              <span class="game-coming-tag">Decifre o Códon</span>
+              <span class="game-coming-tag">Cruzamento Genético</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-gen-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-genetica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('genetica', 'Genética'); });</script>
+  </body>
+</html>

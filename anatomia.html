@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anatomia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="anatomia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ANATOMIA ════ -->
+    <div class="view" id="view-anatomia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Biológicas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Anatomia</em><br />— a arquitetura do corpo.</h1>
+            <p class="mat-hero-desc">Do grego ἀνατομή (anatomḗ), "dissecção, corte através". A ciência que estuda a estrutura do corpo dos seres vivos — órgãos, tecidos e sistemas — e como se organizam espacialmente para sustentar a vida. Base indispensável de toda a medicina, enfermagem e ciências da saúde.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~500</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="ana-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabAna('ana-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabAna('ana-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabAna('ana-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabAna('ana-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabAna('ana-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-ana-ramos">
+          <div class="sec-title">Ramos da Anatomia</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-esqueletico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-esqueletico">🦴</span>
+                <div>
+                  <div class="branch-name">Sistema Esquelético</div>
+                  <div class="branch-latin">skeleton · a estrutura que sustenta</div>
+                </div>
+              </div>
+              <div class="branch-desc">O esqueleto humano adulto tem 206 ossos que sustentam, protegem órgãos, permitem movimento (com músculos), armazenam minerais (cálcio, fósforo) e produzem células sanguíneas (medula óssea). Divide-se em esqueleto axial (crânio, coluna vertebral, caixa torácica — 80 ossos) e apendicular (membros e cinturas — 126 ossos). Articulações (sinoviais, cartilaginosas, fibrosas) conectam ossos e determinam o tipo e amplitude de movimento possível.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Esqueleto axial</span><span class="branch-topic-tag">Esqueleto apendicular</span><span class="branch-topic-tag">Articulações</span><span class="branch-topic-tag">Medula óssea</span><span class="branch-topic-tag">Cartilagem</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-muscular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-muscular">💪</span>
+                <div>
+                  <div class="branch-name">Sistema Muscular</div>
+                  <div class="branch-latin">musculus · o motor do movimento</div>
+                </div>
+              </div>
+              <div class="branch-desc">Mais de 600 músculos compõem cerca de 40% da massa corporal. Músculo esquelético (voluntário, estriado, ligado a ossos via tendões), músculo liso (involuntário, presente em órgãos e vasos) e músculo cardíaco (involuntário, estriado, exclusivo do coração) têm estruturas e funções distintas. A contração muscular ocorre pelo deslizamento de filamentos de actina e miosina — o "modelo dos filamentos deslizantes". Grupos musculares agonistas e antagonistas trabalham em pares para produzir movimento controlado.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Músculo esquelético</span><span class="branch-topic-tag">Actina · miosina</span><span class="branch-topic-tag">Tendões</span><span class="branch-topic-tag">Contração muscular</span><span class="branch-topic-tag">Músculo cardíaco</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-cardiovascular" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-cardiovascular">🫀</span>
+                <div>
+                  <div class="branch-name">Sistema Cardiovascular</div>
+                  <div class="branch-latin">cor et vasa · a bomba e as estradas</div>
+                </div>
+              </div>
+              <div class="branch-desc">O coração — bomba muscular de quatro câmaras (dois átrios, dois ventrículos) — impulsiona sangue por uma rede de vasos com mais de 100.000 km de extensão. Artérias levam sangue do coração; veias trazem de volta; capilares realizam trocas gasosas e nutricionais nos tecidos. A circulação pulmonar (coração-pulmões-coração) oxigena o sangue; a circulação sistêmica (coração-corpo-coração) distribui oxigênio e nutrientes. O sistema de condução elétrica cardíaca (nó sinoatrial, nó atrioventricular) coordena os batimentos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Coração</span><span class="branch-topic-tag">Artérias · veias</span><span class="branch-topic-tag">Circulação pulmonar</span><span class="branch-topic-tag">Nó sinoatrial</span><span class="branch-topic-tag">Capilares</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-respiratorio" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-respiratorio">🫁</span>
+                <div>
+                  <div class="branch-name">Sistema Respiratório</div>
+                  <div class="branch-latin">respirare · trocar gases com o mundo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Conduz ar dos pulmões — fossas nasais, faringe, laringe, traqueia, brônquios até os ~300 milhões de alvéolos pulmonares, onde ocorre a troca gasosa (oxigênio entra no sangue, dióxido de carbono sai). A área total de superfície alveolar equivale a uma quadra de tênis. O diafragma e músculos intercostais movem a caixa torácica para criar as diferenças de pressão que permitem inspiração e expiração. A hemoglobina nas hemácias transporta oxigênio pelo corpo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Pulmões</span><span class="branch-topic-tag">Alvéolos</span><span class="branch-topic-tag">Diafragma</span><span class="branch-topic-tag">Troca gasosa</span><span class="branch-topic-tag">Hemoglobina</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-digestorio" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-digestorio">🍽️</span>
+                <div>
+                  <div class="branch-name">Sistema Digestório</div>
+                  <div class="branch-latin">digerere · transformar alimento em vida</div>
+                </div>
+              </div>
+              <div class="branch-desc">Um tubo contínuo de ~9 metros — boca, faringe, esôfago, estômago, intestino delgado (duodeno, jejuno, íleo) e intestino grosso — que processa mecânica e quimicamente o alimento. Órgãos anexos (fígado, vesícula biliar, pâncreas) produzem enzimas e bile essenciais à digestão. O estômago tem pH ácido (~2) para digestão proteica; o intestino delgado absorve 90% dos nutrientes através de suas vilosidades. O microbioma intestinal — trilhões de bactérias — é hoje reconhecido como órgão funcional próprio.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Estômago</span><span class="branch-topic-tag">Intestino delgado</span><span class="branch-topic-tag">Fígado · pâncreas</span><span class="branch-topic-tag">Vilosidades</span><span class="branch-topic-tag">Microbioma</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-urinario-e-excretor" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-urinario-e-excretor">💧</span>
+                <div>
+                  <div class="branch-name">Sistema Urinário e Excretor</div>
+                  <div class="branch-latin">urina · filtrar e eliminar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Os rins — dois órgãos em forma de feijão — filtram cerca de 180 litros de sangue por dia através de ~1 milhão de néfrons cada, removendo resíduos metabólicos, regulando volume e composição de fluidos corporais, equilíbrio ácido-base e pressão arterial (via renina). A urina formada flui pelos ureteres até a bexiga, armazenada até a micção via uretra. Os rins também produzem eritropoietina (estimula produção de hemácias) e ativam vitamina D — funções endócrinas além da filtração.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Néfrons</span><span class="branch-topic-tag">Filtração renal</span><span class="branch-topic-tag">Bexiga</span><span class="branch-topic-tag">Eritropoietina</span><span class="branch-topic-tag">Equilíbrio ácido-base</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-nervoso" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-nervoso">🧠</span>
+                <div>
+                  <div class="branch-name">Sistema Nervoso</div>
+                  <div class="branch-latin">nervus · a rede de comando</div>
+                </div>
+              </div>
+              <div class="branch-desc">Divide-se em Sistema Nervoso Central (encéfalo e medula espinhal, protegidos por crânio, coluna e meninges) e Sistema Nervoso Periférico (nervos cranianos e espinhais que conectam o SNC ao resto do corpo). O sistema nervoso autônomo (simpático — "luta ou fuga"; parassimpático — "repouso e digestão") regula funções involuntárias. O encéfalo contém ~86 bilhões de neurônios organizados em cérebro, cerebelo e tronco encefálico — cada estrutura com localização e função anatômica específica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Encéfalo</span><span class="branch-topic-tag">Medula espinhal</span><span class="branch-topic-tag">Nervos periféricos</span><span class="branch-topic-tag">Sistema autônomo</span><span class="branch-topic-tag">Meninges</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-endocrino" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-endocrino">⚗️</span>
+                <div>
+                  <div class="branch-name">Sistema Endócrino</div>
+                  <div class="branch-latin">endon + krinein · glândulas que sinalizam</div>
+                </div>
+              </div>
+              <div class="branch-desc">Rede de glândulas — hipófise (a "glândula mestra"), tireoide, paratireoides, suprarrenais, pâncreas endócrino, gônadas — que secretam hormônios diretamente na corrente sanguínea para regular metabolismo, crescimento, reprodução e resposta ao estresse. A hipófise, controlada pelo hipotálamo, orquestra a maioria das outras glândulas através de hormônios trópicos. O feedback negativo é o mecanismo regulatório central — excesso de um hormônio geralmente inibe sua própria produção adicional.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Hipófise</span><span class="branch-topic-tag">Tireoide</span><span class="branch-topic-tag">Suprarrenais</span><span class="branch-topic-tag">Hormônios</span><span class="branch-topic-tag">Feedback negativo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-imunologico-e-linfatico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-imunologico-e-linfatico">🛡️</span>
+                <div>
+                  <div class="branch-name">Sistema Imunológico e Linfático</div>
+                  <div class="branch-latin">immunis · defesa e circulação de fluidos</div>
+                </div>
+              </div>
+              <div class="branch-desc">O sistema linfático — rede paralela de vasos que retorna fluido intersticial ao sangue — passa por linfonodos que filtram patógenos. Órgãos linfoides (timo, baço, medula óssea, tonsilas) produzem e amadurecem células de defesa. Anatomicamente, o timo é essencial para maturação de linfócitos T na infância mas atrofia com a idade. O baço filtra sangue e recicla hemácias velhas. Esta rede anatômica sustenta toda a resposta imunológica — inata e adaptativa.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Linfonodos</span><span class="branch-topic-tag">Timo</span><span class="branch-topic-tag">Baço</span><span class="branch-topic-tag">Vasos linfáticos</span><span class="branch-topic-tag">Órgãos linfoides</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--sistema-reprodutor" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--sistema-reprodutor">👶</span>
+                <div>
+                  <div class="branch-name">Sistema Reprodutor</div>
+                  <div class="branch-latin">reproductio · a continuidade da espécie</div>
+                </div>
+              </div>
+              <div class="branch-desc">O sistema reprodutor masculino (testículos, epidídimo, ductos deferentes, próstata, pênis) produz espermatozoides e hormônios androgênicos. O feminino (ovários, tubas uterinas, útero, vagina) produz óvulos, sustenta a gestação e regula o ciclo menstrual via eixo hipotálamo-hipófise-ovário. A anatomia reprodutiva conecta-se intimamente à endócrina — hormônios sexuais (testosterona, estrogênio, progesterona) regulam desenvolvimento, ciclo reprodutivo e características sexuais secundárias.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sistema reprodutor masculino</span><span class="branch-topic-tag">Sistema reprodutor feminino</span><span class="branch-topic-tag">Ciclo menstrual</span><span class="branch-topic-tag">Gônadas</span><span class="branch-topic-tag">Hormônios sexuais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="anatomia--histologia-e-anatomia-microscopica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="anatomia--histologia-e-anatomia-microscopica">🔬</span>
+                <div>
+                  <div class="branch-name">Histologia e Anatomia Microscópica</div>
+                  <div class="branch-latin">histos · o tecido sob a lente</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a estrutura dos tecidos ao nível microscópico. Os quatro tecidos fundamentais — epitelial (revestimento e glândulas), conjuntivo (sustentação — inclui sangue, osso, cartilagem, tecido adiposo), muscular e nervoso — combinam-se para formar todos os órgãos do corpo. A microscopia óptica e eletrônica revela detalhes celulares invisíveis à anatomia macroscópica. A patologia usa histologia para diagnosticar doenças através de biópsias — a "leitura" microscópica de tecidos anormais é ferramenta médica essencial.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Tecido epitelial</span><span class="branch-topic-tag">Tecido conjuntivo</span><span class="branch-topic-tag">Microscopia</span><span class="branch-topic-tag">Biópsia</span><span class="branch-topic-tag">Patologia</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Esquelético</span><span class="conn-arrow">↔</span><span class="conn-node root">Muscular</span><span class="conn-arrow">→</span><span class="conn-node">Cardiovascular</span><span class="conn-arrow">↔</span><span class="conn-node">Respiratório</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Digestório</span><span class="conn-arrow">↔</span><span class="conn-node">Urinário</span><span class="conn-arrow">·</span><span class="conn-node root">Nervoso</span><span class="conn-arrow">↔</span><span class="conn-node">Endócrino</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Imunológico</span><span class="conn-arrow">↔</span><span class="conn-node">Reprodutor</span><span class="conn-arrow">·</span><span class="conn-node">Histologia</span><span class="conn-arrow">↔</span><span class="conn-node">Todos os sistemas</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-ana-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-ana-cronologia">
+          <div class="sec-title">Cronologia da Anatomia</div>
+          <div class="sec-subtitle">Das dissecções gregas à anatomia digital 3D</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Conheça-se a si mesmo — e conheça primeiro seu próprio corpo."</div>
+            <div class="quote-author">— Andreas Vesalius (espírito de sua obra)</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. II d.C.</div>
+              <div class="hist-event">Egito, Grécia e Galeno — os Primeiros Estudos do Corpo</div>
+              <div class="hist-detail">Os egípcios acumulam conhecimento anatômico prático através da mumificação (~2600 a.C.), embora sem interesse científico sistemático. Heródoto descreve o processo de embalsamamento. Herófilo de Calcedônia (~300 a.C.), em Alexandria, realiza as primeiras dissecções humanas sistemáticas documentadas — descreve o sistema nervoso, distingue nervos motores e sensoriais, e nomeia a duodeno. Galeno (~150 d.C.), maior autoridade médica da Antiguidade, dissecciona animais (porcos, macacos — dissecção humana era proibida em Roma) e suas conclusões, embora contendo erros por extrapolação animal, dominam a medicina ocidental por 1400 anos.</div>
+              <div class="hist-names"><span class="hist-name-tag">Mumificação egípcia</span><span class="hist-name-tag">Herófilo</span><span class="hist-name-tag">Galeno</span><span class="hist-name-tag">Alexandria</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1543</div>
+              <div class="hist-event">Vesalius e a Revolução Anatômica</div>
+              <div class="hist-detail">Andreas Vesalius, professor em Pádua, publica <em>De Humani Corporis Fabrica</em> (1543) — obra que revoluciona a anatomia ao basear-se em dissecções humanas diretas, não em textos antigos. Vesalius corrige mais de 200 erros de Galeno (que dissecava animais) e produz ilustrações de precisão artística e científica sem precedentes, com a colaboração de artistas da escola de Ticiano. Publicado no mesmo ano que <em>De Revolutionibus</em> de Copérnico, 1543 é considerado o ano de nascimento da ciência moderna — anatomia e astronomia rompendo simultaneamente com a autoridade antiga.</div>
+              <div class="hist-names"><span class="hist-name-tag">Vesalius</span><span class="hist-name-tag">De Humani Corporis Fabrica</span><span class="hist-name-tag">Pádua</span><span class="hist-name-tag">Dissecção humana</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1600–1750</div>
+              <div class="hist-event">Harvey, Malpighi e a Fisiologia Anatômica</div>
+              <div class="hist-detail">William Harvey descreve a circulação sanguínea (1628) — demonstra experimentalmente que o coração bombeia sangue num circuito fechado, refutando o modelo galênico de sangue "consumido" pelos tecidos. Marcello Malpighi usa o microscópio para descrever capilares (1661) — completando o circuito de Harvey ao revelar como artérias e veias se conectam. Thomas Willis descreve detalhadamente a anatomia cerebral (<em>Cerebri Anatome</em>, 1664) e cunha o termo "neurologia". A anatomia sistemática torna-se disciplina médica formal nas universidades europeias.</div>
+              <div class="hist-names"><span class="hist-name-tag">Harvey</span><span class="hist-name-tag">Malpighi</span><span class="hist-name-tag">Willis</span><span class="hist-name-tag">Circulação sanguínea</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1750–1858</div>
+              <div class="hist-event">Anatomia Sistemática, Teoria Celular e Bichat</div>
+              <div class="hist-detail">Xavier Bichat funda a histologia — distingue 21 tipos de tecidos e argumenta que órgãos são compostos por tecidos, não indivisíveis (~1800). Schleiden e Schwann propõem a teoria celular (1838–39) — todos os organismos são compostos de células, unidade fundamental agora reconhecida na anatomia microscópica. Gray publica <em>Anatomy: Descriptive and Surgical</em> (1858) — a obra que se tornaria "Gray's Anatomy", o atlas anatômico mais influente da história, ainda publicado hoje.</div>
+              <div class="hist-names"><span class="hist-name-tag">Bichat</span><span class="hist-name-tag">Schleiden · Schwann</span><span class="hist-name-tag">Henry Gray</span><span class="hist-name-tag">Gray's Anatomy</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1858–1950</div>
+              <div class="hist-event">Raio-X, Anestesia e a Cirurgia Moderna</div>
+              <div class="hist-detail">Röntgen descobre os raios-X (1895) — pela primeira vez, é possível visualizar estruturas internas do corpo vivo sem dissecção, revolucionando diagnóstico anatômico. A introdução da anestesia (éter, 1846) e da antissepsia (Lister, ~1867) tornam a cirurgia segura e viável — o conhecimento anatômico preciso torna-se questão de vida ou morte na sala de cirurgia. Programas de dissecção anatômica tornam-se padrão obrigatório na formação médica em todo o mundo ocidental.</div>
+              <div class="hist-names"><span class="hist-name-tag">Röntgen</span><span class="hist-name-tag">Raios-X</span><span class="hist-name-tag">Anestesia</span><span class="hist-name-tag">Lister</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1950–2000</div>
+              <div class="hist-event">Tomografia, Ressonância e a Anatomia por Imagem</div>
+              <div class="hist-detail">A tomografia computadorizada (Hounsfield e Cormack, Nobel 1979) permite imagens transversais detalhadas do corpo vivo (~1971–73). A ressonância magnética (RM) oferece imagens de tecidos moles com resolução sem precedentes (~1977–80) sem radiação ionizante. Estas tecnologias transformam completamente o ensino e a prática da anatomia — permitem visualizar estruturas internas em pacientes vivos, planejar cirurgias com precisão e diagnosticar anomalias anatômicas não-invasivamente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tomografia computadorizada</span><span class="hist-name-tag">Ressonância magnética</span><span class="hist-name-tag">Hounsfield</span><span class="hist-name-tag">Imagem médica</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Anatomia Digital, Realidade Virtual e o Visible Human Project</div>
+              <div class="hist-detail">O Visible Human Project (National Library of Medicine, concluído em 2000) cria modelos digitais tridimensionais completos do corpo humano a partir de cortes seccionais de cadáveres — base para inúmeros softwares educacionais. A realidade virtual e aumentada transformam o ensino de anatomia — estudantes podem "dissecar" corpos virtuais repetidamente sem cadáveres físicos. Impressão 3D produz modelos anatômicos personalizados para planejamento cirúrgico complexo. A IA auxilia na análise automatizada de imagens anatômicas para detecção de anomalias.</div>
+              <div class="hist-names"><span class="hist-name-tag">Visible Human Project</span><span class="hist-name-tag">Realidade virtual</span><span class="hist-name-tag">Impressão 3D</span><span class="hist-name-tag">IA em imagem médica</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A anatomia é a ciência mais antiga e a mais nova ao mesmo tempo — seus fundamentos não mudam, mas cada geração aprende a vê-la de forma nova."</div>
+            <div class="quote-author">— Adaptado do espírito da tradição anatômica</div>
+          </div>
+        </div>
+        <!-- /panel-ana-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-ana-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Não há melhor livro para o médico do que o próprio corpo do paciente enfermo."</div>
+            <div class="quote-author">— Andreas Vesalius (espírito de sua obra)</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Gray</div>
+              <div class="ref-info">
+                <div class="ref-title">Gray's Anatomy: The Anatomical Basis of Clinical Practice</div>
+                <div class="ref-author">Henry Gray (orig. 1858); ed. atual: Standring · 42ª ed. 2020 · Elsevier</div>
+                <div class="ref-note">O atlas anatômico mais influente e duradouro da história médica — publicado continuamente desde 1858. Cobre anatomia sistemática e regional com ilustrações e correlações clínicas de precisão incomparável. A edição moderna incorpora imagem por ressonância e tomografia. Referência definitiva para estudantes de medicina, cirurgiões e qualquer profissional de saúde que precisa de precisão anatômica absoluta.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Netter</div>
+              <div class="ref-info">
+                <div class="ref-title">Atlas de Anatomia Humana</div>
+                <div class="ref-author">Frank H. Netter · 8ª ed. 2022 · Elsevier</div>
+                <div class="ref-note">O atlas de anatomia mais usado no ensino médico mundial — as ilustrações de Netter, pintadas à mão por décadas, combinam precisão científica com clareza pedagógica extraordinária. Netter, médico e artista, criou mais de 4.000 ilustrações médicas ao longo de sua carreira. Ainda hoje, nenhum atlas supera Netter em capacidade de tornar estruturas complexas visualmente compreensíveis para estudantes.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Moore</div>
+              <div class="ref-info">
+                <div class="ref-title">Anatomia Orientada para a Clínica</div>
+                <div class="ref-author">Keith L. Moore, Arthur F. Dalley, Anne M. R. Agur · 8ª ed. 2018 · Wolters Kluwer</div>
+                <div class="ref-note">O texto de anatomia mais adotado em cursos de medicina que integra estrutura anatômica com relevância clínica direta — cada região é explicada com correlações a exames físicos, cirurgias e patologias comuns. A abordagem "orientada para a clínica" tornou-se padrão pedagógico porque conecta memorização anatômica a raciocínio médico prático desde o primeiro contato do estudante com a disciplina.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tortora</div>
+              <div class="ref-info">
+                <div class="ref-title">Corpo Humano: Fundamentos de Anatomia e Fisiologia</div>
+                <div class="ref-author">Gerard J. Tortora &amp; Bryan Derrickson · 10ª ed. 2016 · Artmed</div>
+                <div class="ref-note">O texto introdutório mais adotado para cursos de enfermagem, fisioterapia, educação física e ciências da saúde em geral. Integra anatomia e fisiologia de forma acessível sem sacrificar rigor científico — cada sistema é apresentado com estrutura e função conjuntamente. Ilustrações claras e linguagem didática tornam-no ideal para quem inicia estudos em ciências da saúde sem formação prévia intensiva.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Vesalius</div>
+              <div class="ref-info">
+                <div class="ref-title">De Humani Corporis Fabrica</div>
+                <div class="ref-author">Andreas Vesalius · 1543 · Johannes Oporinus</div>
+                <div class="ref-note">A obra que fundou a anatomia moderna — sete livros com ilustrações revolucionárias baseadas em dissecção humana direta, corrigindo séculos de erros galênicos. Embora hoje seja documento histórico mais que texto de estudo prático, sua leitura (em edições traduzidas e comentadas) revela como a observação direta triunfou sobre a autoridade dos textos antigos — um dos momentos fundadores do método científico aplicado ao corpo humano.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Bhatt</div>
+              <div class="ref-info">
+                <div class="ref-title">The Anatomy of the Human Body: A Complete Illustrated Guide</div>
+                <div class="ref-author">Dorling Kindersley (DK) · 2019 · DK Publishing</div>
+                <div class="ref-note">Um guia visual completo e acessível ao público geral e a estudantes iniciantes — combina fotografias médicas reais com ilustrações claras e explicações concisas de todos os sistemas do corpo humano. Menos técnico que Gray ou Moore, mas rigorosamente preciso e visualmente rico. Excelente ponto de entrada para quem está começando os estudos de anatomia ou quer uma referência visual acessível para consulta rápida.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-ana-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-ana-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="ana-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="estrutura">Estrutura anatômica</option>
+                <option value="função">Função</option>
+                <option value="clínica">Correlação clínica</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="ana-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Esquelético">Sistema Esquelético</option>
+                <option value="Muscular">Sistema Muscular</option>
+                <option value="Cardiovascular">Sistema Cardiovascular</option>
+                <option value="Respiratório">Sistema Respiratório</option>
+                <option value="Digestório">Sistema Digestório</option>
+                <option value="Urinário">Sistema Urinário e Excretor</option>
+                <option value="Nervoso">Sistema Nervoso</option>
+                <option value="Endócrino">Sistema Endócrino</option>
+                <option value="Imunológico">Sistema Imunológico e Linfático</option>
+                <option value="Reprodutor">Sistema Reprodutor</option>
+                <option value="Histologia">Histologia</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="ana-note-textarea" placeholder="Escreva sua anotação sobre estrutura, função, correlação clínica ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteAna()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="ana-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesAna('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAna('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesAna('estrutura', this)">Estruturas</button>
+            <button class="notes-filter-btn" onclick="filterNotesAna('função', this)">Funções</button>
+            <button class="notes-filter-btn" onclick="filterNotesAna('clínica', this)">Clínica</button>
+            <button class="notes-filter-btn" onclick="filterNotesAna('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="ana-notes-list"></div>
+        </div>
+        <!-- /panel-ana-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-ana-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="linguistica--minijogos">🫀</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Anatomia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Identifique o Osso</span>
+              <span class="game-coming-tag">Qual o Sistema?</span>
+              <span class="game-coming-tag">Monte o Esqueleto</span>
+              <span class="game-coming-tag">Órgão ou Tecido?</span>
+              <span class="game-coming-tag">Trace o Percurso Sanguíneo</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-ana-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-anatomia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('anatomia', 'Anatomia'); });</script>
+  </body>
+</html>

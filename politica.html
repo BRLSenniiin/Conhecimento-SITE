@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ciência Política — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="politica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: CIÊNCIA POLÍTICA ════ -->
+    <div class="view" id="view-politica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Humanas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Politike</em><br />— a arte de governar a cidade.</h1>
+            <p class="mat-hero-desc">Do grego πολιτική (politiké), "assuntos da cidade, do cidadão". O estudo científico do poder, do Estado, dos sistemas de governo e das relações entre governantes e governados — desde Atenas até as democracias liberais e os autoritarismos contemporâneos.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">11</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~2500</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="pol-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabPol('pol-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabPol('pol-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabPol('pol-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabPol('pol-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabPol('pol-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-pol-ramos">
+          <div class="sec-title">Ramos da Ciência Política</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de análise</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--teoria-politica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--teoria-politica">🏛️</span>
+                <div>
+                  <div class="branch-name">Teoria Política</div>
+                  <div class="branch-latin">theoria politike · os fundamentos do poder</div>
+                </div>
+              </div>
+              <div class="branch-desc">O campo que investiga as ideias e conceitos fundamentais da política — justiça, liberdade, igualdade, legitimidade, soberania, poder e obrigação política. Divide-se em teoria política normativa (como as coisas deveriam ser) e história das ideias políticas (como os pensadores do passado compreenderam a política). De Platão a Rawls, é o coração filosófico da ciência política.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Justiça</span><span class="branch-topic-tag">Soberania</span><span class="branch-topic-tag">Legitimidade</span><span class="branch-topic-tag">Liberdade</span><span class="branch-topic-tag">Contrato social</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--sistemas-politicos-e-regimes" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--sistemas-politicos-e-regimes">🗳️</span>
+                <div>
+                  <div class="branch-name">Sistemas Políticos e Regimes</div>
+                  <div class="branch-latin">regime · a forma de governar</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda e classifica as formas de organização do poder político — democracia, autoritarismo, totalitarismo, monarquia, república, federalismo, parlamentarismo e presidencialismo. A tipologia de Aristóteles (monarquia/aristocracia/politeía e suas degenerações) ainda orienta classificações modernas. Dahl, Lijphart e Linz são referências centrais para a análise comparativa de regimes.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Democracia</span><span class="branch-topic-tag">Autoritarismo</span><span class="branch-topic-tag">Totalitarismo</span><span class="branch-topic-tag">Federalismo</span><span class="branch-topic-tag">Presidencialismo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--relacoes-internacionais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--relacoes-internacionais">🌐</span>
+                <div>
+                  <div class="branch-name">Relações Internacionais</div>
+                  <div class="branch-latin">inter nationes · o sistema mundial</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa as relações entre Estados, organizações internacionais e atores transnacionais — guerra e paz, diplomacia, comércio internacional, direito internacional e governança global. Os paradigmas centrais são o realismo (poder e interesse nacional), o liberalismo (cooperação e instituições) e o construtivismo (normas e identidades). Thucydides, Morgenthau e Nye são nomes-chave.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Realismo</span><span class="branch-topic-tag">Liberalismo internacional</span><span class="branch-topic-tag">Diplomacia</span><span class="branch-topic-tag">ONU</span><span class="branch-topic-tag">Geopolítica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--instituicoes-politicas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--instituicoes-politicas">⚖️</span>
+                <div>
+                  <div class="branch-name">Instituições Políticas</div>
+                  <div class="branch-latin">institutio · as regras do jogo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como as instituições formais — constituições, parlamentos, judiciários, partidos, sistemas eleitorais — moldam o comportamento político e os resultados de políticas públicas. O neoinstitucionalismo (North, March, Olsen) demonstrou que as instituições não são neutras: definem incentivos e constrangem escolhas. Inclui o estudo do presidencialismo de coalizão e da judicialização da política.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Constituições</span><span class="branch-topic-tag">Parlamentos</span><span class="branch-topic-tag">Partidos políticos</span><span class="branch-topic-tag">Sistemas eleitorais</span><span class="branch-topic-tag">Judiciário</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--comportamento-politico" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--comportamento-politico">📊</span>
+                <div>
+                  <div class="branch-name">Comportamento Político</div>
+                  <div class="branch-latin">actio politica · o que move os cidadãos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga como e por que cidadãos, elites e grupos se comportam politicamente — votação, participação, formação de opinião, identidade política e mobilização. A psicologia política cruza este campo: como vieses cognitivos, emoções e identidades de grupo moldam escolhas eleitorais? A pesquisa de survey, experimentos e big data são suas ferramentas metodológicas centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Voto</span><span class="branch-topic-tag">Opinião pública</span><span class="branch-topic-tag">Participação</span><span class="branch-topic-tag">Identidade política</span><span class="branch-topic-tag">Mobilização</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--politicas-publicas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--politicas-publicas">📋</span>
+                <div>
+                  <div class="branch-name">Políticas Públicas</div>
+                  <div class="branch-latin">publica actio · o Estado em ação</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como os governos formulam, implementam e avaliam decisões para resolver problemas coletivos — saúde, educação, segurança, infraestrutura, meio ambiente. O ciclo de políticas públicas (agenda, formulação, implementação, avaliação) é o modelo analítico central. Conecta ciência política, administração pública, economia e sociologia na análise do Estado em ação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Agenda política</span><span class="branch-topic-tag">Implementação</span><span class="branch-topic-tag">Avaliação</span><span class="branch-topic-tag">Burocracia</span><span class="branch-topic-tag">Welfare state</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--politica-comparada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--politica-comparada">🔄</span>
+                <div>
+                  <div class="branch-name">Política Comparada</div>
+                  <div class="branch-latin">comparatio · aprender pelo contraste</div>
+                </div>
+              </div>
+              <div class="branch-desc">Compara sistemas políticos, instituições e processos em diferentes países e contextos para identificar padrões e testar hipóteses. Por que algumas democracias sobrevivem e outras colapsam? Por que alguns países desenvolvem Estados de bem-estar social e outros não? Lijphart, Sartori, Przeworski e Skocpol são referências metodológicas e substantivas do campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Democratização</span><span class="branch-topic-tag">Colapso democrático</span><span class="branch-topic-tag">Partidos</span><span class="branch-topic-tag">Eleições comparadas</span><span class="branch-topic-tag">Estado de bem-estar</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('pol-ideologias', 'Ideologias Políticas')" style="cursor: pointer">
+              <div class="img-slot" data-img="politica--ideologias-politicas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--ideologias-politicas">💡</span>
+                <div>
+                  <div class="branch-name">Ideologias Políticas</div>
+                  <div class="branch-latin">idea · os mapas do mundo político</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os sistemas de ideias que orientam a ação política — liberalismo, conservadorismo, socialismo, fascismo, anarquismo, feminismo, ecologismo e populismo. Cada ideologia oferece um diagnóstico da sociedade e uma prescrição de mudança. A crise do eixo esquerda-direita e a ascensão do populismo no séc. XXI tornaram este campo especialmente urgente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Liberalismo</span><span class="branch-topic-tag">Conservadorismo</span><span class="branch-topic-tag">Socialismo</span><span class="branch-topic-tag">Fascismo</span><span class="branch-topic-tag">Populismo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--movimentos-sociais-e-acao-coletiva" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--movimentos-sociais-e-acao-coletiva">✊</span>
+                <div>
+                  <div class="branch-name">Movimentos Sociais e Ação Coletiva</div>
+                  <div class="branch-latin">actio collectiva · o povo organizado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa como grupos sociais se mobilizam para reivindicar direitos, mudar políticas ou transformar sociedades. Teoria da mobilização de recursos, estrutura de oportunidades políticas e enquadramento (framing) são as três abordagens dominantes. Da sufragista ao movimento operário, dos direitos civis ao feminismo de terceira onda e às mobilizações digitais contemporâneas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mobilização</span><span class="branch-topic-tag">Oportunidade política</span><span class="branch-topic-tag">Direitos civis</span><span class="branch-topic-tag">Feminismo</span><span class="branch-topic-tag">Movimentos digitais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--comunicacao-politica-e-midia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--comunicacao-politica-e-midia">📡</span>
+                <div>
+                  <div class="branch-name">Comunicação Política e Mídia</div>
+                  <div class="branch-latin">communicatio · poder e narrativa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como a comunicação molda e é moldada pelo poder político — propaganda, campanhas eleitorais, agenda-setting, enquadramento midiático, desinformação e redes sociais. A era digital transformou radicalmente este campo: algoritmos, câmaras de eco, fake news e a política das plataformas tornaram-se temas centrais da ciência política contemporânea.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Agenda-setting</span><span class="branch-topic-tag">Propaganda</span><span class="branch-topic-tag">Desinformação</span><span class="branch-topic-tag">Redes sociais</span><span class="branch-topic-tag">Campanhas eleitorais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="politica--politica-ambiental-e-ecopolitica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="politica--politica-ambiental-e-ecopolitica">🌱</span>
+                <div>
+                  <div class="branch-name">Política Ambiental e Ecopolítica</div>
+                  <div class="branch-latin">oikos + polis · natureza e poder</div>
+                </div>
+              </div>
+              <div class="branch-desc">O campo emergente que analisa a intersecção entre política e meio ambiente — governança climática, regimes internacionais ambientais, justiça ambiental e o ecologismo como ideologia política. O Acordo de Paris (2015), a crise climática e os movimentos como o Fridays for Future tornaram este campo uma das áreas de maior crescimento na ciência política contemporânea.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Governança climática</span><span class="branch-topic-tag">Acordo de Paris</span><span class="branch-topic-tag">Justiça ambiental</span><span class="branch-topic-tag">Ecologismo</span><span class="branch-topic-tag">COP</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Teoria Política</span><span class="conn-arrow">→</span><span class="conn-node">Ideologias</span><span class="conn-arrow">→</span><span class="conn-node root">Sistemas Políticos</span><span class="conn-arrow">→</span><span class="conn-node">Política Comparada</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Instituições</span><span class="conn-arrow">↔</span><span class="conn-node">Políticas Públicas</span><span class="conn-arrow">·</span><span class="conn-node root">Comportamento</span><span class="conn-arrow">↔</span><span class="conn-node">Comunicação</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Rel. Internacionais</span><span class="conn-arrow">↔</span><span class="conn-node">Política Ambiental</span><span class="conn-arrow">·</span><span class="conn-node">Movimentos Sociais</span><span class="conn-arrow">↔</span><span class="conn-node">Comportamento</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-pol-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-pol-cronologia">
+          <div class="sec-title">Cronologia da Ciência Política</div>
+          <div class="sec-subtitle">Do pensamento político grego à democracia digital</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O homem é por natureza um animal político."</div>
+            <div class="quote-author">— Aristóteles, <em>Política</em>, séc. IV a.C.</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. V–IV a.C.</div>
+              <div class="hist-event">Grécia — O Nascimento do Pensamento Político</div>
+              <div class="hist-detail">Atenas experimenta a democracia direta (~508 a.C., reformas de Clístenes) e produz os primeiros grandes teóricos políticos. Tucídides escreve a <em>História da Guerra do Peloponeso</em> (~400 a.C.) — fundando o realismo político ao analisar poder e interesse sem ilusões morais. Platão, em <em>A República</em>, propõe o governo dos filósofos-reis e questiona a justiça. Aristóteles, em <em>Política</em>, classifica regimes, defende a politeía e afirma que o homem é um "animal político" por natureza.</div>
+              <div class="hist-names"><span class="hist-name-tag">Clístenes</span><span class="hist-name-tag">Tucídides</span><span class="hist-name-tag">Platão</span><span class="hist-name-tag">Aristóteles</span><span class="hist-name-tag">Péricles</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. I a.C. – séc. XIV</div>
+              <div class="hist-event">Roma, Agostinho e a Política Medieval</div>
+              <div class="hist-detail">Cícero sistematiza o pensamento político romano — a <em>res publica</em> como bem comum e o direito natural como fundamento da lei. Com o Cristianismo, Agostinho (<em>A Cidade de Deus</em>, 413–426) separa a cidade terrena (imperfeita, marcada pelo pecado) da cidade de Deus. Tomás de Aquino sintetiza Aristóteles e o Cristianismo no séc. XIII, legitimando o poder secular dentro de limites naturais e divinos. A controvérsia entre papado e império domina a política medieval.</div>
+              <div class="hist-names"><span class="hist-name-tag">Cícero</span><span class="hist-name-tag">Agostinho</span><span class="hist-name-tag">Tomás de Aquino</span><span class="hist-name-tag">Papado</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XV–XVII</div>
+              <div class="hist-event">Maquiavel, Hobbes e o Estado Moderno</div>
+              <div class="hist-detail">Nicolau Maquiavel (<em>O Príncipe</em>, 1513) separa a política da moral — o governante deve usar a virtù e a fortuna, não a ética cristã, para manter o poder. Inaugura o realismo político moderno. Thomas Hobbes (<em>Leviatã</em>, 1651) funda o contratualismo: no estado de natureza a vida é "solitária, pobre, brutal e curta"; os homens cedem soberania a um poder absoluto para garantir a paz. Jean Bodin formula o conceito de soberania. O Estado territorial moderno consolida-se com a Paz de Westfália (1648).</div>
+              <div class="hist-names"><span class="hist-name-tag">Maquiavel</span><span class="hist-name-tag">Hobbes</span><span class="hist-name-tag">Bodin</span><span class="hist-name-tag">Westfália</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVII–XVIII</div>
+              <div class="hist-event">Locke, Rousseau, Montesquieu e o Iluminismo Político</div>
+              <div class="hist-detail">John Locke (<em>Dois Tratados sobre o Governo</em>, 1689) propõe o contrato social baseado nos direitos naturais à vida, liberdade e propriedade — fundamento do liberalismo político. Montesquieu (<em>O Espírito das Leis</em>, 1748) teoriza a separação dos poderes em executivo, legislativo e judiciário. Rousseau (<em>O Contrato Social</em>, 1762) introduz a vontade geral como fundamento da soberania popular. Estas ideias alimentam as revoluções americana (1776) e francesa (1789).</div>
+              <div class="hist-names"><span class="hist-name-tag">Locke</span><span class="hist-name-tag">Montesquieu</span><span class="hist-name-tag">Rousseau</span><span class="hist-name-tag">Voltaire</span><span class="hist-name-tag">Madison</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XIX</div>
+              <div class="hist-event">Marx, Mill e as Grandes Ideologias Modernas</div>
+              <div class="hist-detail">O séc. XIX produz as grandes tradições ideológicas que ainda organizam a política. Marx e Engels publicam o <em>Manifesto Comunista</em> (1848) e <em>O Capital</em> (1867) — a história como luta de classes e o Estado como instrumento da burguesia. John Stuart Mill defende o liberalismo e o utilitarismo em <em>Sobre a Liberdade</em> (1859) e antecipa o feminismo. Edmund Burke funda o conservadorismo moderno. A Primeira e a Segunda Internacionais organizam o movimento operário. O nacionalismo varre a Europa e redesenha o mapa.</div>
+              <div class="hist-names"><span class="hist-name-tag">Marx</span><span class="hist-name-tag">Engels</span><span class="hist-name-tag">Mill</span><span class="hist-name-tag">Burke</span><span class="hist-name-tag">Tocqueville</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1945</div>
+              <div class="hist-event">Weber, Totalitarismos e a Ciência Política como Disciplina</div>
+              <div class="hist-detail">Max Weber define o Estado como o detentor do monopólio legítimo da violência física e distingue três tipos de dominação: tradicional, carismática e racional-legal. A ciência política institucionaliza-se nas universidades americanas e europeias. Os totalitarismos do entreguerras — fascismo italiano, nazismo alemão e stalinismo soviético — tornam-se laboratórios sombrios do poder absoluto. Hannah Arendt analisará as <em>Origens do Totalitarismo</em> (1951) como ruptura civilizacional sem precedente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Weber</span><span class="hist-name-tag">Gramsci</span><span class="hist-name-tag">Schmitt</span><span class="hist-name-tag">Arendt</span><span class="hist-name-tag">Mussolini</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1980</div>
+              <div class="hist-event">Democracia Liberal, Guerra Fria e as Teorias da Modernização</div>
+              <div class="hist-detail">Após 1945, a ciência política americana torna-se hegemônica — behaviorismo, teoria da escolha racional e pluralismo. Dahl (<em>Poliarquia</em>, 1971) define democracia por competição e participação. A Guerra Fria divide o mundo e produz a teoria da modernização (Rostow) — ideia de que desenvolvimento econômico leva à democracia. A descolonização cria dezenas de novos Estados. A escola de Frankfurt (Habermas) desenvolve a teoria crítica da política. Rawls publica <em>Uma Teoria da Justiça</em> (1971).</div>
+              <div class="hist-names"><span class="hist-name-tag">Dahl</span><span class="hist-name-tag">Rawls</span><span class="hist-name-tag">Habermas</span><span class="hist-name-tag">Huntington</span><span class="hist-name-tag">Rostow</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–2000</div>
+              <div class="hist-event">Terceira Onda Democrática e o Fim da Guerra Fria</div>
+              <div class="hist-detail">A "terceira onda de democratização" (Huntington, 1991) — transições democráticas na América Latina, Europa do Sul e Leste, Ásia e África a partir dos anos 1970–80. A queda do Muro de Berlim (1989) e a dissolução da URSS (1991) parecem confirmar o "fim da história" de Fukuyama — a democracia liberal como destino universal. O neoinstitucionalismo (North, Ostrom) revoluciona a análise de instituições. A globalização desafia a soberania estatal.</div>
+              <div class="hist-names"><span class="hist-name-tag">Fukuyama</span><span class="hist-name-tag">Huntington</span><span class="hist-name-tag">North</span><span class="hist-name-tag">Ostrom</span><span class="hist-name-tag">O'Donnell</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000 – Presente</div>
+              <div class="hist-event">Populismo, Recessão Democrática e Política Digital</div>
+              <div class="hist-detail">O otimismo pós-Guerra Fria dissolve-se. A ascensão do populismo (Mudde, Kaltwasser) na Europa, nas Américas e na Ásia questiona as instituições liberais. Levitsky e Ziblatt (<em>Como as Democracias Morrem</em>, 2018) mostram que democracias colapsam não por golpes mas por erosão interna. A desinformação digital, o autoritarismo competitivo (Levitsky, Way) e as crises de 2008 e 2020 aprofundam a recessão democrática global. A China emerge como modelo alternativo ao liberalismo ocidental.</div>
+              <div class="hist-names"><span class="hist-name-tag">Populismo</span><span class="hist-name-tag">Levitsky</span><span class="hist-name-tag">Recessão democrática</span><span class="hist-name-tag">Desinformação</span><span class="hist-name-tag">China</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A democracia é a pior forma de governo, exceto todas as outras que foram tentadas."</div>
+            <div class="quote-author">— Winston Churchill, discurso na Câmara dos Comuns, 1947</div>
+          </div>
+        </div>
+        <!-- /panel-pol-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-pol-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Onde quer que haja interesse e poder, haverá política."</div>
+            <div class="quote-author">— Max Weber</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Aristóteles</div>
+              <div class="ref-info">
+                <div class="ref-title">Política</div>
+                <div class="ref-author">Aristóteles · séc. IV a.C. · (trad. moderna: várias edições)</div>
+                <div class="ref-note">O texto fundador da ciência política ocidental. Aristóteles classifica os regimes, analisa a constituição como alma da cidade, defende a politeía (governo da classe média) e examina a justiça distributiva e corretiva. Ainda hoje, qualquer teoria política séria dialoga com Aristóteles — seja para herdá-lo, seja para contrapô-lo.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Maquiavel</div>
+              <div class="ref-info">
+                <div class="ref-title">O Príncipe</div>
+                <div class="ref-author">Nicolau Maquiavel · 1513 · (publicado póstumo em 1532)</div>
+                <div class="ref-note">O manual do poder real — não do poder idealizado. Maquiavel separa política e moral, examina como se conquista e mantém o poder e inaugura o realismo político moderno. Lido como manual de tirania por séculos, é hoje reconhecido como análise lúcida da autonomia da política. Complementar: <em>Discursos sobre a Primeira Década de Tito Lívio</em>, obra republicana e mais madura.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Rawls</div>
+              <div class="ref-info">
+                <div class="ref-title">Uma Teoria da Justiça</div>
+                <div class="ref-author">John Rawls · 1971 · Harvard University Press</div>
+                <div class="ref-note">A obra mais influente da filosofia política do séc. XX. Rawls propõe dois princípios de justiça derivados de uma situação hipotética de imparcialidade (o "véu da ignorância"): liberdades básicas iguais e o princípio da diferença (desigualdades só se justificam se beneficiam os mais desfavorecidos). Fundamento do liberalismo igualitário contemporâneo e ponto de partida para toda a teoria política normativa atual.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Arendt</div>
+              <div class="ref-info">
+                <div class="ref-title">Origens do Totalitarismo</div>
+                <div class="ref-author">Hannah Arendt · 1951 · Schocken Books</div>
+                <div class="ref-note">Análise filosófica e histórica do nazismo e do stalinismo como fenômenos radicalmente novos — não meras tiranias, mas sistemas que destroem a pluralidade humana e tornam a política impossível. Arendt rastreia as raízes do totalitarismo no imperialismo, no antissemitismo e na crise do Estado-nação. Urgente e insubstituível para entender os perigos do poder sem limites.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Dahl</div>
+              <div class="ref-info">
+                <div class="ref-title">Poliarquia: Participação e Oposição</div>
+                <div class="ref-author">Robert Dahl · 1971 · Yale University Press</div>
+                <div class="ref-note">A definição empírica mais influente de democracia. Dahl substitui o ideal clássico de democracia pela "poliarquia" — regime real caracterizado por eleições livres, sufrágio universal, liberdade de expressão e associação e fontes alternativas de informação. Ferramenta analítica ainda central para medir e comparar democracias no mundo. Complementar: <em>A Democracia e seus Críticos</em> (1989).</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Levitsky</div>
+              <div class="ref-info">
+                <div class="ref-title">Como as Democracias Morrem</div>
+                <div class="ref-author">Steven Levitsky &amp; Daniel Ziblatt · 2018 · Crown</div>
+                <div class="ref-note">O livro mais lido de ciência política dos últimos anos. Levitsky e Ziblatt mostram que democracias contemporâneas raramente morrem por golpes militares — morrem por dentro, quando líderes eleitos subvertem as instituições que os elegeram. Baseado em casos históricos e contemporâneos (Venezuela, Hungria, Turquia, EUA), é leitura urgente para qualquer cidadão de qualquer democracia.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-pol-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-pol-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="pol-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="teoria">Teoria</option>
+                <option value="autor">Autor</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="pol-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Teoria Política">Teoria Política</option>
+                <option value="Sistemas Políticos">Sistemas Políticos e Regimes</option>
+                <option value="Relações Internacionais">Relações Internacionais</option>
+                <option value="Instituições">Instituições Políticas</option>
+                <option value="Comportamento">Comportamento Político</option>
+                <option value="Políticas Públicas">Políticas Públicas</option>
+                <option value="Política Comparada">Política Comparada</option>
+                <option value="Ideologias">Ideologias Políticas</option>
+                <option value="Movimentos Sociais">Movimentos Sociais</option>
+                <option value="Comunicação Política">Comunicação Política</option>
+                <option value="Política Ambiental">Política Ambiental</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="pol-note-textarea" placeholder="Escreva sua anotação sobre conceito, teoria, autor ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNotePol()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="pol-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesPol('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPol('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesPol('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesPol('teoria', this)">Teorias</button>
+            <button class="notes-filter-btn" onclick="filterNotesPol('autor', this)">Autores</button>
+            <button class="notes-filter-btn" onclick="filterNotesPol('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="pol-notes-list"></div>
+        </div>
+        <!-- /panel-pol-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-pol-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="economia--minijogos">⚖️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Ciência Política serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Qual é o Regime?</span>
+              <span class="game-coming-tag">Esquerda ou Direita?</span>
+              <span class="game-coming-tag">Quem Disse Isso?</span>
+              <span class="game-coming-tag">Monte o Governo</span>
+              <span class="game-coming-tag">Crise Democrática</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-pol-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-politica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('politica', 'Ciência Política'); });</script>
+  </body>
+</html>

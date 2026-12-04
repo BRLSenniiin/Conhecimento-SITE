@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>História — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="historia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: HISTÓRIA ════ -->
+    <div class="view" id="view-historia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Humanas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Historia</em><br />— mestra da vida.</h1>
+            <p class="mat-hero-desc">Do grego ἱστορία (historía), "pesquisa, investigação". O estudo sistemático do passado humano — eventos, causas, estruturas e significados que moldaram civilizações e continuam a definir o presente.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">10</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~5000</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="hist-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabHist('hist-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabHist('hist-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabHist('hist-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabHist('hist-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabHist('hist-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-hist-ramos">
+          <div class="sec-title">Ramos da História</div>
+          <div class="sec-subtitle">Principais divisões e suas abordagens de investigação</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-antiga" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-antiga">🏺</span>
+                <div>
+                  <div class="branch-name">História Antiga</div>
+                  <div class="branch-latin">antiquitas · as civilizações fundadoras</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo das primeiras civilizações humanas desde a invenção da escrita (~3200 a.C.) até a queda do Império Romano do Ocidente (476 d.C.). Mesopotâmia, Egito, Grécia, Roma, Pérsia, China Han e as Américas pré-colombianas são seus objetos centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Mesopotâmia</span><span class="branch-topic-tag">Egito</span><span class="branch-topic-tag">Grécia Clássica</span><span class="branch-topic-tag">Roma</span><span class="branch-topic-tag">Pérsia</span><span class="branch-topic-tag">China Han</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('hist-medieval', 'História Medieval')" style="cursor: pointer">
+              <div class="img-slot" data-img="historia--historia-medieval" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-medieval">⚔️</span>
+                <div>
+                  <div class="branch-name">História Medieval</div>
+                  <div class="branch-latin">medium aevum · a idade do meio</div>
+                </div>
+              </div>
+              <div class="branch-desc">Do colapso de Roma (séc. V) à queda de Constantinopla (1453) ou ao início da Modernidade. Feudalismo, Igreja Católica, Islã e Cruzadas, Magna Carta, Peste Negra e as monarquias europeias formam o quadro central. O período é tão rico na Ásia e África quanto na Europa.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Feudalismo</span><span class="branch-topic-tag">Cruzadas</span><span class="branch-topic-tag">Islã Medieval</span><span class="branch-topic-tag">Bizâncio</span><span class="branch-topic-tag">Peste Negra</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-moderna" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-moderna">🌍</span>
+                <div>
+                  <div class="branch-name">História Moderna</div>
+                  <div class="branch-latin">modernitas · o mundo refundado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Do Renascimento e das Grandes Navegações (~1450) à Revolução Francesa (1789) ou às guerras napoleônicas. Reforma Protestante, Absolutismo, Iluminismo, Revoluções Inglesa e Americana e o nascimento do capitalismo mercantil constituem seus temas centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Renascimento</span><span class="branch-topic-tag">Reforma</span><span class="branch-topic-tag">Absolutismo</span><span class="branch-topic-tag">Iluminismo</span><span class="branch-topic-tag">Grandes Navegações</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-contemporanea" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-contemporanea">🏭</span>
+                <div>
+                  <div class="branch-name">História Contemporânea</div>
+                  <div class="branch-latin">aetas contemporanea · o mundo em que vivemos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Da Revolução Francesa ou da Revolução Industrial (~1789–1800) ao presente. Revoluções liberais, imperialismo e colonialismo, Guerras Mundiais, Guerra Fria, descolonização, globalização e o século XXI — o período mais documentado e o mais politicamente sensível da historiografia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Imperialismo</span><span class="branch-topic-tag">Guerras Mundiais</span><span class="branch-topic-tag">Guerra Fria</span><span class="branch-topic-tag">Descolonização</span><span class="branch-topic-tag">Globalização</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('hist-politica', 'História Política')" style="cursor: pointer">
+              <div class="img-slot" data-img="historia--historia-politica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-politica">📜</span>
+                <div>
+                  <div class="branch-name">História Política</div>
+                  <div class="branch-latin">res publica · poder, estado e governo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o exercício do poder, formação e colapso de estados, guerras, diplomacia e liderança política ao longo do tempo. Durante muito tempo foi o paradigma dominante da historiografia — narrativas de reis, batalhas e tratados. Hoje é complementada por abordagens estruturais e sociais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Estados</span><span class="branch-topic-tag">Monarquias</span><span class="branch-topic-tag">Revoluções</span><span class="branch-topic-tag">Diplomacia</span><span class="branch-topic-tag">Guerras</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-economica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-economica">⚙️</span>
+                <div>
+                  <div class="branch-name">História Econômica</div>
+                  <div class="branch-latin">oikonomia histórica · riqueza, trabalho e troca</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa produção, distribuição e consumo ao longo do tempo. A Escola dos Annales revolucionou este campo ao insistir em dados quantitativos e longas durações (longue durée). Temas centrais: origens do capitalismo, escravidão e trabalho, crises financeiras e industrialização.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Capitalismo</span><span class="branch-topic-tag">Escravidão</span><span class="branch-topic-tag">Industrialização</span><span class="branch-topic-tag">Comércio</span><span class="branch-topic-tag">Crises financeiras</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-social" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-social">🧑‍🤝‍🧑</span>
+                <div>
+                  <div class="branch-name">História Social</div>
+                  <div class="branch-latin">historia populi · a história de baixo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda grupos sociais, classes, família, gênero, raça e as experiências cotidianas das populações comuns — não apenas das elites. Emergiu com força no séc. XX com os Annales e a tradição marxista. E. P. Thompson e sua "formação da classe operária" é obra-chave do campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Classes sociais</span><span class="branch-topic-tag">Gênero</span><span class="branch-topic-tag">Família</span><span class="branch-topic-tag">Raça</span><span class="branch-topic-tag">Vida cotidiana</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-das-civilizacoes" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-das-civilizacoes">🌐</span>
+                <div>
+                  <div class="branch-name">História das Civilizações</div>
+                  <div class="branch-latin">orbis terrarum · o mundo como totalidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Abordagem sintética que compara e conecta civilizações através do tempo e espaço. De Toynbee e Spengler a Fernand Braudel e a "História Mundial" contemporânea — busca padrões transculturais de ascensão, florescimento e colapso. Hoje inclui a Big History, que integra cosmologia, biologia e história humana.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Comparação civilizacional</span><span class="branch-topic-tag">Toynbee</span><span class="branch-topic-tag">Braudel</span><span class="branch-topic-tag">Big History</span><span class="branch-topic-tag">Rotas comerciais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-das-ideias" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-das-ideias">💡</span>
+                <div>
+                  <div class="branch-name">História das Ideias</div>
+                  <div class="branch-latin">historia intellectualis · o pensamento no tempo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Examina como ideias filosóficas, científicas, religiosas e políticas surgem, se disseminam e transformam sociedades. Inclui a história da filosofia, da ciência, das religiões e das ideologias políticas. Quentin Skinner e a escola de Cambridge redefiniu o campo ao insistir no contexto como chave de interpretação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Filosofia política</span><span class="branch-topic-tag">Iluminismo</span><span class="branch-topic-tag">Ideologias</span><span class="branch-topic-tag">Religião</span><span class="branch-topic-tag">História da ciência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="historia--historia-cultural" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="historia--historia-cultural">🪬</span>
+                <div>
+                  <div class="branch-name">História Cultural</div>
+                  <div class="branch-latin">cultura · o universo simbólico humano</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga práticas culturais, representações, linguagem, arte, rituais e identidades coletivas. Influenciada pela antropologia de Clifford Geertz e pelo pós-estruturalismo, questiona a possibilidade de narrativas objetivas. A "virada cultural" dos anos 1980 transformou profundamente o campo da história.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Representações</span><span class="branch-topic-tag">Arte e rituais</span><span class="branch-topic-tag">Identidade</span><span class="branch-topic-tag">Memória coletiva</span><span class="branch-topic-tag">Virada cultural</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">H. Antiga</span><span class="conn-arrow">→</span><span class="conn-node">H. Medieval</span><span class="conn-arrow">→</span><span class="conn-node root">H. Moderna</span><span class="conn-arrow">→</span><span class="conn-node">H. Contemporânea</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">H. Política</span><span class="conn-arrow">↔</span><span class="conn-node">H. Econômica</span><span class="conn-arrow">↔</span><span class="conn-node root">H. Social</span><span class="conn-arrow">↔</span><span class="conn-node">H. Cultural</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">H. das Ideias</span><span class="conn-arrow">→</span><span class="conn-node">H. Civilizações</span><span class="conn-arrow">·</span><span class="conn-node">H. Social</span><span class="conn-arrow">↔</span><span class="conn-node">H. Política</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-hist-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-hist-cronologia">
+          <div class="sec-title">Cronologia da História</div>
+          <div class="sec-subtitle">Marcos fundamentais da experiência humana registrada</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Historia magistra vitae est." (A História é mestra da vida.)</div>
+            <div class="quote-author">— Cícero, <em>De Oratore</em>, 55 a.C.</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 3500–3000 a.C.</div>
+              <div class="hist-event">Invenção da Escrita — Suméria e Egito</div>
+              <div class="hist-detail">A escrita cuneiforme surge em Uruk (Mesopotâmia) como sistema de registro contábil. O hieróglifo egípcio se desenvolve paralelamente. Este limiar define convencionalmente o início da "História" contra a "Pré-História". Os primeiros textos registram contratos, inventários e hinos religiosos — não narrativas literárias.</div>
+              <div class="hist-names"><span class="hist-name-tag">Uruk</span><span class="hist-name-tag">Escrita cuneiforme</span><span class="hist-name-tag">Hieróglifos</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 3000–500 a.C.</div>
+              <div class="hist-event">Grandes Impérios da Antiguidade</div>
+              <div class="hist-detail">Egito unificado pelos faraós da 1ª Dinastia (~3100 a.C.). Acadês e babilônios constroem os primeiros impérios mesopotâmicos — Hamurabi codifica as leis (~1754 a.C.). Surgem Assíria, Pérsia Aquemênida (559–330 a.C.), civilizações do Indo, Shang na China e os primeiros estados andinos. As rotas de comércio conectam o Mediterrâneo ao oceano Índico.</div>
+              <div class="hist-names"><span class="hist-name-tag">Egito</span><span class="hist-name-tag">Hamurabi</span><span class="hist-name-tag">Pérsia Aquemênida</span><span class="hist-name-tag">Assíria</span><span class="hist-name-tag">Civilização do Indo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 800–300 a.C.</div>
+              <div class="hist-event">Período Axial — Filosofia, Religião e Democracia</div>
+              <div class="hist-detail">Karl Jaspers denominou "Período Axial" o surgimento simultâneo de grandes sistemas de pensamento: Confúcio e Laozi na China, Buda na Índia, os pré-socráticos e Sócrates na Grécia, Zoroastro na Pérsia, os profetas hebraicos. Atenas experimenta a democracia (~508 a.C.). Alexandre Magno expande o helenismo do Egito à Índia.</div>
+              <div class="hist-names"><span class="hist-name-tag">Confúcio</span><span class="hist-name-tag">Buda</span><span class="hist-name-tag">Sócrates</span><span class="hist-name-tag">Alexandre Magno</span><span class="hist-name-tag">Período Axial</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 500 a.C. – 500 d.C.</div>
+              <div class="hist-event">Roma, Impérios Asiáticos e o Surgimento do Cristianismo e do Islã</div>
+              <div class="hist-detail">Roma passa de república a império (27 a.C.) e domina o Mediterrâneo por séculos. Simultaneamente, o Império Han unifica a China, os Partos e Sassânidas governam o Oriente Médio, e os Impérios Maurya e Gupta florescem na Índia. O Cristianismo surge e se expande pelo Mediterrâneo. O Islã nasce no séc. VII e em um século alcança da Península Ibérica à Índia.</div>
+              <div class="hist-names"><span class="hist-name-tag">Roma</span><span class="hist-name-tag">Han</span><span class="hist-name-tag">Gupta</span><span class="hist-name-tag">Constantino</span><span class="hist-name-tag">Maomé</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 500–1500</div>
+              <div class="hist-event">Idade Média — Feudalismo, Islamismo e Impérios Asiáticos</div>
+              <div class="hist-detail">A Europa fragmenta-se em reinos feudais após Roma. O Islã cria um mundo urbano e intelectualmente dinâmico de Bagdá a Córdoba. Os mongóis de Genghis Khan constroem o maior império terrestre da história (~1206–1368). A China Song e Ming lideram o mundo em tecnologia e comércio. As Cruzadas, a Peste Negra (1347–51, ~1/3 da Europa morta) e a Reconquista redefinem fronteiras.</div>
+              <div class="hist-names"><span class="hist-name-tag">Carlomagno</span><span class="hist-name-tag">Genghis Khan</span><span class="hist-name-tag">Saladino</span><span class="hist-name-tag">Peste Negra</span><span class="hist-name-tag">Magna Carta</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 1400–1700</div>
+              <div class="hist-event">Renascimento, Grandes Navegações e Reforma</div>
+              <div class="hist-detail">O Renascimento italiano recupera a Antiguidade e inventa o humanismo. As Grandes Navegações portuguesas e espanholas conectam pela primeira vez todos os continentes — com o genocídio e escravização das populações americanas e africanas como face sombria. Gutenberg e a imprensa (1450) democratizam o texto. Lutero (1517) fragmenta a cristandade ocidental. Copérnico, Galileu e Descartes fundam a ciência moderna.</div>
+              <div class="hist-names"><span class="hist-name-tag">Leonardo da Vinci</span><span class="hist-name-tag">Colombo</span><span class="hist-name-tag">Lutero</span><span class="hist-name-tag">Gutenberg</span><span class="hist-name-tag">Galileu</span><span class="hist-name-tag">Calvino</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 1650–1800</div>
+              <div class="hist-event">Iluminismo, Revoluções e o Nascimento do Mundo Moderno</div>
+              <div class="hist-detail">O Iluminismo proclama a razão, a liberdade e o progresso como valores universais. A Revolução Gloriosa inglesa (1688), a Americana (1776) e a Francesa (1789) traduzem estas ideias em ordens políticas novas. A Revolução Industrial britânica (~1760–1840) transforma a relação do ser humano com o trabalho, a natureza e o tempo. Napoleão redesenha o mapa europeu e espalha o código civil.</div>
+              <div class="hist-names"><span class="hist-name-tag">Locke</span><span class="hist-name-tag">Rousseau</span><span class="hist-name-tag">Voltaire</span><span class="hist-name-tag">Washington</span><span class="hist-name-tag">Robespierre</span><span class="hist-name-tag">Napoleão</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">c. 1800–1914</div>
+              <div class="hist-event">Século XIX — Imperialismo, Nacionalismo e Industrialização</div>
+              <div class="hist-detail">A Europa industrial domina o mundo politicamente e economicamente. O imperialismo britânico, francês, alemão e belga divide a África (Conferência de Berlim, 1884–85) e consolida domínios na Ásia. O movimento operário surge com Marx, Engels e as Internacionais. O Japão Meiji moderniza-se e torna-se potência. Os Estados Unidos expandem-se e vencem a Guerra Civil (1861–65). Bismarck unifica a Alemanha (1871).</div>
+              <div class="hist-names"><span class="hist-name-tag">Marx</span><span class="hist-name-tag">Bismarck</span><span class="hist-name-tag">Lincoln</span><span class="hist-name-tag">Meiji</span><span class="hist-name-tag">Conferência de Berlim</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1914–1945</div>
+              <div class="hist-event">As Guerras Mundiais e os Totalitarismos</div>
+              <div class="hist-detail">A Primeira Guerra Mundial (1914–18) destroça impérios e mata ~20 milhões. A Revolução Russa (1917) instaura o primeiro estado comunista. A Grande Depressão (1929) alimenta fascismos na Europa. A Segunda Guerra Mundial (1939–45) mata ~70–85 milhões, inclui o Holocausto (6 milhões de judeus assassinados pelo nazismo) e termina com as bombas atômicas sobre Hiroshima e Nagasaki. A ONU é fundada em 1945.</div>
+              <div class="hist-names"><span class="hist-name-tag">Lênin</span><span class="hist-name-tag">Hitler</span><span class="hist-name-tag">Churchill</span><span class="hist-name-tag">Stalin</span><span class="hist-name-tag">Roosevelt</span><span class="hist-name-tag">Gandhi</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1991</div>
+              <div class="hist-event">Guerra Fria, Descolonização e a Corrida Espacial</div>
+              <div class="hist-detail">EUA e URSS dividem o mundo em blocos ideológicos. A descolonização liberta dezenas de nações africanas e asiáticas (1947–1975). A Revolução Chinesa (1949) e a Revolução Cubana (1959) expandem o comunismo. A corrida espacial culmina com a chegada à Lua (1969). Guerras de Vietnam, Coreia e procuração. O Muro de Berlim cai em 1989; a URSS se dissolve em 1991.</div>
+              <div class="hist-names"><span class="hist-name-tag">Kennedy</span><span class="hist-name-tag">Khrushchev</span><span class="hist-name-tag">Mao</span><span class="hist-name-tag">Mandela</span><span class="hist-name-tag">Che Guevara</span><span class="hist-name-tag">Gorbachev</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1991 – Presente</div>
+              <div class="hist-event">Globalização, Terrorismo e o Século XXI</div>
+              <div class="hist-detail">A "era unipolar" americana pós-Guerra Fria. A internet e a globalização transformam economia, cultura e política. Os atentados de 11 de setembro (2001) reorientam a geopolítica. A crise financeira de 2008 abala o modelo neoliberal. Ascensão da China como potência global. As Primaveras Árabes (2011), crises climáticas, pandemia de COVID-19 (2020) e retorno de tensões entre grandes potências marcam as décadas recentes.</div>
+              <div class="hist-names"><span class="hist-name-tag">Internet</span><span class="hist-name-tag">11 de setembro</span><span class="hist-name-tag">Ascensão da China</span><span class="hist-name-tag">COVID-19</span><span class="hist-name-tag">Primavera Árabe</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Quem não conhece o passado está condenado a repeti-lo."</div>
+            <div class="quote-author">— George Santayana, <em>The Life of Reason</em>, 1905</div>
+          </div>
+        </div>
+        <!-- /panel-hist-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-hist-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"A História é a versão de eventos passados que as pessoas decidiram concordar em aceitar."</div>
+            <div class="quote-author">— Napoleão Bonaparte</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Braudel</div>
+              <div class="ref-info">
+                <div class="ref-title">O Mediterrâneo e o Mundo Mediterrânico na Época de Filipe II</div>
+                <div class="ref-author">Fernand Braudel · 1949 · Armand Colin</div>
+                <div class="ref-note">Obra fundadora da École des Annales e da história de "longa duração". Braudel analisa o Mediterrâneo como sujeito histórico em si — geografia, economia, política — em três tempos sobrepostos: estrutura, conjuntura e evento. Revolucionou a metodologia histórica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hobsbawm</div>
+              <div class="ref-info">
+                <div class="ref-title">A Era das Revoluções / A Era do Capital / A Era dos Impérios / Era dos Extremos</div>
+                <div class="ref-author">Eric Hobsbawm · 1962–1994 · Weidenfeld &amp; Nicolson / Penguin</div>
+                <div class="ref-note">A tetralogia do século "longo" (1789–1991) de Hobsbawm é o ponto de partida obrigatório para a história moderna e contemporânea. Marxista e erudito, Hobsbawm integra política, economia e cultura com clareza e síntese raras. <em>Era dos Extremos</em> (1914–1991) é especialmente urgente.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Harari</div>
+              <div class="ref-info">
+                <div class="ref-title">Sapiens: Uma Breve História da Humanidade</div>
+                <div class="ref-author">Yuval Noah Harari · 2011 · Dvir Publishing</div>
+                <div class="ref-note">Síntese acessível da história humana das origens cognitivas ao presente. Harari organiza a história em quatro revoluções — Cognitiva, Agrícola, Científica e Industrial — com hipóteses provocadoras sobre ficção, cooperação e o futuro. Criticado por especialistas mas incontornável como introdução.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Toynbee</div>
+              <div class="ref-info">
+                <div class="ref-title">A Study of History</div>
+                <div class="ref-author">Arnold Toynbee · 1934–1961 · Oxford University Press</div>
+                <div class="ref-note">Análise comparativa de 26 civilizações através de ciclos de desafio e resposta. Obra monumental em 12 volumes, hoje questionada metodologicamente mas formativa para a história civilizacional. A edição resumida em 2 volumes (1946–1957) é o ponto de entrada.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Thompson</div>
+              <div class="ref-info">
+                <div class="ref-title">A Formação da Classe Operária Inglesa</div>
+                <div class="ref-author">E. P. Thompson · 1963 · Victor Gollancz</div>
+                <div class="ref-note">Obra fundadora da história social "de baixo para cima". Thompson recusa o determinismo econômico e mostra como trabalhadores construíram ativamente sua identidade de classe. Ainda hoje modelo de como integrar experiência, cultura e estrutura na análise histórica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Bloch</div>
+              <div class="ref-info">
+                <div class="ref-title">Apologia da História, ou O Ofício do Historiador</div>
+                <div class="ref-author">Marc Bloch · 1949 (póstumo) · Armand Colin</div>
+                <div class="ref-note">Reflexão metodológica do cofundador dos Annales, escrita enquanto estava na Resistência Francesa (foi executado pelos nazistas em 1944). Responde à pergunta "para que serve a história?" com rigor e humanidade. Leitura obrigatória para qualquer estudante de história.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-hist-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-hist-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="hist-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="evento">Evento</option>
+                <option value="personagem">Personagem</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="hist-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="História Antiga">História Antiga</option>
+                <option value="História Medieval">História Medieval</option>
+                <option value="História Moderna">História Moderna</option>
+                <option value="História Contemporânea">História Contemporânea</option>
+                <option value="História Política">História Política</option>
+                <option value="História Econômica">História Econômica</option>
+                <option value="História Social">História Social</option>
+                <option value="História das Civilizações">História das Civilizações</option>
+                <option value="História das Ideias">História das Ideias</option>
+                <option value="História Cultural">História Cultural</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="hist-note-textarea" placeholder="Escreva sua anotação, evento, personagem ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteHist()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="hist-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesHist('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHist('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesHist('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotesHist('evento', this)">Eventos</button>
+            <button class="notes-filter-btn" onclick="filterNotesHist('personagem', this)">Personagens</button>
+            <button class="notes-filter-btn" onclick="filterNotesHist('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="hist-notes-list"></div>
+        </div>
+        <!-- /panel-hist-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-hist-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="computacao--minijogos">🏛️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de História serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Linha do Tempo</span>
+              <span class="game-coming-tag">Quiz de Datas</span>
+              <span class="game-coming-tag">Quem sou eu?</span>
+              <span class="game-coming-tag">Mapa Mudo</span>
+              <span class="game-coming-tag">Causa &amp; Consequência</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-hist-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-historia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('historia', 'História'); });</script>
+  </body>
+</html>

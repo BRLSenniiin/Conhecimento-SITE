@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Administração — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="administracao">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: ADMINISTRAÇÃO ════ -->
+    <div class="view" id="view-administracao">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Aplicadas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Administratio</em><br />— gerir pessoas, recursos e fins.</h1>
+            <p class="mat-hero-desc">Do latim <em>administrare</em>, "servir, gerir, dirigir". A ciência e prática de planejar, organizar, dirigir e controlar recursos — humanos, financeiros, materiais e informacionais — para alcançar objetivos com eficiência e eficácia em organizações de qualquer natureza.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~120</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="adm-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabAdm('adm-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabAdm('adm-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabAdm('adm-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabAdm('adm-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabAdm('adm-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-adm-ramos">
+          <div class="sec-title">Ramos da Administração</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo e prática</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--administracao-estrategica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--administracao-estrategica">🎯</span>
+                <div>
+                  <div class="branch-name">Administração Estratégica</div>
+                  <div class="branch-latin">strategia · a arte de vencer a longo prazo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Define os objetivos de longo prazo da organização e os caminhos para alcançá-los. Análise SWOT, as cinco forças de Porter, a cadeia de valor, o Balanced Scorecard (Kaplan & Norton) e a visão baseada em recursos (RBV) são seus frameworks centrais. A estratégia responde: onde competir? Como competir? Com quais recursos e capacidades? A escola de Mintzberg questiona o modelo racional e propõe que estratégia emerge tanto quanto é planejada.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">SWOT</span><span class="branch-topic-tag">5 forças de Porter</span><span class="branch-topic-tag">Balanced Scorecard</span><span class="branch-topic-tag">Vantagem competitiva</span><span class="branch-topic-tag">RBV</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--gestao-de-pessoas-e-rh" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--gestao-de-pessoas-e-rh">👥</span>
+                <div>
+                  <div class="branch-name">Gestão de Pessoas e RH</div>
+                  <div class="branch-latin">humanitas · o capital que pensa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Atrai, desenvolve, retém e engaja as pessoas que compõem a organização. Recrutamento e seleção, avaliação de desempenho, treinamento e desenvolvimento, remuneração, cultura organizacional e relações trabalhistas são suas práticas centrais. A teoria das necessidades de Maslow, a teoria X e Y de McGregor e a teoria dos dois fatores de Herzberg são seus fundamentos motivacionais. O movimento de People Analytics usa dados para decisões de RH com rigor quantitativo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Recrutamento</span><span class="branch-topic-tag">Avaliação de desempenho</span><span class="branch-topic-tag">Cultura organizacional</span><span class="branch-topic-tag">Maslow</span><span class="branch-topic-tag">People Analytics</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--financas-corporativas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--financas-corporativas">📊</span>
+                <div>
+                  <div class="branch-name">Finanças Corporativas</div>
+                  <div class="branch-latin">finis · valor, risco e decisão financeira</div>
+                </div>
+              </div>
+              <div class="branch-desc">Gestão das finanças da empresa — estrutura de capital, orçamento de capital (NPV, TIR, payback), custo de capital (WACC), política de dividendos, fusões e aquisições (M&A) e gestão de risco. O teorema de Modigliani-Miller sobre estrutura de capital e o modelo de precificação de ativos (CAPM) são seus fundamentos teóricos. A análise de demonstrações financeiras (DRE, balanço, fluxo de caixa) é a habilidade prática essencial de todo administrador.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">NPV e TIR</span><span class="branch-topic-tag">WACC</span><span class="branch-topic-tag">M&amp;A</span><span class="branch-topic-tag">Fluxo de caixa</span><span class="branch-topic-tag">CAPM</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--marketing-e-gestao-de-marca" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--marketing-e-gestao-de-marca">📣</span>
+                <div>
+                  <div class="branch-name">Marketing e Gestão de Marca</div>
+                  <div class="branch-latin">mercatus · criar e entregar valor ao cliente</div>
+                </div>
+              </div>
+              <div class="branch-desc">Identifica necessidades dos consumidores e cria valor para atendê-las de forma lucrativa. Os 4 Ps (Produto, Preço, Praça, Promoção) de McCarthy sistematizados por Kotler são o framework clássico. Segmentação, targeting, posicionamento (STP), branding, marketing digital, inbound marketing e customer experience são suas práticas modernas. O Net Promoter Score (NPS) e o Customer Lifetime Value (CLV) medem resultados com precisão.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">4 Ps de Marketing</span><span class="branch-topic-tag">STP</span><span class="branch-topic-tag">Branding</span><span class="branch-topic-tag">NPS</span><span class="branch-topic-tag">Marketing digital</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--gestao-de-operacoes-e-cadeia-de-suprimentos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--gestao-de-operacoes-e-cadeia-de-suprimentos">🏭</span>
+                <div>
+                  <div class="branch-name">Gestão de Operações e Cadeia de Suprimentos</div>
+                  <div class="branch-latin">operatio · entregar o produto certo, na hora certa</div>
+                </div>
+              </div>
+              <div class="branch-desc">Projeta e melhora os processos que transformam insumos em produtos e serviços. Lean manufacturing (Toyota Production System), Six Sigma, gestão de estoques (just-in-time, EOQ), planejamento da produção (MRP, ERP) e gestão da cadeia de suprimentos (SCM) são seus métodos. A pandemia de COVID-19 expôs a fragilidade de cadeias de suprimentos globais hiperespecializadas e relançou o debate sobre resiliência vs. eficiência.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Lean · Six Sigma</span><span class="branch-topic-tag">Just-in-time</span><span class="branch-topic-tag">ERP</span><span class="branch-topic-tag">SCM</span><span class="branch-topic-tag">Resiliência</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--empreendedorismo-e-inovacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--empreendedorismo-e-inovacao">🌐</span>
+                <div>
+                  <div class="branch-name">Empreendedorismo e Inovação</div>
+                  <div class="branch-latin">innovatio · criar o novo onde havia o velho</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a criação e crescimento de novos negócios e a renovação de organizações existentes. Schumpeter cunhou "destruição criativa" — o empreendedor como agente disruptivo. Lean Startup (Ries) propõe build-measure-learn em ciclos curtos. Business Model Canvas (Osterwalder) mapeia o modelo de negócio em uma página. A teoria da inovação disruptiva (Christensen) explica por que líderes de mercado perdem para entrantes menores.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Destruição criativa</span><span class="branch-topic-tag">Lean Startup</span><span class="branch-topic-tag">Business Model Canvas</span><span class="branch-topic-tag">Disrupção</span><span class="branch-topic-tag">MVP</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--governanca-corporativa" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--governanca-corporativa">🏛️</span>
+                <div>
+                  <div class="branch-name">Governança Corporativa</div>
+                  <div class="branch-latin">gubernare · quem decide e como presta contas</div>
+                </div>
+              </div>
+              <div class="branch-desc">O sistema pelo qual empresas são dirigidas e controladas — relação entre acionistas, conselhos de administração, executivos e demais stakeholders. O problema principal-agente (Berle & Means, Jensen & Meckling) é central: como alinhar interesses dos gestores com os dos proprietários? Independência do conselho, auditoria, transparência, ESG (Environmental, Social, Governance) e remuneração executiva são seus temas mais debatidos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Conselho de administração</span><span class="branch-topic-tag">Problema agente-principal</span><span class="branch-topic-tag">ESG</span><span class="branch-topic-tag">Transparência</span><span class="branch-topic-tag">Stakeholders</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--gestao-de-projetos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--gestao-de-projetos">🔢</span>
+                <div>
+                  <div class="branch-name">Gestão de Projetos</div>
+                  <div class="branch-latin">proiectum · do início ao fim com controle</div>
+                </div>
+              </div>
+              <div class="branch-desc">Planeja, executa e controla projetos com escopo, prazo, custo e qualidade definidos. O PMBoK (Project Management Body of Knowledge) do PMI é o guia padrão global. Metodologias clássicas (cascata, CPM, PERT) coexistem com ágeis (Scrum, Kanban, SAFe). O triângulo de ferro (escopo × tempo × custo) é a restrição universal. A gestão de riscos e a lição das 9 áreas de conhecimento do PMBoK são o vocabulário do gerente de projetos moderno.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">PMBoK</span><span class="branch-topic-tag">Scrum · Kanban</span><span class="branch-topic-tag">Triângulo de ferro</span><span class="branch-topic-tag">CPM · PERT</span><span class="branch-topic-tag">Gestão de riscos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--comportamento-organizacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--comportamento-organizacional">💡</span>
+                <div>
+                  <div class="branch-name">Comportamento Organizacional</div>
+                  <div class="branch-latin">comportamentum · como pessoas se comportam em grupo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica a psicologia e a sociologia ao entendimento do comportamento humano nas organizações — motivação, liderança, grupos e equipes, cultura organizacional, poder e política, tomada de decisão e mudança organizacional. Kurt Lewin fundou a dinâmica de grupos. As experiências de Hawthorne revelaram a importância da atenção social. Daniel Goleman popularizou a inteligência emocional como fator de liderança. O CO conecta teoria e prática para melhorar o desempenho organizacional.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Liderança</span><span class="branch-topic-tag">Motivação</span><span class="branch-topic-tag">Cultura organizacional</span><span class="branch-topic-tag">Efeito Hawthorne</span><span class="branch-topic-tag">Inteligência emocional</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--contabilidade-gerencial-e-controladoria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--contabilidade-gerencial-e-controladoria">📈</span>
+                <div>
+                  <div class="branch-name">Contabilidade Gerencial e Controladoria</div>
+                  <div class="branch-latin">computus · medir para decidir</div>
+                </div>
+              </div>
+              <div class="branch-desc">Produz informações financeiras e não-financeiras para apoiar decisões internas dos gestores — diferente da contabilidade financeira (voltada a relatórios externos). Custeio por absorção, custeio variável, custeio ABC (por atividade), orçamento empresarial, análise de variâncias e indicadores de desempenho (KPIs) são suas ferramentas. A controladoria integra contabilidade, finanças e sistemas de informação para controle e planejamento.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Custeio ABC</span><span class="branch-topic-tag">Orçamento</span><span class="branch-topic-tag">KPIs</span><span class="branch-topic-tag">Ponto de equilíbrio</span><span class="branch-topic-tag">Controladoria</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--negocios-internacionais-e-gestao-global" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--negocios-internacionais-e-gestao-global">🌍</span>
+                <div>
+                  <div class="branch-name">Negócios Internacionais e Gestão Global</div>
+                  <div class="branch-latin">inter gentes · gerir além das fronteiras</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como empresas operam em múltiplos países — estratégia de internacionalização (exportação, joint ventures, subsidiárias), vantagem competitiva das nações (Porter), gestão intercultural (Hofstede — dimensões culturais), negociação internacional e riscos políticos e cambiais. O modelo OLI de Dunning explica decisões de investimento direto estrangeiro. A desglobalização pós-pandemia e as guerras comerciais recolocam a questão da localização das cadeias produtivas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Internacionalização</span><span class="branch-topic-tag">Hofstede</span><span class="branch-topic-tag">Modelo OLI</span><span class="branch-topic-tag">Risco cambial</span><span class="branch-topic-tag">Gestão intercultural</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="administracao--transformacao-digital-e-gestao-da-tecnologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="administracao--transformacao-digital-e-gestao-da-tecnologia">🤖</span>
+                <div>
+                  <div class="branch-name">Transformação Digital e Gestão da Tecnologia</div>
+                  <div class="branch-latin">digitalis · o novo metabolismo das organizações</div>
+                </div>
+              </div>
+              <div class="branch-desc">Integra tecnologia digital ao núcleo do modelo de negócio — não apenas como ferramenta mas como fundamento estratégico. Cloud computing, big data, IA, automação, plataformas digitais e cybersecurity são suas tecnologias centrais. A transformação digital exige mudança cultural tanto quanto tecnológica. Modelos de plataforma (Amazon, Uber, Airbnb) criaram novos paradigmas de criação de valor. A gestão ágil e os times multifuncionais são suas práticas organizacionais correspondentes.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Plataformas digitais</span><span class="branch-topic-tag">Cloud · IA</span><span class="branch-topic-tag">Transformação cultural</span><span class="branch-topic-tag">Big data</span><span class="branch-topic-tag">Agilidade organizacional</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Estratégia</span><span class="conn-arrow">→</span><span class="conn-node root">Finanças</span><span class="conn-arrow">↔</span><span class="conn-node">Operações</span><span class="conn-arrow">↔</span><span class="conn-node">Marketing</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">RH</span><span class="conn-arrow">↔</span><span class="conn-node">Comp. Organizacional</span><span class="conn-arrow">·</span><span class="conn-node root">Governança</span><span class="conn-arrow">↔</span><span class="conn-node">Neg. Internacionais</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Empreendedorismo</span><span class="conn-arrow">↔</span><span class="conn-node">Transf. Digital</span><span class="conn-arrow">·</span><span class="conn-node">Projetos</span><span class="conn-arrow">↔</span><span class="conn-node">Controladoria</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-adm-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-adm-cronologia">
+          <div class="sec-title">Cronologia da Administração</div>
+          <div class="sec-subtitle">Da administração científica à era das plataformas e da IA</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Administração é fazer as coisas certas; liderança é fazer as coisas certas."</div>
+            <div class="quote-author">— Peter Drucker</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">Antiguidade – séc. XIX</div>
+              <div class="hist-event">Pré-história da Administração — Impérios, Igrejas e Exércitos</div>
+              <div class="hist-detail">Muito antes da teoria administrativa formal, organizações complexas exigiam gestão sofisticada. O Código de Hamurabi (~1754 a.C.) regulava salários e contratos. A construção das pirâmides demandou logística e hierarquia. O Império Romano administrou um território de 5 milhões de km² com sistema de leis, infraestrutura e delegação. A Igreja Católica desenvolveu estrutura hierárquica e de treinamento replicada por séculos. Adam Smith descreveu os ganhos da divisão do trabalho (1776) — semente da administração científica.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hamurabi</span><span class="hist-name-tag">Roma</span><span class="hist-name-tag">Igreja Católica</span><span class="hist-name-tag">Adam Smith</span><span class="hist-name-tag">Divisão do trabalho</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1903–1920</div>
+              <div class="hist-event">Taylor, Fayol e o Nascimento da Administração Científica</div>
+              <div class="hist-detail">Frederick Winslow Taylor publica <em>Princípios da Administração Científica</em> (1911) — o "one best way": estudo de tempos e movimentos para maximizar eficiência operacional. O trabalho é decomposto em tarefas padronizadas, os trabalhadores especializados e pagos por produção. Henry Ford aplica Taylor na linha de montagem e cria a produção em massa (1913). Henri Fayol publica <em>Administração Industrial e Geral</em> (1916) — as 14 funções administrativas (planejar, organizar, dirigir, coordenar, controlar) ainda ensinadas hoje. Max Weber teoriza a burocracia racional-legal como forma organizacional ideal.</div>
+              <div class="hist-names"><span class="hist-name-tag">Taylor</span><span class="hist-name-tag">Ford</span><span class="hist-name-tag">Fayol</span><span class="hist-name-tag">Weber</span><span class="hist-name-tag">Linha de montagem</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1920–1950</div>
+              <div class="hist-event">Escola das Relações Humanas e o Movimento Comportamental</div>
+              <div class="hist-detail">Os Experimentos de Hawthorne (Elton Mayo, 1927–32) revelam que produtividade depende de fatores sociais tanto quanto físicos — o simples ato de observar os trabalhadores os tornava mais produtivos (efeito Hawthorne). Abraham Maslow publica a hierarquia de necessidades (1943). Douglas McGregor propõe teoria X (o trabalhador é preguiçoso e deve ser controlado) e teoria Y (o trabalhador é motivado e criativo) — (1960). Chester Barnard analisa a organização como sistema cooperativo na <em>The Functions of the Executive</em> (1938).</div>
+              <div class="hist-names"><span class="hist-name-tag">Elton Mayo</span><span class="hist-name-tag">Maslow</span><span class="hist-name-tag">McGregor</span><span class="hist-name-tag">Barnard</span><span class="hist-name-tag">Hawthorne</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1950–1970</div>
+              <div class="hist-event">Drucker, Estratégia e a Teoria dos Sistemas</div>
+              <div class="hist-detail">Peter Drucker publica <em>The Practice of Management</em> (1954) — inventa o conceito de "trabalhador do conhecimento" e a Administração por Objetivos (MBO). A pesquisa operacional (PERT, CPM, programação linear) entra nas empresas. Igor Ansoff publica <em>Corporate Strategy</em> (1965) — fundação da administração estratégica como disciplina. A teoria dos sistemas (Bertalanffy) é aplicada às organizações. As escolas de negócios americanas (Harvard, Wharton) tornam-se centros de poder intelectual global e o MBA consolida-se como formação executiva padrão.</div>
+              <div class="hist-names"><span class="hist-name-tag">Drucker</span><span class="hist-name-tag">Ansoff</span><span class="hist-name-tag">MBO</span><span class="hist-name-tag">Harvard Business School</span><span class="hist-name-tag">MBA</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1970–1990</div>
+              <div class="hist-event">Porter, Cultura Organizacional e o Modelo Japonês</div>
+              <div class="hist-detail">Michael Porter publica <em>Competitive Strategy</em> (1980) e <em>Competitive Advantage</em> (1985) — as cinco forças e a cadeia de valor tornam-se frameworks universais. O sucesso japonês (Toyota, Sony, Honda) força o Ocidente a aprender Lean, kaizen e gestão da qualidade total (TQC/TQM). Deming e Juran lideram o movimento da qualidade. Peters e Waterman publicam <em>In Search of Excellence</em> (1982) — a cultura organizacional como fonte de vantagem competitiva. Mintzberg questiona o modelo racional de estratégia com sua pesquisa sobre o que gerentes realmente fazem.</div>
+              <div class="hist-names"><span class="hist-name-tag">Porter</span><span class="hist-name-tag">Toyota</span><span class="hist-name-tag">Deming</span><span class="hist-name-tag">Mintzberg</span><span class="hist-name-tag">Peters · Waterman</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1990–2010</div>
+              <div class="hist-event">Reengenharia, Globalização e a Revolução Digital</div>
+              <div class="hist-detail">Hammer e Champy publicam <em>Reengenharia da Empresa</em> (1993) — redesenhar radicalmente os processos de negócio com tecnologia da informação. A Internet transforma o marketing, a logística e os modelos de negócio. Christensen publica <em>The Innovator's Dilemma</em> (1997) — inovação disruptiva. Kaplan e Norton desenvolvem o Balanced Scorecard (1992). Prahalad e Hamel propõem as competências essenciais (core competencies). O Lean Six Sigma integra Toyota e Motorola. A crise de 2008 expõe os riscos de financeirização excessiva e falta de governança.</div>
+              <div class="hist-names"><span class="hist-name-tag">Hammer</span><span class="hist-name-tag">Christensen</span><span class="hist-name-tag">Kaplan · Norton</span><span class="hist-name-tag">Prahalad · Hamel</span><span class="hist-name-tag">Lean Six Sigma</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2010 – Presente</div>
+              <div class="hist-event">Plataformas, Agilidade, ESG e a Administração na Era da IA</div>
+              <div class="hist-detail">Empresas de plataforma (Amazon, Google, Meta, Uber, Airbnb) destroem modelos tradicionais e criam novos paradigmas de valor em rede. O movimento ágil escala das equipes de software para toda a organização (SAFe, OKRs, squads). ESG torna-se critério de investimento e de reputação corporativa. A pandemia de COVID-19 (2020) acelera o trabalho remoto e a digitalização. IA generativa começa a automatizar tarefas cognitivas de gestores — análise, redação, planejamento — abrindo debate sobre o futuro do trabalho gerencial.</div>
+              <div class="hist-names"><span class="hist-name-tag">OKRs</span><span class="hist-name-tag">ESG</span><span class="hist-name-tag">Plataformas digitais</span><span class="hist-name-tag">IA generativa</span><span class="hist-name-tag">Trabalho remoto</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A cultura come a estratégia no café da manhã."</div>
+            <div class="quote-author">— Peter Drucker (atribuído)</div>
+          </div>
+        </div>
+        <!-- /panel-adm-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-adm-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"O objetivo de uma empresa é criar um cliente."</div>
+            <div class="quote-author">— Peter Drucker, <em>The Practice of Management</em>, 1954</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Drucker</div>
+              <div class="ref-info">
+                <div class="ref-title">The Practice of Management</div>
+                <div class="ref-author">Peter F. Drucker · 1954 · Harper &amp; Brothers</div>
+                <div class="ref-note">O livro que inventou a administração moderna como disciplina. Drucker define o propósito da empresa (criar clientes), inventa a gestão por objetivos (MBO), identifica o trabalhador do conhecimento como figura central do séc. XX e estabelece que gerir é uma prática — arte tanto quanto ciência. Mais de 70 anos depois, permanece o texto mais influente sobre o que os gestores fazem e deveriam fazer. Complementar: <em>The Effective Executive</em> (1967).</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Porter</div>
+              <div class="ref-info">
+                <div class="ref-title">Estratégia Competitiva</div>
+                <div class="ref-author">Michael E. Porter · 1980 · Free Press</div>
+                <div class="ref-note">O livro que fundou a administração estratégica como campo rigoroso. As cinco forças competitivas (ameaça de entrantes, poder de fornecedores e compradores, substitutos, rivalidade) e as três estratégias genéricas (liderança em custo, diferenciação, foco) são hoje linguagem universal de estratégia. Complementar essencial: <em>Vantagem Competitiva</em> (1985), que introduz a cadeia de valor. Nenhum framework estratégico subsequente os substituiu — apenas os complementou.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Mintzberg</div>
+              <div class="ref-info">
+                <div class="ref-title">Ascensão e Queda do Planejamento Estratégico</div>
+                <div class="ref-author">Henry Mintzberg · 1994 · Free Press</div>
+                <div class="ref-note">A crítica mais influente ao modelo racional de estratégia. Mintzberg demonstra que estratégias reais emergem de padrões de ação mais do que de planos deliberados, e que o planejamento formal pode matar a criatividade e a adaptação. Seus 10 "chapéus" do gestor (fruto de sua pesquisa observacional) destruíram o mito do executivo racional e solitário. Leitura obrigatória para quem quer entender o que estratégia realmente é — não o que se ensina nos MBAs.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Christensen</div>
+              <div class="ref-info">
+                <div class="ref-title">O Dilema da Inovação</div>
+                <div class="ref-author">Clayton M. Christensen · 1997 · Harvard Business School Press</div>
+                <div class="ref-note">Um dos livros de negócios mais influentes do séc. XX. Christensen demonstra por que empresas líderes falham: focam nos clientes mais lucrativos e ignoram mercados emergentes menores — onde entrantes disruptivos se estabelecem e depois sobem. A teoria da inovação disruptiva explica casos de Kodak, Nokia, Blockbuster e dezenas de outras. Influenciou profundamente como investidores, estrategistas e empreendedores pensam sobre mudança tecnológica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Kaplan</div>
+              <div class="ref-info">
+                <div class="ref-title">A Estratégia em Ação: Balanced Scorecard</div>
+                <div class="ref-author">Kaplan &amp; Norton · 1996 · Harvard Business School Press</div>
+                <div class="ref-note">Apresenta o Balanced Scorecard — ferramenta de gestão que equilibra indicadores financeiros com três perspectivas não-financeiras: clientes, processos internos e aprendizado/crescimento. Resolveu o problema de empresas geridas apenas por números contábeis de curto prazo. Adotado por milhares de organizações em todo o mundo. O conceito de mapa estratégico (2004) complementa o BSC conectando causalmente objetivos das quatro perspectivas.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Ries</div>
+              <div class="ref-info">
+                <div class="ref-title">A Startup Enxuta</div>
+                <div class="ref-author">Eric Ries · 2011 · Crown Business</div>
+                <div class="ref-note">O manifesto do empreendedorismo moderno — o método Build-Measure-Learn e o conceito de MVP (produto mínimo viável) transformaram como startups e grandes empresas desenvolvem novos produtos. Ries integra lean manufacturing, desenvolvimento ágil e pensamento científico (hipóteses + experimentos + dados) numa metodologia prática. Influenciou Silicon Valley, governos e corporações. Leitura obrigatória para qualquer pessoa envolvida com inovação e novos negócios.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-adm-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-adm-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="adm-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="framework">Framework</option>
+                <option value="conceito">Conceito</option>
+                <option value="caso">Caso / exemplo</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="adm-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Estratégia">Administração Estratégica</option>
+                <option value="RH">Gestão de Pessoas e RH</option>
+                <option value="Finanças">Finanças Corporativas</option>
+                <option value="Marketing">Marketing e Gestão de Marca</option>
+                <option value="Operações">Gestão de Operações e SCM</option>
+                <option value="Empreendedorismo">Empreendedorismo e Inovação</option>
+                <option value="Governança">Governança Corporativa</option>
+                <option value="Projetos">Gestão de Projetos</option>
+                <option value="Comp. Organizacional">Comportamento Organizacional</option>
+                <option value="Controladoria">Contabilidade Gerencial</option>
+                <option value="Neg. Internacionais">Negócios Internacionais</option>
+                <option value="Transf. Digital">Transformação Digital</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="adm-note-textarea" placeholder="Escreva sua anotação sobre framework, conceito, caso ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteAdm()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="adm-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesAdm('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAdm('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesAdm('framework', this)">Frameworks</button>
+            <button class="notes-filter-btn" onclick="filterNotesAdm('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAdm('caso', this)">Casos</button>
+            <button class="notes-filter-btn" onclick="filterNotesAdm('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="adm-notes-list"></div>
+        </div>
+        <!-- /panel-adm-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-adm-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="estatistica--minijogos">📋</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Administração serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Monte a SWOT</span>
+              <span class="game-coming-tag">Qual a Escola?</span>
+              <span class="game-coming-tag">Teoria X ou Y?</span>
+              <span class="game-coming-tag">Framework Certo</span>
+              <span class="game-coming-tag">Disruptivo ou Não?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-adm-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-administracao -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('administracao', 'Administração'); });</script>
+  </body>
+</html>

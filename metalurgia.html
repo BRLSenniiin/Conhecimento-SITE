@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metalurgia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="metalurgia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: METALURGIA ════ -->
+    <div class="view" id="view-metalurgia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Engenharia de Materiais · Disciplina</div>
+            <h1 class="mat-hero-title"><em>Metallurgia</em><br />— a ciência de dar forma ao metal.</h1>
+            <p class="mat-hero-desc">Do grego μεταλλουργός (metallourgós, "aquele que trabalha o metal extraído da mina"). A metalurgia estuda a relação entre estrutura atômica, processamento e propriedades dos metais — do minério bruto à liga acabada, da fundição à soldagem. É a base física que explica por que um aço têmpera fica duro e quebradiço, por que uma solda eletrônica funde a 183°C em vez de 1500°C, e por que o mesmo metal pode ser dúctil numa forma e frágil noutra.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">22</span><span class="mat-stat-label">Tópicos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="met-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabMet('met-fundamentos', this)">Fundamentos</button>
+          <button class="tab-btn" onclick="switchTabMet('met-pratica', this)">Aprendizagem Prática</button>
+          <button class="tab-btn" onclick="switchTabMet('met-faq', this)">Perguntas &amp; Respostas</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: FUNDAMENTOS -->
+        <div class="tab-panel active" id="panel-met-fundamentos">
+          <div class="met-subtabs">
+            <button class="met-subtab-btn active" onclick="switchMetSubTab('met-sub-fundamentos', this)">Fundamentos</button>
+            <button class="met-subtab-btn" onclick="switchMetSubTab('panel-met-ligas', this)">Ligas</button>
+            <button class="met-subtab-btn" onclick="switchMetSubTab('panel-met-diagramas', this)">Diagramas de Fase</button>
+            <button class="met-subtab-btn" onclick="switchMetSubTab('panel-met-processos', this)">Processos</button>
+            <button class="met-subtab-btn" onclick="switchMetSubTab('panel-met-seguranca', this)">Segurança</button>
+            <button class="met-subtab-btn" onclick="switchMetSubTab('panel-met-referencias', this)">Referências</button>
+          </div>
+
+          <!-- SUB-ABA: FUNDAMENTOS -->
+          <div class="met-subpanel active" id="met-sub-fundamentos">
+          <div class="sec-title">Fundamentos da Metalurgia</div>
+          <div class="sec-subtitle">A estrutura interna que determina por que um metal se comporta como se comporta</div>
+
+          <div class="learn-path" style="border:1px solid var(--gold2); border-radius:8px; background:var(--surface2); padding:16px 18px; margin:16px 0 24px;">
+            <div style="font-weight:700; font-size:14px; color:var(--ink2); margin-bottom:10px;">🗺️ Trilha de Aprendizado — do básico ao avançado</div>
+            <div style="font-size:14px; line-height:1.6; color:var(--ink3);">
+              Os quatro tópicos desta aba seguem uma progressão deliberada, no mesmo eixo usado pela maioria dos cursos de engenharia de materiais: primeiro entender <em>o que existe</em> lá dentro do metal (estrutura cristalina), depois <em>por que ele nunca é perfeito</em> (defeitos e discordâncias), e só então <em>o que dá pra medir e comparar</em> entre metais diferentes (propriedades mecânicas). A trilha continua nas sub-abas seguintes — Ligas → Diagramas de Fase → Processos — até chegar na soldagem branda (Tópico XIII, sub-aba Processos), que só faz sentido depois de entender liga eutética e diagrama de fases.
+              <br><br>
+              <strong>Nível 1 — Introdutório</strong> (Tópico 0): visão geral da disciplina.<br>
+              <strong>Nível 2 — Básico</strong> (Tópico I): estrutura cristalina dos metais.<br>
+              <strong>Nível 3 — Básico-intermediário</strong> (Tópico II): defeitos, discordâncias, encruamento.<br>
+              <strong>Nível 4 — Intermediário</strong> (Tópico III): propriedades mecânicas, o vocabulário que todo o resto da página usa.<br>
+              <em style="opacity:0.85;">Níveis 5+ (intermediário-avançado a avançado) continuam nas sub-abas Ligas, Diagramas de Fase e Processos — é lá, no Tópico XIII, que a solda branda finalmente aparece.</em>
+            </div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🔨 Nível 1 · Tópico 0</div>
+            <div class="hist-event">O Que É Metalurgia — Três Ramos</div>
+            <div class="hist-detail drop-cap">A metalurgia se divide tradicionalmente em três ramos. A <strong>metalurgia extrativa</strong> trata da obtenção do metal a partir do minério — redução, fundição primária, refino. A <strong>metalurgia física</strong> (ou físico-química) estuda a relação entre estrutura cristalina, microestrutura e propriedades — o "porquê" por trás do comportamento de cada liga. A <strong>metalurgia de transformação</strong> cobre os processos que dão forma final ao metal — fundição, conformação mecânica (laminação, forjamento), tratamento térmico e soldagem. A disciplina acompanha a civilização desde a Idade do Bronze (~3300 a.C., liga Cu-Sn) e a Idade do Ferro subsequente, mas só vira ciência sistemática com "De Re Metallica" (1556), de Georgius Agricola — o primeiro tratado a documentar mineração e fundição com rigor técnico, base de referência por dois séculos.</div>
+            <div class="hist-detail" style="margin-top:14px;"><strong>Por que isso não é só teoria de sala de aula</strong> — o físico de materiais Mark Miodownik conta, em seu livro sobre ciência dos materiais, um episódio pessoal que ilustra bem a distância entre intuição e metalurgia real. Ele relata ter conhecido, num bar, um homem que afirmava ter inventado uma máquina eletrônica capaz de reafiar lâminas de barbear gastas — algo que, segundo o inventor, tornaria desnecessário comprar uma lâmina nova na vida inteira. Miodownik ouviu a explicação com ceticismo profissional: reafiar uma lâmina de verdade não é só "deixar afiado de novo", é reorganizar, na escala atômica, os bilhões de minúsculos cristais metálicos que compõem o aço da lâmina — e são exatamente os defeitos dentro desses cristais, as discordâncias detalhadas no Tópico II a seguir, que determinam se uma reafiação eletrônica é fisicamente plausível ou pura fantasia de bar. A metalurgia física existe justamente pra separar as duas coisas.
+              <br><br>
+              Essa distância entre "parece mágica" e "é física explicável" atravessa toda a história da metalurgia contada por Miodownik. Os primeiros metais conhecidos pela humanidade não vinham de minério nenhum: eram pepitas naturais de cobre e ouro, e raríssimos fragmentos de ferro meteorítico caído do céu — tão raro que, antes da metalurgia extrativa existir, um punhado de metal valia mais que pedra ou osso. A virada aconteceu por volta de 5000 a.C., quando os primeiros metalúrgicos descobriram, por tentativa e erro, que uma certa rocha esverdeada — a malaquita — jogada numa fogueira bem quente e cercada de brasas, se transformava numa substância brilhante e completamente diferente: cobre metálico. Deve ter parecido revelação quase mágica transformar pedra morta em algo que se deixava martelar, esticar, moldar. A produção de ferramentas de cobre foi o gatilho de um salto tecnológico enorme — inclusive, segundo Miodownik, das próprias pirâmides egípcias: cada bloco de pedra foi extraído e esculpido à mão com cinzéis de cobre, e estima-se que dez mil toneladas de minério de cobre foram mineradas no Egito antigo só para produzir as trezentas mil cinzéis necessárias — um número que impressiona ainda mais sabendo que cobre puro é mole demais pra cortar rocha com eficiência, e cada cinzel precisava ser reafiado a cada poucas marretadas.
+              <br><br>
+              É aqui que a liga entra na história, e de um jeito que já antecipa o Tópico IV desta página (Ligas): ouro puro também é mole demais pra uso prático — anéis de ouro puro riscam com facilidade, por isso quase nunca são fabricados assim. Mas adicionar uma pequena porcentagem de prata ou cobre ao ouro não só muda sua cor (prata deixa mais claro, cobre deixa mais avermelhado), como o deixa visivelmente mais duro. Miodownik explica o mecanismo exato: os átomos do metal adicionado se instalam dentro do próprio reticulado cristalino do ouro, no lugar de átomos de ouro — e essa substituição atômica cria perturbações mecânicas e elétricas que dificultam o movimento das discordâncias. É o mesmo princípio, ele nota, por trás da cor de pedras preciosas: um cristal de óxido de alumínio puro é incolor, mas contaminado com impurezas de ferro vira a safira azul, e contaminado com cromo vira o rubi vermelho — mesma estrutura cristalina, impurezas diferentes, resultado completamente diferente.
+              <br><br>
+              A sequência histórica Idade do Cobre → Idade do Bronze → Idade do Ferro é, segundo essa leitura, uma sucessão de ligas cada vez mais fortes. O bronze — cobre com uma pequena adição de estanho — é muito mais resistente que o cobre puro, e por isso valia o esforço de montar rotas comerciais inteiras só para trazer estanho de lugares distantes como a Cornualha (Inglaterra) e o Afeganistão até os centros de civilização do Oriente Médio. O aço, liga de ferro e carbono, é ainda mais forte que o bronze, com a vantagem de usar matéria-prima muito mais abundante — ferro está presente em quase toda rocha, e carbono está em qualquer fonte de combustível. O detalhe que intrigou metalúrgicos por milênios, e que só a mecânica quântica do século XX explicou de fato: diferente do que acontece com cobre, estanho ou bronze, o carbono consegue se espremer nos espaços vazios entre os átomos de ferro dentro do próprio cristal — não substitui um átomo de ferro, como a prata faz no ouro, mas se insere nos interstícios, esticando e distorcendo o reticulado. É a mesma distinção entre solução sólida substitucional e intersticial que o Tópico IV, na sub-aba Ligas, vai formalizar com o vocabulário técnico correto.</div>
+            <div class="hist-names"><span class="hist-name-tag">metalurgia extrativa</span><span class="hist-name-tag">metalurgia física</span><span class="hist-name-tag">Agricola</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🔷 Nível 2 · Tópico I</div>
+            <div class="hist-event">Estrutura Cristalina dos Metais</div>
+            <div class="hist-detail drop-cap">Átomos de metal se organizam em reticulados cristalinos regulares, e a geometria desse reticulado determina boa parte do comportamento macroscópico. As três estruturas mais comuns: <strong>CFC</strong> (cúbica de face centrada — cobre, alumínio, ouro, níquel), com alto número de sistemas de escorregamento e por isso tipicamente muito dúctil; <strong>CCC</strong> (cúbica de corpo centrado — ferro-α à temperatura ambiente, cromo, tungstênio, molibdênio), geralmente mais resistente e menos dúctil que CFC; e <strong>HC</strong> (hexagonal compacta — zinco, magnésio, titânio-α), com poucos sistemas de escorregamento disponíveis e por isso frequentemente frágil à temperatura ambiente. O ferro é o exemplo clássico de metal que muda de estrutura com a temperatura (alotropia) — CCC (ferro-α) abaixo de 912°C, CFC (ferro-γ, austenita) entre 912°C e 1394°C — transformação que é a base de todo o tratamento térmico do aço.</div>
+            <div class="hist-detail" style="margin-top:14px;"><strong>O que realmente é uma "célula unitária"</strong> — antes de falar em APF, vale formalizar o conceito que sustenta tudo: uma célula unitária é o menor grupo de átomos que, repetido indefinidamente nas três direções do espaço, reconstrói o cristal inteiro — como um azulejo que, copiado e colado lado a lado, preenche um piso infinito. Callister & Rethwisch mostram como contar quantos átomos "pertencem de fato" a cada célula: átomos de canto são compartilhados por 8 células vizinhas (contam 1/8 cada), átomos de face por 2 células (contam 1/2 cada), e só átomos totalmente internos contam inteiros. Aplicando essa contagem à estrutura CFC — 8 átomos de canto mais 6 átomos de face, nenhum interno — o resultado é exatamente 4 átomos por célula unitária; na estrutura CCC — 8 cantos mais 1 átomo central inteiro — o resultado é 2 átomos por célula.
+              <br><br>
+              <strong>O número que mede o quão "cheio" é cada estrutura</strong> — o fator de empacotamento atômico (APF) quantifica a fração do volume da célula unitária de fato ocupada por átomos, tratados como esferas rígidas em contato. Ele anda de mãos dadas com outro número, o <strong>número de coordenação</strong> — quantos átomos vizinhos tocam diretamente um átomo qualquer da estrutura. Na CFC, cada átomo tem 12 vizinhos mais próximos (número de coordenação 12), e isso empacota tão bem quanto fisicamente possível para esferas idênticas: APF de 0,74, o máximo matematicamente atingível. A CCC empacota visivelmente pior — número de coordenação 8 (cada átomo central toca só os 8 átomos de canto ao redor) — resultando num APF de 0,68. A HC, apesar de parecer geometricamente diferente da CFC, na verdade atinge o mesmo empacotamento máximo de 0,74, só que organizado numa simetria hexagonal em vez de cúbica. Existe até uma estrutura ainda mais "vazia" — a cúbica simples (SC), com átomos só nos cantos do cubo e nenhum no centro ou nas faces — mas ela é tão pouco eficiente em empacotamento que, entre todos os elementos metálicos, só o polônio cristaliza dessa forma à temperatura ambiente; praticamente nenhum outro metal de uso prático adota essa estrutura, exatamente por ser mecanicamente desvantajosa. Segundo Callister & Rethwisch, metais em geral tendem a favorecer APFs altos porque isso maximiza o efeito de blindagem da nuvem de elétrons livres que caracteriza a ligação metálica — mais uma peça da explicação de por que metais se comportam tão diferente de cerâmicas ou cristais iônicos.
+              <br><br>
+              <strong>Quando a alotropia vira desastre — o caso do "tin pest"</strong> — o estanho também sofre transformação alotrópica, e de um jeito muito mais dramático que o ferro. Abaixo de 13,2°C, o estanho branco (fase β, metálico, estrutura tetragonal de corpo centrado, estável à temperatura ambiente) começa a se transformar lentamente no estanho cinza (fase α, com estrutura cúbica do tipo diamante — a mesma geometria cristalina do carbono na forma de diamante). O detalhe crucial, segundo o livro: essa transformação é acompanhada de uma expansão de volume de 27%, com a densidade caindo de 7,30 g/cm³ (estanho branco) para 5,77 g/cm³ (estanho cinza) — uma mudança volumétrica grande o bastante pra literalmente desintegrar o metal sólido numa espécie de pó grosso e quebradiço. A boa notícia, segundo os próprios autores, é que a velocidade dessa transformação é extremamente lenta perto de 13,2°C, só acelerando de verdade em temperaturas bem mais baixas — por isso objetos de estanho em uso normal, em clima ameno, não correm risco real de se desintegrar.
+              <br><br>
+              O episódio histórico mais citado como ilustração do fenômeno: durante o inverno russo excepcionalmente rigoroso de 1850, com temperaturas recorde mantidas por longos períodos, botões de estanho de uniformes de soldados russos — e também tubos de órgãos de igreja feitos do mesmo metal — começaram a esfarelar. O fenômeno passou a ser conhecido popularmente como "doença do estanho" (tin disease ou tin pest). Vale registrar, pra não soar lenda urbana isolada: cientistas confirmaram posteriormente o mecanismo físico exato por trás do episódio — é a mesma transformação alotrópica descrita acima, não folclore ou coincidência meteorológica.</div>
+            <div class="hist-names"><span class="hist-name-tag">CFC</span><span class="hist-name-tag">CCC</span><span class="hist-name-tag">HC</span><span class="hist-name-tag">alotropia do ferro</span><span class="hist-name-tag">APF</span><span class="hist-name-tag">tin pest</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">⚙️ Nível 3 · Tópico II</div>
+            <div class="hist-event">Defeitos Cristalinos e Discordâncias</div>
+            <div class="hist-detail drop-cap">Nenhum cristal metálico real é perfeito, e essa imperfeição é o que torna os metais úteis. <strong>Vacâncias</strong> (posições vazias no reticulado) permitem difusão atômica em estado sólido — mecanismo por trás de tratamentos térmicos como cementação. <strong>Discordâncias</strong> (defeitos lineares, em cunha ou em hélice) são o defeito mais importante: a deformação plástica de um metal acontece pelo movimento de discordâncias através do reticulado, não pela ruptura simultânea de todas as ligações atômicas de um plano — é por isso que metais reais escoam com uma fração minúscula da tensão teórica prevista pela ligação atômica perfeita. <strong>Encruamento</strong> (work hardening) é o oposto: deformar um metal a frio multiplica a densidade de discordâncias, que passam a se emaranhar e bloquear o movimento umas das outras — o metal fica mais duro e resistente, porém menos dúctil, só com deformação mecânica, sem qualquer mudança de composição.</div>
+            <div class="hist-detail" style="margin-top:14px;"><strong>Um número pra tornar isso tangível</strong> — dobrar algo tão simples quanto um clipe de papel de metal já envolve, segundo a estimativa de Miodownik, algo da ordem de cem trilhões de discordâncias se movendo simultaneamente dentro dos cristais do metal, e a uma velocidade próxima à do som no material. Cada discordância individual desloca só uma fatia atômica minúscula do cristal, mas a soma de bilhões delas é o que permite que um pedaço de metal se dobre suavemente em vez de simplesmente rachar como um graveto — a mesma lógica, em escala industrial, por trás de por que aço dúctil aceita ser laminado e forjado sem se despedaçar.
+              <br><br>
+              <strong>Por que metais diferentes têm dureza tão diferente</strong> — Miodownik conecta diretamente a facilidade de movimento das discordâncias ao ponto de fusão do metal: quanto mais fracamente presos entre si estão os átomos (indicado por um ponto de fusão baixo), mais fácil é para as discordâncias se moverem, e mais mole é o metal. Chumbo, com ponto de fusão baixo, tem discordâncias que se movem com enorme facilidade — por isso é tão mole que se deforma até com a pressão dos dedos. Cobre, com ponto de fusão bem mais alto, oferece muito mais resistência ao movimento das discordâncias, e por isso é sensivelmente mais forte. O mesmo raciocínio explica por que aquecer um metal o deixa mais mole: o calor dá energia térmica extra pras discordâncias se moverem e se reorganizarem livremente — o princípio físico exato por trás do recozimento, já visto na sub-aba Processos (Tópico XI). E o oposto também vale: segundo Miodownik, o projeto de qualquer liga metálica é, no fundo, "a arte de impedir o movimento das discordâncias" — cada átomo de liga introduzido no reticulado gera uma perturbação local que funciona como um obstáculo microscópico, dificultando a passagem das discordâncias e, com isso, endurecendo o metal. É esse mesmo mecanismo, explicado em detalhe no Tópico IV desta página (sub-aba Ligas), que faz ouro ligado com prata ou cobre ser mais duro que ouro puro.
+              <br><br>
+              <strong>O outro lado da moeda: por que vacâncias existem e não somem</strong> — Callister & Rethwisch tratam a vacância (posição do reticulado normalmente ocupada, mas de onde um átomo está ausente) como o mais simples dos defeitos pontuais, e fazem um ponto importante: é fisicamente impossível produzir um cristal sólido real completamente livre de vacâncias, porque a própria termodinâmica exige a presença delas — cada vacância aumenta a entropia (a desordem) do cristal, e sistemas físicos tendem espontaneamente a estados de maior entropia. O número de vacâncias em equilíbrio, numa dada quantidade de material, cresce exponencialmente com a temperatura, segundo a equação Nv = N·exp(−Qv/kT), onde N é o número total de sítios atômicos, Qv é a energia necessária pra formar uma vacância, T é a temperatura absoluta em kelvin e k é a constante de Boltzmann. Na prática, isso significa que, pra maioria dos metais, a fração de sítios vazios logo abaixo da temperatura de fusão fica na ordem de 10⁻⁴ — ou seja, aproximadamente 1 em cada 10.000 posições do reticulado está vazia bem perto do ponto de fusão, e esse número cai exponencialmente conforme a temperatura diminui.
+              <br><br>
+              Existe ainda um segundo tipo de defeito pontual mencionado por Callister & Rethwisch — o <strong>autointersticial</strong>: um átomo do próprio cristal que se espreme num pequeno espaço intersticial que normalmente fica vazio, em vez de ocupar um sítio normal do reticulado. Diferente da vacância, o autointersticial introduz distorções muito maiores na rede cristalina ao redor, simplesmente porque o átomo é grande demais para o espaço apertado onde está se encaixando — e é justamente por causa dessa distorção energeticamente cara que autointersticiais existem em concentrações muito menores que vacâncias em qualquer metal real. A combinação de vacâncias, autointersticiais e discordâncias é o que os autores chamam, em conjunto, de "imperfeições" do cristal — e é precisamente essa imperfeição controlada, e não a perfeição teórica do reticulado, que a metalurgia física manipula pra ajustar a resistência, a dureza e a ductilidade de qualquer metal ou liga.</div>
+            <div class="hist-names"><span class="hist-name-tag">vacâncias</span><span class="hist-name-tag">discordâncias</span><span class="hist-name-tag">encruamento</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">📈 Nível 4 · Tópico III</div>
+            <div class="hist-event">Propriedades Mecânicas — O Vocabulário Mínimo</div>
+            <div class="hist-detail drop-cap">Numa curva tensão-deformação de ensaio de tração, o <strong>limite de escoamento</strong> marca onde a deformação deixa de ser elástica (reversível) e passa a ser plástica (permanente); o <strong>limite de resistência à tração</strong> (UTS) é a tensão máxima suportada antes da ruptura; o <strong>módulo de elasticidade</strong> (módulo de Young) é a inclinação da região elástica — mede rigidez, não resistência. Três conceitos frequentemente confundidos: <strong>dureza</strong> (resistência à deformação localizada, ex. risco/indentação), <strong>resistência</strong> (tensão suportada antes de deformar/romper) e <strong>tenacidade</strong> (energia absorvida antes da fratura, ligada à área sob a curva inteira). Vidro é duro mas nada tenaz — quebra sem aviso. Ferro fundido dúctil é bem menos duro, mas muito mais tenaz. Um material pode ser otimizado numa dessas propriedades às custas de outra — é a base de toda escolha de material em engenharia.</div>
+            <div class="hist-detail" style="margin-top:14px;"><strong>Fim do Nível 4 — pra onde a trilha vai agora</strong> — com estrutura cristalina (Nível 2), defeitos (Nível 3) e esse vocabulário de propriedades mecânicas (Nível 4) estabelecidos, a próxima etapa lógica é entender como misturar metais muda tudo isso — a sub-aba Ligas, a seguir, é exatamente onde a trilha retoma.</div>
+            <div class="hist-names"><span class="hist-name-tag">limite de escoamento</span><span class="hist-name-tag">UTS</span><span class="hist-name-tag">dureza vs. tenacidade</span></div>
+          </div>
+
+          </div>
+          <!-- /met-sub-fundamentos -->
+
+        <!-- SUB-ABA: LIGAS -->
+        <div class="met-subpanel" id="panel-met-ligas">
+          <div class="sec-title">Ligas Metálicas</div>
+          <div class="sec-subtitle">Por que quase nenhum metal de uso real é puro</div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🧩 Tópico IV</div>
+            <div class="hist-event">O Que É Uma Liga — Soluções Sólidas e Intermetálicos</div>
+            <div class="hist-detail drop-cap">Uma liga é uma mistura de dois ou mais elementos, majoritariamente metálicos, com propriedades distintas dos metais puros que a compõem. Numa <strong>solução sólida substitucional</strong>, átomos do soluto substituem átomos do solvente no mesmo reticulado (ex. cobre e níquel, totalmente miscíveis); numa <strong>solução sólida intersticial</strong>, átomos pequenos (como carbono) se alojam nos espaços vazios entre átomos maiores do reticulado (o caso do aço). As <strong>regras de Hume-Rothery</strong> preveem quando dois metais formam solução sólida extensa: tamanho atômico similar (diferença menor que ~15%), mesma estrutura cristalina, eletronegatividade próxima e valência compatível. Quando essas condições não são satisfeitas, formam-se <strong>compostos intermetálicos</strong> — fases com composição e estrutura cristalina próprias, geralmente duras e frágeis (ex. Cu6Sn5, que se forma na interface entre solda de estanho e uma trilha de cobre — relevante adiante, na sub-aba de Diagramas de Fase).</div>
+            <div class="hist-names"><span class="hist-name-tag">solução sólida</span><span class="hist-name-tag">Hume-Rothery</span><span class="hist-name-tag">intermetálicos</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🔩 Tópico V</div>
+            <div class="hist-event">Aços — A Liga Mais Usada do Mundo</div>
+            <div class="hist-detail drop-cap">Aço é, por definição, uma liga de ferro e carbono com teor de carbono geralmente abaixo de ~2%. A classificação por teor de carbono já indica comportamento esperado: aços de <strong>baixo carbono</strong> (até ~0,3%) são dúcteis e soldáveis, usados em chapas e estruturas; aços de <strong>médio carbono</strong> (~0,3–0,6%) equilibram resistência e ductilidade, comuns em eixos e engrenagens; aços de <strong>alto carbono</strong> (acima de ~0,6%) endurecem bem por tratamento térmico, usados em ferramentas de corte e molas — às custas de ductilidade. Os <strong>aços inoxidáveis</strong> exigem um mínimo de ~10,5% de cromo, que forma espontaneamente uma camada passiva nanométrica de óxido de cromo na superfície — essa camada, não o próprio aço, é o que resiste à corrosão, e se for riscada e exposta ao oxigênio ela se regenera sozinha. O sistema de nomenclatura AISI/SAE de quatro dígitos (ex. 1045, 4140) identifica os principais elementos de liga e o teor de carbono de forma padronizada na indústria.</div>
+            <div class="hist-names"><span class="hist-name-tag">teor de carbono</span><span class="hist-name-tag">aço inoxidável</span><span class="hist-name-tag">AISI/SAE</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🥉 Tópico VI</div>
+            <div class="hist-event">Ligas Não-Ferrosas do Dia a Dia</div>
+            <div class="hist-detail drop-cap">Ligas de <strong>alumínio</strong> são classificadas por série de quatro dígitos — a série 6000 (Al-Mg-Si), estrutural e de uso geral, e a série 7000 (Al-Zn), de alta resistência, usada em aeronaves. <strong>Latão</strong> (cobre-zinco) e <strong>bronze</strong> (cobre-estanho) são frequentemente confundidos, mas são ligas historicamente e quimicamente distintas — o bronze é anterior por milênios e deu nome à própria Idade do Bronze. E, no ponto de contato direto com o que já existe neste site em Engenharia Elétrica: as <strong>ligas de solda</strong> também são ligas metálicas propriamente ditas — a tradicional estanho-chumbo eutética (Sn63Pb37) e as modernas ligas lead-free à base de estanho-prata-cobre (SAC, ex. SAC305), adotadas pela diretiva europeia RoHS para eliminar chumbo de produtos eletrônicos de consumo. A sub-aba de Diagramas de Fase, a seguir, mostra exatamente por que a composição eutética foi historicamente preferida para solda.</div>
+            <div class="hist-names"><span class="hist-name-tag">ligas de alumínio</span><span class="hist-name-tag">latão vs. bronze</span><span class="hist-name-tag">Sn63Pb37</span><span class="hist-name-tag">SAC305</span></div>
+          </div>
+
+        </div>
+        <!-- /panel-met-ligas -->
+
+        <!-- SUB-ABA: DIAGRAMAS DE FASE -->
+        <div class="met-subpanel" id="panel-met-diagramas">
+          <div class="sec-title">Diagramas de Fase</div>
+          <div class="sec-subtitle">O mapa que prevê o que acontece dentro do metal em cada temperatura e composição</div>
+
+          <div class="hist-entry">
+            <div class="hist-period">📐 Tópico VII</div>
+            <div class="hist-event">Como Ler um Diagrama de Fases Binário</div>
+            <div class="hist-detail drop-cap">Um diagrama de fases binário cruza <strong>composição</strong> (eixo horizontal, de 0% a 100% do segundo elemento) com <strong>temperatura</strong> (eixo vertical). A linha <strong>liquidus</strong> marca acima de qual temperatura a liga está totalmente líquida; a linha <strong>solidus</strong>, abaixo de qual está totalmente sólida; entre as duas, existe uma região pastosa de líquido e sólido coexistindo. A <strong>regra da alavanca</strong> permite calcular a fração exata de cada fase presente numa dada composição e temperatura dentro dessa região bifásica, usando a distância até cada linha de fronteira. O <strong>ponto eutético</strong> é a composição específica que funde e solidifica numa única temperatura fixa — a mais baixa temperatura de fusão possível entre os dois elementos — em vez de passar por uma faixa pastosa como qualquer outra composição da liga.</div>
+            <div class="hist-names"><span class="hist-name-tag">liquidus/solidus</span><span class="hist-name-tag">regra da alavanca</span><span class="hist-name-tag">ponto eutético</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">⚒️ Tópico VIII</div>
+            <div class="hist-event">O Diagrama Fe-Fe3C — A Base de Todo Aço</div>
+            <div class="hist-detail drop-cap">O diagrama ferro-carboneto de ferro (Fe-Fe3C) é provavelmente o diagrama de fases mais estudado da engenharia, porque descreve o comportamento de todo aço e ferro fundido. Suas fases principais: <strong>ferrita</strong> (ferro-α, CCC, mole e dúctil, solubilidade de carbono quase nula), <strong>austenita</strong> (ferro-γ, CFC, estável em alta temperatura, dissolve até ~2% de carbono) e <strong>cementita</strong> (Fe3C, composto intermetálico duro e frágil). O ponto <strong>eutetóide</strong> ocorre a 0,76% de carbono e 727°C — abaixo dessa temperatura, a austenita se decompõe numa mistura lamelar de ferrita e cementita chamada <strong>perlita</strong>. O motivo de o aço temperado ficar extremamente duro e frágil: resfriar a austenita rápido demais para a transformação difusional em perlita conseguir ocorrer força uma transformação sem difusão — a <strong>martensita</strong>, uma estrutura cristalina distorcida e supersaturada de carbono, muito dura mas com baixíssima tenacidade sem revenimento posterior.</div>
+            <div class="hist-names"><span class="hist-name-tag">austenita</span><span class="hist-name-tag">perlita</span><span class="hist-name-tag">martensita</span><span class="hist-name-tag">ponto eutetóide</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🔥 Tópico IX</div>
+            <div class="hist-event">O Diagrama Sn-Pb e a Ponte com a Solda Eletrônica</div>
+            <div class="hist-detail drop-cap">O diagrama estanho-chumbo tem um ponto eutético bem definido em <strong>61,9% Sn / 38,1% Pb, a 183°C</strong> — na prática arredondado para a liga comercial 63/37. É a temperatura de fusão mínima possível entre os dois metais, e é justamente por isso que essa composição foi historicamente escolhida para solda eletrônica: funde e solidifica numa única temperatura definida, sem passar por uma faixa pastosa intermediária onde a peça poderia ser movida e gerar uma <strong>junta de solda fria</strong> — o defeito mais comum de quem está aprendendo a soldar, já tratado na aba Ferramentas & Diagnóstico de Engenharia Elétrica. As ligas lead-free modernas (como SAC305, estanho-prata-cobre) não têm essa vantagem: fundem numa faixa mais alta, tipicamente entre 217°C e 220°C, e por não serem eutéticas simples de dois componentes, exigem mais cuidado técnico — ponta mais quente, tempo de trabalho mais curto — para evitar exatamente o defeito que a composição 63/37 minimizava por design metalúrgico.</div>
+            <div class="hist-names"><span class="hist-name-tag">eutético Sn-Pb 183°C</span><span class="hist-name-tag">junta fria</span><span class="hist-name-tag">SAC305</span></div>
+          </div>
+
+        </div>
+        <!-- /panel-met-diagramas -->
+
+        <!-- SUB-ABA: PROCESSOS -->
+        <div class="met-subpanel" id="panel-met-processos">
+          <div class="sec-title">Processos de Conformação e União</div>
+          <div class="sec-subtitle">Como o metal sai do estado bruto e vira peça</div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🌊 Tópico X</div>
+            <div class="hist-event">Fundição e Solidificação</div>
+            <div class="hist-detail drop-cap">Solidificação começa por <strong>nucleação</strong> — pequenos aglomerados de átomos que se organizam no reticulado cristalino — seguida de <strong>crescimento de grão</strong> a partir de cada núcleo até os grãos vizinhos se encontrarem. Resfriamento rápido gera muitos núcleos simultâneos e, portanto, grãos pequenos; resfriamento lento gera poucos núcleos e grãos grandes. Grão fino é geralmente desejável: pela relação de Hall-Petch, quanto menor o tamanho médio de grão, maior a resistência mecânica — mais contornos de grão significam mais obstáculos ao movimento de discordâncias. Defeitos clássicos de fundição incluem <strong>porosidade</strong> (gases aprisionados durante a solidificação) e <strong>rechupe</strong> (cavidade formada pela contração volumétrica do metal ao passar de líquido pra sólido, tipicamente na última região a solidificar).</div>
+            <div class="hist-names"><span class="hist-name-tag">nucleação</span><span class="hist-name-tag">Hall-Petch</span><span class="hist-name-tag">porosidade</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🌡️ Tópico XI</div>
+            <div class="hist-event">Tratamentos Térmicos — O Trio Clássico</div>
+            <div class="hist-detail drop-cap"><strong>Recozimento</strong> (annealing) aquece o metal e resfria lentamente — alivia tensões internas e amolece a peça, geralmente como preparação para conformação posterior. <strong>Têmpera</strong> (quenching) aquece até a austenita e resfria bruscamente (em água, óleo ou ar, dependendo da liga) — no aço, gera martensita: muito duro, mas frágil demais para uso direto na maioria das aplicações. <strong>Revenimento</strong> (tempering) reaquece o aço temperado a uma temperatura moderada, sacrificando um pouco da dureza obtida na têmpera em troca de tenacidade — é esse terceiro passo que torna uma peça temperada realmente utilizável. O trio têmpera-revenimento é a base de como facas, molas e ferramentas de corte de aço-carbono ou aço-ferramenta são processadas.</div>
+            <div class="hist-names"><span class="hist-name-tag">recozimento</span><span class="hist-name-tag">têmpera</span><span class="hist-name-tag">revenimento</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">⚡ Tópico XII</div>
+            <div class="hist-event">Soldagem por Fusão (Industrial)</div>
+            <div class="hist-detail drop-cap">Na soldagem por fusão, o próprio metal-base funde e se une — diferente da brasagem e da solda branda, tratadas no tópico seguinte. O arco elétrico é a fonte de calor mais comum, gerando temperaturas de poça de fusão bem acima de 1500°C para aço. Os processos principais: <strong>eletrodo revestido</strong> (SMAW), o mais tradicional e versátil, com o próprio revestimento do eletrodo gerando o gás de proteção; <strong>MIG/MAG</strong> (GMAW), arame consumível alimentado continuamente sob gás de proteção externo, mais produtivo para produção em série; e <strong>TIG</strong> (GTAW), eletrodo de tungstênio não consumível, alta precisão e acabamento, porém mais lento — usado onde a qualidade do cordão importa mais que a velocidade (ex. tubulação de alta pressão, alumínio). Um conceito central de toda soldagem por fusão é a <strong>Zona Termicamente Afetada</strong> (ZTA) — a região adjacente ao cordão que não chegou a fundir, mas teve sua microestrutura alterada pelo calor do processo, e que frequentemente é o ponto mecanicamente mais fraco de toda a junta soldada, não o próprio cordão.</div>
+            <div class="hist-names"><span class="hist-name-tag">SMAW</span><span class="hist-name-tag">MIG/MAG</span><span class="hist-name-tag">TIG</span><span class="hist-name-tag">zona termicamente afetada</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">💧 Tópico XIII</div>
+            <div class="hist-event">Brasagem e Soldagem Branda — A Distinção que Fecha o Círculo</div>
+            <div class="hist-detail drop-cap">Aqui mora a distinção técnica central entre a soldagem industrial acima e a solda de estanho já tratada na aba Ferramentas & Diagnóstico de Engenharia Elétrica: em nenhuma das duas o metal-base funde — só o metal de adição. A <strong>brasagem</strong> (brazing) opera acima de 450°C (ex. brasagem de tubulação de cobre com liga à base de prata); a <strong>soldagem branda</strong> (soldering) opera abaixo de 450°C — na prática, entre 180°C e 250°C para as ligas de estanho usadas em eletrônica. Em ambas, o mecanismo físico de união não é fusão, é <strong>molhabilidade e capilaridade</strong>: o metal de adição líquido é puxado para dentro do espaço entre as peças por tensão superficial, não por gravidade — é por isso que uma junta bem projetada funciona até de cabeça para baixo. O papel do <strong>fluxo</strong> (flux) é puramente químico: remover a camada de óxido que naturalmente cobre qualquer superfície metálica exposta ao ar, porque essa camada, se não removida, impede o metal de adição de molhar e aderir ao metal-base — a causa raiz por trás da maioria das juntas de solda malfeitas.</div>
+            <div class="hist-names"><span class="hist-name-tag">brasagem</span><span class="hist-name-tag">soldagem branda</span><span class="hist-name-tag">molhabilidade</span><span class="hist-name-tag">fluxo</span></div>
+          </div>
+
+        </div>
+        <!-- /panel-met-processos -->
+
+        <!-- SUB-ABA: SEGURANÇA -->
+        <div class="met-subpanel" id="panel-met-seguranca">
+          <div class="sec-title">Segurança em Processos Metalúrgicos</div>
+          <div class="sec-subtitle">Os riscos mudam de escala conforme a temperatura do processo, mas nunca desaparecem</div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🥽 Tópico XIV</div>
+            <div class="hist-event">Riscos da Soldagem Industrial</div>
+            <div class="hist-detail drop-cap">O arco elétrico emite radiação ultravioleta e infravermelha intensa, capaz de causar queimadura de córnea (o chamado "olho de arco" ou flash burn) mesmo em exposições breves e sem dor imediata perceptível — os sintomas costumam aparecer só horas depois. Máscara de solda com filtro de tonalidade adequada ao processo e à corrente usada é item obrigatório, não opcional. Os <strong>fumos metálicos</strong> gerados pela vaporização do metal na poça de fusão exigem ventilação ou exaustão localizada — a inalação prolongada de óxidos metálicos é risco ocupacional documentado. Completam o EPI mínimo: avental e luvas de couro (proteção contra respingos e radiação térmica direta) e atenção a risco de incêndio por faíscas em ambientes com material inflamável por perto.</div>
+            <div class="hist-names"><span class="hist-name-tag">olho de arco</span><span class="hist-name-tag">fumos metálicos</span><span class="hist-name-tag">EPI</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">🧤 Tópico XV</div>
+            <div class="hist-event">Riscos da Soldagem Branda (Solda de Estanho)</div>
+            <div class="hist-detail drop-cap">A escala de risco térmico é bem menor que na soldagem industrial, mas não é zero — a ponta de um ferro de solda opera tipicamente entre 300°C e 400°C, o suficiente para uma queimadura séria em contato direto. Os fumos liberados pelo fluxo de rosina ao aquecer podem irritar vias respiratórias com exposição prolongada em ambiente fechado — o mesmo princípio da ventilação da soldagem industrial se aplica em escala menor: mesmo numa bancada doméstica, um pequeno exaustor ou ventilação adequada é recomendado, não apenas em oficina profissional. Sobre o chumbo presente nas ligas Sn-Pb tradicionais: a via de exposição preocupante não é o contato de pele com a solda sólida, e sim a ingestão ou inalação de partículas — por isso a prática recomendada é simplesmente lavar as mãos após manusear solda com chumbo antes de comer, e evitar levar as mãos à boca durante o trabalho.</div>
+            <div class="hist-names"><span class="hist-name-tag">temperatura da ponta</span><span class="hist-name-tag">fumos de fluxo</span><span class="hist-name-tag">exposição ao chumbo</span></div>
+          </div>
+
+        </div>
+        <!-- /panel-met-seguranca -->
+
+        <!-- SUB-ABA: REFERÊNCIAS -->
+        <div class="met-subpanel" id="panel-met-referencias">
+          <div class="sec-title">Livros &amp; Referências</div>
+          <div class="sec-subtitle">Pra ir além do que dá pra cobrir numa página só</div>
+
+          <div class="hist-entry">
+            <div class="hist-period">📗 Tópico XVI</div>
+            <div class="hist-event">Livros — Ciência dos Materiais, Fundamentos</div>
+            <div class="hist-detail drop-cap">
+              <strong>Materials Science and Engineering: An Introduction</strong> (William D. Callister Jr. &amp; David G. Rethwisch) — o livro-texto universitário mais adotado mundialmente na área; cobre estrutura cristalina, diagramas de fase, propriedades mecânicas e processamento com equilíbrio sólido entre teoria e aplicação.<br><br>
+              <strong>The Science and Engineering of Materials</strong> (Donald R. Askeland &amp; Wendelin J. Wright) — alternativa igualmente consagrada, com abordagem um pouco mais aplicada a processos industriais.<br><br>
+              <strong>ASM Handbook</strong> (ASM International) — a série de volumes de referência técnica do campo, cada volume dedicado a um tema (metalografia, tratamento térmico, soldagem, falhas) — mais enciclopédia de consulta que livro de estudo linear.
+            </div>
+            <div class="hist-names"><span class="hist-name-tag">Callister &amp; Rethwisch</span><span class="hist-name-tag">Askeland &amp; Wright</span><span class="hist-name-tag">ASM Handbook</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">📘 Tópico XVII</div>
+            <div class="hist-event">Livros — Soldagem Especificamente</div>
+            <div class="hist-detail drop-cap">
+              <strong>Welding Handbook</strong> (American Welding Society, AWS) — a referência técnica e normativa padrão da indústria de soldagem, organizada em múltiplos volumes por processo e aplicação.<br><br>
+              <strong>Welding Metallurgy</strong> (Sindo Kou) — foco específico na metalurgia física da solda: solidificação do cordão, formação e comportamento da Zona Termicamente Afetada, trincas a quente e a frio — o livro que aprofunda exatamente os tópicos de Processos vistos nesta página.
+            </div>
+            <div class="hist-names"><span class="hist-name-tag">AWS Welding Handbook</span><span class="hist-name-tag">Sindo Kou</span></div>
+          </div>
+
+        </div>
+        <!-- /panel-met-referencias -->
+        </div>
+        <!-- /panel-met-fundamentos -->
+
+
+
+
+
+        <!-- TAB: PERGUNTAS & RESPOSTAS -->
+        <div class="tab-panel" id="panel-met-faq">
+          <div class="sec-title">Perguntas &amp; Respostas</div>
+          <div class="sec-subtitle">As dúvidas que mais aparecem quando alguém começa a estudar metalurgia</div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 1</div>
+            <div class="hist-event">Qual a real diferença entre soldagem industrial e a solda de estanho que eu uso em placa eletrônica?</div>
+            <div class="hist-detail drop-cap">São processos fisicamente diferentes, apesar do nome parecido em português. Na soldagem industrial por fusão (arco, MIG, TIG), o próprio metal das peças funde e se une — temperaturas acima de 1500°C pra aço. Na solda de estanho (soldering), o metal-base (a trilha de cobre, o terminal do componente) nunca chega perto de fundir — só o fio de estanho, entre 180°C e 250°C, funde e adere por molhabilidade e capilaridade. É a mesma distinção que existe entre soldagem e brasagem, coberta em detalhe na sub-aba Processos, Tópico XIII.</div>
+            <div class="hist-names"><span class="hist-name-tag">fusão vs. molhabilidade</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 2</div>
+            <div class="hist-event">Por que um aço temperado fica tão duro, mas quebra fácil?</div>
+            <div class="hist-detail drop-cap">Porque a têmpera (resfriamento brusco a partir da austenita) não dá tempo pro carbono se difundir e formar a estrutura lamelar de ferrita+cementita (perlita) — em vez disso, o carbono fica "preso" numa estrutura cristalina distorcida chamada martensita. Essa distorção é o que gera a dureza extrema, mas também elimina a capacidade do reticulado de acomodar deformação plástica — não há discordâncias se movendo livremente pra absorver energia de impacto, então a peça racha em vez de dobrar. É por isso que peças temperadas quase sempre passam por revenimento em seguida — ver sub-aba Processos, Tópico XI.</div>
+            <div class="hist-names"><span class="hist-name-tag">martensita</span><span class="hist-name-tag">revenimento</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 3</div>
+            <div class="hist-event">Se lead-free é mais "seguro", por que ainda existe solda com chumbo à venda?</div>
+            <div class="hist-detail drop-cap">Porque a composição eutética 63/37 (Sn-Pb) ainda tem vantagens técnicas reais: funde numa única temperatura definida (183°C), tem faixa pastosa praticamente inexistente, e por isso é mais tolerante a erro pra quem está aprendendo — menor chance de junta fria. Ligas lead-free como SAC305 fundem numa faixa mais alta (~217-220°C) e não são eutéticas simples, exigindo mais controle de temperatura e tempo. Por isso reparo hobby/eletrônica de bancada muitas vezes ainda usa Sn-Pb (fora do escopo de produtos comerciais novos, que são obrigados por lei — diretiva RoHS — a usar lead-free). A troca é regulatória e ambiental, não porque a liga com chumbo funcione pior tecnicamente.</div>
+            <div class="hist-names"><span class="hist-name-tag">RoHS</span><span class="hist-name-tag">eutético 63/37</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 4</div>
+            <div class="hist-event">Latão e bronze são a mesma coisa?</div>
+            <div class="hist-detail drop-cap">Não. Latão é liga de cobre com zinco; bronze é liga de cobre com estanho. São ligas diferentes, com propriedades diferentes (bronze é geralmente mais resistente à corrosão marinha e mais usado historicamente em sinos e estátuas; latão é mais maleável e comum em ferragens, instrumentos musicais e conectores). A confusão é tão comum que muita gente usa os dois nomes como sinônimo no dia a dia — mas metalurgicamente não são a mesma liga, nem têm a mesma origem histórica (o bronze é milênios anterior ao latão em uso generalizado).</div>
+            <div class="hist-names"><span class="hist-name-tag">latão (Cu-Zn)</span><span class="hist-name-tag">bronze (Cu-Sn)</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 5</div>
+            <div class="hist-event">Por que aço inox não enferruja, se ainda tem ferro na composição?</div>
+            <div class="hist-detail drop-cap">Porque o mínimo de ~10,5% de cromo na liga forma espontaneamente, em contato com o oxigênio do ar, uma camada de óxido de cromo nanométrica e transparente na superfície — essa camada (não o ferro por baixo) é o que efetivamente impede a corrosão. O detalhe importante: se essa camada for riscada ou removida mecanicamente, ela se regenera sozinha, desde que ainda haja oxigênio disponível — é uma proteção que se "autocura". É por isso que inox riscado não enferruja igual aço-carbono riscado, mesmo os dois tendo ferro na composição.</div>
+            <div class="hist-names"><span class="hist-name-tag">camada passiva</span><span class="hist-name-tag">óxido de cromo</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 6</div>
+            <div class="hist-event">A regra da alavanca serve pra quê na prática, fora da prova?</div>
+            <div class="hist-detail drop-cap">Ela prevê a proporção exata de sólido e líquido presentes numa liga em resfriamento parcial — informação usada de verdade em controle de processo de fundição (saber quanto da peça ainda está líquida em cada instante) e em metalurgia de soldagem (prever a fração líquida remanescente numa zona parcialmente fundida). Não é só exercício acadêmico: é a mesma lógica usada pra prever, por exemplo, se uma liga lead-free vai passar tempo suficiente na faixa pastosa pra formar defeitos de solidificação num cordão de solda. A calculadora na aba Aprendizagem Prática deixa isso tangível.</div>
+            <div class="hist-names"><span class="hist-name-tag">regra da alavanca</span><span class="hist-name-tag">controle de processo</span></div>
+          </div>
+
+          <div class="hist-entry">
+            <div class="hist-period">❓ Pergunta 7</div>
+            <div class="hist-event">Dá pra soldar com estanho com chumbo em casa com segurança, ou é melhor evitar de vez?</div>
+            <div class="hist-detail drop-cap">Dá, com os cuidados já cobertos na sub-aba Segurança: ventilação (mesmo que seja um pequeno exaustor de bancada, os fumos do fluxo são o risco respiratório mais relevante — o vapor de chumbo metálico praticamente não existe nas temperaturas de solda branda), e lavar as mãos depois de manusear o fio de solda antes de comer ou levar a mão à boca, já que a via de exposição ao chumbo que importa é ingestão/inalação de partícula, não contato de pele. Não é motivo pra abandonar o hobby, é motivo pra manter duas ou três práticas de higiene básicas.</div>
+            <div class="hist-names"><span class="hist-name-tag">exposição ao chumbo</span><span class="hist-name-tag">ventilação</span></div>
+          </div>
+
+        </div>
+        <!-- /panel-met-faq -->
+
+        <!-- TAB: APRENDIZAGEM PRÁTICA -->
+        <div class="tab-panel" id="panel-met-pratica">
+          <div class="sec-title">Aprendizagem Prática</div>
+          <div class="sec-subtitle">Roteiros passo a passo e uma calculadora pra tirar a teoria do papel — clique no nome de cada guia pra abrir</div>
+
+          <div class="met-guide-list">
+
+            <div class="met-guide-item">
+              <div class="met-guide-header" id="met-guide-22-header" onclick="toggleMetGuide('met-guide-22')">
+                <span class="met-guide-icon">
+                  <img class="met-guide-icon-img" src="Images\Icons\Analógicos\Driftps5.webp" alt="" onload="this.style.display='inline-block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                  <span class="met-guide-icon-emoji">🎮</span>
+                </span>
+                <span class="met-guide-title">Guia — Como Mudar o Analógico: Dessoldando Ele e Soldando Outro</span>
+                <span class="met-guide-time-badge">⏱ ~45-90 min (iniciante) · ~20-30 min (experiente)</span>
+                <span class="met-guide-chevron" id="met-guide-22-chevron">▾</span>
+              </div>
+              <div class="met-guide-body" id="met-guide-22-body">
+                <div class="hist-entry" style="border:none; padding-top:0;">
+                  <div class="hist-event">Guia — Como Mudar o Analógico: Dessoldando Ele e Soldando Outro</div>
+                  <div class="met-tool-grid">
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🔥</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Ferrodesolda.webp" alt="Ferro de solda regulável" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Ferro de Solda Regulável</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧴</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Fluxogel.webp" alt="Fluxo pastoso RMA-223" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Fluxo pastoso RMA-223</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧵</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Fiodesolda.webp" alt="Estanho Sn63/Pb37 0,5mm c/resina" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Estanho Sn63/Pb37 0,5mm c/resina</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">➰</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Malhadessoldadora.webp" alt="Malha dessoldadora Mechanic R300 2,0mm" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Malha dessoldadora Mechanic R300 2,0mm</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">💨</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Sugadordesolda.webp" alt="Sugador de Solda Anti-estático Hikari HK-208 ESD" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Sugador de Solda Anti-estático Hikari HK-208 ESD</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧪</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Álcoolisopropílico.webp" alt="Álcool Isopropílico 99,8%" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Álcool Isopropílico 99,8%</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🖌️</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Pincelantiestatico.webp" alt="Pincel antiestático" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Pincel antiestático (ESD)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🥢</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\Pinçaantiestatica.webp" alt="Pinça antiestática" onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Pinça antiestática (ESD)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🕹️</span></div>
+                        <div class="met-tool-img-wrapper">
+                          <img src="Images\Icons\Analógicos\TMRGulikit.webp" alt="Módulo de Joystick GuliKit TMR para PS5." onload="this.parentElement.previousElementSibling.style.display='none';" onerror="this.style.display='none';">
+                        </div>
+                      </div>
+                      <div class="met-tool-name">Módulo Novo (OEM/Hall/TMR)</div>
+                    </div>
+
+                  </div>
+                  <div class="hist-detail drop-cap">
+                    <strong>1. Confirme que o problema é mecânico antes de esquentar o ferro.</strong> Drift (o stick registrando movimento sozinho) quase sempre vem do desgaste do potenciômetro — um contato deslizante de carbono que roça numa trilha resistiva a cada movimento e desgasta com o tempo. Rode o teste de calibração nativo do console e tente ajustar a zona morta (deadzone) por software primeiro — se isso já resolve, não precisa soldar nada, há um programa muito bom para a pessoa investigar se o controle está bom ou não, é chamado de DualShock Calibration Gui, geralmente é um site único e não um programa para download.
+                    <div class="topic-figure">
+                      <picture>
+                        <source srcset="img/metalurgia/ps5-teste-calibracao.webp" type="image/webp">
+                        <img src="img/metalurgia/ps5-teste-calibracao.jpg" alt="Tela de teste de calibração de analógico do PS5 mostrando o desvio do centro causado por drift" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                      </picture>
+                      <div class="topic-figure-placeholder">
+                        <span class="topic-figure-icon">🖼️</span>
+                        <span class="topic-figure-caption">Espaço reservado — captura da tela de teste de calibração de analógico, mostrando o ponto fora do centro</span>
+                      </div>
+                    </div>
+                    <br>
+                    <strong>2. Separe as ferramentas certas.</strong> Ferro de solda com temperatura regulável, fluxo (líquido, gel ou "caneta", classificação ROL0/ROL1 ou RMA — <em>fluxo</em>, não "pasta de solda", que é outro produto com bolinhas de estanho misturadas, usado em reflow com stencil, não em reparo manual), fio de solda de estanho fino (63/37 ou similar), malha/fita dessoldadora (ou bomba de sucção manual/elétrica), álcool isopropílico e cotonete/escova macia, pincel antiestático e pinça antiestática (ESD-safe — evitam que uma descarga de estática danifique silenciosamente algum componente sensível da placa enquanto você limpa ou manuseia peças pequenas), e o módulo de joystick novo.
+                    <div style="background:rgba(232,168,105,0.08); border-left:3px solid #c9834a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                      <b>🎓 Base técnica profissional:</b> o procedimento deste guia — remoção e substituição de componente through-hole, técnica de fluxo + malha/sucção, cuidado com tempo de calor por ponto — segue o mesmo princípio geral das normas que a indústria eletrônica usa pra certificar técnico de retrabalho: <strong>IPC-7711/7721</strong> (Rework, Modification and Repair of Electronic Assemblies, o padrão internacional pra remoção/substituição de componente e reparo de placa), complementada por <strong>J-STD-001</strong> (critérios de aceitação de junta de solda) e <strong>IPC-A-610</strong> (critérios de aceitação da montagem). Não é preciso ter a certificação pra fazer esse reparo em casa, mas as mesmas boas práticas (fluxo antes de cada ponto, tempo de calor controlado, inspeção visual do ponto antes de dar por concluído) são as que essas normas formalizam pra uso profissional.
+                    </div>
+                    <br><br>
+                    <strong>3. Aplique fluxo nos 14 pinos do módulo antigo.</strong> O módulo é preso à placa por 14 pinos passantes — a mesma contagem em praticamente todas as revisões de placa do DualSense. Fluxo nos dois lados da placa, se der pra acessar, reduz a tensão superficial da solda e facilita todo o resto do processo. Se o fluxo usado for em gel, é normal ele parecer uma "gosma" translúcida em cima dos pinos — é exatamente a aparência esperada, não é engano nem sujeira.
+                    <div class="topic-figure">
+                      <picture>
+                        <source srcset="img/metalurgia/modulo-14-pinos.webp" type="image/webp">
+                        <img src="img/metalurgia/modulo-14-pinos.jpg" alt="Módulo de joystick do DualSense mostrando os 14 pinos passantes soldados na placa" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                      </picture>
+                      <div class="topic-figure-placeholder">
+                        <span class="topic-figure-icon">🖼️</span>
+                        <span class="topic-figure-caption">Espaço reservado — foto do módulo de joystick com os 14 pinos visíveis, antes de dessoldar</span>
+                      </div>
+                    </div>
+                    <br>
+                    <strong>4. Dessolde os 14 pinos — duas ferramentas, duas funções diferentes.</strong> Ponta entre 375°C e 400°C (temperatura da <em>ponta do ferro</em>, bem mais alta que o ponto de fusão real da liga — a solda lead-free típica dessas placas, Sn96.5/Ag3/Cu0.5, funde a ~217°C; a diferença entre os dois números garante calor suficiente pra atravessar a placa rápido, sem precisar encostar por muito tempo). Alguns dos 14 pinos são visivelmente mais difíceis de derreter que outros — isso não é imaginação: vários deles se conectam diretamente ao plano de terra (ground plane), uma camada inteira de cobre dentro da placa que funciona como dissipador de calor e "rouba" a temperatura da ponta mais rápido que um pino comum. Se um pino resistir a derreter, primeiro toque um pouco de <strong>fio de solda com chumbo (63/37)</strong> em cima do ponto — ela funde numa temperatura bem mais baixa (183°C) e "reidrata" a solda antiga, melhorando a condução de calor (aplicação direta da liga eutética, Tópico IX desta página). Só depois disso encoste a <strong>malha dessoldadora</strong> (uma trança fina de cobre achatada, pré-tratada com fluxo — não confundir com fio de cobre maciço) sobre o pino já reidratado e aplique o ferro por cima: a malha suga a solda derretida por capilaridade, o mesmo fenômeno de molhabilidade do Tópico XIII. Alternativa: usar bomba de sucção no lugar da malha, segurando ferro numa mão e sugador na outra pra agilizar. Em qualquer caso, nunca mais que poucos segundos seguidos no mesmo pino — calor prolongado risca descolar o pad de cobre da placa, dano bem pior que qualquer drift.
+                    <div style="background:rgba(107,35,21,0.12); border-left:3px solid var(--red); border-radius:4px; padding:10px 14px; margin:14px 0; font-size:0.92em;">
+                      <b>⚠️ Dois riscos além do pad descolado:</b> <strong>(1) queima da máscara de solda</strong> — a camada verde que cobre a placa ao redor dos furos também pode escurecer/queimar com calor excessivo ou tempo demais de ferro no mesmo lugar; se acontecer, existe tinta de máscara de solda (verde, curada com luz UV) vendida separadamente só pra retoque desse tipo de dano — não precisa trocar a placa por causa disso. <strong>(2) descarga eletrostática (ESD)</strong> — toque em algo metálico aterrado (ou use pulseira antiestática) antes de manusear a placa, e prefira sempre a pinça/pincel antiestático do passo 2 pra tocar componentes pequenos: uma descarga de estática pode danificar um componente sensível sem deixar nenhum sinal visível, e o defeito só aparece depois, sem explicação aparente.
+                    </div>
+                    <div class="topic-figure">
+                      <img src="img/metalurgia/dessolda-tecnica.gif" alt="GIF mostrando a técnica de dessolda com fluxo, solda com chumbo e malha dessoldadora sobre os pinos" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                      <div class="topic-figure-placeholder">
+                        <span class="topic-figure-icon">🎞️</span>
+                        <span class="topic-figure-caption">Espaço reservado — GIF da técnica de dessolda (solda com chumbo pra reidratar + malha dessoldadora pra sugar) em movimento</span>
+                      </div>
+                    </div>
+                    <br>
+                    <strong>5. Confira os 14 furos limpos antes de remover o módulo.</strong> Segure a placa contra a luz — se algum furo ainda estiver bloqueado, repita fluxo + solda com chumbo + malha até liberar. Só puxe o módulo depois que todos os 14 estiverem visivelmente limpos; puxar um módulo ainda preso por solda residual é a causa mais comum de pad arrancado.
+                    <br><br>
+                    <strong>6. Alinhe e encaixe o módulo novo.</strong> Confira se os pinos estão perfeitamente retos (um pino torto é o motivo mais comum de encaixe malfeito) e se o módulo fica totalmente apoiado na placa, sem folga — módulo mal assentado gera solda mecanicamente fraca mesmo que pareça pronta.
+                    <br><br>
+                    <strong>7. Solde os 14 pinos, um por um, com fluxo antes de cada.</strong> Se o módulo novo for Hall Effect ou TMR em vez de outro potenciômetro OEM (o tipo original é geralmente da marca ALPS), a pegada de pinos (footprint) é confirmadamente idêntica entre as revisões de placa do DualSense — mesma técnica de solda vale pros três tipos de módulo, sem exceção conhecida.
+                    <div class="topic-figure">
+                      <img src="img/metalurgia/solda-modulo-tecnica.gif" alt="GIF mostrando a técnica de solda do módulo novo, pino por pino, com fluxo aplicado antes de cada ponto" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                      <div class="topic-figure-placeholder">
+                        <span class="topic-figure-icon">🎞️</span>
+                        <span class="topic-figure-caption">Espaço reservado — GIF da técnica de solda do módulo novo, pino por pino, em movimento</span>
+                      </div>
+                    </div>
+                    <br>
+                    <strong>8. Limpe o excesso de fluxo.</strong> Álcool isopropílico (não confundir com "ácido" — é álcool) com cotonete: essa é a limpeza que realmente importa, porque o álcool dissolve quimicamente o resíduo de fluxo — resíduo não removido pode corroer ou causar curto entre pinos próximos com o tempo. O pincel antiestático do passo 2 ajuda a tirar poeira solta e fiapos sem gerar estática, mas não substitui o álcool: ele limpa mecanicamente, não quimicamente. Um pano de microfibra, se usado, entra só depois de tudo seco, como passada final pra tirar marca de dedo da carcaça — ele também não tem efeito químico sobre resíduo de fluxo, é só limpeza a seco sem risco de arranhar ou deixar fiapo. Se limpar os contatos de borracha condutiva do próprio analógico nesse processo, faça com toque leve de cotonete com álcool — não precisa encharcar.
+                    <br><br>
+                    <strong>9. Teste antes de fechar a carcaça.</strong> Rode o teste de calibração de novo com tudo ainda aberto — é bem mais fácil corrigir um pino frio ou uma ponte de solda agora do que depois de parafusar tudo.
+                    <br><br>
+                    <strong>10. Qual módulo comprar, antes de começar o passo 1.</strong> <strong>Potenciômetro OEM</strong> — mais barato, mas volta a driftar no futuro por ser a mesma tecnologia de atrito que já falhou. <strong>Hall Effect</strong> — sensor magnético sem contato físico, não desgasta por atrito, opção mais fácil de achar pronta hoje. Fabricantes costumam declarar de 5 a 10 milhões de ciclos de vida útil, o que na prática representa vários anos de uso normal sem desgaste — o problema de fábrica do potenciômetro simplesmente deixa de existir.
+                    <br><br>
+                    <strong>Hall Effect vs. TMR — qual dura mais e qual vale mais pra quem joga tiro/ação:</strong> em durabilidade pura, os dois são essencialmente equivalentes — nenhum tem contato físico, então nenhum desgasta pelo mecanismo que causa o drift do potenciômetro. Alguns fabricantes anunciam vida útil ainda maior pro TMR (10 milhões de ciclos ou mais), mas essa vantagem de durabilidade do TMR ainda não tem tanto teste de campo independente de longo prazo por ser tecnologia mais nova no mercado — o Hall Effect já tem histórico comprovado de vários anos. Onde a diferença fica clara é em <strong>precisão pra jogos de tiro e ação competitivos</strong>: o TMR detecta movimentos menores e mais sutis do stick (maior resolução de sensor), tem centro de retorno mais "firme" — sem aquela sensação de folga central que alguns módulos Hall Effect têm — e menos ruído/jitter no sinal. Isso se traduz em ajustes finos de mira mais consistentes, o que joga a favor do TMR pra quem joga competitivo de FPS (Call of Duty, Apex, Valorante) ou jogos de luta que exigem entrada direcional precisa. Pra quem joga casual ou em gêneros variados, essa diferença de precisão praticamente não se sente na prática, e não compensa pagar a mais só por causa dela — Hall Effect já resolve o problema real (o drift) igualmente bem.
+                    <div style="background:rgba(232,168,105,0.08); border-left:3px solid #c9834a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                      <b>🎓 De onde vem o TMR, academicamente:</b> o princípio físico por trás do sensor TMR não nasceu na indústria de controles — vem da magnetorresistência gigante (GMR), descoberta independentemente por Albert Fert e Peter Grünberg em 1988, que rendeu aos dois o <strong>Prêmio Nobel de Física de 2007</strong> e deu origem ao campo da spintrônica. A magnetorresistência em túnel (TMR) é a evolução direta dessa mesma linha de pesquisa: usa um efeito quântico de tunelamento de elétrons através de uma finíssima barreira isolante entre duas camadas magnéticas, e a resistência elétrica medida muda conforme o alinhamento magnético das duas camadas. É essa sensibilidade maior ao alinhamento magnético, herdada diretamente de física de estado sólido premiada internacionalmente, que dá ao TMR a resolução mais fina mencionada acima — o sensor de poucos dólares dentro de um módulo de analógico carrega, literalmente, física de ponta por trás.
+                    </div>
+                    <strong>TMR</strong> — resumindo: mesma imunidade a drift do Hall Effect, resolução mais fina e menor consumo de energia, porém bem menos comum como módulo avulso ainda. Um aviso final: abrir a carcaça costuma anular a garantia — se o controle ainda estiver no prazo, vale considerar a assistência oficial antes de soldar.
+                    <div class="topic-figure">
+                      <picture>
+                        <source srcset="img/metalurgia/comparacao-modulos.webp" type="image/webp">
+                        <img src="img/metalurgia/comparacao-modulos.jpg" alt="Comparação lado a lado dos três tipos de módulo de analógico: potenciômetro OEM, Hall Effect e TMR" onload="this.style.display='block'; this.nextElementSibling.style.display='none';" onerror="this.style.display='none';">
+                      </picture>
+                      <div class="topic-figure-placeholder">
+                        <span class="topic-figure-icon">🖼️</span>
+                        <span class="topic-figure-caption">Espaço reservado — foto comparativa dos três tipos de módulo lado a lado</span>
+                      </div>
+                    </div>
+
+                    <div style="margin-top:24px; padding-top:18px; border-top:1px dashed var(--border2);">
+                      <div style="font-weight:700; font-size:14px; color:var(--ink2); margin-bottom:8px;">📚 Estudo a mais — por que o analógico original dura tão pouco, e o que muda de verdade no substituto</div>
+                      <p>Isso não é impressão nem exagero de quem joga muito: existe número oficial por trás. O módulo de analógico do DualSense é fabricado pela ALPS (Alps Alpine, mesma empresa que faz teclado e trackpad de notebook), e a própria folha de especificação técnica da peça — divulgada pela ALPS e usada como base por uma investigação independente de desgaste — declara vida útil de <strong>2 milhões de ciclos de inclinação</strong> para o potenciômetro, e só <strong>500 mil ciclos</strong> para a função de clique (quando o analógico é pressionado pra dentro). Traduzindo ciclo em tempo real de uso, essa mesma investigação chegou a uma estimativa de aproximadamente <strong>417 horas de uso intenso</strong> antes do desgaste crítico — algo entre 4 e 7 meses pra quem joga cerca de 2 horas por dia em jogos de uso moderado do analógico. Jogos de tiro em primeira pessoa competitivos, que exigem movimento constante e brusco do stick pra mira, consomem esses ciclos bem mais rápido que a média — é plausível o desgaste crítico aparecer em bem menos tempo que os 4-7 meses citados, inclusive em torno de 2 meses, dependendo do gênero de jogo e da intensidade de uso.</p>
+                      <p>O mecanismo de falha, resumido: o potenciômetro usa um contato deslizante de carbono (wiper) roçando fisicamente numa trilha resistiva a cada movimento — é fricção mecânica real, com desgaste físico do material a cada ciclo, não é um sensor eletrônico que simplesmente "lê" a posição sem contato. Some a isso dois fatores de projeto que aceleram o problema: o pequeno vão ao redor do eixo do analógico, necessário pra permitir o movimento suave em todas as direções, também é grande o bastante pra deixar poeira e sujeira entrarem no mecanismo; e a mola de centralização do stick pode esticar e perder força de retorno ao centro com o uso, mesmo sem desgaste do potenciômetro em si.</p>
+                      <p>Isso não é exclusivo do PS5: o mesmo tipo de módulo (ou variações da mesma família ALPS) é usado como componente de prateleira em Xbox e no Joy-Con do Nintendo Switch, e os três já enfrentaram processos judiciais coletivos por drift nos Estados Unidos. Um levantamento de mercado (2026) estimou o custo do módulo ALPS pra fabricante em torno de US$ 0,40 a 0,60 por unidade (US$ 0,80 a 1,20 pelo par usado num controle), contra aproximadamente US$ 1,50 a 2,50 por unidade de um módulo Hall Effect equivalente — uma diferença de custo real na escala de produção de um console, frequentemente citada como o motivo prático de nenhuma fabricante ter trocado o padrão de fábrica até agora, apesar da tecnologia sem desgaste já existir e já ser usada por fornecedores terceirizados havia anos.</p>
+                      <p>É exatamente essa diferença de mecanismo — contato físico com desgaste garantido por design vs. leitura magnética sem contato — que explica por que os módulos Hall Effect e TMR do passo 10 são chamados de solução "permanente": não é uma versão melhorada do mesmo princípio, é um princípio físico diferente, sem superfície de atrito nenhuma pra desgastar.</p>
+                    </div>
+
+                    <div style="margin-top:24px; padding-top:18px; border-top:1px dashed var(--border2);">
+                      <div style="font-weight:700; font-size:14px; color:var(--ink2); margin-bottom:8px;">🔬 Mecanismos Físicos — a cadeia de causa e efeito por trás de cada ponto do guia</div>
+                      <p>Cada instrução deste guia existe porque produz um efeito físico específico e mensurável — não é convenção arbitrária. Rastreando causa e efeito, ponto a ponto:</p>
+                      <p><strong>Fluxo aplicado ao pino (passos 3 e 4) causa</strong> a remoção química da camada de óxido metálico que cobre naturalmente qualquer superfície de cobre exposta ao ar, <strong>o que gera</strong> uma superfície metálica limpa capaz de ser molhada pela solda líquida — sem essa remoção prévia, a solda derretida tende a formar esferas isoladas sobre o óxido em vez de aderir, resultado que buscamos evitar em qualquer ponto da placa.</p>
+                      <p><strong>Adicionar solda com chumbo sobre um ponto lead-free resistente (passo 4) causa</strong> a formação momentânea de uma liga mista com ponto de fusão mais baixo que qualquer um dos dois componentes isolados, <strong>o que gera</strong> transferência de calor mais eficiente da ponta do ferro pro pino — o efeito buscado é reduzir o tempo total de contato necessário, o que por sua vez limita a energia térmica acumulada na região e protege o pad contra descolamento.</p>
+                      <p><strong>Encostar a malha dessoldadora aquecida sobre o ponto já reidratado (passo 4) causa</strong> ação capilar: a solda líquida é puxada pra dentro dos espaços microscópicos entre os fios de cobre trançados da malha, do mesmo jeito que um pavio absorve líquido, <strong>o que gera</strong> a remoção física da solda do furo sem exigir força mecânica sobre a placa — o efeito buscado é esvaziar o furo mantendo o cobre do pad intacto por baixo.</p>
+                      <p><strong>Limitar o tempo de contato do ferro a poucos segundos por pino (passo 4) causa</strong> menor energia térmica total transferida à resina epóxi da placa e à camada de máscara de solda ao redor do furo, <strong>o que gera</strong> preservação da aderência mecânica do pad de cobre e da integridade visual da máscara verde — o efeito buscado é reparar só o pino, sem criar um segundo dano colateral pior que o drift original.</p>
+                      <p><strong>Alinhar os pinos retos e assentar o módulo sem folga antes de soldar (passos 6 e 7) causa</strong> contato uniforme entre pino e furo metalizado durante a fusão da solda nova, <strong>o que gera</strong> uma junta com continuidade metálica completa ao longo de toda a parede do furo — o efeito buscado é uma conexão mecânica e elétrica sólida, não uma solda "fria" que parece pronta visualmente mas tem resistência elétrica acima do esperado no ponto de contato.</p>
+                      <p><strong>Se aterrar ou usar ferramenta ESD-safe antes de tocar a placa (passos 2 e 4) causa</strong> equalização do potencial elétrico entre o corpo do técnico e o circuito, <strong>o que gera</strong> ausência de diferença de tensão suficiente pra uma descarga abrupta — o efeito buscado é eliminar o risco de dano latente a um componente sensível, que devido a esse resultado só se manifestaria como defeito muito depois do reparo, sem relação aparente com a causa.</p>
+                      <p><strong>Limpar o resíduo de fluxo com álcool isopropílico depois de soldar (passo 8) causa</strong> a dissolução química de compostos iônicos residuais que o fluxo deixa na superfície após cumprir sua função, <strong>o que gera</strong> uma superfície eletricamente neutra entre pinos vizinhos — o efeito buscado é impedir que esse resíduo, se deixado, absorva umidade do ar com o tempo e crie um caminho de corrosão ou fuga de corrente entre pontos que deveriam estar isolados um do outro.</p>
+                    </div>
+                      <div style="margin-top:24px; padding-top:18px; border-top:1px dashed var(--border2);">
+                        <div style="font-weight:700; font-size:14px; color:var(--ink2); margin-bottom:8px;">🧰 Padronizando os movimentos de solda — pra repetir o reparo sempre do mesmo jeito</div>
+                        <p>Um analógico são 14 juntas, e um controle tem dois — 28 juntas por reparo. Em trabalho repetitivo, o que deixa o resultado confiável não é pressa nem força de mão, é ter uma <strong>rotina fixa</strong>: mesma posição da placa, mesma ordem de pinos, mesmo gesto e mesmo tempo em cada junta. Assim todas as juntas ficam parecidas entre si, e a que sair diferente aparece logo na inspeção.</p>
+                        <p><strong>1. Placa sempre na mesma posição.</strong> Prenda a placa (mãos de ajuda ou suporte de placa) com o lado das juntas voltado pra cima, apoiando as garras em áreas livres de componentes. Mantenha a mesma orientação do começo ao fim da sessão — a mão passa a percorrer sempre o mesmo caminho.</p>
+                        <p><strong>2. Ordem fixa dos pinos.</strong> Comece por um dos pinos de fixação da armação metálica do módulo (as âncoras), confira se o módulo continua assentado rente à placa e só então siga com os demais, contornando o módulo sempre no mesmo sentido, sem pular pino. A ordem exata importa menos do que repeti-la todas as vezes — e usar a mesma ordem na dessolda e na solda ajuda a não esquecer nenhum dos 14.</p>
+                        <p><strong>3. A mesma "receita" em cada pino.</strong> Fluxo, ponta encostando ao mesmo tempo no pino e no pad, fio de solda levado até o ponto onde ponta, pino e pad se encontram (não despejar solda sobre a ponta), afastar o fio, afastar o ferro e deixar esfriar sem mexer no módulo. Sempre nessa sequência e no mesmo ritmo.</p>
+                        <p><strong>4. Tempo curto e igual em todos.</strong> O passo 4 já limita o contato a poucos segundos por pino; padronizar é fazer isso de forma consistente — escolha um ritmo e conte mentalmente. Se um pino passar do seu tempo normal, não insista: afaste o ferro, deixe a região esfriar um instante, reaplique fluxo e, se ele resistir a derreter, use a técnica do fio com chumbo do passo 4. Vale anotar, na primeira vez, quais pinos são mais teimosos (os ligados ao plano de terra) e tratá-los sempre do mesmo jeito.</p>
+                        <p><strong>5. Mesma quantidade de solda por junta.</strong> Pouca e igual em todas: o suficiente pra formar um filete côncavo (formato de cone baixo) cobrindo pino e pad, sem virar bola nem escorrer pros pinos vizinhos. O fio fino ajuda a dosar.</p>
+                        <p><strong>6. Ponta limpa e estanhada antes de cada pino.</strong> Limpe a ponta (esponja úmida ou lã de latão) e deixe uma camada fina de solda nela. Ponta suja ou oxidada transmite calor mal, e a tendência é compensar segurando o ferro por mais tempo — o oposto do que o guia pede.</p>
+                        <p><strong>7. Postura e apoio.</strong> Apoie a lateral da mão ou o pulso na bancada, segure o ferro como uma caneta e mantenha o mesmo ângulo de ponta em todos os pinos. Boa luz e uma lupa deixam o movimento mais firme, porque você não precisa se debruçar sobre a placa a cada olhada.</p>
+                        <p><strong>8. Mesmo critério de inspeção em cada junta.</strong> Depois de cada pino (e de novo no fim), confira: formato côncavo molhando pino e pad, nenhuma ponte com o pino vizinho, nenhuma bolinha solta. Lembrete: solda lead-free costuma ficar um pouco mais fosca que a com chumbo, então o alerta de junta fria é o formato de bolinha (solda que não molhou o pad ou o pino), não só o acabamento fosco.</p>
+                        <p><strong>9. Anote o que funcionou.</strong> Registre a temperatura da ponta, o tipo de fluxo, a ordem dos pinos e o que deu certo ou errado. Na próxima vez, repita o mesmo ajuste e mude só uma coisa por vez — assim dá pra saber o que melhorou o resultado.</p>
+                        <p><strong>10. Treine a rotina antes.</strong> Se o reparo vai se repetir (vários controles, ou os dois sticks do mesmo), vale ensaiar a sequência num controle sucata ou numa placa sem uso antes de ir pra placa que importa. O primeiro analógico costuma ser o mais lento; com a rotina fixa, o segundo tende a sair mais rápido e mais uniforme.</p>
+                        <div style="background:rgba(232,168,105,0.08); border-left:3px solid #c9834a; border-radius:4px; padding:10px 14px; margin:12px 0; font-size:0.88em;">
+                          <b>📌 Resumo de bolso — cada pino, sempre igual:</b> fluxo → ponta em pino + pad → solda no ponto de encontro → tira o fio → tira o ferro → esfria sem mexer → inspeciona. Ponta limpa entre um pino e outro.
+                        </div>
+                      </div>
+                  </div>
+                  <div class="hist-names"><span class="hist-name-tag">14 pinos</span><span class="hist-name-tag">fluxo ROL0/ROL1/RMA</span><span class="hist-name-tag">malha dessoldadora vs. fio de solda</span><span class="hist-name-tag">Hall Effect</span><span class="hist-name-tag">TMR</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="met-guide-item">
+              <div class="met-guide-header" id="met-guide-23-header" onclick="toggleMetGuide('met-guide-23')">
+                <span class="met-guide-icon">
+                  <span class="met-guide-icon-emoji">🔥</span>
+                </span>
+                <span class="met-guide-title">Guia — Dessoldando Solda Sem Chumbo</span>
+                <span class="met-guide-time-badge">⏱ Informações básicas · em construção</span>
+                <span class="met-guide-chevron" id="met-guide-23-chevron">▾</span>
+              </div>
+              <div class="met-guide-body" id="met-guide-23-body">
+                <div class="hist-entry" style="border:none; padding-top:0;">
+                  <div class="hist-event">Guia — Dessoldando Solda Sem Chumbo</div>
+                  <div class="met-tool-grid">
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🔥</span></div>
+                      </div>
+                      <div class="met-tool-name">Ferro de solda com boa recuperação térmica</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧴</span></div>
+                      </div>
+                      <div class="met-tool-name">Fluxo (de preferência à base de breu)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">➰</span></div>
+                      </div>
+                      <div class="met-tool-name">Malha dessoldadora (um pouco mais larga que a junta)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">💨</span></div>
+                      </div>
+                      <div class="met-tool-name">Bomba dessoldadora (sugador)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧵</span></div>
+                      </div>
+                      <div class="met-tool-name">Solda nova (com ou sem chumbo)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">❄️</span></div>
+                      </div>
+                      <div class="met-tool-name">Liga de remoção de baixa temperatura</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🗜️</span></div>
+                      </div>
+                      <div class="met-tool-name">Fixação da placa</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🥽</span></div>
+                      </div>
+                      <div class="met-tool-name">Óculos de proteção</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🌬️</span></div>
+                      </div>
+                      <div class="met-tool-name">Extrator de fumaça</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧪</span></div>
+                      </div>
+                      <div class="met-tool-name">Álcool isopropílico (acima de 90%) e escova macia</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🔧</span></div>
+                      </div>
+                      <div class="met-tool-name">Pinça e espátula</div>
+                    </div>
+
+                  </div>
+                  <div class="hist-detail drop-cap"><strong>Dessoldar solda sem chumbo</strong> é desfazer uma junta feita com uma liga de estanho sem chumbo — na eletrônica atual, quase sempre uma liga SAC (estanho, prata e cobre). O princípio é o de qualquer dessoldagem: derreter a solda e retirá-la com malha, bomba ou outro recurso. A diferença é que essa solda exige mais calor, molha e escorre pior, e perdoa menos os erros de temperatura e de tempo. Por isso o trabalho depende menos de força bruta (subir a temperatura do ferro) e mais de método: bom fluxo, boa transferência de calor e a ferramenta certa para cada junta.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Por que é mais difícil (a visão dos materiais)</strong> — a solda eutética Sn63Pb37 funde a 183 °C, enquanto a SAC305 (96,5% Sn, 3,0% Ag, 0,5% Cu) funde numa faixa de cerca de 217 a 220 °C: são mais de 30 °C de diferença, e é isso que torna a junta mais teimosa. Além do calor, artigos técnicos sobre retrabalho eletrônico apontam que as ligas sem chumbo molham e escorrem menos que a de estanho-chumbo, o que faz a malha e a bomba renderem menos, e que tendem a deixar um acabamento fosco e granulado. Por isso a aparência da junta, sozinha, não revela a liga usada — se a origem importar, confira a documentação do aparelho. Há ainda um efeito de segunda ordem: quanto mais quente a ponta, mais depressa o fluxo se consome e mais a superfície oxida, o que piora o escoamento da solda em vez de ajudar.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Preparação e ferramentas</strong> — escolha a maior ponta que caiba entre as juntas: ponta grande entrega calor mais depressa. Placas com muita massa térmica (planos de terra, componentes grandes) pedem um ferro de potência alta ou, no mínimo, com boa recuperação térmica. Quanto à temperatura, uma referência comum é 375 °C para dessoldar solda sem chumbo (350 °C para a com chumbo); a prática de retrabalho indica que pontas entre 650 e 700 °F (cerca de 345 a 370 °C) já derretem essa solda e que subir além disso não acelera o processo, só acrescenta risco. Aplique fluxo antes de começar: ele remove óxidos, ajuda a transferir calor e faz a solda escoar, e os fluxos à base de breu costumam ser mais fáceis de usar com solda sem chumbo. Fixe a placa, use óculos e, em ambiente fechado, um extrator de fumaça. Nunca dessolde em aparelho ligado, e tome cuidado extra perto de baterias de lítio.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>O truque mais usado: acrescentar solda nova</strong> — adicionar solda fresca à junta, de preferência com chumbo, melhora a transferência de calor, traz fluxo novo e baixa a temperatura de fusão da mistura, o que facilita a retirada (prática comum de bancada). É um recurso de bancada: se a placa precisa continuar totalmente sem chumbo (por exemplo, um produto sujeito à RoHS), use solda nova sem chumbo ou a liga de remoção sem chumbo.<br><br>
+<strong>Com malha</strong> — escolha uma malha um pouco mais larga que a junta, passe fluxo, apoie um trecho limpo sobre a solda e pressione a ponta firme contra a malha por 2 a 3 segundos, para que ela puxe a solda derretida por capilaridade. Quando satura (a cor passa de cobre para prata), deslize para um trecho novo e, no fim, levante malha e ponta juntas. Se não absorver, use mais fluxo, suba um pouco a temperatura ou troque a malha, já que ela oxida com a idade.<br><br>
+<strong>Com bomba</strong> — arme o êmbolo, derreta a junta, aproxime o bico da solda derretida sem encostar na ponta e dispare o botão. Se sobrar solda ou ela demorar a derreter, acrescente solda nova, reaqueça e repita.<br><br>
+<strong>Liga de remoção (baixa temperatura)</strong> — ligas como as dos kits de remoção SMD (por exemplo, o Chip Quik) se misturam à solda existente e a mantêm mole por mais tempo, até você retirá-la com malha ou bomba. Recomenda-se usar liga de remoção sem chumbo em juntas sem chumbo; o fabricante indica retirar a liga das ilhas com malha e fluxo, ou aquecê-la e limpá-la com cotonete, e então aplicar solda nova para diluir o que restou.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Cuidados</strong> — não aqueça a mesma região por mais de 10 segundos seguidos: a ilha pode descolar da placa e o componente se danificar. Se a solda não derreter, espere esfriar e tente de novo com fluxo e solda nova. O calor excessivo e repetido também pode empenar ou delaminar a placa, risco citado em artigos de retrabalho. Depois de usar liga de baixa temperatura, limpe a ponta: a mistura com a solda comum pode gerar juntas quebradiças. Retire o componente com a pinça; se o terminal estiver preso, aqueça a ilha e mova-o com delicadeza, sem forçar. Ao terminar, limpe os resíduos de fluxo com álcool isopropílico e escova macia: fluxos de breu são pegajosos, e os solúveis em água precisam ser removidos para não causar corrosão ou curto.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Em construção</strong> — este guia reúne informações básicas coletadas na internet sobre este tópico e ainda será aprofundado. O conteúdo é resultado de uma análise comparativa de várias fontes técnicas e de bancada, e não a cópia de uma única referência; os valores e as recomendações são o ponto final dessa análise e podem ser ajustados. As temperaturas variam entre fontes e dependem da ponta, da massa da placa e da liga: trate os valores acima como ponto de partida, não como regra.</div>
+                  <div class="hist-names"><span class="hist-name-tag">solda sem chumbo</span><span class="hist-name-tag">SAC305</span><span class="hist-name-tag">183 vs 217–220 °C</span><span class="hist-name-tag">fluxo</span><span class="hist-name-tag">massa térmica</span><span class="hist-name-tag">malha dessoldadora</span><span class="hist-name-tag">bomba dessoldadora</span><span class="hist-name-tag">liga de remoção</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="met-guide-item">
+              <div class="met-guide-header" id="met-guide-24-header" onclick="toggleMetGuide('met-guide-24')">
+                <span class="met-guide-icon">
+                  <span class="met-guide-icon-emoji">🔍</span>
+                </span>
+                <span class="met-guide-title">Guia — Como Ver se a Ferramenta Está Desgastada ou Não</span>
+                <span class="met-guide-time-badge">⏱ Informações básicas · em construção</span>
+                <span class="met-guide-chevron" id="met-guide-24-chevron">▾</span>
+              </div>
+              <div class="met-guide-body" id="met-guide-24-body">
+                <div class="hist-entry" style="border:none; padding-top:0;">
+                  <div class="hist-event">Guia — Como Ver se a Ferramenta Está Desgastada ou Não</div>
+                  <div class="met-tool-grid">
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🔍</span></div>
+                      </div>
+                      <div class="met-tool-name">Lupa ou microscópio</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🔥</span></div>
+                      </div>
+                      <div class="met-tool-name">Ferro de solda (ponta e elemento aquecedor)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧶</span></div>
+                      </div>
+                      <div class="met-tool-name">Lã de latão para limpar a ponta</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧽</span></div>
+                      </div>
+                      <div class="met-tool-name">Esponja de celulose levemente úmida (água deionizada)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧴</span></div>
+                      </div>
+                      <div class="met-tool-name">Tinner (ativador de ponta)</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🧵</span></div>
+                      </div>
+                      <div class="met-tool-name">Solda para estanhar a ponta</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🔁</span></div>
+                      </div>
+                      <div class="met-tool-name">Ponta ou cartucho reserva</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">➰</span></div>
+                      </div>
+                      <div class="met-tool-name">Malha dessoldadora</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">💨</span></div>
+                      </div>
+                      <div class="met-tool-name">Bomba dessoldadora</div>
+                    </div>
+
+                    <div class="met-tool-card">
+                      <div class="met-tool-avatar-box">
+                        <div class="met-tool-circle-bg"><span class="met-tool-emoji">🥽</span></div>
+                      </div>
+                      <div class="met-tool-name">Óculos de proteção</div>
+                    </div>
+
+                  </div>
+                  <div class="hist-detail drop-cap"><strong>Ferramentas de solda e dessoldagem são consumíveis</strong>, e a que mais se desgasta é a <strong>ponta do ferro</strong>. Saber distinguir uma ponta apenas suja ou oxidada (que se recupera) de uma ponta realmente gasta (que precisa ser trocada) evita dois erros comuns: jogar fora uma ponta boa e insistir em uma ponta acabada, o que alonga o tempo de aquecimento, danifica as ilhas da placa e deixa as juntas pouco confiáveis. Este guia trata primeiro da ponta e do elemento aquecedor e, depois, da malha e da bomba dessoldadora.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Por que a ponta desgasta (a visão dos materiais)</strong> — uma ponta é feita de camadas. O núcleo de <strong>cobre</strong> conduz o calor, mas o cobre puro se dissolve rápido na solda derretida; por isso ele é revestido por uma camada de <strong>ferro</strong> (às vezes com níquel), que resiste à erosão e forma a área de trabalho, e essa área é mantida <strong>estanhada</strong>, o que protege o ferro da oxidação e ajuda a solda a molhar. Quando a camada de ferro racha ou é consumida, o cobre fica exposto à umidade, ao oxigênio e ao estanho, e a ponta falha depressa. Descrevem-se cinco modos de falha: trinca do revestimento por pressão excessiva, choque térmico, desgaste por abrasão, perda de molhamento (<em>de-wetting</em>) e corrosão. O calor acelera tudo: a oxidação cresce com a temperatura, e fluxos agressivos e produtos de limpeza em contato com a ponta quente também corroem o revestimento.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Como inspecionar a ponta</strong> — com o ferro frio, olhe a área de trabalho, de preferência com lupa. Na prática, <strong>pontos escavados (pits), furos, rachaduras, deformações ou cobre exposto</strong> são sinais de dano físico: a recomendação é simplesmente trocar a ponta. Um revestimento íntegro não mostra pits, furos nem trincas, e um pit com preto dentro já pede a troca. O revestimento perdido não se restaura.<br><br>
+<strong>O que ainda dá para recuperar</strong> — se a ponta está escurecida e a solda <strong>forma bolinhas e "empoça" em vez de se espalhar</strong>, o problema costuma ser oxidação da superfície, e não desgaste do metal. O procedimento usual é limpar, estanhar de novo e, se a solda continuar sem molhar depois de uma ou duas tentativas, usar o tinner. Se mesmo assim a área de trabalho não aceitar solda, ou se houver sinais físicos de dano, é hora de trocar. Lixa e lima nunca devem ser usadas: danificam o revestimento e causam falha precoce, e só se justificam como recurso de última hora.<br><br>
+<strong>Ponta quente que não derrete a solda</strong> — a oxidação pode formar uma barreira térmica entre a ponta e a solda. Se a ponta está limpa e estanhada e o ferro continua fraco, convém verificar o <strong>elemento aquecedor</strong>: retire a ponta, procure rachaduras ou danos e troque o elemento se for preciso; em ferros de cartucho, troque o cartucho inteiro (algumas estações até mostram um erro quando o elemento falhou).</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Como fazer a ponta durar</strong> — mantenha-a estanhada quando não estiver em uso e estanhe-a depois de cada uso. Desligue o ferro nas pausas, porque a oxidação é muito mais lenta em temperatura ambiente, e use a temperatura mínima necessária; observa-se que, se você precisa trabalhar acima de 375 °C para manter o ritmo, talvez esteja usando o ferro errado. Limpe com lã de latão (que não danifica o revestimento) ou com esponja de celulose úmida, não molhada, com água deionizada — esponja encharcada favorece a perda de molhamento e o choque térmico. Não mergulhe a ponta no fluxo e evite produtos de limpeza agressivos. Use sempre a ponta do tamanho certo, sem forçá-la contra a placa, e mantenha o suporte do ferro em bom estado, com a mola e o funil íntegros, para o ferro não cair nem bater. Uma ponta bem cuidada dura anos: se as suas acabam rápido, vale rever os hábitos antes de culpar a ponta.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Malha e bomba dessoldadora</strong> — as fontes aqui são mais frágeis (manuais e fóruns de bancada), então trate como orientação prática. A <strong>malha</strong> perde a capacidade de absorver quando oxida ou fica seca: a solda forma bolinhas sobre ela em vez de entrar na trama. Antes de descartar, confira o fluxo, o contato da ponta com a malha e o calor suficiente na junta; se nada ajudar, corte o trecho gasto ou troque o rolo. A <strong>bomba</strong> perde sucção quando o anel de vedação do êmbolo se desgasta ou quando o bico entope de solda; um teste é tapar o bico com o dedo e sentir o vácuo, e limpar o bico e o corpo ajuda antes de trocar peças. O bico das bombas costuma ser de Teflon, em que a solda não gruda, mas ele também derrete: não é indestrutível e não deve ser encostado com força no ferro. Em estações de dessoldagem a vácuo, bocal entupido, filtro cheio de solda e vazamento de ar em peças gastas estão entre as causas de a solda não ser sugada.</div>
+                  <div class="hist-detail" style="margin-top:14px;"><strong>Decisão rápida</strong> — <strong>troque</strong> a ponta se houver cobre exposto, pits ou furos, rachaduras, deformação ou se a solda não molhar nem depois de limpar, estanhar e usar o tinner. <strong>Recupere</strong> se a ponta só está escura e suja e passa a molhar depois da limpeza. Continuar usando uma ponta gasta aumenta o risco de dano às ilhas, o tempo de contato e a chance de juntas ruins.<br><br>
+<strong>Em construção</strong> — este guia reúne informações básicas coletadas na internet e ainda será aprofundado, por exemplo com a recuperação de pontas muito oxidadas e a escolha do formato de ponta. O conteúdo é resultado de uma análise comparativa de várias fontes técnicas e de bancada, e não a cópia de uma única referência; os valores e as recomendações são o ponto final dessa análise e podem ser ajustados.</div>
+                  <div class="hist-names"><span class="hist-name-tag">ponta do ferro</span><span class="hist-name-tag">revestimento de ferro</span><span class="hist-name-tag">cobre exposto</span><span class="hist-name-tag">de-wetting</span><span class="hist-name-tag">oxidação</span><span class="hist-name-tag">tinner</span><span class="hist-name-tag">elemento aquecedor</span><span class="hist-name-tag">malha</span><span class="hist-name-tag">bomba</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- /panel-met-pratica -->
+
+      </div>
+    </div>
+    <!-- /view-metalurgia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('metalurgia', 'Metalurgia'); });</script>
+  </body>
+</html>

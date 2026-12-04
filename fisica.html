@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Física — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="fisica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: FÍSICA ════ -->
+    <div class="view" id="view-fisica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Physis</em><br />— a natureza em suas leis.</h1>
+            <p class="mat-hero-desc">Do grego φύσις (phýsis), "natureza". A ciência que investiga a matéria, a energia, o espaço e o tempo — e as leis fundamentais que governam desde partículas subatômicas até o universo em sua maior escala. A mais fundamental das ciências naturais.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~400</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="fis-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabFis('fis-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabFis('fis-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabFis('fis-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabFis('fis-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabFis('fis-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-fis-ramos">
+          <div class="sec-title">Ramos da Física</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--mecanica-classica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--mecanica-classica">🍎</span>
+                <div>
+                  <div class="branch-name">Mecânica Clássica</div>
+                  <div class="branch-latin">mechanica · movimento e força</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o movimento dos corpos e as forças que o causam. As três leis de Newton (inércia, F=ma, ação-reação) e a gravitação universal fundamentam toda a física clássica. Cinemática (descrição do movimento), dinâmica (causas do movimento), estática (equilíbrio), trabalho, energia, momento linear e angular, e a mecânica dos corpos rígidos e fluidos compõem o campo. A mecânica lagrangiana e hamiltoniana reformulam Newton de forma mais geral, essenciais para a física moderna.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Leis de Newton</span><span class="branch-topic-tag">Energia e trabalho</span><span class="branch-topic-tag">Momento linear</span><span class="branch-topic-tag">Gravitação</span><span class="branch-topic-tag">Mecânica lagrangiana</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--termodinamica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--termodinamica">🌡️</span>
+                <div>
+                  <div class="branch-name">Termodinâmica</div>
+                  <div class="branch-latin">thermos · calor, energia e entropia</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda calor, temperatura, trabalho e as transformações de energia. As quatro leis da termodinâmica governam desde motores até o destino do universo: a Lei Zero define temperatura; a Primeira estabelece conservação de energia; a Segunda introduz a entropia e a irreversibilidade (o tempo tem uma "seta"); a Terceira trata do zero absoluto. Máquinas térmicas, ciclos termodinâmicos (Carnot), gases ideais e reais, e a física estatística (Boltzmann) conectam o microscópico ao macroscópico.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Leis da termodinâmica</span><span class="branch-topic-tag">Entropia</span><span class="branch-topic-tag">Ciclo de Carnot</span><span class="branch-topic-tag">Física estatística</span><span class="branch-topic-tag">Gases ideais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--eletromagnetismo" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--eletromagnetismo">⚡</span>
+                <div>
+                  <div class="branch-name">Eletromagnetismo</div>
+                  <div class="branch-latin">electrum + magnes · campos que unem</div>
+                </div>
+              </div>
+              <div class="branch-desc">Unifica eletricidade e magnetismo num único campo teórico. As quatro equações de Maxwell (1865) descrevem completamente campos elétricos e magnéticos e preveem que a luz é uma onda eletromagnética — uma das maiores unificações da física. Lei de Coulomb, campo elétrico, potencial, corrente elétrica, circuitos, indução eletromagnética (Faraday) e ondas eletromagnéticas fundamentam toda a tecnologia elétrica moderna — de motores a redes de energia, de rádio a fibra óptica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Equações de Maxwell</span><span class="branch-topic-tag">Lei de Coulomb</span><span class="branch-topic-tag">Indução eletromagnética</span><span class="branch-topic-tag">Ondas eletromagnéticas</span><span class="branch-topic-tag">Circuitos elétricos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--optica-e-ondulatoria" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--optica-e-ondulatoria">🌊</span>
+                <div>
+                  <div class="branch-name">Óptica e Ondulatória</div>
+                  <div class="branch-latin">optike · luz e ondas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a luz e os fenômenos ondulatórios em geral. Óptica geométrica (reflexão, refração, lentes, espelhos, formação de imagens) descreve a luz como raios; óptica física (interferência, difração, polarização) revela sua natureza ondulatória. Ondas mecânicas (som, ondas em cordas) compartilham matemática com ondas eletromagnéticas — frequência, comprimento de onda, amplitude, o princípio de superposição. O efeito Doppler e a acústica são aplicações centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Refração e reflexão</span><span class="branch-topic-tag">Interferência</span><span class="branch-topic-tag">Difração</span><span class="branch-topic-tag">Efeito Doppler</span><span class="branch-topic-tag">Polarização</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--fisica-quantica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--fisica-quantica">⚛️</span>
+                <div>
+                  <div class="branch-name">Física Quântica</div>
+                  <div class="branch-latin">quantum · o mundo discreto e probabilístico</div>
+                </div>
+              </div>
+              <div class="branch-desc">Descreve o comportamento da matéria e energia em escalas atômicas e subatômicas, onde a física clássica falha. Dualidade onda-partícula, princípio da incerteza de Heisenberg, quantização de energia, função de onda e a equação de Schrödinger, e o emaranhamento quântico desafiam a intuição cotidiana. A mecânica quântica é a teoria mais precisamente testada da física e fundamenta lasers, semicondutores, ressonância magnética e a computação quântica emergente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Dualidade onda-partícula</span><span class="branch-topic-tag">Princípio da incerteza</span><span class="branch-topic-tag">Equação de Schrödinger</span><span class="branch-topic-tag">Emaranhamento</span><span class="branch-topic-tag">Função de onda</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--relatividade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--relatividade">🌌</span>
+                <div>
+                  <div class="branch-name">Relatividade</div>
+                  <div class="branch-latin">relativitas · espaço, tempo e gravidade unidos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Einstein revolucionou a física com duas teorias. A Relatividade Especial (1905) mostra que espaço e tempo não são absolutos — dilatação temporal, contração do espaço e E=mc² emergem do postulado de que a velocidade da luz é constante para todos os observadores. A Relatividade Geral (1915) redefine a gravidade como curvatura do espaço-tempo causada por massa e energia — prevendo buracos negros, ondas gravitacionais e a expansão do universo, todos confirmados experimentalmente.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Relatividade especial</span><span class="branch-topic-tag">E=mc²</span><span class="branch-topic-tag">Curvatura espaço-tempo</span><span class="branch-topic-tag">Dilatação temporal</span><span class="branch-topic-tag">Relatividade geral</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--fisica-de-particulas" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--fisica-de-particulas">🔬</span>
+                <div>
+                  <div class="branch-name">Física de Partículas</div>
+                  <div class="branch-latin">particula · os blocos fundamentais</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os constituintes fundamentais da matéria e suas interações. O Modelo Padrão descreve quarks, léptons e bósons mediadores das forças forte, fraca e eletromagnética — validado com precisão extraordinária em aceleradores como o LHC (CERN). O bóson de Higgs (previsto 1964, confirmado 2012) explica como partículas adquirem massa. A busca por física além do Modelo Padrão — matéria escura, supersimetria, gravidade quântica — define a fronteira da pesquisa fundamental.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Modelo Padrão</span><span class="branch-topic-tag">Quarks e léptons</span><span class="branch-topic-tag">Bóson de Higgs</span><span class="branch-topic-tag">LHC</span><span class="branch-topic-tag">Forças fundamentais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--fisica-da-materia-condensada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--fisica-da-materia-condensada">🧊</span>
+                <div>
+                  <div class="branch-name">Física da Matéria Condensada</div>
+                  <div class="branch-latin">materia condensata · sólidos e líquidos em escala quântica</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda as propriedades físicas de sólidos e líquidos — a área da física com maior número de pesquisadores ativos no mundo. Estrutura cristalina, bandas de energia (explicam condutores, semicondutores e isolantes), supercondutividade (resistência elétrica zero abaixo de temperatura crítica), magnetismo e transições de fase são seus temas centrais. Fundamenta toda a eletrônica moderna — transistores, LEDs, memória de computador — e materiais quânticos exóticos como grafeno e topológicos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Bandas de energia</span><span class="branch-topic-tag">Supercondutividade</span><span class="branch-topic-tag">Semicondutores</span><span class="branch-topic-tag">Transições de fase</span><span class="branch-topic-tag">Materiais topológicos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--mecanica-dos-fluidos" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--mecanica-dos-fluidos">🌀</span>
+                <div>
+                  <div class="branch-name">Mecânica dos Fluidos</div>
+                  <div class="branch-latin">fluidum · o movimento do que flui</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o comportamento de líquidos e gases em repouso (hidrostática) e movimento (hidrodinâmica). O princípio de Arquimedes explica flutuação; a equação de Bernoulli relaciona pressão e velocidade em escoamentos; as equações de Navier-Stokes descrevem escoamento viscoso com precisão — mas sua solução geral é um dos sete Problemas do Milênio ainda não resolvidos. Turbulência, aerodinâmica e a física de asas de avião são aplicações centrais com enorme impacto em engenharia.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Princípio de Arquimedes</span><span class="branch-topic-tag">Equação de Bernoulli</span><span class="branch-topic-tag">Navier-Stokes</span><span class="branch-topic-tag">Turbulência</span><span class="branch-topic-tag">Aerodinâmica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--astrofisica-e-cosmologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--astrofisica-e-cosmologia">🌍</span>
+                <div>
+                  <div class="branch-name">Astrofísica e Cosmologia</div>
+                  <div class="branch-latin">astro physis · a física do cosmos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica as leis da física para entender estrelas, galáxias e o universo em sua totalidade. Nucleossíntese estelar explica a origem dos elementos; a física de buracos negros combina relatividade geral e termodinâmica; o modelo do Big Bang, sustentado pela radiação cósmica de fundo, descreve a origem e evolução do universo. Matéria escura e energia escura — componentes desconhecidos que dominam o cosmos — permanecem entre os maiores mistérios não resolvidos da física.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Nucleossíntese</span><span class="branch-topic-tag">Big Bang</span><span class="branch-topic-tag">Matéria escura</span><span class="branch-topic-tag">Energia escura</span><span class="branch-topic-tag">Radiação cósmica de fundo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--fisica-nuclear" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--fisica-nuclear">☢️</span>
+                <div>
+                  <div class="branch-name">Física Nuclear</div>
+                  <div class="branch-latin">nucleus · a energia do núcleo atômico</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o núcleo atômico — sua estrutura, estabilidade e as reações que o transformam. Fissão nuclear (divisão de núcleos pesados, base de reatores e armas nucleares) e fusão nuclear (união de núcleos leves, reação que alimenta o Sol e é buscada como fonte de energia limpa) liberam energia através da conversão de massa em energia (E=mc²). Radioatividade, meia-vida, decaimento alfa/beta/gama e a datação radiométrica são aplicações centrais que atravessam geologia, arqueologia e medicina.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Fissão nuclear</span><span class="branch-topic-tag">Fusão nuclear</span><span class="branch-topic-tag">Radioatividade</span><span class="branch-topic-tag">Meia-vida</span><span class="branch-topic-tag">Datação radiométrica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="fisica--fisica-computacional-e-experimental" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="fisica--fisica-computacional-e-experimental">🧮</span>
+                <div>
+                  <div class="branch-name">Física Computacional e Experimental</div>
+                  <div class="branch-latin">experimentum · testar a natureza</div>
+                </div>
+              </div>
+              <div class="branch-desc">A física experimental projeta e conduz experimentos que testam teorias e descobrem novos fenômenos — do LHC aos detectores de ondas gravitacionais LIGO. A física computacional usa simulações numéricas para modelar sistemas complexos demais para solução analítica — dinâmica molecular, simulações de plasma, modelagem climática e previsão de propriedades de materiais. Métodos estatísticos rigorosos e análise de incerteza são essenciais para validar descobertas — como a confirmação do bóson de Higgs exigiu significância de 5 sigma.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">LIGO</span><span class="branch-topic-tag">Simulações numéricas</span><span class="branch-topic-tag">Análise estatística</span><span class="branch-topic-tag">Dinâmica molecular</span><span class="branch-topic-tag">5 sigma</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Mecânica Clássica</span><span class="conn-arrow">→</span><span class="conn-node root">Termodinâmica</span><span class="conn-arrow">↔</span><span class="conn-node">Mec. Fluidos</span><span class="conn-arrow">→</span><span class="conn-node">Matéria Condensada</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Eletromagnetismo</span><span class="conn-arrow">↔</span><span class="conn-node">Óptica</span><span class="conn-arrow">·</span><span class="conn-node root">Quântica</span><span class="conn-arrow">↔</span><span class="conn-node">Partículas</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Relatividade</span><span class="conn-arrow">↔</span><span class="conn-node">Astrofísica</span><span class="conn-arrow">·</span><span class="conn-node">Nuclear</span><span class="conn-arrow">↔</span><span class="conn-node">Computacional</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-fis-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-fis-cronologia">
+          <div class="sec-title">Cronologia da Física</div>
+          <div class="sec-subtitle">De Galileu ao bóson de Higgs e às ondas gravitacionais</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A física é essencialmente uma ciência intuitiva e concreta."</div>
+            <div class="quote-author">— Albert Einstein</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1543–1687</div>
+              <div class="hist-event">Galileu, Kepler e Newton — A Fundação da Física Clássica</div>
+              <div class="hist-detail">Galileu Galilei funda o método científico experimental, refuta a física aristotélica através de experimentos (queda dos corpos) e observações telescópicas (fases de Vênus, luas de Júpiter) que apoiam o heliocentrismo. Kepler formula as três leis do movimento planetário a partir de dados observacionais precisos de Tycho Brahe. Isaac Newton publica os <em>Principia Mathematica</em> (1687) — a lei da gravitação universal e as três leis do movimento unificam mecânica celeste e terrestre numa única teoria matemática, o maior triunfo científico até então.</div>
+              <div class="hist-names"><span class="hist-name-tag">Galileu</span><span class="hist-name-tag">Kepler</span><span class="hist-name-tag">Newton</span><span class="hist-name-tag">Principia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1800–1865</div>
+              <div class="hist-event">Termodinâmica e o Eletromagnetismo de Maxwell</div>
+              <div class="hist-detail">A Revolução Industrial impulsiona o estudo do calor e das máquinas térmicas — Carnot formula os limites teóricos da eficiência (1824); Joule estabelece a equivalência mecânica do calor; Clausius e Kelvin formulam as leis da termodinâmica e introduzem a entropia (~1850–65). Faraday descobre a indução eletromagnética (1831) através de experimentos meticulosos. James Clerk Maxwell unifica eletricidade, magnetismo e óptica em quatro equações elegantes (1865) — prevendo que a luz é uma onda eletromagnética, uma das maiores unificações teóricas da história da ciência.</div>
+              <div class="hist-names"><span class="hist-name-tag">Carnot</span><span class="hist-name-tag">Clausius · Kelvin</span><span class="hist-name-tag">Faraday</span><span class="hist-name-tag">Maxwell</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1900–1905</div>
+              <div class="hist-event">Planck, Einstein e o Nascimento da Física Moderna</div>
+              <div class="hist-detail">Max Planck resolve o "problema da catástrofe do ultravioleta" propondo que energia é emitida em pacotes discretos (quanta, 1900) — nascimento acidental da teoria quântica. Einstein, no seu "ano milagroso" (1905), publica quatro artigos revolucionários: explica o movimento Browniano (confirmando a existência de átomos), o efeito fotoelétrico (luz como partículas — quanta, base da física quântica, Nobel 1921), e a Relatividade Especial (E=mc², espaço e tempo relativos à velocidade do observador). Um único ano transforma completamente os fundamentos da física.</div>
+              <div class="hist-names"><span class="hist-name-tag">Planck</span><span class="hist-name-tag">Einstein</span><span class="hist-name-tag">Ano milagroso 1905</span><span class="hist-name-tag">Efeito fotoelétrico</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1913–1927</div>
+              <div class="hist-event">Bohr, Heisenberg e a Mecânica Quântica Completa</div>
+              <div class="hist-detail">Niels Bohr propõe o modelo atômico com níveis de energia quantizados (1913), explicando o espectro do hidrogênio. Einstein publica a Relatividade Geral (1915) — a gravidade como curvatura do espaço-tempo, confirmada espetacularmente por Eddington durante um eclipse solar (1919), tornando Einstein celebridade mundial. Heisenberg formula a mecânica matricial e o princípio da incerteza (1925–27); Schrödinger desenvolve independentemente a mecânica ondulatória com sua famosa equação. O debate Bohr-Einstein sobre a interpretação da mecânica quântica ("Deus não joga dados") torna-se um dos mais célebres da história da ciência.</div>
+              <div class="hist-names"><span class="hist-name-tag">Bohr</span><span class="hist-name-tag">Relatividade Geral</span><span class="hist-name-tag">Heisenberg</span><span class="hist-name-tag">Schrödinger</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1932–1945</div>
+              <div class="hist-event">O Núcleo Atômico, a Fissão e o Projeto Manhattan</div>
+              <div class="hist-detail">Chadwick descobre o nêutron (1932), completando o quadro das partículas subatômicas conhecidas na época. Hahn, Strassmann e Meitner descobrem a fissão nuclear (1938) — núcleos de urânio se dividem liberando energia colossal ao serem bombardeados por nêutrons. A descoberta, ocorrendo às vésperas da Segunda Guerra Mundial, leva ao Projeto Manhattan (1942–45) — esforço científico e industrial sem precedente que produz as primeiras armas nucleares, testadas em Trinity (julho 1945) e usadas em Hiroshima e Nagasaki, encerrando a guerra mas inaugurando a era nuclear.</div>
+              <div class="hist-names"><span class="hist-name-tag">Chadwick</span><span class="hist-name-tag">Hahn · Meitner</span><span class="hist-name-tag">Fissão nuclear</span><span class="hist-name-tag">Projeto Manhattan</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1947–1983</div>
+              <div class="hist-event">Semicondutores, o Modelo Padrão e a Descoberta dos Quarks</div>
+              <div class="hist-detail">Bardeen, Brattain e Shockley inventam o transistor (1947) nos Bell Labs — revolução que fundamenta toda a eletrônica digital moderna. Gell-Mann e Zweig propõem independentemente os quarks (1964) como constituintes fundamentais de prótons e nêutrons. O Modelo Padrão da física de partículas é gradualmente construído e confirmado ao longo das décadas de 1960–70, unificando as forças eletromagnética e fraca (Glashow, Salam, Weinberg, Nobel 1979). Os bósons W e Z, mediadores da força fraca, são descobertos no CERN em 1983.</div>
+              <div class="hist-names"><span class="hist-name-tag">Transistor</span><span class="hist-name-tag">Gell-Mann</span><span class="hist-name-tag">Modelo Padrão</span><span class="hist-name-tag">Bósons W e Z</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1998 – Presente</div>
+              <div class="hist-event">Energia Escura, o Bóson de Higgs e as Ondas Gravitacionais</div>
+              <div class="hist-detail">Perlmutter, Schmidt e Riess descobrem que a expansão do universo está acelerando (1998) — implicando a existência de energia escura, misteriosa componente que domina o cosmos (Nobel 2011). O LHC no CERN descobre o bóson de Higgs (2012) — última peça faltante confirmada do Modelo Padrão, previsto teoricamente quase 50 anos antes (Nobel de Física 2013 para Higgs e Englert). O LIGO detecta ondas gravitacionais diretamente pela primeira vez (2015) — confirmação final da Relatividade Geral e nascimento da astronomia gravitacional (Nobel 2017).</div>
+              <div class="hist-names"><span class="hist-name-tag">Energia escura</span><span class="hist-name-tag">Bóson de Higgs</span><span class="hist-name-tag">LHC</span><span class="hist-name-tag">LIGO</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Se você pensa que entende mecânica quântica, você não entende mecânica quântica."</div>
+            <div class="quote-author">— Richard Feynman</div>
+          </div>
+        </div>
+        <!-- /panel-fis-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-fis-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"O que não podemos criar, não entendemos."</div>
+            <div class="quote-author">— Richard Feynman, no quadro-negro no momento de sua morte</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Halliday</div>
+              <div class="ref-info">
+                <div class="ref-title">Fundamentos de Física</div>
+                <div class="ref-author">Halliday, Resnick &amp; Walker · 10ª ed. 2016 · LTC</div>
+                <div class="ref-note">O livro-texto de física introdutória mais adotado no mundo — cobre mecânica, termodinâmica, eletromagnetismo, óptica e física moderna com rigor matemático acessível e problemas resolvidos abundantes. Estrutura clara em volumes temáticos torna-o referência padrão em cursos de engenharia e ciências exatas em todo o Brasil e no mundo. Ponto de partida canônico para qualquer estudante iniciando física universitária.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Feynman</div>
+              <div class="ref-info">
+                <div class="ref-title">The Feynman Lectures on Physics</div>
+                <div class="ref-author">Richard Feynman, Robert Leighton &amp; Matthew Sands · 1964 · Addison-Wesley</div>
+                <div class="ref-note">As lendárias aulas de física de Feynman em Caltech, transcritas em três volumes que combinam intuição física profunda com clareza excepcional — sem sacrificar rigor. Feynman explica conceitos com analogias memoráveis e uma perspectiva pessoal única sobre como a física realmente funciona. Disponível gratuitamente online (Caltech). Leitura essencial não apenas para aprender física, mas para aprender a pensar como físico.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Griffiths</div>
+              <div class="ref-info">
+                <div class="ref-title">Mecânica Quântica</div>
+                <div class="ref-author">David J. Griffiths · 3ª ed. 2018 · Pearson</div>
+                <div class="ref-note">O texto introdutório de mecânica quântica mais claro e didaticamente organizado disponível — equação de Schrödinger, formalismo, spin, mecânica quântica em três dimensões e partículas idênticas com exemplos e problemas cuidadosamente graduados. Griffiths também escreveu o texto padrão de eletrodinâmica (<em>Introduction to Electrodynamics</em>), igualmente essencial. Para estudantes de graduação avançada em física.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Hawking</div>
+              <div class="ref-info">
+                <div class="ref-title">Uma Breve História do Tempo</div>
+                <div class="ref-author">Stephen Hawking · 1988 · Bantam Books</div>
+                <div class="ref-note">O livro de física mais vendido de todos os tempos. Hawking explica Big Bang, buracos negros, relatividade e a busca por uma teoria de tudo sem equações, para o público geral. Demonstra que os conceitos mais profundos da física fundamental podem ser comunicados com clareza acessível sem perder rigor conceitual. Ponto de entrada ideal para quem quer entender a física de fronteira sem formação técnica prévia.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Landau</div>
+              <div class="ref-info">
+                <div class="ref-title">Curso de Física Teórica (Mecânica, Teoria de Campos, etc.)</div>
+                <div class="ref-author">Lev Landau &amp; Evgeny Lifshitz · 1960s · Pergamon Press</div>
+                <div class="ref-note">A série de dez volumes mais rigorosa e elegante de física teórica já escrita — cobre mecânica clássica, teoria de campos, mecânica quântica, física estatística e eletrodinâmica de meios contínuos com densidade matemática extraordinária e economia de exposição notável. Formou gerações de físicos soviéticos e continua referência para quem busca o mais alto nível de rigor teórico. Não recomendado como primeiro contato — para quem já domina os fundamentos.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Greene</div>
+              <div class="ref-info">
+                <div class="ref-title">O Universo Elegante</div>
+                <div class="ref-author">Brian Greene · 1999 · W. W. Norton</div>
+                <div class="ref-note">Introdução acessível à teoria das supercordas e às tentativas de unificar relatividade geral e mecânica quântica numa "teoria de tudo". Greene explica dimensões extras, multiversos e a natureza fundamental do espaço-tempo com analogias vívidas. Embora a teoria de cordas permaneça sem confirmação experimental direta, é leitura obrigatória sobre a fronteira mais especulativa e ambiciosa da física teórica contemporânea.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-fis-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-fis-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="fis-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="fórmula">Fórmula / lei</option>
+                <option value="conceito">Conceito</option>
+                <option value="experimento">Experimento</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="fis-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Mecânica Clássica">Mecânica Clássica</option>
+                <option value="Termodinâmica">Termodinâmica</option>
+                <option value="Eletromagnetismo">Eletromagnetismo</option>
+                <option value="Óptica">Óptica e Ondulatória</option>
+                <option value="Quântica">Física Quântica</option>
+                <option value="Relatividade">Relatividade</option>
+                <option value="Partículas">Física de Partículas</option>
+                <option value="Matéria Condensada">Matéria Condensada</option>
+                <option value="Mec. Fluidos">Mecânica dos Fluidos</option>
+                <option value="Astrofísica">Astrofísica e Cosmologia</option>
+                <option value="Nuclear">Física Nuclear</option>
+                <option value="Computacional">Física Computacional</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="fis-note-textarea" placeholder="Escreva sua fórmula, conceito, experimento ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteFis()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="fis-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesFis('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFis('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesFis('fórmula', this)">Fórmulas</button>
+            <button class="notes-filter-btn" onclick="filterNotesFis('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFis('experimento', this)">Experimentos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFis('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="fis-notes-list"></div>
+        </div>
+        <!-- /panel-fis-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-fis-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="hist-medieval--minijogos">⚛️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Física serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Calcule a Força</span>
+              <span class="game-coming-tag">Qual a Lei?</span>
+              <span class="game-coming-tag">Circuito Certo</span>
+              <span class="game-coming-tag">Onda ou Partícula?</span>
+              <span class="game-coming-tag">Quem Descobriu?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-fis-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-fisica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('fisica', 'Física'); });</script>
+  </body>
+</html>

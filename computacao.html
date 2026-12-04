@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ciência da Computação — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="computacao">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: CIÊNCIA DA COMPUTAÇÃO ════ -->
+    <div class="view" id="view-computacao">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Exatas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Computatio</em><br />— a ciência do cômputo.</h1>
+            <p class="mat-hero-desc">Do latim <em>computare</em>, "calcular, contar". O estudo sistemático dos fundamentos teóricos da informação, dos algoritmos e das máquinas que os executam — e das aplicações que transformam o mundo.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~80</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="comp-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabComp('comp-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabComp('comp-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabComp('comp-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabComp('comp-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabComp('comp-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-comp-ramos">
+          <div class="sec-title">Ramos da Ciência da Computação</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--teoria-da-computacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--teoria-da-computacao">📐</span>
+                <div>
+                  <div class="branch-name">Teoria da Computação</div>
+                  <div class="branch-latin">computatio theorica · o que pode ser computado</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda os fundamentos matemáticos da computação — o que pode ou não ser computado, e com que custo. Inclui a teoria dos autômatos, linguagens formais, computabilidade (Turing, Church) e complexidade computacional (P vs. NP). É o alicerce filosófico e matemático de toda a ciência da computação.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Autômatos</span><span class="branch-topic-tag">Linguagens formais</span><span class="branch-topic-tag">Decidibilidade</span><span class="branch-topic-tag">P vs. NP</span><span class="branch-topic-tag">Máquina de Turing</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--algoritmos-e-estruturas-de-dados" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--algoritmos-e-estruturas-de-dados">⚗️</span>
+                <div>
+                  <div class="branch-name">Algoritmos e Estruturas de Dados</div>
+                  <div class="branch-latin">algorithmus · método de resolução sistemática</div>
+                </div>
+              </div>
+              <div class="branch-desc">O coração prático da computação teórica. Estuda como organizar dados (arrays, listas, árvores, grafos, tabelas hash) e como projetar procedimentos eficientes para resolver problemas. Análise de complexidade de tempo e espaço (notação Big-O), ordenação, busca, programação dinâmica e algoritmos gulosos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Big-O</span><span class="branch-topic-tag">Ordenação</span><span class="branch-topic-tag">Árvores</span><span class="branch-topic-tag">Grafos</span><span class="branch-topic-tag">Programação dinâmica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--arquitetura-de-computadores" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--arquitetura-de-computadores">🏗️</span>
+                <div>
+                  <div class="branch-name">Arquitetura de Computadores</div>
+                  <div class="branch-latin">machina — a construção do cômputo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a organização interna das máquinas computacionais — processadores, memória, barramentos, hierarquia de cache, pipeline de instruções e paralelismo. Da arquitetura von Neumann ao RISC moderno, conecta o hardware físico às abstrações de software. Inclui também sistemas embarcados e microarquitetura.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Von Neumann</span><span class="branch-topic-tag">CPU</span><span class="branch-topic-tag">Cache</span><span class="branch-topic-tag">Pipeline</span><span class="branch-topic-tag">RISC · CISC</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--sistemas-operacionais" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--sistemas-operacionais">🖧</span>
+                <div>
+                  <div class="branch-name">Sistemas Operacionais</div>
+                  <div class="branch-latin">systema operandi · gerente de recursos</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o software que media entre hardware e aplicações — gerenciamento de processos, memória, sistema de arquivos e dispositivos. Concorrência, escalonamento, deadlocks, virtualização e segurança são temas centrais. Unix/Linux, Windows e macOS são os sistemas mais estudados.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Processos</span><span class="branch-topic-tag">Memória virtual</span><span class="branch-topic-tag">Escalonamento</span><span class="branch-topic-tag">Deadlock</span><span class="branch-topic-tag">Unix · Linux</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--redes-de-computadores" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--redes-de-computadores">🌐</span>
+                <div>
+                  <div class="branch-name">Redes de Computadores</div>
+                  <div class="branch-latin">retis computatrices · a internet como ciência</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo da comunicação entre sistemas computacionais — protocolos, camadas (modelo OSI e TCP/IP), roteamento, segurança de redes e a arquitetura da Internet. Inclui redes sem fio, redes definidas por software (SDN) e os fundamentos do que torna a Web possível.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">TCP/IP</span><span class="branch-topic-tag">HTTP</span><span class="branch-topic-tag">Roteamento</span><span class="branch-topic-tag">DNS</span><span class="branch-topic-tag">Segurança de redes</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--bancos-de-dados" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--bancos-de-dados">🗄️</span>
+                <div>
+                  <div class="branch-name">Bancos de Dados</div>
+                  <div class="branch-latin">data · organização e consulta de informação</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como armazenar, organizar e recuperar grandes volumes de dados de forma eficiente e confiável. Modelo relacional (Codd, 1970), SQL, normalização, índices, transações ACID e NoSQL são seus temas centrais. Big Data, data warehouses e bancos vetoriais marcam a fronteira contemporânea.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Modelo relacional</span><span class="branch-topic-tag">SQL</span><span class="branch-topic-tag">ACID</span><span class="branch-topic-tag">NoSQL</span><span class="branch-topic-tag">Índices B-tree</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--inteligencia-artificial" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--inteligencia-artificial">🤖</span>
+                <div>
+                  <div class="branch-name">Inteligência Artificial</div>
+                  <div class="branch-latin">intelligentia artificialis · razão simulada</div>
+                </div>
+              </div>
+              <div class="branch-desc">O campo que busca construir sistemas capazes de realizar tarefas que exigiriam inteligência humana. Inclui busca heurística, representação do conhecimento, raciocínio, planejamento e aprendizado de máquina. Subárea de maior crescimento na história da computação, hoje dominada por grandes modelos de linguagem e redes neurais profundas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Busca heurística</span><span class="branch-topic-tag">Aprendizado de máquina</span><span class="branch-topic-tag">Redes neurais</span><span class="branch-topic-tag">NLP</span><span class="branch-topic-tag">Visão computacional</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--seguranca-da-informacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--seguranca-da-informacao">🔐</span>
+                <div>
+                  <div class="branch-name">Segurança da Informação</div>
+                  <div class="branch-latin">cryptographia · sigilo, integridade, disponibilidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como proteger sistemas, redes e dados contra acesso não autorizado, ataques e falhas. Criptografia simétrica e assimétrica, funções de hash, protocolos de autenticação, segurança de aplicações e a disciplina de "hacking ético" compõem o campo. A criptografia moderna é matematicamente profunda — RSA, curvas elípticas, criptografia pós-quântica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Criptografia</span><span class="branch-topic-tag">RSA</span><span class="branch-topic-tag">Hash</span><span class="branch-topic-tag">Autenticação</span><span class="branch-topic-tag">Vulnerabilidades</span></div>
+            </div>
+
+            <div class="branch-card" onclick="goPage('eng-software', 'Engenharia de Software')" style="cursor: pointer">
+              <div class="img-slot" data-img="computacao--engenharia-de-software" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--engenharia-de-software">🧩</span>
+                <div>
+                  <div class="branch-name">Engenharia de Software</div>
+                  <div class="branch-latin">fabrica programmatum · a construção disciplinada</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica princípios de engenharia ao desenvolvimento de software — requisitos, design, implementação, testes e manutenção. Padrões de projeto (GoF), arquitetura de software, metodologias ágeis (Scrum, XP), controle de versão e DevOps são seus temas. Distingue-se da programação pela ênfase em processo, qualidade e escala.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Padrões de projeto</span><span class="branch-topic-tag">Ágil · Scrum</span><span class="branch-topic-tag">Testes</span><span class="branch-topic-tag">DevOps</span><span class="branch-topic-tag">Arquitetura</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--linguagens-de-programacao" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--linguagens-de-programacao">λ</span>
+                <div>
+                  <div class="branch-name">Linguagens de Programação</div>
+                  <div class="branch-latin">lingua machinae · sintaxe, semântica e paradigmas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o design, implementação e teoria das linguagens de programação. Paradigmas imperativo, funcional, orientado a objetos e lógico. Sistemas de tipos, semântica formal, compiladores, interpretadores e o cálculo lambda como fundamento teórico. Cada linguagem é um compromisso entre expressividade, eficiência e segurança.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Paradigmas</span><span class="branch-topic-tag">Tipos</span><span class="branch-topic-tag">Compiladores</span><span class="branch-topic-tag">Cálculo lambda</span><span class="branch-topic-tag">Gramáticas formais</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--computacao-grafica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--computacao-grafica">🖼️</span>
+                <div>
+                  <div class="branch-name">Computação Gráfica</div>
+                  <div class="branch-latin">graphica computata · imagem como cômputo</div>
+                </div>
+              </div>
+              <div class="branch-desc">O estudo da geração, manipulação e representação de imagens por computador. Modelagem 3D, rasterização, ray tracing, shaders, pipeline gráfico e processamento de imagens. Funde matemática (geometria, álgebra linear, análise numérica) e engenharia — essencial em jogos, cinema, medicina e visualização científica.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ray tracing</span><span class="branch-topic-tag">Shaders</span><span class="branch-topic-tag">OpenGL · Vulkan</span><span class="branch-topic-tag">Modelagem 3D</span><span class="branch-topic-tag">Processamento de imagens</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="computacao--computacao-cientifica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="computacao--computacao-cientifica">∑</span>
+                <div>
+                  <div class="branch-name">Computação Científica</div>
+                  <div class="branch-latin">numerica computatio · simulação do mundo</div>
+                </div>
+              </div>
+              <div class="branch-desc">Aplica métodos computacionais para resolver problemas científicos e de engenharia — equações diferenciais parciais, simulações de fluidos, modelagem climática, dinâmica molecular e otimização numérica. Métodos numéricos, análise de erros, computação paralela e álgebra linear computacional são seus pilares.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Métodos numéricos</span><span class="branch-topic-tag">EDPs</span><span class="branch-topic-tag">Simulação</span><span class="branch-topic-tag">Computação paralela</span><span class="branch-topic-tag">HPC</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Teoria da Comp.</span><span class="conn-arrow">→</span><span class="conn-node">Algoritmos</span><span class="conn-arrow">→</span><span class="conn-node root">Eng. de Software</span><span class="conn-arrow">→</span><span class="conn-node">Sistemas Op.</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Linguagens</span><span class="conn-arrow">↔</span><span class="conn-node">Compiladores</span><span class="conn-arrow">→</span><span class="conn-node root">Algoritmos</span><span class="conn-arrow">↔</span><span class="conn-node">IA</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Redes</span><span class="conn-arrow">↔</span><span class="conn-node">Segurança</span><span class="conn-arrow">·</span><span class="conn-node">Bancos de Dados</span><span class="conn-arrow">→</span><span class="conn-node">IA</span><span class="conn-arrow">↔</span><span class="conn-node">Comp. Científica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-comp-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-comp-cronologia">
+          <div class="sec-title">Cronologia da Ciência da Computação</div>
+          <div class="sec-subtitle">Dos fundamentos matemáticos à era dos grandes modelos</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A Ciência da Computação não é mais sobre computadores do que a Astronomia é sobre telescópios."</div>
+            <div class="quote-author">— Edsger W. Dijkstra</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">1936–1945</div>
+              <div class="hist-event">Fundações Teóricas — Turing, Church e o Nascimento da Computação</div>
+              <div class="hist-detail">Alan Turing publica "On Computable Numbers" (1936) e define a Máquina de Turing — modelo abstrato que captura o conceito de algoritmo e delimita o que pode ser computado. Alonzo Church desenvolve o cálculo lambda. Kurt Gödel já havia abalado os fundamentos da matemática com os teoremas de incompletude (1931). Durante a Segunda Guerra, Turing lidera a decifração de Enigma em Bletchley Park. As primeiras máquinas eletrônicas surgem: Colossus (1943) e ENIAC (1945).</div>
+              <div class="hist-names"><span class="hist-name-tag">Turing</span><span class="hist-name-tag">Church</span><span class="hist-name-tag">Gödel</span><span class="hist-name-tag">ENIAC</span><span class="hist-name-tag">Colossus</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1945–1960</div>
+              <div class="hist-event">Von Neumann, Transistores e as Primeiras Linguagens</div>
+              <div class="hist-detail">John von Neumann formula a arquitetura que define os computadores modernos — CPU, memória e programa armazenado no mesmo espaço. Bell Labs inventa o transistor (1947), substituindo as válvulas e tornando viável a miniaturização. As primeiras linguagens de programação surgem: Fortran (1957, IBM/Backus) para cálculo científico e LISP (1958, McCarthy) para IA. Grace Hopper cria o primeiro compilador (1952) e concebe o COBOL.</div>
+              <div class="hist-names"><span class="hist-name-tag">Von Neumann</span><span class="hist-name-tag">Transistor</span><span class="hist-name-tag">Fortran</span><span class="hist-name-tag">LISP</span><span class="hist-name-tag">Grace Hopper</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1960–1970</div>
+              <div class="hist-event">Circuitos Integrados, Unix e a Teoria dos Algoritmos</div>
+              <div class="hist-detail">O circuito integrado (Kilby/Noyce, 1958–59) concentra transistores num chip — início da lei de Moore. A Teoria dos Grafos e da Complexidade toma forma: Cobham e Edmonds definem P e NP informalmente (~1965). Ken Thompson e Dennis Ritchie criam Unix nos Bell Labs (1969) e a linguagem C — fundações que permanecem centrais 50 anos depois. O projeto ARPANET conecta os primeiros nós em 1969.</div>
+              <div class="hist-names"><span class="hist-name-tag">Kilby</span><span class="hist-name-tag">Ken Thompson</span><span class="hist-name-tag">Dennis Ritchie</span><span class="hist-name-tag">Unix</span><span class="hist-name-tag">ARPANET</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1970–1980</div>
+              <div class="hist-event">Modelo Relacional, Complexidade Computacional e Microprocessadores</div>
+              <div class="hist-detail">Edgar Codd publica o modelo relacional de bancos de dados (1970) — base do SQL e de décadas de gestão de dados. Cook e Karp formalizam NP-completude (1971–72), transformando a teoria da complexidade. O microprocessador Intel 4004 (1971) coloca a CPU num único chip. A Xerox PARC inventa a interface gráfica, o mouse e a Ethernet (~1973–75). Knuth publica os volumes de <em>The Art of Computer Programming</em>.</div>
+              <div class="hist-names"><span class="hist-name-tag">Edgar Codd</span><span class="hist-name-tag">Cook</span><span class="hist-name-tag">Karp</span><span class="hist-name-tag">Intel 4004</span><span class="hist-name-tag">Knuth</span><span class="hist-name-tag">Xerox PARC</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1980–1990</div>
+              <div class="hist-event">PC, Internet e Orientação a Objetos</div>
+              <div class="hist-detail">IBM lança o PC (1981) com MS-DOS; Apple lança o Macintosh (1984) com interface gráfica acessível ao público. O protocolo TCP/IP torna-se padrão da ARPANET (1983) — nascimento efetivo da Internet. C++ (Stroustrup) expande C com orientação a objetos. Richard Stallman lança o Projeto GNU (1983) e a licença GPL — origem do movimento de software livre. Donald Knuth inaugura o TeX (1978) e desenvolve análise de algoritmos com rigor matemático.</div>
+              <div class="hist-names"><span class="hist-name-tag">IBM PC</span><span class="hist-name-tag">Macintosh</span><span class="hist-name-tag">TCP/IP</span><span class="hist-name-tag">C++</span><span class="hist-name-tag">Stallman · GNU</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1990–2000</div>
+              <div class="hist-event">World Wide Web, Linux e a Explosão da Internet</div>
+              <div class="hist-detail">Tim Berners-Lee inventa a World Wide Web no CERN (1989–1991) — HTTP, HTML e URLs transformam a Internet em mídia de massa. Linus Torvalds lança o kernel Linux (1991). Java (Sun, 1995) populariza "escreva uma vez, execute em qualquer lugar". Netscape, Amazon, Google e Yahoo surgem. A crise Y2K e a bolha dot-com marcam o fim da década. RSA e criptografia de chave pública tornam-se práticos na Web.</div>
+              <div class="hist-names"><span class="hist-name-tag">Berners-Lee</span><span class="hist-name-tag">Linux</span><span class="hist-name-tag">Java</span><span class="hist-name-tag">Google</span><span class="hist-name-tag">RSA</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2000–2010</div>
+              <div class="hist-event">Web 2.0, Computação em Nuvem e Aprendizado de Máquina</div>
+              <div class="hist-detail">A Web 2.0 transforma usuários em produtores de conteúdo — Wikipedia, YouTube, Facebook, Twitter. Amazon lança AWS (2006) e inventa a nuvem computacional como serviço. MapReduce (Google, 2004) e Hadoop democratizam o Big Data. O iPhone (2007) inaugura a era mobile. Redes neurais convolucionais retornam com força: Geoffrey Hinton e colaboradores mostram que redes profundas superam métodos clássicos em visão computacional.</div>
+              <div class="hist-names"><span class="hist-name-tag">AWS</span><span class="hist-name-tag">MapReduce</span><span class="hist-name-tag">iPhone</span><span class="hist-name-tag">Hinton</span><span class="hist-name-tag">Wikipedia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2010–2020</div>
+              <div class="hist-event">Deep Learning, Nuvem Ubíqua e Contêineres</div>
+              <div class="hist-detail">AlexNet (Krizhevsky, Hinton, 2012) vence o ImageNet por margem histórica e dispara a era do Deep Learning. TensorFlow (Google, 2015) e PyTorch (Facebook, 2016) democratizam redes neurais. Docker (2013) e Kubernetes (2014) revolucionam o deploy de software. Transformers (Vaswani et al., "Attention Is All You Need", 2017) refundam o NLP. AlphaGo derrota campeões humanos no Go (2016). Computação quântica passa de teoria a experimentos físicos.</div>
+              <div class="hist-names"><span class="hist-name-tag">AlexNet</span><span class="hist-name-tag">TensorFlow</span><span class="hist-name-tag">Docker</span><span class="hist-name-tag">Transformers</span><span class="hist-name-tag">AlphaGo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">2020 – Presente</div>
+              <div class="hist-event">Grandes Modelos de Linguagem, IA Generativa e Computação Quântica</div>
+              <div class="hist-detail">GPT-3 (OpenAI, 2020) demonstra que modelos de linguagem de grande escala emergem capacidades imprevistas. ChatGPT (2022) atinge 100 milhões de usuários em 2 meses — a adoção mais rápida de uma tecnologia na história. Modelos de difusão (DALL-E, Stable Diffusion) transformam geração de imagens. A corrida por chips de IA (NVIDIA, TPUs) remodela a indústria de semicondutores. A computação quântica avança com processadores de 100+ qubits.</div>
+              <div class="hist-names"><span class="hist-name-tag">GPT-3</span><span class="hist-name-tag">ChatGPT</span><span class="hist-name-tag">Diffusion Models</span><span class="hist-name-tag">NVIDIA</span><span class="hist-name-tag">Computação quântica</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Qualquer problema suficientemente difícil de computação é indistinguível da magia."</div>
+            <div class="quote-author">— Arthur C. Clarke (adaptado)</div>
+          </div>
+        </div>
+        <!-- /panel-comp-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-comp-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Programas devem ser escritos para as pessoas lerem, e apenas incidentalmente para as máquinas executarem."</div>
+            <div class="quote-author">— Harold Abelson &amp; Gerald Jay Sussman, <em>SICP</em>, 1984</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Knuth</div>
+              <div class="ref-info">
+                <div class="ref-title">The Art of Computer Programming (Vol. 1–4)</div>
+                <div class="ref-author">Donald E. Knuth · 1968–2022 · Addison-Wesley</div>
+                <div class="ref-note">A obra magna da ciência da computação. Knuth trata algoritmos e estruturas de dados com rigor matemático total — análise assintótica, combinatória, teoria dos números aplicada. Bill Gates disse que quem termina os quatro volumes "deve me mandar um currículo". Um monumento em construção há mais de 50 anos.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">CLRS</div>
+              <div class="ref-info">
+                <div class="ref-title">Introduction to Algorithms</div>
+                <div class="ref-author">Cormen, Leiserson, Rivest, Stein · 4ª ed. 2022 · MIT Press</div>
+                <div class="ref-note">O livro-texto padrão de algoritmos em universidades de todo o mundo. Cobre ordenação, estruturas de dados, grafos, programação dinâmica, algoritmos gulosos, complexidade e criptografia com precisão e completude. Rigoroso sem ser inacessível — o ponto de entrada obrigatório para qualquer cientista da computação.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">SICP</div>
+              <div class="ref-info">
+                <div class="ref-title">Structure and Interpretation of Computer Programs</div>
+                <div class="ref-author">Abelson &amp; Sussman · 2ª ed. 1996 · MIT Press</div>
+                <div class="ref-note">O livro que mais influenciou como programadores pensam. Usando Scheme (Lisp), ensina abstração, recursão, estado, streams e interpretadores. Disponível gratuitamente online. Geração inteira de hackers e cientistas formada por este texto — considerado por muitos o melhor livro já escrito sobre programação.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Sipser</div>
+              <div class="ref-info">
+                <div class="ref-title">Introduction to the Theory of Computation</div>
+                <div class="ref-author">Michael Sipser · 3ª ed. 2012 · Cengage Learning</div>
+                <div class="ref-note">A introdução mais clara à teoria da computação — autômatos, linguagens formais, computabilidade e complexidade. Explica com elegância por que certos problemas são indecidíveis e o que significa P = NP. Escrito para ser compreendido, não apenas consultado. Ponto de partida ideal para a teoria.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Tanenbaum</div>
+              <div class="ref-info">
+                <div class="ref-title">Modern Operating Systems / Computer Networks</div>
+                <div class="ref-author">Andrew S. Tanenbaum · 4ª/5ª ed. · Pearson</div>
+                <div class="ref-note">Os dois grandes textos de Tanenbaum definem como sistemas operacionais e redes são ensinados há décadas. Claros, completos e atualizados, cobrem desde os fundamentos históricos aos problemas atuais de virtualização, contêineres e protocolos modernos. Minix, criado por Tanenbaum como ferramenta educacional, inspirou Linus Torvalds a criar o Linux.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Goodfellow</div>
+              <div class="ref-info">
+                <div class="ref-title">Deep Learning</div>
+                <div class="ref-author">Goodfellow, Bengio &amp; Courville · 2016 · MIT Press</div>
+                <div class="ref-note">O texto de referência do aprendizado profundo — cobre redes convolucionais, recorrentes, mecanismos de atenção, regularização e otimização com rigor matemático. Disponível gratuitamente online. Escrito pelos pesquisadores que moldaram o campo durante a revolução do Deep Learning dos anos 2010. Pré-Transformers mas ainda fundamental.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-comp-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-comp-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="comp-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="definição">Definição</option>
+                <option value="algoritmo">Algoritmo</option>
+                <option value="conceito">Conceito</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="comp-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Teoria da Computação">Teoria da Computação</option>
+                <option value="Algoritmos">Algoritmos e Estruturas de Dados</option>
+                <option value="Arquitetura">Arquitetura de Computadores</option>
+                <option value="Sistemas Operacionais">Sistemas Operacionais</option>
+                <option value="Redes">Redes de Computadores</option>
+                <option value="Bancos de Dados">Bancos de Dados</option>
+                <option value="IA">Inteligência Artificial</option>
+                <option value="Segurança">Segurança da Informação</option>
+                <option value="Engenharia de Software">Engenharia de Software</option>
+                <option value="Linguagens">Linguagens de Programação</option>
+                <option value="Computação Gráfica">Computação Gráfica</option>
+                <option value="Computação Científica">Computação Científica</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="comp-note-textarea" placeholder="Escreva sua anotação, definição, algoritmo ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteComp()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="comp-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesComp('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesComp('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesComp('definição', this)">Definições</button>
+            <button class="notes-filter-btn" onclick="filterNotesComp('algoritmo', this)">Algoritmos</button>
+            <button class="notes-filter-btn" onclick="filterNotesComp('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesComp('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="comp-notes-list"></div>
+        </div>
+        <!-- /panel-comp-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-comp-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="psicologia--minijogos">💻</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Ciência da Computação serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Trace o Algoritmo</span>
+              <span class="game-coming-tag">Big-O Quiz</span>
+              <span class="game-coming-tag">Monte a Rede</span>
+              <span class="game-coming-tag">Decifre o Código</span>
+              <span class="game-coming-tag">Ordene os Bits</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-comp-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-computacao -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('computacao', 'Ciência da Computação'); });</script>
+  </body>
+</html>

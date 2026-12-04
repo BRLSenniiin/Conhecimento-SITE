@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filosofia — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="filosofia">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: FILOSOFIA ════ -->
+    <div class="view" id="view-filosofia">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Ciências Humanas · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Philosophia</em><br />— amor pela sabedoria.</h1>
+            <p class="mat-hero-desc">Do grego φιλεῖν (phileîn), "amar" + σοφία (sophía), "sabedoria". A investigação racional das questões mais fundamentais — o que existe, o que podemos conhecer, o que devemos fazer e o que é belo. A mãe de todas as ciências e a disciplina que questiona seus próprios fundamentos.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~2600</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="fil-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabFil('fil-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabFil('fil-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabFil('fil-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabFil('fil-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabFil('fil-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-fil-ramos">
+          <div class="sec-title">Ramos da Filosofia</div>
+          <div class="sec-subtitle">Principais divisões e suas perguntas fundamentais</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--metafisica-e-ontologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--metafisica-e-ontologia">🌌</span>
+                <div>
+                  <div class="branch-name">Metafísica e Ontologia</div>
+                  <div class="branch-latin">meta ta physika · além da física</div>
+                </div>
+              </div>
+              <div class="branch-desc">A investigação do que existe e de sua natureza mais fundamental. Ontologia pergunta: o que há? Que tipos de entidades existem — objetos físicos, propriedades, relações, números, mentes, possibilidades? A metafísica trata do ser em geral: substância, identidade, causalidade, espaço, tempo, livre-arbítrio e necessidade. De Aristóteles a Heidegger, é o coração da tradição filosófica — e o campo que mais desafia o senso comum.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ser e existência</span><span class="branch-topic-tag">Substância</span><span class="branch-topic-tag">Causalidade</span><span class="branch-topic-tag">Livre-arbítrio</span><span class="branch-topic-tag">Identidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--epistemologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--epistemologia">🔍</span>
+                <div>
+                  <div class="branch-name">Epistemologia</div>
+                  <div class="branch-latin">episteme · o que podemos conhecer</div>
+                </div>
+              </div>
+              <div class="branch-desc">A teoria do conhecimento — o que é conhecimento, como o adquirimos e quais são seus limites. O tripartite tradicional (JTB): conhecimento é crença verdadeira justificada. Gettier (1963) refutou esta análise com contraexemplos em três parágrafos. Racionalismo (Descartes, Leibniz, Spinoza) vs. empirismo (Locke, Hume, Berkeley) é a grande disputa histórica. Ceticismo, fundacionalismo, coerentismo e reliabilismo são as respostas modernas ao problema do conhecimento.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Conhecimento JTB</span><span class="branch-topic-tag">Ceticismo</span><span class="branch-topic-tag">Racionalismo</span><span class="branch-topic-tag">Empirismo</span><span class="branch-topic-tag">Problema de Gettier</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--etica-e-filosofia-moral" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--etica-e-filosofia-moral">⚖️</span>
+                <div>
+                  <div class="branch-name">Ética e Filosofia Moral</div>
+                  <div class="branch-latin">ethos · como devemos viver</div>
+                </div>
+              </div>
+              <div class="branch-desc">A investigação do que é moralmente certo, bom e justo. As três grandes tradições: consequencialismo (o que importa são as consequências — utilitarismo de Bentham e Mill), deontologia (há deveres e regras absolutas — imperativo categórico de Kant) e ética das virtudes (o que importa é o caráter — Aristóteles, MacIntyre). Metaética pergunta: as proposições morais são objetivamente verdadeiras? O que significa "bom"?</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Utilitarismo</span><span class="branch-topic-tag">Imperativo categórico</span><span class="branch-topic-tag">Virtudes</span><span class="branch-topic-tag">Metaética</span><span class="branch-topic-tag">Dilema do bonde</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-politica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-politica">🏛️</span>
+                <div>
+                  <div class="branch-name">Filosofia Política</div>
+                  <div class="branch-latin">polis · o justo ordenamento da cidade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga as questões normativas do poder e da organização política — legitimidade do Estado, justiça, liberdade, igualdade e autoridade. Hobbes, Locke e Rousseau fundam o contratualismo moderno. Rawls (<em>Uma Teoria da Justiça</em>, 1971) domina o debate contemporâneo. Nozick responde com o libertarismo. Habermas propõe ética do discurso. Marx e Engels oferecem a crítica mais radical das estruturas capitalistas. O feminismo e o pós-colonialismo expandem as questões de justiça.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Contrato social</span><span class="branch-topic-tag">Justiça</span><span class="branch-topic-tag">Liberdade</span><span class="branch-topic-tag">Rawls</span><span class="branch-topic-tag">Legitimidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-da-mente" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-da-mente">🧠</span>
+                <div>
+                  <div class="branch-name">Filosofia da Mente</div>
+                  <div class="branch-latin">anima · o que é a consciência</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga a natureza da mente, da consciência e da relação mente-corpo. O "problema difícil da consciência" (Chalmers): por que há algo que é como ser um ser consciente? Funcionalismo, fisicalismo eliminativo, dualismo, panpsiquismo e enactivismo são as posições em jogo. A IA e as neurociências tornam este campo urgente: máquinas podem ser conscientes? O que é uma experiência subjetiva? Qualia, intencionidade e a sala chinesa de Searle são seus experimentos mentais centrais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Consciência</span><span class="branch-topic-tag">Qualia</span><span class="branch-topic-tag">Problema difícil</span><span class="branch-topic-tag">Dualismo</span><span class="branch-topic-tag">Sala chinesa</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-da-ciencia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-da-ciencia">🔬</span>
+                <div>
+                  <div class="branch-name">Filosofia da Ciência</div>
+                  <div class="branch-latin">scientia · os fundamentos do conhecimento científico</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga a natureza, os métodos e os limites da ciência. O problema da demarcação (Popper): o que distingue ciência de pseudociência? A falsificabilidade como critério. Kuhn: a ciência progride por revoluções de paradigma, não acumulação linear. Lakatos: programas de pesquisa. Feyerabend: "anything goes". O problema da indução (Hume), a subdeterminação e o realismo científico vs. instrumentalismo completam o quadro de debates.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Falsificabilidade</span><span class="branch-topic-tag">Paradigma</span><span class="branch-topic-tag">Kuhn</span><span class="branch-topic-tag">Popper</span><span class="branch-topic-tag">Realismo científico</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-da-linguagem" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-da-linguagem">🗣️</span>
+                <div>
+                  <div class="branch-name">Filosofia da Linguagem</div>
+                  <div class="branch-latin">logos · sentido, referência e uso</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga como a linguagem funciona — como palavras e frases têm significado, como se referem ao mundo e como o uso molda o sentido. Frege distingue sentido (Sinn) e referência (Bedeutung). Russell analisa descrições definidas. Wittgenstein precoce: a linguagem pinta fatos; tardio: o significado é o uso, os jogos de linguagem. Austin e Searle desenvolvem a teoria dos atos de fala. A virada linguística tornou a filosofia da linguagem o coração da filosofia analítica do séc. XX.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Sentido e referência</span><span class="branch-topic-tag">Frege</span><span class="branch-topic-tag">Jogos de linguagem</span><span class="branch-topic-tag">Atos de fala</span><span class="branch-topic-tag">Wittgenstein</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--estetica-e-filosofia-da-arte" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--estetica-e-filosofia-da-arte">🎨</span>
+                <div>
+                  <div class="branch-name">Estética e Filosofia da Arte</div>
+                  <div class="branch-latin">aisthesis · percepção e beleza</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga a natureza da beleza, do sublime, da experiência estética e da arte. O que torna algo belo? A beleza é objetiva ou subjetiva? O que é arte — e o que diferencia arte de não-arte? Kant distingue o belo (interesse desinteressado) do sublime (o que ultrapassa a compreensão). Hegel trata a arte como expressão do Espírito. Danto e Dickie propõem teorias institucionais: arte é o que o "mundo da arte" reconhece como tal — incluindo o mictório de Duchamp.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Beleza</span><span class="branch-topic-tag">Sublime</span><span class="branch-topic-tag">Kant estético</span><span class="branch-topic-tag">Teoria institucional</span><span class="branch-topic-tag">Arte conceitual</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-do-tempo-e-da-causalidade" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-do-tempo-e-da-causalidade">🕐</span>
+                <div>
+                  <div class="branch-name">Filosofia do Tempo e da Causalidade</div>
+                  <div class="branch-latin">chronos · a natureza do tempo e das causas</div>
+                </div>
+              </div>
+              <div class="branch-desc">O tempo é real ou ilusório? O presente tem um status ontológico especial (presentismo) ou passado, presente e futuro existem igualmente (eternalismo / bloco universo)? McTaggart distingue a série-A (passado/presente/futuro) da série-B (antes/depois) e argumenta que o tempo é irreal. A causalidade é regularidade (Hume), necessidade (Kripke) ou manipulabilidade (Woodward)? A física relativística e quântica tornam estas questões empiricamente relevantes.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Presentismo</span><span class="branch-topic-tag">Bloco universo</span><span class="branch-topic-tag">McTaggart</span><span class="branch-topic-tag">Causalidade</span><span class="branch-topic-tag">Seta do tempo</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-continental" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-continental">🌍</span>
+                <div>
+                  <div class="branch-name">Filosofia Continental</div>
+                  <div class="branch-latin">continentalis · a tradição europeia do séc. XX</div>
+                </div>
+              </div>
+              <div class="branch-desc">Tradição filosófica europeia que se distingue da analítica pela ênfase na experiência vivida, na história, na linguagem e nas estruturas de poder. Fenomenologia (Husserl, Heidegger, Merleau-Ponty) investiga a estrutura da experiência consciente. Existencialismo (Sartre, Camus, Beauvoir) centra-se na liberdade e responsabilidade humanas. Estruturalismo (Lévi-Strauss, Saussure) e pós-estruturalismo (Derrida, Foucault) analisam as estruturas que organizam cultura, poder e discurso.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Fenomenologia</span><span class="branch-topic-tag">Existencialismo</span><span class="branch-topic-tag">Heidegger</span><span class="branch-topic-tag">Foucault</span><span class="branch-topic-tag">Desconstrução</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--pragmatismo-e-filosofia-analitica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--pragmatismo-e-filosofia-analitica">🔧</span>
+                <div>
+                  <div class="branch-name">Pragmatismo e Filosofia Analítica</div>
+                  <div class="branch-latin">pragma · a ação como critério de verdade</div>
+                </div>
+              </div>
+              <div class="branch-desc">O pragmatismo americano (Peirce, James, Dewey) define verdade pelo que funciona na prática e pelo que faz diferença na experiência. A filosofia analítica (Russell, Moore, Wittgenstein, Frege) privilegia a análise lógica da linguagem como método filosófico e dominou a filosofia anglófona do séc. XX. Quine, Davidson, Putnam e Kripke são seus grandes nomes pós-guerra. A metafilosofia analítica questiona os métodos e objetivos da filosofia como disciplina.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Pragmatismo</span><span class="branch-topic-tag">Peirce</span><span class="branch-topic-tag">Análise lógica</span><span class="branch-topic-tag">Quine</span><span class="branch-topic-tag">Kripke</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="filosofia--filosofia-da-tecnologia-e-etica-da-ia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="filosofia--filosofia-da-tecnologia-e-etica-da-ia">🤖</span>
+                <div>
+                  <div class="branch-name">Filosofia da Tecnologia e Ética da IA</div>
+                  <div class="branch-latin">techne + ethos · o humano diante da máquina</div>
+                </div>
+              </div>
+              <div class="branch-desc">Campo emergente que investiga a natureza da tecnologia e suas implicações éticas, políticas e ontológicas. Heidegger alertou que a tecnologia moderna não é neutra — revela o mundo como "fundo de reserva" a ser explorado. Jonas propõe a "ética da responsabilidade" para tecnologias de impacto de longo prazo. A ética da IA — viés algorítmico, privacidade, armas autônomas, alinhamento de IA e impacto no trabalho — tornou-se urgência filosófica e política do séc. XXI.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Heidegger e tecnologia</span><span class="branch-topic-tag">Ética da IA</span><span class="branch-topic-tag">Alinhamento</span><span class="branch-topic-tag">Viés algorítmico</span><span class="branch-topic-tag">Jonas</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Metafísica</span><span class="conn-arrow">↔</span><span class="conn-node root">Epistemologia</span><span class="conn-arrow">→</span><span class="conn-node">Fil. Ciência</span><span class="conn-arrow">↔</span><span class="conn-node">Fil. Linguagem</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Ética</span><span class="conn-arrow">↔</span><span class="conn-node">Fil. Política</span><span class="conn-arrow">·</span><span class="conn-node root">Fil. Mente</span><span class="conn-arrow">↔</span><span class="conn-node">Fil. IA</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Continental</span><span class="conn-arrow">↔</span><span class="conn-node">Analítica</span><span class="conn-arrow">·</span><span class="conn-node">Estética</span><span class="conn-arrow">↔</span><span class="conn-node">Fil. Tempo</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-fil-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-fil-cronologia">
+          <div class="sec-title">Cronologia da Filosofia</div>
+          <div class="sec-subtitle">Dos pré-socráticos à filosofia da IA</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A filosofia começa com o espanto." </div>
+            <div class="quote-author">— Aristóteles, <em>Metafísica</em></div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. VI–V a.C.</div>
+              <div class="hist-event">Os Pré-Socráticos — A Natureza como Problema Racional</div>
+              <div class="hist-detail">Tales de Mileto (~624–546 a.C.) é o primeiro a buscar uma explicação natural, não mitológica, para o cosmos — a água como princípio de tudo. Anaximandro propõe o ápeiron (o ilimitado). Anaxímenes, o ar. Heráclito: tudo flui, o logos governa a mudança. Parmênides: o ser é uno, imóvel e eterno — a mudança é ilusória. Zenão de Eleia cria paradoxos para defender Parmênides. Demócrito propõe os átomos e o vazio como fundamento de tudo (~460 a.C.). Esta geração inventa a filosofia como busca racional de princípios universais.</div>
+              <div class="hist-names"><span class="hist-name-tag">Tales</span><span class="hist-name-tag">Heráclito</span><span class="hist-name-tag">Parmênides</span><span class="hist-name-tag">Demócrito</span><span class="hist-name-tag">Zenão</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. V–IV a.C.</div>
+              <div class="hist-event">Sócrates, Platão e Aristóteles — O Ápice Grego</div>
+              <div class="hist-detail">Sócrates (~470–399 a.C.) desvia a filosofia da natureza para a ética e o autoconhecimento — "Conhece-te a ti mesmo". Seu método dialético (a ironia e a maiêutica) questiona certezas e expõe ignorância. Condenado à morte por impiedade, torna-se o mártir filosófico por excelência. Platão desenvolve a teoria das Formas — os objetos sensíveis são cópias imperfeitas de Formas eternas e imutáveis. Aristóteles sistematiza lógica, metafísica, ética, política, física e biologia — construindo o primeiro sistema filosófico completo da história.</div>
+              <div class="hist-names"><span class="hist-name-tag">Sócrates</span><span class="hist-name-tag">Platão</span><span class="hist-name-tag">Aristóteles</span><span class="hist-name-tag">Teoria das Formas</span><span class="hist-name-tag">Apologia</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. IV a.C. – séc. V d.C.</div>
+              <div class="hist-event">Helenismo, Roma e o Encontro com o Cristianismo</div>
+              <div class="hist-detail">As escolas helenísticas buscam a paz da alma: Epicuro (o prazer moderado e a amizade como vida boa), os estoicos (Zenão de Cítio, Marco Aurélio, Epicteto — viver segundo a razão e a natureza), os céticos (Pirro — suspender o juízo). Plotino (~204–270 d.C.) funda o neoplatonismo — o Uno como princípio transcendente de tudo. Agostinho sintetiza Platão e o Cristianismo (~400 d.C.). Tomás de Aquino sintetiza Aristóteles e o Catolicismo (~1270 d.C.) — a escolástica medieval.</div>
+              <div class="hist-names"><span class="hist-name-tag">Epicuro</span><span class="hist-name-tag">Marco Aurélio</span><span class="hist-name-tag">Plotino</span><span class="hist-name-tag">Agostinho</span><span class="hist-name-tag">Tomás de Aquino</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVII</div>
+              <div class="hist-event">Descartes, Spinoza, Leibniz — O Racionalismo</div>
+              <div class="hist-detail">Descartes (<em>Meditações</em>, 1641) inaugura a filosofia moderna com a dúvida metódica — duvida de tudo até chegar ao cogito ("penso, logo existo") e reconstrói o conhecimento sobre fundamentos seguros. Propõe o dualismo mente-corpo — res cogitans e res extensa. Spinoza refuta o dualismo com o monismo — Deus e Natureza são uma única substância infinita; tudo segue por necessidade geométrica (<em>Ética</em>, 1677). Leibniz propõe as mônadas, a harmonia pré-estabelecida e o melhor dos mundos possíveis.</div>
+              <div class="hist-names"><span class="hist-name-tag">Descartes</span><span class="hist-name-tag">Spinoza</span><span class="hist-name-tag">Leibniz</span><span class="hist-name-tag">Cogito</span><span class="hist-name-tag">Dualismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVII–XVIII</div>
+              <div class="hist-event">Locke, Berkeley, Hume — O Empirismo Britânico</div>
+              <div class="hist-detail">Locke (<em>Ensaio sobre o Entendimento Humano</em>, 1689) argumenta que toda ideia vem da experiência — a mente nasce como tabula rasa. Berkeley radicaliza: existir é ser percebido (<em>esse est percipi</em>) — o mundo material só existe como percepção. Hume (<em>Tratado da Natureza Humana</em>, 1739) questiona a causalidade (só vemos sequência, não necessidade), a identidade pessoal e os fundamentos da indução. Hume acorda Kant do "sono dogmático". Juntos, fundaram o empirismo e determinaram os limites do racionalismo.</div>
+              <div class="hist-names"><span class="hist-name-tag">Locke</span><span class="hist-name-tag">Berkeley</span><span class="hist-name-tag">Hume</span><span class="hist-name-tag">Tabula rasa</span><span class="hist-name-tag">Problema da indução</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XVIII–XIX</div>
+              <div class="hist-event">Kant, Hegel e o Idealismo Alemão</div>
+              <div class="hist-detail">Kant (<em>Crítica da Razão Pura</em>, 1781) opera a "revolução copernicana" da filosofia: não é a mente que se conforma ao mundo, mas o mundo (como experiência possível) que se conforma às estruturas da mente — espaço, tempo e categorias são formas a priori da intuição e do entendimento. O imperativo categórico funda a ética. Hegel (<em>Fenomenologia do Espírito</em>, 1807) propõe a dialética histórica — tese, antítese, síntese — e o Espírito Absoluto realizando-se na história. Marx inverte Hegel: não é a ideia que move a história, mas as relações materiais de produção.</div>
+              <div class="hist-names"><span class="hist-name-tag">Kant</span><span class="hist-name-tag">Hegel</span><span class="hist-name-tag">Schopenhauer</span><span class="hist-name-tag">Marx</span><span class="hist-name-tag">Imperativo categórico</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XIX – início séc. XX</div>
+              <div class="hist-event">Nietzsche, Pragmatismo e a Virada Analítica</div>
+              <div class="hist-detail">Nietzsche anuncia a "morte de Deus" e propõe a transvaloração de todos os valores — a vontade de poder, o eterno retorno e o super-homem como ideais afirmativos. Kierkegaard funda o existencialismo com a ênfase na escolha e no salto de fé. O pragmatismo americano (Peirce, James, Dewey) define verdade pelo que funciona. Frege e Russell inauguram a filosofia analítica com a análise lógica da linguagem. Husserl funda a fenomenologia (~1900) — retorno às "coisas mesmas" da experiência consciente.</div>
+              <div class="hist-names"><span class="hist-name-tag">Nietzsche</span><span class="hist-name-tag">Kierkegaard</span><span class="hist-name-tag">Peirce</span><span class="hist-name-tag">William James</span><span class="hist-name-tag">Husserl</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. XX</div>
+              <div class="hist-event">Heidegger, Wittgenstein, Sartre e as Grandes Rupturas</div>
+              <div class="hist-detail">Heidegger (<em>Ser e Tempo</em>, 1927) pergunta pelo sentido do ser e analisa o Dasein (ser-aí) como ser-no-mundo. Wittgenstein escreve dois tratados radicalmente diferentes — o <em>Tractatus</em> (1921) e as <em>Investigações Filosóficas</em> (1953). Sartre proclama "a existência precede a essência" — somos condenados à liberdade. Simone de Beauvoir aplica o existencialismo ao feminismo. Popper, Kuhn e Lakatos debatem a demarcação científica. Rawls publica <em>Uma Teoria da Justiça</em> (1971). Foucault analisa poder, discurso e genealogia das instituições.</div>
+              <div class="hist-names"><span class="hist-name-tag">Heidegger</span><span class="hist-name-tag">Wittgenstein</span><span class="hist-name-tag">Sartre</span><span class="hist-name-tag">Beauvoir</span><span class="hist-name-tag">Foucault</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1970 – Presente</div>
+              <div class="hist-event">Filosofia Analítica Contemporânea e as Novas Questões</div>
+              <div class="hist-detail">Kripke (<em>Naming and Necessity</em>, 1980) ressuscita o essencialismo com a teoria da referência direta e os mundos possíveis. Chalmers formula o "problema difícil da consciência" (1995). Peter Singer expande a ética às consequências globais — pobreza extrema, direitos dos animais, ética efetiva. Parfit investiga identidade pessoal e razões para agir. A filosofia da IA emerge como campo urgente — Nick Bostrom e o risco existencial da superinteligência. O movimento do "altruísmo efetivo" aplica raciocínio filosófico às decisões práticas de maior impacto.</div>
+              <div class="hist-names"><span class="hist-name-tag">Kripke</span><span class="hist-name-tag">Chalmers</span><span class="hist-name-tag">Peter Singer</span><span class="hist-name-tag">Parfit</span><span class="hist-name-tag">Bostrom</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"O espanto é o sentimento do filósofo; a filosofia não começa de outra maneira."</div>
+            <div class="quote-author">— Platão, <em>Teeteto</em></div>
+          </div>
+        </div>
+        <!-- /panel-fil-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-fil-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Toda a filosofia ocidental é uma série de notas de rodapé a Platão."</div>
+            <div class="quote-author">— Alfred North Whitehead, <em>Process and Reality</em>, 1929</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Platão</div>
+              <div class="ref-info">
+                <div class="ref-title">Diálogos (Apologia, República, Fédon, Banquete, Mênon)</div>
+                <div class="ref-author">Platão · séc. IV a.C. · (várias edições modernas)</div>
+                <div class="ref-note">Os textos fundadores da filosofia ocidental. A <em>Apologia</em> apresenta o Sócrates histórico diante da morte. A <em>República</em> é o maior tratado de filosofia política e epistemologia da Antiguidade. O <em>Fédon</em> trata da imortalidade. O <em>Banquete</em> investiga o amor. O <em>Mênon</em> a virtude e o conhecimento. Whitehead tinha razão — ler Platão é encontrar quase todos os problemas filosóficos em sua formulação mais bela.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Kant</div>
+              <div class="ref-info">
+                <div class="ref-title">Crítica da Razão Pura</div>
+                <div class="ref-author">Immanuel Kant · 1781 (2ª ed. 1787) · Johann Friedrich Hartknoch</div>
+                <div class="ref-note">O livro mais importante da filosofia moderna — e o mais difícil. Kant investiga os limites e condições do conhecimento humano: o que podemos conhecer, como o conhecemos e o que está além do alcance da razão teórica. A distinção analítico/sintético, a priori/a posteriori, fenômeno/nômeno e as antinomias da razão pura transformaram a filosofia. A <em>Fundamentação da Metafísica dos Costumes</em> (1785) é mais acessível e apresenta o imperativo categórico.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Wittgenstein</div>
+              <div class="ref-info">
+                <div class="ref-title">Investigações Filosóficas</div>
+                <div class="ref-author">Ludwig Wittgenstein · 1953 (póstumo) · Blackwell</div>
+                <div class="ref-note">O livro mais influente da filosofia analítica do séc. XX. Wittgenstein abandona o <em>Tractatus</em> e argumenta que a maioria dos problemas filosóficos são confusões linguísticas — surgem quando a linguagem "vai de férias". O significado é o uso; os jogos de linguagem; os parecidos de família; seguir uma regra — cada um desses conceitos transformou a filosofia da linguagem, da mente e da matemática. Leitura exigente mas insubstituível.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Nagel</div>
+              <div class="ref-info">
+                <div class="ref-title">O que É Tudo Isso? Uma Brevíssima Introdução à Filosofia</div>
+                <div class="ref-author">Thomas Nagel · 1987 · Oxford University Press</div>
+                <div class="ref-note">A melhor introdução à filosofia já escrita — menos de 100 páginas que cobrem conhecimento, mente, livre-arbítrio, ética, justiça e morte com clareza modelar. Nagel não simplifica — apresenta os problemas genuínos com honestidade intelectual. Qualquer pessoa que queira entender por que a filosofia importa e o que ela faz deve começar aqui. O artigo "What Is It Like to Be a Bat?" (1974) é igualmente essencial para a filosofia da mente.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Russell</div>
+              <div class="ref-info">
+                <div class="ref-title">Os Problemas da Filosofia</div>
+                <div class="ref-author">Bertrand Russell · 1912 · Home University Library</div>
+                <div class="ref-note">Introdução à filosofia escrita por um dos maiores filósofos do séc. XX — clara, rigorosa e elegante. Russell examina o problema da matéria, a natureza da percepção, a indução, o conhecimento a priori, a verdade e os limites do conhecimento filosófico. Curto, brilhante e acessível — modelo de clareza filosófica. Gratuito em domínio público e ainda o melhor ponto de entrada para a epistemologia analítica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Singer</div>
+              <div class="ref-info">
+                <div class="ref-title">Ética Prática</div>
+                <div class="ref-author">Peter Singer · 1979 · Cambridge University Press</div>
+                <div class="ref-note">O livro de ética mais influente da segunda metade do séc. XX. Singer aplica o utilitarismo de preferências a questões concretas — pobreza e obrigação de ajudar, direitos dos animais, aborto, eutanásia e meio ambiente. Polêmico e rigoroso — força o leitor a confrontar as consequências reais de suas convicções morais. Fundamento do movimento de "altruísmo efetivo" e da ética dos direitos dos animais. Impossível de ignorar.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-fil-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-fil-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="fil-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="argumento">Argumento</option>
+                <option value="filósofo">Filósofo</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="fil-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Metafísica">Metafísica e Ontologia</option>
+                <option value="Epistemologia">Epistemologia</option>
+                <option value="Ética">Ética e Filosofia Moral</option>
+                <option value="Fil. Política">Filosofia Política</option>
+                <option value="Fil. Mente">Filosofia da Mente</option>
+                <option value="Fil. Ciência">Filosofia da Ciência</option>
+                <option value="Fil. Linguagem">Filosofia da Linguagem</option>
+                <option value="Estética">Estética e Filosofia da Arte</option>
+                <option value="Fil. Tempo">Filosofia do Tempo e Causalidade</option>
+                <option value="Continental">Filosofia Continental</option>
+                <option value="Analítica">Pragmatismo e Filosofia Analítica</option>
+                <option value="Fil. IA">Filosofia da Tecnologia e IA</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="fil-note-textarea" placeholder="Escreva sua anotação sobre conceito, argumento, filósofo ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteFil()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="fil-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesFil('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFil('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesFil('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFil('argumento', this)">Argumentos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFil('filósofo', this)">Filósofos</button>
+            <button class="notes-filter-btn" onclick="filterNotesFil('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="fil-notes-list"></div>
+        </div>
+        <!-- /panel-fil-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-fil-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="robotica--minijogos">🦉</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Filosofia serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Quem Disse Isso?</span>
+              <span class="game-coming-tag">Válido ou Inválido?</span>
+              <span class="game-coming-tag">Escola Filosófica</span>
+              <span class="game-coming-tag">Experimento Mental</span>
+              <span class="game-coming-tag">Falácia ou Argumento?</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-fil-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-filosofia -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('filosofia', 'Filosofia'); });</script>
+  </body>
+</html>

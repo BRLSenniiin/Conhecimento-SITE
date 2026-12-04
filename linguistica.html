@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linguística — SCIENTIA</title>
+    <link rel="icon" href="Images/Icon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <!-- fontes dos temas por matéria -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Crimson+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Fraunces:wght@400;700&family=Nunito:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Marcellus&family=Lora:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Josefin+Sans:wght@400;700&family=Work+Sans:wght@400;700&family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@400;700&family=IBM+Plex+Sans:wght@400;700&family=IBM+Plex+Mono:wght@400;700&family=Syne:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Roboto+Mono:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;700&family=DM+Mono:wght@400;500&family=Abril+Fatface&family=Spectral:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&family=Rajdhani:wght@400;700&family=Exo+2:wght@400;700&family=Share+Tech+Mono&family=Oswald:wght@400;700&family=Roboto+Slab:wght@400;700&family=Chakra+Petch:wght@400;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&family=Cinzel:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Vollkorn:wght@400;700&family=EB+Garamond:wght@400;700&family=Cutive+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Marcellus+SC&family=Libre+Caslon+Text:wght@400;700&family=Old+Standard+TT:wght@400;700&family=Crimson+Text:wght@400;700&family=Russo+One&family=Source+Serif+4:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=PT+Serif:wght@400;700&family=Spectral+SC:wght@400;700&family=Special+Elite&family=Cormorant+SC:wght@400;700&family=Newsreader:wght@400;700&family=Merriweather:wght@400;700&family=Gentium+Book+Plus:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@400;700&family=Young+Serif&family=Karla:wght@400;700&family=Alfa+Slab+One&family=Bitter:wght@400;700&family=Mulish:wght@400;700&family=Overpass+Mono:wght@400;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;700&family=Bodoni+Moda:wght@400;700&family=Cardo:wght@400;700&family=Sora:wght@400;700&family=Libre+Franklin:wght@400;700&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="stylesheet" href="css/config.css" />
+  </head>
+  <body data-theme="linguistica">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <button class="topbar-back" id="topbar-back" onclick="goHome()">← Voltar</button>
+      <span class="topbar-divider" id="topbar-divider">|</span>
+      <span class="topbar-page-title" id="topbar-page-title"></span>
+      <a class="topbar-logo" id="topbar-logo" onclick="goHome()">
+        <!-- [IMAGEM FIXA 1/3] LOGO: Images/Logo.webp (se o arquivo não existir, aparece o texto SCIENTIA) -->
+        <img class="topbar-logo-img" src="Images/Logo.webp" alt="SCIENTIA" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />SCIENTIA <span>///</span></a>
+      <div class="topbar-search" id="topbar-search-wrap">
+        <input type="text" id="search-input" placeholder="Buscar matéria..." autocomplete="off" />
+        <!-- [IMAGEM FIXA 2/3] ÍCONE DA BARRA DE PESQUISA (e favicon da aba): Images/Icon.ico (se não existir, aparece o símbolo ⌕) -->
+        <span class="topbar-search-icon"><img class="topbar-search-icon-img" src="Images/Icon.ico" alt="" hidden onload="this.hidden=false;this.parentNode.classList.add('has-img')" onerror="this.remove()" />⌕</span>
+      </div>
+    </header>
+
+    <!-- ════ VIEW: LINGUÍSTICA ════ -->
+    <div class="view" id="view-linguistica">
+      <div class="mat-hero">
+        <div class="mat-hero-bg"></div>
+        <div class="mat-hero-inner">
+          <div class="mat-hero-text">
+            <div class="mat-hero-eyebrow">Linguagens &amp; Artes · Compêndio Geral</div>
+            <h1 class="mat-hero-title"><em>Linguistica</em><br />— a ciência da linguagem humana.</h1>
+            <p class="mat-hero-desc">Do latim <em>lingua</em>, "língua". O estudo científico da linguagem em sua estrutura, uso, aquisição, variação e evolução — investigando não uma língua específica, mas a capacidade linguística humana em si, suas leis universais e sua diversidade extraordinária.</p>
+          </div>
+          <div class="mat-hero-stats">
+            <div class="mat-stat"><span class="mat-stat-num">12</span><span class="mat-stat-label">Ramos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num">~170</span><span class="mat-stat-label">Anos</span></div>
+            <div class="mat-stat"><span class="mat-stat-num" id="lin-notes-count-hero">0</span><span class="mat-stat-label">Anotações</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs-bar">
+        <div class="tabs-inner">
+          <button class="tab-btn active" onclick="switchTabLin('lin-ramos', this)">Ramos</button>
+          <button class="tab-btn" onclick="switchTabLin('lin-cronologia', this)">Cronologia</button>
+          <button class="tab-btn" onclick="switchTabLin('lin-referencias', this)">Referências</button>
+          <button class="tab-btn" onclick="switchTabLin('lin-anotacoes', this)">Anotações</button>
+          <button class="tab-btn" onclick="switchTabLin('lin-minijogos', this)">Minijogos</button>
+        </div>
+      </div>
+
+      <div class="mat-main">
+
+        <!-- TAB: RAMOS -->
+        <div class="tab-panel active" id="panel-lin-ramos">
+          <div class="sec-title">Ramos da Linguística</div>
+          <div class="sec-subtitle">Principais divisões e seus objetos de estudo</div>
+          <div class="branches-grid">
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--fonetica-e-fonologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--fonetica-e-fonologia">🔊</span>
+                <div>
+                  <div class="branch-name">Fonética e Fonologia</div>
+                  <div class="branch-latin">phone · o som como sistema</div>
+                </div>
+              </div>
+              <div class="branch-desc">A fonética descreve os sons da fala humana em sua produção física (articulatória — como órgãos vocais os produzem), transmissão (acústica — ondas sonoras) e percepção (auditiva). O Alfabeto Fonético Internacional (IPA) permite transcrever qualquer som de qualquer língua com precisão universal. A fonologia estuda como cada língua organiza esses sons em sistema — quais contrastes são significativos (fonemas) e quais são apenas variações (alofones). Traços distintivos e processos fonológicos (assimilação, elisão) explicam padrões sistemáticos entre línguas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">IPA</span><span class="branch-topic-tag">Fonema · alofone</span><span class="branch-topic-tag">Traços distintivos</span><span class="branch-topic-tag">Articulação</span><span class="branch-topic-tag">Processos fonológicos</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--morfologia" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--morfologia">🧩</span>
+                <div>
+                  <div class="branch-name">Morfologia</div>
+                  <div class="branch-latin">morphe · a estrutura interna das palavras</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a estrutura interna das palavras e como se formam a partir de unidades mínimas de significado (morfemas). Morfemas livres (podem ocorrer sozinhos) e presos (radicais, afixos), flexão (marca gramatical sem criar nova palavra) e derivação (cria palavras novas) são conceitos centrais. Línguas variam tipologicamente em morfologia — isolantes (cada palavra é um morfema, como o mandarim), aglutinantes (morfemas claramente combinados, como o turco) e fusionais (morfemas fundidos, como o português).</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Morfema</span><span class="branch-topic-tag">Flexão e derivação</span><span class="branch-topic-tag">Línguas aglutinantes</span><span class="branch-topic-tag">Línguas isolantes</span><span class="branch-topic-tag">Tipologia morfológica</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--sintaxe" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--sintaxe">🌳</span>
+                <div>
+                  <div class="branch-name">Sintaxe</div>
+                  <div class="branch-latin">syntaxis · a arquitetura da frase</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como as palavras se organizam em estruturas maiores — sintagmas, orações, frases. A gramática gerativa de Chomsky (1957) propõe que humanos possuem uma capacidade inata (Gramática Universal) que gera a infinidade de frases possíveis a partir de regras finitas. Ordem de palavras (SVO, SOV, VSO), estrutura em árvore, movimento sintático e recursividade — a capacidade de encaixar orações dentro de orações indefinidamente — são conceitos centrais que explicam a criatividade ilimitada da linguagem humana.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Gramática gerativa</span><span class="branch-topic-tag">Chomsky</span><span class="branch-topic-tag">Recursividade</span><span class="branch-topic-tag">Estrutura em árvore</span><span class="branch-topic-tag">Gramática Universal</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--semantica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--semantica">💡</span>
+                <div>
+                  <div class="branch-name">Semântica</div>
+                  <div class="branch-latin">semantikos · o significado formal</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda o significado linguístico de forma sistemática e frequentemente formal. Semântica lexical (significado de palavras — sinonímia, hiponímia, campos semânticos), semântica composicional (como significados se combinam — princípio de Frege de que o significado da frase deriva do significado das partes e sua combinação) e semântica formal (usa lógica para representar significado com precisão matemática). Ambiguidade, referência, quantificação e implicatura são fenômenos centrais estudados com ferramentas lógico-formais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Semântica lexical</span><span class="branch-topic-tag">Composicionalidade</span><span class="branch-topic-tag">Semântica formal</span><span class="branch-topic-tag">Quantificação</span><span class="branch-topic-tag">Ambiguidade</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--pragmatica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--pragmatica">💬</span>
+                <div>
+                  <div class="branch-name">Pragmática</div>
+                  <div class="branch-latin">pragma · o significado em contexto</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como o contexto molda a interpretação de enunciados além do significado literal. A teoria dos atos de fala (Austin, Searle) mostra que dizer é fazer — prometer, ordenar, perguntar são ações realizadas pela fala. As máximas conversacionais de Grice (quantidade, qualidade, relevância, modo) explicam como inferimos significados implícitos (implicaturas) além do que literalmente é dito. Dêixis (referências dependentes de contexto como "aqui", "agora", "eu") e polidez linguística completam o campo.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Atos de fala</span><span class="branch-topic-tag">Máximas de Grice</span><span class="branch-topic-tag">Implicatura</span><span class="branch-topic-tag">Dêixis</span><span class="branch-topic-tag">Polidez linguística</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--sociolinguistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--sociolinguistica">🗺️</span>
+                <div>
+                  <div class="branch-name">Sociolinguística</div>
+                  <div class="branch-latin">societas · a língua na sociedade</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda a relação entre língua e sociedade — como fatores sociais (classe, gênero, idade, etnia, região) correlacionam-se com variação linguística. William Labov fundou a sociolinguística variacionista (~1966) demonstrando estatisticamente que a variação linguística não é aleatória, mas sistematicamente correlacionada a variáveis sociais. Diglossia, bilinguismo, contato linguístico, pidgins e crioulos, morte de línguas e política linguística são seus temas de pesquisa aplicada com impacto direto em políticas educacionais.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Labov</span><span class="branch-topic-tag">Variação sociolinguística</span><span class="branch-topic-tag">Diglossia</span><span class="branch-topic-tag">Crioulos</span><span class="branch-topic-tag">Política linguística</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--psicolinguistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--psicolinguistica">🧠</span>
+                <div>
+                  <div class="branch-name">Psicolinguística</div>
+                  <div class="branch-latin">psyche · a linguagem na mente</div>
+                </div>
+              </div>
+              <div class="branch-desc">Investiga os processos mentais envolvidos na produção, compreensão e aquisição da linguagem. Aquisição da linguagem materna (como crianças aprendem gramática complexa sem instrução explícita — "pobreza de estímulo" de Chomsky), processamento de frases em tempo real (parsing), acesso lexical (como palavras são recuperadas da memória) e afasias (perda de linguagem por lesão cerebral) revelam a arquitetura cognitiva subjacente à capacidade linguística.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Aquisição da linguagem</span><span class="branch-topic-tag">Pobreza de estímulo</span><span class="branch-topic-tag">Processamento de frases</span><span class="branch-topic-tag">Acesso lexical</span><span class="branch-topic-tag">Afasias</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--linguistica-historica-e-comparada" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--linguistica-historica-e-comparada">🌐</span>
+                <div>
+                  <div class="branch-name">Linguística Histórica e Comparada</div>
+                  <div class="branch-latin">historia linguae · como línguas mudam e se relacionam</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como línguas mudam ao longo do tempo e como se relacionam através de descendência comum. O método comparativo reconstrói línguas ancestrais (proto-línguas) comparando línguas descendentes — o proto-indo-europeu, reconstruído a partir de línguas como sânscrito, grego, latim e germânico, é o triunfo metodológico mais célebre do campo. As leis fonéticas (Grimm, Verner) explicam mudanças sonoras regulares e previsíveis. Árvores genealógicas de línguas revelam parentescos como o inglês e o hindi compartilharem ancestral comum.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Método comparativo</span><span class="branch-topic-tag">Proto-indo-europeu</span><span class="branch-topic-tag">Lei de Grimm</span><span class="branch-topic-tag">Reconstrução linguística</span><span class="branch-topic-tag">Famílias linguísticas</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--tipologia-linguistica" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--tipologia-linguistica">🗾</span>
+                <div>
+                  <div class="branch-name">Tipologia Linguística</div>
+                  <div class="branch-latin">typos · classificar a diversidade das línguas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Classifica e compara línguas por suas propriedades estruturais, independentemente de parentesco genético. Ordem básica de palavras (SVO é a mais comum, seguida de SOV), sistemas de caso, alinhamento morfossintático (nominativo-acusativo vs. ergativo-absolutivo), presença ou ausência de artigos, tons e vasta gama de outras características são catalogadas comparativamente. Greenberg (1963) propôs universais linguísticos implicacionais — se uma língua tem propriedade X, provavelmente terá também propriedade Y — revelando restrições cognitivas profundas sobre como línguas podem ser estruturadas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Ordem SVO · SOV</span><span class="branch-topic-tag">Ergatividade</span><span class="branch-topic-tag">Universais de Greenberg</span><span class="branch-topic-tag">Tons linguísticos</span><span class="branch-topic-tag">Alinhamento morfossintático</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--linguistica-computacional" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--linguistica-computacional">💻</span>
+                <div>
+                  <div class="branch-name">Linguística Computacional</div>
+                  <div class="branch-latin">computatio linguae · processar linguagem com máquinas</div>
+                </div>
+              </div>
+              <div class="branch-desc">Desenvolve modelos computacionais para processar, gerar e compreender linguagem natural. Processamento de Linguagem Natural (PLN) inclui análise sintática automática (parsing), tradução automática, reconhecimento de fala, extração de informação e geração de texto. Os grandes modelos de linguagem (GPT, LLaMA, Gemini) revolucionaram o campo ao aprender representações estatísticas complexas da linguagem a partir de bilhões de exemplos textuais, embora o debate sobre se eles realmente "entendem" linguagem ou apenas produzem correlações estatísticas sofisticadas permaneça vivo entre linguistas.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">PLN</span><span class="branch-topic-tag">Modelos de linguagem</span><span class="branch-topic-tag">Tradução automática</span><span class="branch-topic-tag">Parsing</span><span class="branch-topic-tag">Transformers</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--aquisicao-da-linguagem" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--aquisicao-da-linguagem">👶</span>
+                <div>
+                  <div class="branch-name">Aquisição da Linguagem</div>
+                  <div class="branch-latin">acquisitio · o milagre cognitivo da infância</div>
+                </div>
+              </div>
+              <div class="branch-desc">Estuda como crianças adquirem sua língua materna com velocidade e precisão notáveis, geralmente sem instrução formal explícita. Períodos críticos (janela de máxima plasticidade para aquisição, especialmente evidente em casos raros de privação linguística), estágios universais de desenvolvimento (balbucio, palavra única, telegráfico, gramaticalmente completo) e a controvérsia inatismo (Chomsky) vs. emergentismo (aprendizagem estatística a partir do input) são debates centrais. Aquisição de segunda língua na idade adulta segue princípios parcialmente distintos.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Períodos críticos</span><span class="branch-topic-tag">Estágios de aquisição</span><span class="branch-topic-tag">Inatismo vs. emergentismo</span><span class="branch-topic-tag">Fala telegráfica</span><span class="branch-topic-tag">L2 (segunda língua)</span></div>
+            </div>
+
+            <div class="branch-card">
+              <div class="img-slot" data-img="linguistica--analise-do-discurso" hidden></div>
+              <div class="branch-card-header">
+                <span class="branch-icon" data-icon="linguistica--analise-do-discurso">📜</span>
+                <div>
+                  <div class="branch-name">Análise do Discurso</div>
+                  <div class="branch-latin">discursus · a língua além da frase</div>
+                </div>
+              </div>
+              <div class="branch-desc">Analisa unidades linguísticas maiores que a frase — textos e conversas completos — e como produzem sentido em contexto social e ideológico. A Análise Crítica do Discurso (Fairclough, van Dijk) examina como a linguagem constrói e naturaliza relações de poder — como discursos de mídia, política e instituições moldam percepções sociais. Análise da conversação estuda a organização de turnos de fala, reparos e estruturas conversacionais na interação face a face cotidiana.</div>
+              <div class="branch-topics"><span class="branch-topic-tag">Análise Crítica do Discurso</span><span class="branch-topic-tag">Análise da conversação</span><span class="branch-topic-tag">Turnos de fala</span><span class="branch-topic-tag">Fairclough</span><span class="branch-topic-tag">Discurso e poder</span></div>
+            </div>
+
+          </div>
+          <!-- /branches-grid -->
+
+          <div class="connections-block">
+            <div class="connections-title">⬡ Interdependências — como os ramos se conectam</div>
+            <div class="connections-map">
+              <span class="conn-node">Fonética</span><span class="conn-arrow">→</span><span class="conn-node root">Morfologia</span><span class="conn-arrow">→</span><span class="conn-node">Sintaxe</span><span class="conn-arrow">→</span><span class="conn-node">Semântica</span><span class="conn-arrow">→</span><span class="conn-node">Pragmática</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Sociolinguística</span><span class="conn-arrow">↔</span><span class="conn-node">Análise do Discurso</span><span class="conn-arrow">·</span><span class="conn-node root">Psicolinguística</span><span class="conn-arrow">↔</span><span class="conn-node">Aquisição</span>
+              <span style="width:100%;flex-basis:100%"></span>
+              <span class="conn-node">Histórica</span><span class="conn-arrow">↔</span><span class="conn-node">Tipologia</span><span class="conn-arrow">·</span><span class="conn-node">Computacional</span><span class="conn-arrow">↔</span><span class="conn-node">Sintaxe · Semântica</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-lin-ramos -->
+
+        <!-- TAB: CRONOLOGIA -->
+        <div class="tab-panel" id="panel-lin-cronologia">
+          <div class="sec-title">Cronologia da Linguística</div>
+          <div class="sec-subtitle">Da gramática sânscrita à revolução dos grandes modelos de linguagem</div>
+
+          <div class="quote-block">
+            <div class="quote-text">"A linguagem é um instinto, não uma invenção cultural — assim como teias de aranha não são invenção cultural das aranhas."</div>
+            <div class="quote-author">— Steven Pinker, <em>The Language Instinct</em>, 1994</div>
+          </div>
+
+          <div class="history-timeline">
+
+            <div class="hist-entry">
+              <div class="hist-period">séc. IV a.C. – séc. XVIII</div>
+              <div class="hist-event">Pānini, Gramáticos Clássicos e a Pré-história da Linguística</div>
+              <div class="hist-detail">Pānini, gramático indiano (~350 a.C.), escreve o <em>Ashtadhyayi</em> — uma gramática do sânscrito de precisão formal tão notável que é comparada por linguistas modernos aos sistemas gerativos do séc. XX, com quase 4.000 regras precisamente formuladas. Os gregos (Platão, Aristóteles, os estoicos) desenvolvem reflexões filosóficas sobre linguagem, mas sem o rigor descritivo indiano. Os gramáticos árabes medievais (Sibawayh, séc. VIII) produzem análises sofisticadas do árabe clássico. Na Europa, a gramática permanece prescritiva e voltada ao latim até o séc. XVIII.</div>
+              <div class="hist-names"><span class="hist-name-tag">Pānini</span><span class="hist-name-tag">Ashtadhyayi</span><span class="hist-name-tag">Sibawayh</span><span class="hist-name-tag">Gramática sânscrita</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1786–1822</div>
+              <div class="hist-event">William Jones e o Nascimento da Linguística Histórica</div>
+              <div class="hist-detail">William Jones, jurista britânico na Índia, observa numa palestra célebre (1786) que sânscrito, grego e latim compartilham semelhanças gramaticais e lexicais sistemáticas demais para serem acidentais — propõe que descendem de uma língua ancestral comum, hoje chamada proto-indo-europeu. Esta observação funda a linguística histórica comparativa. Franz Bopp e Rasmus Rask desenvolvem sistematicamente o método comparativo (~1816). Jacob Grimm formula a "Lei de Grimm" (1822) — mudanças fonéticas regulares que distinguem línguas germânicas de outras indo-europeias, demonstrando que mudança sonora segue leis previsíveis, não caos aleatório.</div>
+              <div class="hist-names"><span class="hist-name-tag">William Jones</span><span class="hist-name-tag">Proto-indo-europeu</span><span class="hist-name-tag">Bopp · Rask</span><span class="hist-name-tag">Lei de Grimm</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1857–1916</div>
+              <div class="hist-event">Saussure e o Nascimento da Linguística Moderna</div>
+              <div class="hist-detail">Ferdinand de Saussure, professor em Genebra, revoluciona a disciplina distinguindo langue (o sistema abstrato da língua) de parole (a fala individual concreta), e propondo que o signo linguístico é arbitrário (a relação entre significante e significado não é natural, mas convencional) e que a língua é um sistema de valores relacionais — cada elemento é definido por suas diferenças em relação aos outros. Seu curso de linguística geral, compilado postumamente por alunos (1916, três anos após sua morte), funda o estruturalismo linguístico e influencia profundamente toda a linguística e semiótica do séc. XX.</div>
+              <div class="hist-names"><span class="hist-name-tag">Saussure</span><span class="hist-name-tag">Langue · parole</span><span class="hist-name-tag">Signo arbitrário</span><span class="hist-name-tag">Estruturalismo</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1920–1950</div>
+              <div class="hist-event">Bloomfield, Sapir e o Estruturalismo Americano</div>
+              <div class="hist-detail">Leonard Bloomfield publica <em>Language</em> (1933) — funda a linguística estruturalista americana com forte influência behaviorista, focada em análise formal distribucional sem recorrer a significado ou mente. Edward Sapir e Benjamin Lee Whorf desenvolvem trabalho pioneiro documentando línguas indígenas americanas em risco de extinção e propõem a hipótese Sapir-Whorf (relativismo linguístico) — a estrutura da língua influencia como seus falantes percebem e categorizam a realidade, hipótese debatida até hoje em versões fortes e fracas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Bloomfield</span><span class="hist-name-tag">Sapir · Whorf</span><span class="hist-name-tag">Relativismo linguístico</span><span class="hist-name-tag">Estruturalismo americano</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1957–1965</div>
+              <div class="hist-event">Chomsky e a Revolução Gerativista</div>
+              <div class="hist-detail">Noam Chomsky publica <em>Syntactic Structures</em> (1957) — revolução que desloca o foco linguístico do behaviorismo distribucional para a mente e a cognição. Propõe que a sintaxe é gerada por regras formais finitas capazes de produzir infinitas frases — e que humanos possuem uma faculdade linguística inata (Gramática Universal) que explica por que crianças adquirem gramáticas complexas rapidamente com input limitado ("pobreza de estímulo"). Sua resenha demolidora do behaviorismo de Skinner (1959) marca o fim do domínio behaviorista na psicologia da linguagem e inicia a "revolução cognitiva" mais ampla nas ciências humanas.</div>
+              <div class="hist-names"><span class="hist-name-tag">Chomsky</span><span class="hist-name-tag">Syntactic Structures</span><span class="hist-name-tag">Gramática Universal</span><span class="hist-name-tag">Gramática gerativa</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1963–1990</div>
+              <div class="hist-event">Labov, Grice e a Expansão para Sociedade e Uso</div>
+              <div class="hist-detail">William Labov funda a sociolinguística variacionista com seu estudo sobre a pronúncia do /r/ pós-vocálico em lojas de departamento em Nova York (1966) — demonstra estatisticamente que variação linguística correlaciona-se sistematicamente com classe social. H. Paul Grice desenvolve a teoria das implicaturas conversacionais e as máximas conversacionais (1975) — fundando a pragmática moderna. Greenberg propõe universais linguísticos tipológicos (1963) baseados em amostras de línguas do mundo todo. A linguística expande-se decisivamente do sistema abstrato (langue) para o uso social e contextual real da linguagem.</div>
+              <div class="hist-names"><span class="hist-name-tag">Labov</span><span class="hist-name-tag">Grice</span><span class="hist-name-tag">Greenberg</span><span class="hist-name-tag">Sociolinguística</span></div>
+            </div>
+
+            <div class="hist-entry">
+              <div class="hist-period">1990 – Presente</div>
+              <div class="hist-event">PLN Estatístico, Grandes Modelos e a Documentação de Línguas em Extinção</div>
+              <div class="hist-detail">O processamento de linguagem natural (PLN) passa de regras simbólicas para métodos estatísticos e depois para aprendizado profundo — word embeddings (word2vec, 2013), a arquitetura Transformer (2017) e grandes modelos de linguagem (GPT, BERT) revolucionam completamente a área, gerando debate acalorado sobre se esses sistemas "entendem" linguagem verdadeiramente. Simultaneamente, linguistas documentam urgentemente línguas ameaçadas de extinção — estima-se que metade das ~7.000 línguas do mundo desaparecerá até o fim do séc. XXI. A neurolinguística usa fMRI e EEG para mapear processamento linguístico no cérebro em tempo real.</div>
+              <div class="hist-names"><span class="hist-name-tag">Word2vec</span><span class="hist-name-tag">Transformers</span><span class="hist-name-tag">GPT · BERT</span><span class="hist-name-tag">Línguas em extinção</span><span class="hist-name-tag">Neurolinguística</span></div>
+            </div>
+
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-text">"Cada vez que uma língua morre, perdemos uma forma única de organizar a experiência humana."</div>
+            <div class="quote-author">— K. David Harrison, <em>When Languages Die</em>, 2007</div>
+          </div>
+        </div>
+        <!-- /panel-lin-cronologia -->
+
+        <!-- TAB: REFERÊNCIAS -->
+        <div class="tab-panel" id="panel-lin-referencias">
+          <div class="sec-title">Obras de Referência</div>
+          <div class="sec-subtitle">Os livros que fundamentam este compêndio</div>
+          <div class="quote-block">
+            <div class="quote-text">"Colorless green ideas sleep furiously." (Frase gramaticalmente correta mas semanticamente sem sentido — usada para demonstrar a autonomia da sintaxe.)</div>
+            <div class="quote-author">— Noam Chomsky, <em>Syntactic Structures</em>, 1957</div>
+          </div>
+          <div class="refs-grid">
+
+            <div class="ref-card">
+              <div class="ref-spine">Saussure</div>
+              <div class="ref-info">
+                <div class="ref-title">Curso de Linguística Geral</div>
+                <div class="ref-author">Ferdinand de Saussure · 1916 (póstumo) · Payot</div>
+                <div class="ref-note">O texto fundador da linguística moderna, compilado postumamente por alunos a partir de anotações de suas aulas em Genebra. Introduz os conceitos centrais que ainda organizam a disciplina — langue/parole, sincronia/diacronia, significante/significado, o signo como arbitrário e relacional. Fundamental não apenas para linguística mas para toda a semiótica e o estruturalismo do séc. XX nas ciências humanas.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Chomsky</div>
+              <div class="ref-info">
+                <div class="ref-title">Syntactic Structures</div>
+                <div class="ref-author">Noam Chomsky · 1957 · Mouton</div>
+                <div class="ref-note">O livro que reformulou completamente a linguística do séc. XX. Chomsky propõe que a gramática é um sistema formal de regras generativas capazes de produzir todas e apenas as frases gramaticais de uma língua. Curto, denso e revolucionário — a base de toda a sintaxe gerativa subsequente e do programa de pesquisa cognitivista que dominou décadas de linguística teórica.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Pinker</div>
+              <div class="ref-info">
+                <div class="ref-title">O Instinto da Linguagem</div>
+                <div class="ref-author">Steven Pinker · 1994 · William Morrow</div>
+                <div class="ref-note">A introdução mais acessível e envolvente à linguística cognitiva gerativista para o público geral. Pinker defende com clareza e humor a tese de que a linguagem é um instinto biológico — não uma invenção cultural arbitrária — apresentando evidências de aquisição infantil, universais linguísticos, afasia e a arquitetura mental da gramática. Ponto de entrada ideal para quem quer entender linguística sem formação técnica prévia.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Yule</div>
+              <div class="ref-info">
+                <div class="ref-title">The Study of Language</div>
+                <div class="ref-author">George Yule · 7ª ed. 2020 · Cambridge University Press</div>
+                <div class="ref-note">O livro introdutório de linguística mais adotado no mundo — cobre fonética, fonologia, morfologia, sintaxe, semântica, pragmática, aquisição, sociolinguística e linguística histórica com clareza pedagógica excepcional e exemplos de dezenas de línguas. Ideal para cursos introdutórios de Letras e Linguística — cada capítulo é curto, claro e acompanhado de exercícios práticos que consolidam a compreensão.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Labov</div>
+              <div class="ref-info">
+                <div class="ref-title">Sociolinguistic Patterns</div>
+                <div class="ref-author">William Labov · 1972 · University of Pennsylvania Press</div>
+                <div class="ref-note">A obra fundadora da sociolinguística variacionista, reunindo os estudos empíricos mais influentes de Labov — incluindo sua pesquisa clássica sobre variação do /r/ em Nova York. Estabelece a metodologia quantitativa que se tornaria padrão do campo, demonstrando que variação linguística não é caos, mas sistema social organizado e previsível. Fundamental para entender como língua e sociedade interagem empiricamente.</div>
+              </div>
+            </div>
+
+            <div class="ref-card">
+              <div class="ref-spine">Jurafsky</div>
+              <div class="ref-info">
+                <div class="ref-title">Speech and Language Processing</div>
+                <div class="ref-author">Daniel Jurafsky &amp; James H. Martin · 3ª ed. (rascunho) 2023 · Pearson / online</div>
+                <div class="ref-note">O texto de referência mundial em processamento de linguagem natural e linguística computacional — cobre desde modelos de n-gramas clássicos até transformers e grandes modelos de linguagem modernos. Disponível gratuitamente e atualizado continuamente pelos autores no site oficial. Combina rigor linguístico com implementação computacional prática — essencial para quem trabalha na interseção entre linguística e IA.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /panel-lin-referencias -->
+
+        <!-- TAB: ANOTAÇÕES -->
+        <div class="tab-panel" id="panel-lin-anotacoes">
+          <div class="sec-title">Caderno de Anotações</div>
+          <div class="sec-subtitle">Notas pessoais por ramo — salvas localmente no navegador</div>
+          <div class="note-input-area">
+            <div class="note-input-row">
+              <select class="note-tag-select" id="lin-note-tag-select">
+                <option value="nota">Nota geral</option>
+                <option value="conceito">Conceito</option>
+                <option value="teoria">Teoria</option>
+                <option value="exemplo">Exemplo linguístico</option>
+                <option value="dúvida">Dúvida</option>
+              </select>
+              <select class="note-ramo-select" id="lin-note-ramo-select">
+                <option value="Geral">Geral</option>
+                <option value="Fonética">Fonética e Fonologia</option>
+                <option value="Morfologia">Morfologia</option>
+                <option value="Sintaxe">Sintaxe</option>
+                <option value="Semântica">Semântica</option>
+                <option value="Pragmática">Pragmática</option>
+                <option value="Sociolinguística">Sociolinguística</option>
+                <option value="Psicolinguística">Psicolinguística</option>
+                <option value="Histórica">Linguística Histórica e Comparada</option>
+                <option value="Tipologia">Tipologia Linguística</option>
+                <option value="Computacional">Linguística Computacional</option>
+                <option value="Aquisição">Aquisição da Linguagem</option>
+                <option value="Discurso">Análise do Discurso</option>
+              </select>
+            </div>
+            <textarea class="note-textarea" id="lin-note-textarea" placeholder="Escreva seu conceito, teoria, exemplo linguístico ou dúvida..."></textarea>
+            <button class="note-add-btn" onclick="addNoteLin()">+ Adicionar Anotação</button>
+          </div>
+          <div class="notes-filter" id="lin-notes-filter">
+            <button class="notes-filter-btn active" onclick="filterNotesLin('todos', this)">Todos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLin('nota', this)">Notas</button>
+            <button class="notes-filter-btn" onclick="filterNotesLin('conceito', this)">Conceitos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLin('teoria', this)">Teorias</button>
+            <button class="notes-filter-btn" onclick="filterNotesLin('exemplo', this)">Exemplos</button>
+            <button class="notes-filter-btn" onclick="filterNotesLin('dúvida', this)">Dúvidas</button>
+          </div>
+          <div class="notes-list" id="lin-notes-list"></div>
+        </div>
+        <!-- /panel-lin-anotacoes -->
+
+        <!-- TAB: MINIJOGOS -->
+        <div class="tab-panel" id="panel-lin-minijogos">
+          <div class="sec-title">Minijogos</div>
+          <div class="sec-subtitle">Prática ativa e aprendizado por resolução</div>
+          <div class="games-placeholder">
+            <div class="games-placeholder-icon" data-icon="fisiologia--minijogos">🗣️</div>
+            <div class="games-placeholder-title">Em preparação</div>
+            <div class="games-placeholder-text">Os minijogos de Linguística serão adicionados aqui conforme especificado. A base está pronta — cada jogo encaixará nesta aba sem modificar o restante.</div>
+            <div class="games-coming-tags">
+              <span class="game-coming-tag">Transcreva no IPA</span>
+              <span class="game-coming-tag">Qual a Família Linguística?</span>
+              <span class="game-coming-tag">Identifique o Ato de Fala</span>
+              <span class="game-coming-tag">SVO ou SOV?</span>
+              <span class="game-coming-tag">Reconstrua a Palavra</span>
+            </div>
+          </div>
+        </div>
+        <!-- /panel-lin-minijogos -->
+
+      </div>
+      <!-- /mat-main -->
+    </div>
+    <!-- /view-linguistica -->
+
+    <button id="back-to-top" aria-label="Voltar ao topo" title="Voltar ao topo">↑</button>
+
+    <script src="dados/materias.js"></script>
+    <script src="js/nucleo.js"></script>
+    <script src="js/matematica.js"></script>
+    <script src="js/materias.js"></script>
+    <script src="js/extras.js"></script>
+    <script src="js/imagens.js"></script>
+    <script src="dados/glossario.js"></script>
+    <script src="js/glossario.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', function () { goPage('linguistica', 'Linguística'); });</script>
+  </body>
+</html>
